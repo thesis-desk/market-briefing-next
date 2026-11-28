@@ -11280,39 +11280,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "pimco-is-ai-crowding-out-the-rest-of-the-economy",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": "Tiffany Wilding",
-   "kind": "publication",
-   "title": "AI가 나머지 경제를 밀어내고 있는가?",
-   "title_orig": "Is AI Crowding Out the Rest of the Economy?",
-   "url": "https://www.youtube.com/watch?v=Thx8YGt51iI",
-   "outlet": "PIMCO (유튜브)",
-   "published_kst": "2026-10-30T07:16:54+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "금리·거시",
-    "투자 회수",
-    "자금 조달·신용",
-    "전력·공급 제약"
-   ],
-   "summary": "AI 투자 붐이 미국 수요의 큰 축이지만 전체 성장률은 연 2~2.5% 수준에 그쳐, 다른 부문이 자리를 내주는 경제 재배분(구축효과)이 진행 중이라고 본다. 금리 상승의 부담은 주택·중소기업·고레버리지 기업·기존 설비투자가 지고, 하이퍼스케일러는 금리에 둔감하다. AI 붐 지속 여부보다 누가 그 자리를 만들어주는지와 조정이 질서 있게 이뤄지는지가 핵심 질문이라고 한다.",
-   "points": [
-    "AI 투자는 금리에 둔감해서 금리 상승의 조정 부담이 AI 밖의 부문으로 넘어간다.",
-    "수입 의존, 인프라 병목, 신용 선별이 재배분의 속도와 금리 압박 정도를 좌우한다.",
-    "생산성 향상과 공급 능력이 확대되기 전까지 핵심 질문은 AI 붐의 지속 여부가 아니라 누가 자리를 내주고 조정이 질서 있게 이뤄지는가이다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
