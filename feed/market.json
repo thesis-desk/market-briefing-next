@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-11-29T08:29:14+09:00",
+ "updated_kst": "2026-11-29T17:30:37+09:00",
  "trend": {
   "updated_kst": "2026-11-28T17:27:28+09:00",
   "rule": {
@@ -12492,7 +12492,7 @@
   "missing": {}
  },
  "macro": {
-  "updated_kst": "2026-11-29T08:23:25+09:00",
+  "updated_kst": "2026-11-29T17:24:05+09:00",
   "groups": [
    {
     "key": "rates",
@@ -13098,17 +13098,17 @@
     "id": "brent",
     "label": "브렌트유",
     "group": "inflation",
-    "value": 95.44,
+    "value": 90.84,
     "unit": "달러",
     "decimals": 1,
     "date": "2026-11-27",
     "change": "pct",
     "delta": {
-     "d1": 0.88,
-     "w1": 3.1,
-     "m1": -16.19,
-     "m3": 6.4,
-     "ytd": 56.84
+     "d1": -3.98,
+     "w1": -1.87,
+     "m1": -20.23,
+     "m3": 1.27,
+     "ytd": 49.29
     },
     "range_52w": {
      "low": 58.92,
@@ -13166,7 +13166,7 @@
      98.32,
      95.84,
      92.57,
-     95.44
+     90.84
     ],
     "home": true,
     "source": {
@@ -29364,7 +29364,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-11-29T08:29:14+09:00",
+  "updated_kst": "2026-11-29T17:30:37+09:00",
   "as_of": "2026-11-27",
   "sectors": [
    {
@@ -29440,16 +29440,16 @@
      "date": "2026-11-27"
     },
     "HKD": {
-     "rate": 7.8297,
-     "date": "2026-11-29"
+     "rate": 7.83646,
+     "date": "2026-11-27"
     },
     "INR": {
      "rate": 92.449898,
      "date": "2026-11-27"
     },
     "JPY": {
-     "rate": 159.281006,
-     "date": "2026-11-27"
+     "rate": 159.514999,
+     "date": "2026-11-28"
     },
     "KRW": {
      "rate": 1343.530029,
@@ -31287,7 +31287,7 @@
      "currency": "JPY"
     },
     "market_cap": 17009580735723.5,
-    "market_cap_usd": 106789762087,
+    "market_cap_usd": 106633111885,
     "returns": {
      "d1": 3.13,
      "w1": -1.34,
@@ -31688,8 +31688,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 158.0486,
-     "upside": 76.24
+     "mean": 157.8301,
+     "upside": 75.99
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -31769,7 +31769,7 @@
      "currency": "HKD"
     },
     "market_cap": 3169621875552,
-    "market_cap_usd": 404820347593,
+    "market_cap_usd": 404471135634,
     "returns": {
      "d1": 3.23,
      "w1": 2.33,
@@ -31924,8 +31924,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 118.40138,
-     "upside": 86.49
+     "mean": 118.23768,
+     "upside": 86.23
     },
     "next_earnings": null,
     "report": "baidu-3q26-earnings",
@@ -32040,8 +32040,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 36.898098,
-     "upside": 34.91
+     "mean": 36.847084,
+     "upside": 34.72
     },
     "next_earnings": null,
     "report": "jd-3q26-earnings",
@@ -32156,8 +32156,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 114.08451,
-     "upside": 29.01
+     "mean": 113.92678,
+     "upside": 28.83
     },
     "next_earnings": null,
     "report": "pdd-3q26-earnings",
@@ -33574,7 +33574,7 @@
      "currency": "HKD"
     },
     "market_cap": 457234270083.2455,
-    "market_cap_usd": 58397418813,
+    "market_cap_usd": 58347043191,
     "returns": {
      "d1": 16.39,
      "w1": 8.71,
@@ -33694,7 +33694,7 @@
      "currency": "HKD"
     },
     "market_cap": 150711871093.7495,
-    "market_cap_usd": 19248741471,
+    "market_cap_usd": 19232136844,
     "returns": {
      "d1": 20.69,
      "w1": 4.06,
@@ -35559,7 +35559,7 @@
      "currency": "JPY"
     },
     "market_cap": 18606543673800,
-    "market_cap_usd": 116815834738,
+    "market_cap_usd": 116644477262,
     "returns": {
      "d1": 4.43,
      "w1": -1.07,
@@ -35933,7 +35933,7 @@
      "currency": "JPY"
     },
     "market_cap": 13504573603950,
-    "market_cap_usd": 84784582563,
+    "market_cap_usd": 84660211821,
     "returns": {
      "d1": 8.86,
      "w1": 15.64,
