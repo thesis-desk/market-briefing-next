@@ -109,6 +109,13 @@
     "ai_tech_orgs": 23,
     "market": -20,
     "market_orgs": 19
+   },
+   {
+    "week": "2026-11-30",
+    "ai_tech": null,
+    "ai_tech_orgs": 0,
+    "market": null,
+    "market_orgs": 0
    }
   ],
   "args": {
@@ -11050,38 +11057,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "pimco-fed-pauses-as-rate-recalibration-continues",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": "Tiffany Wilding, Graham Westwood",
-   "kind": "publication",
-   "title": "연준, 금리 재조정 속에 동결",
-   "title_orig": "Fed Pauses as Rate Recalibration Continues",
-   "url": "https://www.youtube.com/watch?v=yGXuXNzldKY",
-   "outlet": "PIMCO (유튜브)",
-   "published_kst": "2026-10-31T00:06:24+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "금리·거시",
-    "자금 조달·신용"
-   ],
-   "summary": "PIMCO는 연준이 10월에 정책금리를 3.75~4.0%로 동결했지만 긴축 기조는 유지했다고 본다. 12월 25bp 추가 인상을 기본 시나리오로 두고 2027년 초 한 차례 더 인상할 위험이 있다고 본다. 이후 장기간 동결이 이어질 것이며, 이번 조정은 장기 인상 사이클의 시작이 아니라 정책 재조정이라는 입장이다.",
-   "points": [
-    "12월 25bp 추가 인상을 예상하며, 2027년 초 한 차례 더 인상할 위험 뒤에 장기간 동결이 이어질 것으로 본다.",
-    "이번 인상은 장기 인상 사이클의 시작이 아니라 정책 재조정으로 본다.",
-    "저품질 차입자와 AI 밸류체인 일부에서 신용 스프레드가 확대돼 연준이 추가 인상을 서두르지 않을 여지가 생겼다.",
-    "장기금리 상승은 기간 프리미엄이 아니라 정책금리 기대 상승이 주도했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
