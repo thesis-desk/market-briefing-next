@@ -11213,39 +11213,6 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "goldman-bullish-options-trades-slow-amid-ai-uncertainty",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "Lee Coppersmith",
-   "kind": "publication",
-   "title": "AI 불확실성 속에 강세 옵션 거래 둔화",
-   "title_orig": "Bullish Options Trades Slow amid AI Uncertainty",
-   "url": "https://www.youtube.com/watch?v=4vOo8HxxC38",
-   "outlet": "Goldman Sachs (유튜브)",
-   "published_kst": "2026-10-30T13:00:10+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "수요·채택",
-    "경쟁·해자",
-    "자금 조달·신용"
-   ],
-   "summary": "AI 수요는 여전히 매우 강하지만 경쟁이 심해져 실적 발표 후 주가 반응의 편차가 커졌고, 시장의 초점이 수요에서 자금 조달과 승자·패자로 옮겨갔다고 본다. 올해 발행 급증으로 AI 관련 신용 스프레드가 벌어졌고 콜옵션 매수는 줄었다. 옵션 내재 분포는 양쪽 모두 적정하며 변동성 수준이 높지 않아 연말까지 옵션 활용이 유효하다고 말한다.",
-   "points": [
-    "AI 수요는 매우 강하지만 경쟁이 심해져 실적 발표에 대한 시장 반응의 편차가 크게 늘었다.",
-    "2026년 발행량이 2025년의 약 세 배에 달해 공급 과잉이 AI 관련 신용 스프레드 확대로 이어지고 있다.",
-    "기관과 개인 모두 콜옵션 매수가 줄어 상승 꼬리 기대에 따른 수요가 약해졌다.",
-    "옵션이 내재한 분포가 양쪽 모두 적정하고 변동성 절대 수준이 낮아 연말까지 옵션으로 자본을 투입하기 좋은 시점이라고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
