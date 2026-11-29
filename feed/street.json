@@ -11,10 +11,10 @@
    "items": 145
   },
   "market": {
-   "value": -8,
+   "value": -7,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 108
+   "items": 106
   },
   "by_group": [
    {
@@ -35,7 +35,7 @@
     "group": "자산운용",
     "ai_tech": 1,
     "ai_tech_orgs": 5,
-    "market": 15,
+    "market": 14,
     "market_orgs": 6
    },
    {
@@ -56,7 +56,7 @@
     "group": "투자 거장",
     "ai_tech": -37,
     "ai_tech_orgs": 10,
-    "market": -53,
+    "market": -50,
     "market_orgs": 8
    },
    {
@@ -11179,40 +11179,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "ubs-house-view-daily-build-resilience-as-tech-volati",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": null,
-   "kind": "publication",
-   "title": "House View Daily | 기술주 변동성 확대 속에서 회복력 있는 포트폴리오 구축",
-   "title_orig": "House View Daily | Build resilience as tech volatility rises",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261030_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-10-30T20:01:22+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "수요·채택",
-    "쏠림"
-   ],
-   "summary": "UBS는 AI 수요가 견조하고 클라우드 매출과 선주문이 늘고 있다고 보면서도, 설비투자 소화 부담과 자금 조달·실행 위험이 커지고 있다고 지적한다. 변동성이 커져도 시장에서 빠지는 것은 대안이 아니며, 주식은 여전히 오를 여지가 있으므로 기술주 밖으로 분산한 탄탄한 포트폴리오를 구축하라고 권고한다.",
-   "points": [
-    "AI 수요는 견조하지만 사이클 중반의 설비투자 소화 부담 위험이 커지고 있다.",
-    "하이퍼스케일러의 AI 투자 재원이 현금흐름에서 부채·지분·리스·공급업체 금융으로 옮겨가고 있다.",
-    "클라우드 매출 가속과 선주문 증가가 AI 인프라 수요의 지속을 시사하나, 자본집약적 구간에서는 자금 조달·실행 위험이 나타난다.",
-    "변동성이 커져도 시장에서 이탈하는 것은 효과적 방어책이 아니며 주식 상승 여지가 남아 있어 기술주 외로 분산해야 한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
