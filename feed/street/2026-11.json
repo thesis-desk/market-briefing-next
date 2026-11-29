@@ -1,8 +1,42 @@
 {
  "schema": 1,
  "month": "2026-11",
- "updated_kst": "2026-11-28T23:23:31+09:00",
+ "updated_kst": "2026-11-29T23:17:56+09:00",
  "items": [
+  {
+   "id": "dalio-ray-dalio-warns-that-everything-depends-on-ai-an",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "Ray Dalio, '모든 것이 AI에 달려 있다'며 '매우 위험하다'고 경고… 내 401(k)를 지키는 법",
+   "title_orig": "Ray Dalio warns that ‘everything depends on AI’ and calls it ‘very risky.’ How to shield your 401(k)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ray-dalio-warns-everything-depends-121500303.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-11-29T13:15:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "쏠림"
+   ],
+   "summary": "Dalio는 시장과 경제 전체가 AI에 달려 있으며 이 기술은 변동성이 크고 매우 위험하다고 말했다. 2026년에는 AI 거품을 1929년·2000년 시장 붕괴에 빗대기도 했다. 이번에는 밸류에이션이 아니라, 좋은 기술을 좋은 투자로 믿고 차입해 보유하다 금융 위기에 고통받는 투자 사이클의 구조를 문제 삼았다.",
+   "points": [
+    "Dalio는 팟캐스트 'Sourcery'에서 \"모든 것이 AI에 달려 있다\"며, 시장도 경제도 모든 것이 AI에 달려 있다고 말했다.",
+    "그래서 그 기술은 변동성이 크고 매우 위험하다고 덧붙였다.",
+    "Dalio는 2026년에 'AI 거품'에 대해 여러 차례 충격적인 발언을 했으며, 이를 1929년과 2000년의 시장 붕괴에 연결하기도 했다.",
+    "그의 최신 논지는 기업 밸류에이션이 아니라 투자 사이클의 구조에 관한 것이다. 사람들은 훌륭한 신기술이 곧 훌륭한 투자라고 믿고, 이를 보유하려고 돈을 빌리며, 금융 위기가 닥치면 그 대가를 치르게 된다는 것이다.",
+    "Dalio는 리밸런싱이 필요할 경우 분산 투자 포트폴리오의 일부로 금을 보유하라고 권했다.",
+    "Dalio는 시장이 하나의 기술에 지나치게 쏠려 있다고 투자자들에게 계속 경고하고 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "boldstart-what-s-in-ai-infra-vc-526",
    "group": "벤처캐피털",

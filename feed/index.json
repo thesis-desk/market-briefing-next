@@ -1,7 +1,47 @@
 {
  "schema": 1,
- "generated_kst": "2026-11-29T17:30:37+09:00",
+ "generated_kst": "2026-11-29T23:17:56+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-eeub65wuawa",
+   "type": "article",
+   "title": "식스시그마 : 메모리 슈퍼사이클은 끝나지 않았고, 지금 주가는 2028년부터 이익이 사라진다는 가정을 담았다",
+   "companies": [
+    {
+     "name": "SK하이닉스",
+     "ticker": null
+    },
+    {
+     "name": "삼성전자",
+     "ticker": null
+    },
+    {
+     "name": "키옥시아",
+     "ticker": null
+    },
+    {
+     "name": "마이크론",
+     "ticker": null
+    },
+    {
+     "name": "샌디스크",
+     "ticker": null
+    },
+    {
+     "name": "앤트로픽",
+     "ticker": null
+    },
+    {
+     "name": "엔비디아",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-11-29T23:15:12+09:00",
+   "revised_kst": "2026-11-29T23:15:12+09:00",
+   "revision": 1,
+   "summary": "영상이 전한 아셴브레너 편지의 논리는 AI 발전 가속이 메모리 수요를 키우고 2027년 물량은 이미 정해졌으므로 현재 주가가 과도한 비관을 담았다는 것이다. 다만 핵심 수치는 펀드의 자체 추정이고 이해관계도 크므로, 방향은 참고하되 수치는 할인해 읽어야 한다.",
+   "path": "reports/sixsigma-eeub65wuawa.json"
+  },
   {
    "slug": "sixsigma-79",
    "type": "article",
@@ -10697,7 +10737,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-11-28T23:23:31+09:00",
+  "updated_kst": "2026-11-29T23:17:56+09:00",
   "path": "street.json"
  },
  "calendar": {
