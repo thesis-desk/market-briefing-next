@@ -11246,40 +11246,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "fidelity-fidelity-s-timmer-warns-rising-rates-can-hurt-st",
-   "group": "자산운용",
-   "org": "Fidelity",
-   "person": null,
-   "kind": "report",
-   "title": "Fidelity의 Timmer, 이익 성장이 따라가지 못하면 금리 상승이 주식에 타격을 줄 수 있다고 경고",
-   "title_orig": "Fidelity's Timmer Warns Rising Rates Can Hurt Stocks Unless Earnings Keep Pace",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fidelitys-timmer-warns-rising-rates-065833074.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-10-30T08:58:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션",
-    "금리·거시",
-    "자금 조달·신용"
-   ],
-   "summary": "Timmer는 금리 상승이 이익 성장으로 상쇄되지 않으면 주식 밸류에이션에 큰 타격이 될 수 있다고 주장했다. 다만 이익 마진과 신용 스프레드가 유지되는 한 현재는 거품이 아니라고 보았다. 9월 보고서에서는 선행 PER이 약 19배, 예상 이익 성장률이 약 20%이며, 금리가 6% 근처로 오르면 PER이 16배에 가까워질 수 있다고 짚었다.",
-   "points": [
-    "이 차트의 요점은 금리 상승이 이익 성장으로 상쇄되지 않을 경우 얼마나 해로울 수 있는지를 보여 주는 것이다.",
-    "1987년, 2000년, 2021년에는 모형의 세 변수로 PER 배수를 설명할 수 없었다. Timmer는 마진과 스프레드가 유지되는 한 지금은 다르다고 말했다.",
-    "Timmer는 지난주 별도 게시물에서 올해 금리 상승의 원인으로 끈질긴 인플레이션과 재정 위험을 지목했다.",
-    "Fidelity의 9월 보고서는 선행 PER을 약 19배, 예상 이익 성장률을 약 20%로 제시했다. Timmer는 예측이 아닌 가능성으로서 금리가 6% 근처까지 오르면 PER이 16배에 가까워질 수 있다고 말했다.",
-    "마진과 스프레드가 유지된다면 Timmer의 분석 틀상 거품은 없다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
