@@ -1,8 +1,69 @@
 {
  "schema": 1,
  "month": "2026-11",
- "updated_kst": "2026-11-30T17:16:55+09:00",
+ "updated_kst": "2026-11-30T20:16:52+09:00",
  "items": [
+  {
+   "id": "boe-bank-of-england-warns-of-growing-financial-risks",
+   "group": "중앙은행·국제기구",
+   "org": "영란은행",
+   "person": null,
+   "kind": "report",
+   "title": "영란은행, 커지는 금융 위험 경고",
+   "title_orig": "Bank of England warns of growing financial risks",
+   "url": "https://www.msn.com/en-nz/money/economy/bank-of-england-warns-of-growing-financial-risks/ar-AA2iwTug",
+   "outlet": "Dagens.com on MSN",
+   "published_kst": "2026-11-30T12:02:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "영란은행은 금융안정보고서에서 글로벌 금융 시스템의 위험이 최근 몇 달간 커졌다고 경고했다. 기술주 하락에도 주가 밸류에이션은 여전히 높고 AI의 막대한 미래 이익에 크게 의존하며, AI 데이터센터 관련 복잡한 자금 조달 구조가 한 영역의 충격을 다른 영역으로 번지게 할 가능성이 커졌다고 봤다. 가계 재무는 금융위기 이전보다 양호해 비교적 안심할 만하다고 평가했다.",
+   "points": [
+    "영란은행은 기업 부채 증가, 지정학적 불확실성, 금리 상승으로 최근 몇 달간 글로벌 금융 시스템에 대한 위험이 커졌다고 경고했다.",
+    "영란은행은 최근 기술주가 하락했음에도 주식 밸류에이션이 여전히 높은 수준이며, AI가 막대한 미래 이익을 내는 데 크게 의존하고 있다고 본다.",
+    "영란은행은 점점 더 복잡하고 서로 얽힌 자금 조달 구조 때문에 한 영역의 스트레스가 다른 영역으로 전이될 가능성이 갈수록 커지고 있다고 경고했다.",
+    "부총재 캐서린 브래딕은 AI에 대한 투자자 신뢰가 갑자기 악화되더라도 영국 금융 시스템이 버틸 수 있도록 하는 것이 여전히 주요한 감독 우선순위라고 말했다.",
+    "영란은행은 양자컴퓨팅이 현재 금융 정보를 보호하는 일부 암호화 방식을 무력화할 수 있다고 지적하며, 당면한 금융안정 우선과제는 양자내성 암호로의 질서 있는 전환이라고 밝혔다.",
+    "앤드루 베일리 총재는 AI가 국경에서 멈추지 않으므로 이 문제들을 함께 다뤄야 한다며, 특히 중국을 포함한 국제 협력으로 첨단 AI 모델이 출시 전후에 적절한 테스트를 받도록 해야 한다고 촉구했다.",
+    "영란은행은 약 650만 가구가 향후 3년간 주택담보대출 상환액이 늘어 월 중위값 100파운드 증가를 겪을 것으로 추산하며, 영국 가계의 전반적 재무 상태는 부채 수준과 상환 비용이 지난 금융위기 이전보다 낮아 비교적 안심할 만하다고 평가했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "bis-leverage-is-gathering-around-government-debt-and",
+   "group": "중앙은행·국제기구",
+   "org": "BIS",
+   "person": null,
+   "kind": "report",
+   "title": "BIS 이코노미스트: 정부 부채와 AI 투자 주변으로 레버리지 집중 경고",
+   "title_orig": "Leverage is gathering around government debt and AI spending, BIS economist warns",
+   "url": "https://www.etfstream.com/articles/leverage-is-gathering-around-government-debt-and-ai-spending-bis-economist-warns",
+   "outlet": "ETF Stream",
+   "published_kst": "2026-11-30T09:00:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "ackman-why-bill-ackman-thinks-markets-are-positioned-fo",
    "group": "투자 거장",
@@ -100,6 +161,49 @@
    "points": [
     "ARK의 AI 시장 전망과 그 시장이 얼마나 빠르게 성장할지를 감안하면, 엔비디아의 향후 5년 연평균 수익률(복리)이 여전히 25%에 이를 수 있다고 믿는다.",
     "위험 요인 가운데 하나로, 젠슨 황이 떠날 가능성이 있으며 이는 대규모 인재 이탈을 촉발해 엔비디아 제품의 시장 점유율 하락으로 이어질 수 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "jpmorgan-why-jpmorgan-says-2027-will-be-a-big-and-strange",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": null,
+   "kind": "report",
+   "title": "JPMorgan이 2027년을 'AI 설비투자의 크고 낯선 해'라고 말하는 이유",
+   "title_orig": "Why JPMorgan says 2027 will be \"a big and strange year in AI Capex\"",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-jpmorgan-says-2027-big-195029907.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-11-29T20:50:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "J.P. Morgan은 AI 설비투자가 2027년 약 1.4조 달러로 거의 두 배가 된 뒤 2028년에 증가세가 급격히 둔화한다고 전망했다. 부채 시장이 한계에 다가가 빅테크가 지분 조달과 내부 현금흐름에 훨씬 더 의존해야 하고, 하이퍼스케일러 5개사에 595억 달러가 아닌 5,950억 달러 규모의 자금 부족이 생긴다고 봤다. 한편 AI 업계 매출이 연 2,500억 달러 넘게 가동 중이어서 2028년까지 지분 조달 필요분의 상당 부분을 자체 조달할 수 있다고 했다.",
+   "points": [
+    "전 세계 AI 설비투자는 2027년에 거의 두 배로 늘어 약 1.4조 달러에 이르고 2028년에는 증가율이 급격히 둔화할 것이다. 이에 따라 부채 시장이 한계에 다가가면서 빅테크는 지분 조달과 내부 현금흐름에 훨씬 더 크게 의존해야 할 것이다.",
+    "2027~2031년 AI 데이터센터 누적 지출은 7조 달러로 전망되며 151GW의 용량이 추가된다. 이는 실리콘과 메모리 가격의 지속적 상승 때문에 2026~2030년 기존 추정치 5.5조 달러에서 상향된 것이다.",
+    "2026년 거래는 부채 시장에서 대출비율(loan-to-cost) 70~95%로 조달됐으나, J.P. Morgan은 2027년부터 이 비율이 60%로 낮아질 것으로 예상한다.",
+    "7조 달러 규모의 건설을 뒷받침하려면 2027년에만 5,500억 달러를 포함해 지분 및 자체 현금흐름 2.9조 달러가 필요하며, 이와 함께 4.1조 달러의 부채가 필요하다.",
+    "2027년 영업현금흐름이 1조 달러를 넘더라도 하이퍼스케일러 5개사는 2027~2028년 합산 5,950억 달러의 자금 부족에 직면한다.",
+    "J.P. Morgan은 레버리지 금융 리스크를 투자등급 부채로 전환하도록 설계된, 기존 3,720억 달러 규모의 '순환 금융(circular financing)' 신용지원 구조를 짚었다.",
+    "J.P. Morgan은 기업들이 토큰 예산과 지출 통제를 도입하면서, 무제한 기업용 AI 사용을 뜻하던 'TokenMaxxing' 시대가 'OutcomeMaxxing'으로 넘어갔다고 말했다.",
+    "그럼에도 순수 AI 산업 매출은 이미 연 환산 2,500억 달러를 넘어서고 있어, 이 산업은 2028년까지 지분 조달 필요분의 상당 부분을 자체 조달할 수 있는 위치에 있다."
+   ],
+   "evidence": [
+    {
+     "ko": "J.P. Morgan은 기업들이 토큰 예산과 지출 통제를 도입하면서, 무제한 기업용 AI 사용을 뜻하던 'TokenMaxxing' 시대가 'OutcomeMaxxing'으로 넘어갔다고 말했다.",
+     "orig": "J.P. Morgan said the era of \"TokenMaxxing\" - unbounded enterprise AI usage- has given way to \"OutcomeMaxxing,\" with companies imposing token budgets and spending controls."
+    }
    ],
    "judged": {
     "basis": "full_text",
