@@ -444,7 +444,10 @@
             "periods": [{"month": "…", "period": "d10", "through": "…", "published": "…", "url": "…",
                          "values": {"memory": {"usd": 0, "unit_value": 0, "yoy": {"usd": 0, "unit_value": 0}, "mom": {…}}}}]},
  "spot": {"date": "2026-11-26", "items": [{"id": "ddr5-16gb-spot", "label": "DDR5 16Gb 현물", "kind": "spot", "source": {…}, "value": 0, "date": "…", "since": "…",
-           "delta": {"d1": 0, "w1": 0, "m1": 0, "m3": 0, "ytd": 0}, "range_52w": {"low": 0, "high": 0}, "weekly": [0, …]}]},
+           "delta": {"d1": 0, "w1": 0, "m1": 0, "m3": 0, "ytd": 0}, "range_52w": {"low": 0, "high": 0}, "weekly": [0, …]}],
+          "premium": [{"id": "ddr5-rdimm-32gb-premium", "label": "DDR5 RDIMM 32GB 현물 프리미엄", "note": "…",
+                       "spot": {"id": "ddr5-rdimm-32gb-spot", "label": "…", "source": "TrendForce"}, "base": {"id": "cfm-ddr5-rdimm-32gb", "label": "…", "source": "CFM"},
+                       "latest": {"date": "…", "spot": 0, "base": 0, "base_date": "…", "pct": 0}, "points": [["날짜", 0, 0, "기준 날짜", 0], …]}]},
  "inventory": {"label": "반도체 제조업", "industry": "C261", "unit": "2020=100", "source": {…}, "month": "2026-09",
                "latest": {"production": 0, "shipment": 0, "inventory": 0, "production_sa": 0, "shipment_sa": 0, "inventory_sa": 0,
                           "yoy": {…}, "mom_sa": {…}, "ratio": 54.3, "ratio_prev_year": 0, "gap": -15.2},
@@ -468,7 +471,7 @@
 - 달마다의 목록은 오래된 달부터다. `index.items[].monthly` 는 `[달, 지수]`, `exports.items[].monthly` 는 `[달, 수출액(달러), 순중량(kg)]`, `inventory.monthly` 는 `[달, 출하 증가율, 재고 증가율, 생산 증가율, 재고 순환, 재고율]`(전년 동월 대비 %, 재고 순환 = 출하 − 재고 증가율), `revenue.items[].monthly` 는 `[달, 매출]` 이다. 받지 못한 달의 값은 `null`.
 - `index` 는 한국은행 수출물가지수(달러 기준, 2020=100), `exports` 는 관세청 품목별 수출입실적이다. `unit_value` 는 수출액 ÷ 순중량(kg 당 달러)이라 제품 구성이 바뀌어도 움직인다.
 - `tenday` 는 수출 10일 잠정치다. `period`: `d10`(1~10일) | `d20`(1~20일) | `full`(월 전체). 값은 그 기간까지의 누적이고 `values` 의 키가 `items[].id` 다. 글이 없던 기간은 빠져 있다.
-- `spot.items[].kind`: `spot` 현물가 | `contract` 고정거래가 | `monthly` 월간 시세. 값은 달러이고 `date` 는 원천 표에 적힌 갱신일이다. 달마다 나오는 값은 `delta.w1` 이 `null` 이다.
+- `spot.items[].kind`: `spot` 현물가 | `contract` 고정거래가 | `monthly` 월간 시세. 값은 달러이고 `date` 는 원천 표에 적힌 갱신일이다. 달마다 나오는 값은 `delta.w1` 이 `null` 이다. `spot.premium` 은 두 품목의 기록으로 계산한 현물 프리미엄(%)이다: `points` 는 `[현물 날짜, 현물, 기준 값, 기준 값의 날짜, (현물 ÷ 기준 − 1) × 100]` 이고 기준 값은 그 날짜 이하의 가장 최근 값이다. 지금의 기준(CFM 월간 시세)은 고정거래가가 아니다.
 - `inventory` 는 국가데이터처 광업제조업동향조사의 반도체 제조업 지수다(메모리만 뗀 월간 통계는 없다). 재고는 생산자가 가진 완제품만 센다.
 - `census` 는 국내 메모리 연말 재고액(연간, 원)이다. `years[].products` 의 키가 `products[].id` 이고 품목 표가 없는 해는 빈 객체다.
 - `companies` 는 회사 공시의 분기 말 재고다. 금액은 `currency` 단위 그대로이고, `finished`·`wip`(완제품·재공품)는 공시에 구성이 없으면 `null` 이다. `delta` 의 `_q1`·`_y1` 은 전 분기·1년 전 대비(금액은 %, 일수는 일)다.

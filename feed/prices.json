@@ -33212,6 +33212,64 @@
      ]
     },
     {
+     "id": "ddr5-udimm-16gb-spot",
+     "label": "DDR5 UDIMM 16GB 모듈 현물",
+     "kind": "spot",
+     "source": {
+      "name": "TrendForce",
+      "url": "https://www.trendforce.com/price/dram/dram_spot"
+     },
+     "value": 244.333,
+     "date": "2026-11-23",
+     "since": "2026-11-02",
+     "delta": {
+      "d1": 0,
+      "w1": 0,
+      "m1": null,
+      "m3": null,
+      "ytd": null
+     },
+     "range_52w": {
+      "low": 243.333,
+      "high": 245
+     },
+     "weekly": [
+      243.333,
+      245,
+      244.333,
+      244.333
+     ]
+    },
+    {
+     "id": "ddr4-udimm-16gb-spot",
+     "label": "DDR4 UDIMM 16GB 모듈 현물",
+     "kind": "spot",
+     "source": {
+      "name": "TrendForce",
+      "url": "https://www.trendforce.com/price/dram/dram_spot"
+     },
+     "value": 163.059,
+     "date": "2026-11-23",
+     "since": "2026-11-02",
+     "delta": {
+      "d1": -0.19,
+      "w1": -0.19,
+      "m1": null,
+      "m3": null,
+      "ytd": null
+     },
+     "range_52w": {
+      "low": 163.059,
+      "high": 164.2
+     },
+     "weekly": [
+      164.2,
+      164.158,
+      163.366,
+      163.059
+     ]
+    },
+    {
      "id": "ddr4-16gb-contract",
      "label": "DDR4 16Gb 고정거래가",
      "kind": "contract",
@@ -33440,6 +33498,60 @@
       850,
       850,
       850
+     ]
+    }
+   ],
+   "premium": [
+    {
+     "id": "ddr5-rdimm-32gb-premium",
+     "label": "DDR5 RDIMM 32GB 현물 프리미엄",
+     "note": "TrendForce 무료 화면에는 서버 RDIMM 고정거래가가 없어(유료 리포트에만 있습니다) CFM 월간 시세를 기준으로 씁니다. CFM 값은 고정거래가가 아니고 집계 대상·방식이 달라, 수준보다 흐름(벌어지는가 좁혀지는가)으로 읽습니다.",
+     "spot": {
+      "id": "ddr5-rdimm-32gb-spot",
+      "label": "DDR5 RDIMM 32GB 모듈 현물",
+      "source": "TrendForce"
+     },
+     "base": {
+      "id": "cfm-ddr5-rdimm-32gb",
+      "label": "DDR5 RDIMM 32GB 모듈 월간 시세",
+      "source": "CFM"
+     },
+     "latest": {
+      "date": "2026-11-23",
+      "spot": 1645,
+      "base": 1030,
+      "base_date": "2026-11-10",
+      "pct": 59.71
+     },
+     "points": [
+      [
+       "2026-11-02",
+       2025,
+       930,
+       "2026-10-13",
+       117.74
+      ],
+      [
+       "2026-11-09",
+       1950,
+       930,
+       "2026-10-13",
+       109.68
+      ],
+      [
+       "2026-11-16",
+       1865,
+       1030,
+       "2026-11-10",
+       81.07
+      ],
+      [
+       "2026-11-23",
+       1645,
+       1030,
+       "2026-11-10",
+       59.71
+      ]
      ]
     }
    ]
