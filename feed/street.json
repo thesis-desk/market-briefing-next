@@ -8,7 +8,7 @@
    "value": 7,
    "label": "엇갈림",
    "orgs": 38,
-   "items": 146
+   "items": 145
   },
   "market": {
    "value": -5,
@@ -19,7 +19,7 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 44,
+    "ai_tech": 45,
     "ai_tech_orgs": 9,
     "market": -17,
     "market_orgs": 3
@@ -164,7 +164,7 @@
     },
     {
      "tag": "투자 회수",
-     "n": 32
+     "n": 31
     },
     {
      "tag": "밸류에이션",
