@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-11-29T23:17:56+09:00",
+ "generated_kst": "2026-11-30T09:24:29+09:00",
  "reports": [
+  {
+   "slug": "anthropic-writing-tools-for-agents",
+   "type": "article",
+   "title": "Anthropic : 에이전트용 도구는 API를 감싸지 말고 평가 루프로 다듬어야 한다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-11-30T09:20:41+09:00",
+   "revised_kst": "2026-11-30T09:20:41+09:00",
+   "revision": 1,
+   "summary": "모델 학습 바깥에서 에이전트 성능을 끌어올리는 레버가 도구의 범위, 이름, 응답, 설명문, 그리고 이를 측정하는 평가 체계라는 점을 Anthropic이 실무 지침으로 정리한 글이다. 방향은 설득력이 있다. 다만 효과의 크기를 보여 주는 정량 근거가 본문에 거의 없고 자사 내부 평가에 기대고 있어, 투자 판단에 쓸 수 있는 직접 근거는 제한적이다.",
+   "path": "reports/anthropic-writing-tools-for-agents.json"
+  },
   {
    "slug": "sixsigma-eeub65wuawa",
    "type": "article",
@@ -10741,15 +10757,15 @@
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-11-29T02:13:06+09:00",
+  "updated_kst": "2026-11-30T09:20:57+09:00",
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-11-29T17:30:37+09:00",
+  "updated_kst": "2026-11-30T09:24:29+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-11-29T17:30:37+09:00",
+  "updated_kst": "2026-11-30T09:24:29+09:00",
   "path": "market.json"
  },
  "prices": {
