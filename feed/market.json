@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-11-30T17:30:05+09:00",
+ "updated_kst": "2026-11-30T23:40:20+09:00",
  "trend": {
   "updated_kst": "2026-11-30T17:28:03+09:00",
   "rule": {
@@ -29419,7 +29419,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-11-30T17:30:05+09:00",
+  "updated_kst": "2026-11-30T23:40:20+09:00",
   "as_of": "2026-11-30",
   "sectors": [
    {
@@ -30975,6 +30975,77 @@
      ]
     ],
     "missing": {}
+   },
+   {
+    "id": "anthropic",
+    "name": "앤트로픽",
+    "ticker": "ANT",
+    "sector": "ai_lab",
+    "watch": false,
+    "snapshot_date": "2026-11-30",
+    "price": {
+     "close": 91.879997,
+     "date": "2026-11-27",
+     "currency": "USD"
+    },
+    "market_cap": 1327708601551.473,
+    "market_cap_usd": 1327708601551,
+    "returns": {
+     "d1": 10.98,
+     "w1": 3.34,
+     "m1": null,
+     "m3": null,
+     "ytd": null
+    },
+    "from_high_pct": -5.44,
+    "range_52w": {
+     "low": 81.910004,
+     "high": 97.169998
+    },
+    "per": {
+     "ntm": 177,
+     "fy0": 157.4,
+     "fy1": 179.3
+    },
+    "fy": {
+     "fy0_end": "2026-12-31",
+     "fy1_end": "2027-12-31"
+    },
+    "eps": {
+     "fy0": 0.5837,
+     "fy1": 0.5123,
+     "ntm": 0.519,
+     "growth": -12.24,
+     "currency": "USD"
+    },
+    "revision": {
+     "basis": "ntm",
+     "d30": null,
+     "d90": null
+    },
+    "revenue": {
+     "growth": 137.44,
+     "psr_ntm": 10.8
+    },
+    "target": {
+     "mean": 136.32571,
+     "upside": 48.37
+    },
+    "next_earnings": null,
+    "report": null,
+    "weekly": [
+     88.91,
+     91.88
+    ],
+    "per_history": [
+     [
+      "2026-11-30",
+      177
+     ]
+    ],
+    "missing": {
+     "revision": "과거 EPS 추정이 없거나 0 이하"
+    }
    },
    {
     "id": "nebius",
