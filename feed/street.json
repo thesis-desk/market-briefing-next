@@ -10884,30 +10884,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "greylock-linkedin-cofounder-reid-hoffman-defends-ai-datac",
-   "group": "벤처캐피털",
-   "org": "Greylock",
-   "person": null,
-   "kind": "report",
-   "title": "Reid Hoffman, AI 데이터센터 비판에 반박하며 기술 기업에 조언",
-   "title_orig": "LinkedIn cofounder Reid Hoffman defends AI datacenters; his advice to tech companies ‘make sure the…’",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/linkedin-cofounder-reid-hoffman-defends-ai-datacenters-his-advice-to-tech-companies-make-sure-the/articleshow/135396402.cms",
-   "outlet": "The Times of India",
-   "published_kst": "2026-10-31T11:40:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "정책·지정학",
-    "전력·공급 제약"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
