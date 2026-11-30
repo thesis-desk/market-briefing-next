@@ -1,8 +1,118 @@
 {
  "schema": 1,
  "month": "2026-11",
- "updated_kst": "2026-11-30T20:16:52+09:00",
+ "updated_kst": "2026-11-30T23:27:35+09:00",
  "items": [
+  {
+   "id": "ubs-house-view-daily-fundamentals-remain-constructiv",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Aaron Kreischer",
+   "kind": "publication",
+   "title": "House View Daily | 시장이 시험대에 오르지만 펀더멘털은 여전히 우호적",
+   "title_orig": "House View Daily | Fundamentals remain constructive as markets face tests",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261130_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-11-30T19:58:48+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "UBS는 AI 투자가 충분한 수익을 낼지 불확실하고 높은 기대와 쏠린 지수, 이익 증가 둔화 가능성 때문에 글로벌 주식은 중립으로 본다. 다만 견조한 경제 여건 속에 S&P 500은 향후 1년간 오를 것으로 예상하며, 채권·유로존 주식·원자재·중국 내수주에 대해서는 긍정적이다.",
+   "points": [
+    "AI 투자가 충분한 수익을 낼지 불분명해 글로벌 주식은 중립이며, 높은 기대와 쏠린 지수 탓에 상승폭이 완만할 수 있다.",
+    "높은 기대, 집중된 지수, 이익 증가 둔화 가능성이 앞으로의 추가 상승을 제한할 수 있다고 본다.",
+    "경제가 견조해 S&P 500이 향후 1년간 상승할 것으로 예상한다.",
+    "유로존은 AI 외에도 이익 동력이 다양해 매력적이며, 채권 또한 매력적으로 평가한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "deutsche-bank-deutsche-bank-warns-ai-stocks-are-entering-a-cri",
+   "group": "투자은행",
+   "org": "Deutsche Bank",
+   "person": null,
+   "kind": "report",
+   "title": "Deutsche Bank, AI 주식이 중대한 국면에 진입하고 있다고 경고",
+   "title_orig": "Deutsche Bank warns AI stocks are entering a critical phase",
+   "url": "https://cryptobriefing.com/deutsche-bank-warns-ai-stocks-critical-phase",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-11-30T13:35:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "쏠림",
+    "자금 조달·신용",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "Deutsche Bank는 AI 관련 주식이 역사적으로 위험이 커지는 구간에 들어섰고 2026년이 분수령이 될 수 있다고 경고했다. 높은 밸류에이션, 대형 업체 쏠림, 데이터센터 부채 조달 증가, 순환 금융과 과잉투자를 우려로 꼽았다. 다만 강한 이익 성장과 탄탄한 재무구조 때문에 고전적 거품은 아니며 지표상 임박한 급락 신호도 없다고 봤다.",
+   "points": [
+    "Deutsche Bank는 AI 관련 주식이 역사적으로 위험이 커지는 국면에 직면해 있다고 경고하지만, 붕괴를 단정하지는 않으며 자사 지표상 임박한 급락은 예측되지 않는다고 밝혔다.",
+    "Deutsche Bank 애널리스트들은 다가오는 시기를 해당 섹터의 중대한 국면으로 규정하고, 2026년을 성패가 갈리는 해가 될 수 있다고 보았다. 이들은 AI 투자의 초기 '허니문'이 끝나가고 있을 수 있다고 판단했다.",
+    "우려 요인은 높은 밸류에이션, 하이퍼스케일러와 칩 제조사 등 소수 대형 업체에 집중된 위험, 데이터센터를 위한 부채 조달의 우려스러운 증가이며, 순환 금융과 과잉투자 위험도 지적했다.",
+    "AI가 파일럿 단계에서 대규모 상용 단계로 넘어가면서 기대와 성과 사이의 간극이 드러나기 쉽다는 것이 Deutsche Bank 논지의 큰 축이다.",
+    "애널리스트들은 환멸과 수급 불균형을 이유로 2026년을 AI 투자자에게 '가장 어려운 해'라고 표현했고, OpenAI는 현금 소진 때문에 특히 취약하다고 짚었다.",
+    "주가가 20~30% 하락하면 하이퍼스케일러가 설비투자를 줄일 수 있고, 이들이 AI 생태계 최대 구매자이므로 지출 감소가 AI 밸류체인 전반으로 파급될 수 있다고 분석했다.",
+    "Deutsche Bank는 이번 국면을 순수 투기적 광풍의 재현으로 보지 않는다. 현재 밸류에이션이 강한 이익 성장에 뒷받침되어 단순 기대감에 기댄 거품과 구별되며, 기업 재무구조도 고전적 거품 시기보다 탄탄하다고 평가했다.",
+    "애널리스트들은 탄탄한 이익 성장이 시장을 완충할 수 있으며, 조정이 오더라도 가치 중심 투자자에게는 새로운 매수 기회가 될 수 있다고 시사했다. 또한 규제 당국의 감시가 투자 심리에 추가로 부담이 될 수 있다고 봤다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "gundlach-i-just-want-out-billionaire-investor-jeffrey-gun-3",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "report",
+   "title": "'나는 빠지고 싶다': 2007년 주택 붕괴를 예견한 억만장자 투자자 Jeffrey Gundlach, AI 주식 비중은 거의 없어야 한다고 말하다",
+   "title_orig": "‘I just want out’: Billionaire investor Jeffrey Gundlach, who called the housing bust in 2007, says you should have almost nothing in AI stocks",
+   "url": "https://www.msn.com/en-us/news/other/i-just-want-out-billionaire-investor-jeffrey-gundlach-who-called-the-housing-bust-in-2007-says-you-should-have-almost-nothing-in-ai-stocks/ar-AA2ixqZM",
+   "outlet": "Moneywise on MSN",
+   "published_kst": "2026-11-30T13:30:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "Gundlach는 AI를 둘러싼 시장 서사가 낙관에서 우려로 바뀌고 있는데도 밸류에이션이 매우 높다고 본다. AI 경쟁의 패자가 나오면서 위험자산이 크게 조정받을 것이며 시점은 멀지 않다고 경고한다. 다만 전량 매도나 공매도는 하지 않고, AI 노출이 거의 없는 동일가중 주식·채권·실물자산 중심으로 자산을 배분하라고 권한다.",
+   "points": [
+    "과거에는 다른 형태의 주식 수단을 통해 AI를 일부 보유하는 것이 전혀 문제없다고 생각했다. 그러나 AI의 능력에 대한 우려와 속도 조절 요구가 나오는 지금은 \"빠지고 싶다\"고 말했다.",
+    "무언가가 순조롭게 굴러가고, 그에 대한 믿음이 크고, 많은 돈이 벌리고 있는데, 갑자기 서사가 \"이것이 우리 모두를 죽일 것\"이라는 식으로 상당히 급격하게 바뀌는 것은 다소 이상한 행태라고 말했다.",
+    "분위기가 \"밝은 면을 보자\"에서 \"잠깐, 모든 게 완벽한 건 아니다\"로 바뀌었고 지금이 바로 그 지점인데, 그것도 매우 높은 밸류에이션 상태에서 일어나고 있다고 말했다.",
+    "AI 트레이드가 언제 무너질지는 모르지만, 아마도 늦기보다는 이른 시점일 것이라고 말했다.",
+    "AI라는 성배를 향한 경쟁에서 낙오자와 패자가 나올 것이며 반드시 일어날 일이라고 말했다. 이것이 위험자산의 다음 번 매우 큰 하락(drawdown)으로 이어질 것이라고 했다.",
+    "전부 팔지도 않고 무언가를 공매도하지도 않지만, 가장 큰 타격을 입을 영역에서 점점 더 멀어지고 싶다고 말했다.",
+    "향후 1년 안에 인플레이션 충격이든 공급 충격이든 어떤 충격이 없다면 놀랄 것이라고 말했다. 그가 크게 두려워하는 이유는 \"결산의 날\"과 그에 따라 요구될 대응이 우리에게 큰 영향을 미칠 것이기 때문이라고 했다.",
+    "포트폴리오의 40%를 AI에 두지 않고 AI 비중을 거의 0으로 두며 가능한 한 멀어지는 것이 이 전략의 핵심이라고 했다. 그가 권하는 모든 것은 AI 노출과 완전히 분리되어 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "boe-bank-of-england-warns-of-growing-financial-risks",
    "group": "중앙은행·국제기구",
@@ -63,6 +173,47 @@
     "basis": "headline_only",
     "tier": "light"
    }
+  },
+  {
+   "id": "gavin-baker-musk-flags-gavin-baker-s-warning-if-models-compe",
+   "group": "벤처캐피털",
+   "org": "Atreides Management",
+   "person": "Gavin Baker",
+   "kind": "report",
+   "title": "머스크, Gavin Baker의 경고에 주목: 모델들이 경쟁하면 잉여는 '컴퓨트, 고객, 기존 강자'에게 흐른다. Anthropic에는 악재",
+   "title_orig": "Musk Flags Gavin Baker’s Warning: If Models Compete, the Surplus Flows “to Compute, Customers and Incumbents.” Bad News for Anthropic",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-flags-gavin-baker-warning-075555130.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-11-30T08:55:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "경쟁·해자",
+    "투자 회수",
+    "밸류에이션"
+   ],
+   "summary": "Baker는 프런티어 모델 시장이 경쟁적이라면 지능의 가격이 비용에 가까워지고, 이익은 AI 연구소가 아니라 컴퓨트 보유자·고객·유통망을 가진 기존 강자에게 흐른다고 주장했다. 다만 연구소를 낮게 보는 것은 아니며, 훈련 투자의 수익이 측정 가능한 모든 면에서 가속적으로 커지고 있다고 말했다.",
+   "points": [
+    "Baker는 Situational Awareness 펀드의 투자자 서한이 내세운 핵심 가정이, 재귀적 자기 개선(AI가 더 나은 AI를 만드는 것)이 '실질적인 가격 결정력을 가진 프런티어의 과점'을 만든다는 것이라고 보았다.",
+    "Baker는 X 게시물에서 모델 계층의 경쟁이 더 치열하다면 지능은 비용에 더 가깝게 가격이 매겨지고, 잉여는 연구소가 아니라 컴퓨트, 고객, 실질적인 유통망을 가진 기존 강자에게 흐를 것이라고 썼다.",
+    "Baker는 Nvidia를 '최후의 훈련자(trainer of last resort)'라고 부르며, Nvidia가 자체 오픈소스 훈련을 앞두고 있다고 했다.",
+    "Baker는 Microsoft가 왜 자사 모델을 완전히 오픈소스로 공개하지 않는지 의문을 제기했다.",
+    "Baker가 연구소들의 위험으로 꼽은 것은 컴퓨트 비용이 훨씬 낮은 수직 통합형 연구소가 먼저 프런티어에 도달하는 경우다.",
+    "Baker는 다른 투자자에게 X에서 답하며, 훈련에 대한 수익이 올해 들어 측정 가능한 모든 면에서 가속적으로 높아지고 있다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Baker는 Nvidia를 '최후의 훈련자(trainer of last resort)'라고 부르며, Nvidia가 자체 오픈소스 훈련을 앞두고 있다고 했다.",
+     "orig": "Baker calls it the \"trainer of last resort,\" with open-source training runs of its own coming"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ackman-why-bill-ackman-thinks-markets-are-positioned-fo",
