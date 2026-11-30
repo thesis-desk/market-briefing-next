@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 5,
+   "value": 6,
    "label": "엇갈림",
    "orgs": 38,
-   "items": 144
+   "items": 143
   },
   "market": {
-   "value": -7,
+   "value": -6,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 106
+   "items": 105
   },
   "by_group": [
    {
@@ -61,9 +61,9 @@
    },
    {
     "group": "중앙은행·국제기구",
-    "ai_tech": -17,
+    "ai_tech": -8,
     "ai_tech_orgs": 3,
-    "market": -37,
+    "market": -25,
     "market_orgs": 2
    }
   ],
@@ -122,15 +122,15 @@
    "caution": [
     {
      "tag": "밸류에이션",
-     "n": 24
+     "n": 23
     },
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 23
     },
     {
      "tag": "자금 조달·신용",
-     "n": 20
+     "n": 19
     },
     {
      "tag": "쏠림",
