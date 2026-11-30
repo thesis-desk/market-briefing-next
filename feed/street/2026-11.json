@@ -1,8 +1,48 @@
 {
  "schema": 1,
  "month": "2026-11",
- "updated_kst": "2026-11-30T14:17:01+09:00",
+ "updated_kst": "2026-11-30T17:16:55+09:00",
  "items": [
+  {
+   "id": "ackman-why-bill-ackman-thinks-markets-are-positioned-fo",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "report",
+   "title": "Bill Ackman이 연말 증시가 강세장에 접어들 태세라고 보는 이유",
+   "title_orig": "Why Bill Ackman Thinks Markets Are Positioned For A Bull Run At The End Of The Year",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-bill-ackman-thinks-markets-071019664.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-11-30T08:10:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 2
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "Ackman은 단기 시장 예측은 어리석은 일이라면서도 여러 지표가 연말 상승 흐름을 가리킨다고 본다. 펀더멘털이 좋고 기업 실적이 강한 반면 주가는 헤지펀드의 대규모 매도와 디레버리징으로 싸다고 본다. 12월 Fed의 25bp 인상 이후 Warsh 의장이 매파적 기조를 이어가지 않을 것이며, 그러면 자금이 매수에 나설 것이라고 주장한다.",
+   "points": [
+    "단기 주식시장 예측은 바보짓이라고 인정하면서도, 여러 지표가 시장 상승 추세를 가리킨다고 본다.",
+    "최근 조정 이후 개인 투자자들이 금요일에 주식 매수로 돌아왔다고 짚었다.",
+    "기술적 요인이 계속 시장에 영향을 주겠지만 펀더멘털이 중요하며 꽤 좋아 보인다고 말했다.",
+    "최근 몇 달간 헤지펀드들이 대규모로 매도하고 디레버리징했기 때문에 기업 실적은 강했는데도 주가는 여전히 싸다고 말했다.",
+    "12월 FOMC에서 Fed가 기준금리를 25bp 인상할 가능성이 높지만, 최근 휘발유 가격 하락과 금융 여건 긴축으로 인플레이션 압력이 줄었기 때문에 Kevin Warsh 의장이 매파적 기조를 이어가지는 않을 것이라고 봤다.",
+    "이것이 연말까지 마지막 실질적인 금융 뉴스일 가능성이 높으며, Warsh가 모든 불확실성이 해소됐다는 신호를 주면 펀드들이 매수에 나설 것이라고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "단기 주식시장 예측은 바보짓이라고 인정하면서도, 여러 지표가 시장 상승 추세를 가리킨다고 본다.",
+     "orig": "short-term stock market prognostication is a fool's errand"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "air-street-state-of-ai-november-2026",
    "group": "벤처캐피털",
