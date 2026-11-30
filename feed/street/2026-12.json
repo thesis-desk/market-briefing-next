@@ -1,0 +1,139 @@
+{
+ "schema": 1,
+ "month": "2026-12",
+ "updated_kst": "2026-12-01T08:19:27+09:00",
+ "items": [
+  {
+   "id": "blackrock-ai-investing-what-s-driving-the-next-phase-of-th",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "publication",
+   "title": "AI 투자: AI 트레이드의 다음 국면을 이끄는 것은 무엇인가?",
+   "title_orig": "AI Investing: What's Driving the Next Phase of the AI Trade?",
+   "url": "https://www.youtube.com/watch?v=1SopkZ4txBc",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-01T06:44:15+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "화자는 최근 시장의 급변 속에서 AI 설비투자와 AI 트레이드가 어디로 갈지가 핵심 질문이라고 본다. 모델 성능은 크게 진전됐지만 수익화 방식과 시점에 의문이 있고, 레버리지가 높은 기업 중심으로 자금 조달 여건이 빡빡해져 선별이 필요하다고 말한다.",
+   "points": [
+    "10월 초부터 AI 관련 기업, 특히 레버리지가 높은 기업의 자금 조달 여건이 빡빡해졌다.",
+    "이런 환경에서 AI 투자에 더 선별적으로 접근해야 한다는 논의가 시작됐다.",
+    "Anthropic 등이 내놓는 모델 성능은 눈에 띄게 진전됐다.",
+    "모델을 어떻게, 언제 수익화할지가 AI 트레이드 논쟁의 중심에 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ark-big-ideas-2026-review-multiomics-with-ovid-amadi",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": "Ovid Amadi",
+   "kind": "publication",
+   "title": "Big Ideas 2026 리뷰: Ovid Amadi와 함께하는 멀티오믹스",
+   "title_orig": "Big Ideas 2026 Review: Multiomics With Ovid Amadi",
+   "url": "https://www.youtube.com/watch?v=urSnavVIkFQ",
+   "outlet": "ARK Invest (유튜브)",
+   "published_kst": "2026-12-01T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "ARK는 분자 데이터 비용이 낮아지고 AI가 그 데이터를 더 나은 진단과 신약으로 바꾸는 선순환이 올해도 이어지고 있다고 본다. AI 신약 개발이 실제 시장으로 자리 잡고 있으며 Twist 등에서 매출 성장이 확인된다고 주장한다. FDA 승인과 보험 적용이 진단 시장 확대의 관건이라고 본다.",
+   "points": [
+    "데이터 비용이 내려가면 물량이 늘고, AI가 그 물량을 통찰로 바꾼다는 것이 핵심 논리다.",
+    "Twist의 AI 신약 개발 부문 주문은 빠르게 늘어 올해 시장이 실제로 형성됐다는 근거로 제시된다.",
+    "분자 진단이 만들어낼 데이터량이 2030년까지 크게 늘어 AI 학습용 데이터 공급이 확대될 것으로 전망한다.",
+    "FDA 승인이 보험 적용을 열어 다암 조기검진 진단의 물량 확대를 좌우한다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-from-market-caution-to-conviction",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Mike Wilson",
+   "kind": "publication",
+   "title": "시장 경계에서 확신으로",
+   "title_orig": "From Market Caution to Conviction",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-01T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 2
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "Mike Wilson은 지난여름 예상한 조정이 끝났고 항복 신호와 재시험을 거쳐 저점이 확인됐다고 보며 공격적 매수를 주장한다. 반도체 등 AI 설비투자 수혜주의 조정도 마무리됐다고 보고, AI 인프라·AI 활용 기업·경기민감 우량주의 바벨 전략을 권한다. 남은 위험은 연준의 매파적 기조지만 시장이 이미 상당한 긴축을 반영했다고 본다.",
+   "points": [
+    "항복 신호와 낮은 밸류에이션으로 조정이 끝났고 저점이 형성됐다고 본다.",
+    "시장은 2027년 이익이 약 -6% 역성장하는 것을 반영하지만 모건스탠리 전망은 +14%이다.",
+    "반도체 등 AI 설비투자 수혜주 조정이 끝났고 우량주는 내년 신고가를 낼 것으로 본다.",
+    "남은 위험은 연준이지만 시장이 이미 긴축 효과를 상당 부분 반영했다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "ackman-wall-street-is-bracing-for-another-fed-rate-hike",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "report",
+   "title": "월가는 또 한 번의 Fed 금리 인상에 대비하는데, Bill Ackman은 오히려 연말 증시 강세장을 본다",
+   "title_orig": "Wall Street is bracing for another Fed rate hike. Bill Ackman sees a year-end stock market bull run instead.",
+   "url": "https://www.msn.com/en-us/news/other/wall-street-is-bracing-for-another-fed-rate-hike-bill-ackman-sees-a-year-end-stock-market-bull-run-instead/ar-AA2izrnE",
+   "outlet": "International Business Times on MSN",
+   "published_kst": "2026-12-01T00:00:01+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 2
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "Ackman은 12월 9일 Fed 결정 이후 헤지펀드가 매수자로 돌아오면서 2026년 말 증시가 강세장을 맞을 것이라고 전망했다. 펀드들이 이미 주식 비중과 레버리지를 크게 줄였고, 기업 실적이 강하며 주가가 꽤 싸다고 봤다. 한편 추가 금리 인상이 금융 여건을 압박해 경기침체로 이어질 수 있다고 앞서 경고했고, 패시브 투자와 고레버리지 퀀트 펀드의 단기 영향력도 지적했다.",
+   "points": [
+    "2026년을 마무리하면서 강세장(불 런)을 맞을 준비가 되어 있다고 생각한다.",
+    "Ackman은 12월 Fed 회의에서 기준금리가 25bp 인상될 것으로 예상하지만, Warsh 의장이 추가 인상을 공격적으로 시사하지는 않을 것으로 본다. 또한 Warsh가 '문제없다'는 신호를 주면 펀드들이 매수자가 될 것이라고 썼다.",
+    "휘발유 가격 하락과 긴축적인 금융 여건이 인플레이션 압력을 낮출 수 있는 요인이며, 그 덕에 Warsh가 또 한 번 금리를 올리더라도 덜 매파적인 어조를 택할 수 있다고 짚었다.",
+    "많은 펀드가 이미 주식 노출을 크게 줄이고 레버리지(투자 포지션을 늘리기 위해 빌린 돈)도 줄였다고 주장했다. 이는 시장 노출을 제한했지만, 심리가 개선되면 포지션을 다시 쌓을 여력이 있다는 뜻이기도 하다.",
+    "강한 기업 실적과, 그가 \"pretty cheap(꽤 싸다)\"고 표현한 주식 밸류에이션을 낙관의 근거로 들었다.",
+    "앞선 게시물에서는 금리를 또 올리면 금융 여건이 더 압박받아 경제가 침체로 향할 수 있다고 경고했다. 높은 금리가 이미 기업의 자금 조달을 크게 비싸게 만들었다고 주장하며 SpaceX가 직면한 차입 비용을 예로 들었다.",
+    "인덱스펀드가 유통 주식의 상당 부분을 흡수해 실제 거래되는 주식 물량이 줄고, 그 결과 단기 매매를 하는 투자자의 영향력이 커진다고 주장했다. 특히 고레버리지 퀀트 헤지펀드와 개인투자자가 단기 가격 움직임을 좌우하는 핵심 주체가 되었다고 평가했다.",
+    "일부 퀀트 펀드는 10~12배 이상의 레버리지를 쓰기 때문에 포지션의 비교적 작은 변화도 시장 가격에 더 큰 영향을 미친다고 말했다. 또한 최근 주식 매수를 줄였던 개인투자자들이 금요일에 다시 매수에 나섰다고 언급했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  }
+ ]
+}

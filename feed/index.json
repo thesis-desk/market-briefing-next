@@ -1,7 +1,63 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-01T05:37:36+09:00",
+ "generated_kst": "2026-12-01T08:39:13+09:00",
  "reports": [
+  {
+   "slug": "ark-big-ideas-2026-review-multiomics-with-ovid-amadi",
+   "type": "article",
+   "title": "ARK Invest : 분자 데이터가 싸지고 AI가 이를 진단·신약으로 바꾸는 플라이휠은 2026년에도 돌았다",
+   "companies": [
+    {
+     "name": "Grail",
+     "ticker": null
+    },
+    {
+     "name": "Twist Bioscience",
+     "ticker": null
+    },
+    {
+     "name": "Moderna",
+     "ticker": null
+    },
+    {
+     "name": "Merck",
+     "ticker": null
+    },
+    {
+     "name": "Midjourney",
+     "ticker": null
+    },
+    {
+     "name": "Butterfly Network",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T08:23:12+09:00",
+   "revised_kst": "2026-12-01T08:23:12+09:00",
+   "revision": 1,
+   "summary": "ARK는 2026년의 네 사례(전신 영상 촬영, 개인 맞춤 암백신 3상, Grail의 FDA 자문위, Twist의 AI 신약 발견 수주)로 자기 멀티오믹스 논지가 유지된다고 평가했다. 사례는 대부분 공개 사건이라 검증할 수 있다. 다만 실적과 숫자로 이어진 것은 Twist의 소규모 수주뿐이고, Grail은 FDA 최종 결정 전이며 백신은 전체 생존 자료가 없다. 논지가 확인됐다기보다 아직 반박되지 않은 단계로 본다.",
+   "path": "reports/ark-big-ideas-2026-review-multiomics-with-ovid-amadi.json"
+  },
+  {
+   "slug": "openai-netomi-2026",
+   "type": "article",
+   "title": "OpenAI : Netomi는 OpenAI 모델로 웹사이트·앱 전체를 방문자마다 실시간으로 다시 짜는 'ADX Studio'를 만들었다",
+   "companies": [
+    {
+     "name": "Netomi",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T08:16:13+09:00",
+   "revised_kst": "2026-12-01T08:16:13+09:00",
+   "revision": 1,
+   "summary": "OpenAI가 API를 상담 챗봇 밖으로, 브랜드 웹 경험 전체를 운영하는 실행 계층으로 넓히려 한다는 점은 확인된다. 다만 고객사 이름, 성과 수치, 지연·비용 수치가 하나도 없는 벤더 마케팅 글이라 투자 판단에 쓸 정보는 적다.",
+   "path": "reports/openai-netomi-2026.json"
+  },
   {
    "slug": "anthropic-multiagent-systems",
    "type": "article",
@@ -11075,7 +11131,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-01T05:37:36+09:00",
+  "updated_kst": "2026-12-01T08:19:27+09:00",
   "path": "street.json"
  },
  "calendar": {
@@ -11083,15 +11139,15 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-01T02:37:21+09:00",
+  "updated_kst": "2026-12-01T08:39:13+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-01T02:37:21+09:00",
+  "updated_kst": "2026-12-01T08:39:13+09:00",
   "path": "market.json"
  },
  "prices": {
-  "updated_kst": "2026-11-30T17:28:19+09:00",
+  "updated_kst": "2026-12-01T08:36:35+09:00",
   "path": "prices.json"
  },
  "datasets": [
