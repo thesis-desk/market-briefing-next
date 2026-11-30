@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_kst": "2026-11-29T23:17:56+09:00",
+ "updated_kst": "2026-11-30T09:28:36+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 3,
+   "value": 5,
    "label": "엇갈림",
-   "orgs": 37,
-   "items": 143
+   "orgs": 38,
+   "items": 144
   },
   "market": {
    "value": -7,
@@ -19,8 +19,8 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 38,
-    "ai_tech_orgs": 8,
+    "ai_tech": 44,
+    "ai_tech_orgs": 9,
     "market": -17,
     "market_orgs": 3
    },
@@ -112,8 +112,8 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": null,
-    "ai_tech_orgs": 0,
+    "ai_tech": 100,
+    "ai_tech_orgs": 1,
     "market": null,
     "market_orgs": 0
    }
@@ -160,11 +160,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 43
+     "n": 44
     },
     {
      "tag": "투자 회수",
-     "n": 31
+     "n": 32
     },
     {
      "tag": "밸류에이션",
@@ -183,22 +183,56 @@
      "n": 16
     },
     {
-     "tag": "쏠림",
+     "tag": "전력·공급 제약",
      "n": 9
     },
     {
-     "tag": "전력·공급 제약",
-     "n": 8
+     "tag": "정책·지정학",
+     "n": 9
     },
     {
-     "tag": "정책·지정학",
-     "n": 8
+     "tag": "쏠림",
+     "n": 9
     }
    ]
   },
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "air-street-state-of-ai-november-2026",
+   "group": "벤처캐피털",
+   "org": "Air Street Capital",
+   "person": null,
+   "kind": "publication",
+   "title": "AI 현황: 2026년 11월",
+   "title_orig": "State of AI: November 2026",
+   "url": "https://press.airstreet.com/p/state-of-ai-november-2026",
+   "outlet": "Air Street Press",
+   "published_kst": "2026-11-30T04:04:56+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "전력·공급 제약",
+    "정책·지정학"
+   ],
+   "summary": "화자는 급락한 AI 주식에 대해 비관론이 과도하다고 보며, 모델 역량 향상과 에이전트 활용 확대가 대규모 컴퓨트 투자를 정당화한다고 주장한다. 재귀적 자기개선의 증거와 Anthropic의 실적을 근거로 낙관을 유지하되, 전력·인허가·수출통제 같은 건설 제약도 함께 짚는다.",
+   "points": [
+    "AI 주식 급락 이후 비관론은 과도하며 자신의 낙관적 확신은 변하지 않았다고 본다.",
+    "역량 향상 속도가 대규모 컴퓨트 투자를 정당화한다고 주장한다.",
+    "Anthropic의 매출·고객 지표 급증을 AI 수요가 강하다는 근거로 든다.",
+    "현재 기업 도입은 소수에 집중돼 있지만 이는 도입 초기 단계를 뜻하며 기회가 크다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 6개 속 글자는 확인하지 못함"
+  },
   {
    "id": "dalio-ray-dalio-warns-that-everything-depends-on-ai-an",
    "group": "투자 거장",
@@ -10958,40 +10992,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "doubleline-equities-tricky-fixed-income-treats-during-busy",
-   "group": "자산운용",
-   "org": "DoubleLine Capital",
-   "person": "Eric Dahl, Ryan Kimmel",
-   "kind": "publication",
-   "title": "주식은 까다롭고 채권은 호조, 연준 주간의 시장 정리",
-   "title_orig": "Equities Tricky, Fixed Income Treats During Busy Fed Week",
-   "url": "https://www.youtube.com/watch?v=ZuGC3zCrOTo",
-   "outlet": "DoubleLine (유튜브)",
-   "published_kst": "2026-10-31T09:31:46+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": 0
-   },
-   "args": [
-    "자금 조달·신용",
-    "투자 회수",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "AI 설비투자에 대한 회의가 커지면서 기술주가 약세이고 반도체지수는 약세장에 들어섰다. 저등급 크레딧 스프레드도 벌어지고 있다. 반면 등가중 지수와 다른 업종은 오르고 VIX도 크게 높지 않아 위험자산 전반의 매도는 아니라고 본다. 연준은 인플레이션 때문에 인상 가능성을 열어 두고 있다.",
-   "points": [
-    "데이터센터 건설에 수천억~수조 달러가 필요하고 건설 비용까지 올라 AI 투자 서사에 부담이 된다.",
-    "AI 테마와 자금 조달 비용에 민감한 저등급 크레딧에서 스프레드가 크게 벌어지고 있다.",
-    "업종별 차별화는 주식 전체의 매도가 아니라 AI 종목에서 광범위한 주식 배분으로의 자금 이동을 뜻한다고 본다.",
-    "반도체지수가 약세장인 만큼 투자 심리가 안정됐다고 말하기는 어렵다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }

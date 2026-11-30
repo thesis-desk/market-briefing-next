@@ -383,7 +383,7 @@
 
 ## prices.json
 
-가격 탭(`prices/`)의 GPU 임대가격(`gpu`)과 메모리 가격·재고(`memory`)를 낸다. 값은 `content/market/prices.json` 의 기록 그대로이고 계산은 Python 이 한다(`docs/areas/prices.md`). 사이트가 내는 계산은 화면과 같은 하나(`traded.items[].vs_neocloud_pct`)뿐이다. 기록이 없으면 `gpu`·`memory` 가 `null` 이다. `memory` 의 꼴은 아래에 따로 적었다.
+가격 탭(GPU 화면 `prices/`, 메모리 화면 `prices/memory/`)의 GPU 임대가격(`gpu`)과 메모리 가격·재고(`memory`)를 낸다. 값은 `content/market/prices.json` 의 기록 그대로이고 계산은 Python 이 한다(`docs/areas/prices.md`). 사이트가 내는 계산은 화면과 같은 하나(`traded.items[].vs_neocloud_pct`)뿐이다. 기록이 없으면 `gpu`·`memory` 가 `null` 이다. `memory` 의 꼴은 아래에 따로 적었다.
 
 ```json
 {
