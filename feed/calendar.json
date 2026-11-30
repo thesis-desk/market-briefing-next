@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-11-30T09:20:57+09:00",
+ "updated_kst": "2026-12-01T02:28:33+09:00",
  "events": [
   {
    "company": "AMD",
@@ -1871,6 +1871,19 @@
    "status": "scheduled"
   },
   {
+   "company": "Sandisk",
+   "ticker": "SNDK",
+   "type": "earnings",
+   "period": null,
+   "date": "2027-02-11",
+   "confirmed": false,
+   "official": false,
+   "source_url": "https://finance.yahoo.com/quote/SNDK/",
+   "consensus_snapshot": false,
+   "report_slug": null,
+   "status": "scheduled"
+  },
+  {
    "company": "SMIC",
    "ticker": "0981.HK",
    "type": "earnings",
@@ -1931,19 +1944,6 @@
    "confirmed": false,
    "official": false,
    "source_url": "https://finance.yahoo.com/quote/PINS/",
-   "consensus_snapshot": false,
-   "report_slug": null,
-   "status": "scheduled"
-  },
-  {
-   "company": "Sandisk",
-   "ticker": "SNDK",
-   "type": "earnings",
-   "period": null,
-   "date": "2027-02-16",
-   "confirmed": false,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/SNDK/",
    "consensus_snapshot": false,
    "report_slug": null,
    "status": "scheduled"

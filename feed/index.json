@@ -1,7 +1,99 @@
 {
  "schema": 1,
- "generated_kst": "2026-11-30T23:40:20+09:00",
+ "generated_kst": "2026-12-01T02:37:21+09:00",
  "reports": [
+  {
+   "slug": "nvidia-dev-post-train-nvidia-nemotron-3-5-super-vl-for",
+   "type": "article",
+   "title": "NVIDIA Technical Blog : 검증 가능한 보상으로 Nemotron 3.5 Super VL을 후학습하면 브라우저 업무 에이전트 성공률이 50%에서 85%로 오른다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T02:28:06+09:00",
+   "revised_kst": "2026-12-01T02:28:06+09:00",
+   "revision": 1,
+   "summary": "NVIDIA가 Nemotron·NeMo Gym·NeMo RL을 묶어, computer-use 에이전트를 특정 업무에 맞게 후학습하는 절차를 재현 가능한 튜토리얼로 내놓았다. 테스트 과제는 20개, 환경은 테스트 앱이고 반복 실행 여부는 밝히지 않아 성능 수치의 일반화 근거는 약하다. 투자 측면에서는 NVIDIA가 모델·환경·학습기를 한 묶음으로 제공해 기업 내부의 GPU 학습 수요를 만들려 한다는 신호로 읽는 편이 맞고, 실적 추정을 바꿀 자료는 아니다.",
+   "path": "reports/nvidia-dev-post-train-nvidia-nemotron-3-5-super-vl-for.json"
+  },
+  {
+   "slug": "anthropic-server-firmware-vulnerability",
+   "type": "article",
+   "title": "Anthropic : AI가 18년 묵은 서버 펌웨어 결함을 찾아냈지만, 패치가 실제 서버에 닿기까지는 몇 달이 걸린다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T02:25:23+09:00",
+   "revised_kst": "2026-12-01T02:25:23+09:00",
+   "revision": 1,
+   "summary": "EDK II 네트워크 부팅 드라이버의 원격 코드 실행 결함(CVE-2026-97631)을 공개한 글이다. AI는 결함을 찾아 고치는 시간을 며칠로 줄였지만 펌웨어 공급망을 거쳐 배포하는 데는 여전히 몇 달이 걸린다는 것이 이 글이 실제로 보여 준 것이다. Google과 거의 동시에 같은 결함을 찾았다는 점은 AI 취약점 발견 능력이 한 회사만의 우위가 아니라 업계 공통의 역량이 되고 있다는 신호로 읽는다(확신 중간).",
+   "path": "reports/anthropic-server-firmware-vulnerability.json"
+  },
+  {
+   "slug": "google-ai-search-services-history-controls",
+   "type": "article",
+   "title": "Google AI 블로그 : 검색 서비스 기록은 유지하고 생성형 AI 학습 사용만 끌 수 있게 한다",
+   "companies": [
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T02:21:36+09:00",
+   "revised_kst": "2026-12-01T02:21:36+09:00",
+   "revision": 1,
+   "summary": "Google이 검색 서비스 기록을 켠 채로 이후 Search·Maps·Shopping 활동을 생성형 AI 학습에서 빼는 설정을 몇 달에 걸쳐 전 세계에 배포한다. 원문은 두 문단짜리 공지라 수치·기본값·배경이 없고, 실적이나 밸류에이션 판단을 바꿀 근거로는 부족하다.",
+   "path": "reports/google-ai-search-services-history-controls.json"
+  },
+  {
+   "slug": "a16z-openai-anthropic-and-the-race-to-build-a-lasting",
+   "type": "interview",
+   "title": "마틴 카사도·안드레이 프랏킨 대담 : 네트워크 효과의 정의와 AI 모델 회사의 방어력",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    },
+    {
+     "name": "CoreWeave",
+     "ticker": null
+    },
+    {
+     "name": "OpenRouter",
+     "ticker": null
+    },
+    {
+     "name": "World Labs",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T02:20:30+09:00",
+   "revised_kst": "2026-12-01T02:20:30+09:00",
+   "revision": 1,
+   "summary": "카사도와 프랏킨은 실무에서 쓸 만한 방어력 틀을 마켓플레이스·통신 네트워크·플랫폼 세 가지로 좁힌다. 데이터 피드백은 한계 수확이 작아 해자가 되기 어렵다고 보고, 플라이휠은 경제학 개념이 아니라고 정리한다. 제목과 달리 OpenAI·Anthropic의 지속 우위에 대한 답은 나오지 않는다. '성장 시장에서 방어력을 따지는 것은 이르다'는 VC 쪽 주장과 '파운데이션 모델 업계가 더 통합될 수 있다'는 경제학자 쪽 유보가 맞선 채 끝난다. 그래서 종목 판단에 줄 수 있는 근거는 약하다.",
+   "path": "reports/a16z-openai-anthropic-and-the-race-to-build-a-lasting.json"
+  },
   {
    "slug": "mistral-mistral-multimodal-embed",
    "type": "article",
@@ -10871,19 +10963,19 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-11-30T23:27:35+09:00",
+  "updated_kst": "2026-12-01T02:36:23+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-11-30T09:20:57+09:00",
+  "updated_kst": "2026-12-01T02:28:33+09:00",
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-11-30T23:40:20+09:00",
+  "updated_kst": "2026-12-01T02:37:21+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-11-30T23:40:20+09:00",
+  "updated_kst": "2026-12-01T02:37:21+09:00",
   "path": "market.json"
  },
  "prices": {

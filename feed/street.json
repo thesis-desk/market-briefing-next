@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-11-30T23:27:35+09:00",
+ "updated_kst": "2026-12-01T02:36:23+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,18 +8,18 @@
    "value": 4,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 145
+   "items": 144
   },
   "market": {
-   "value": -7,
+   "value": -8,
    "label": "엇갈림",
-   "orgs": 30,
-   "items": 105
+   "orgs": 29,
+   "items": 103
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 41,
+    "ai_tech": 43,
     "ai_tech_orgs": 10,
     "market": -17,
     "market_orgs": 3
@@ -33,16 +33,16 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 1,
+    "ai_tech": 2,
     "ai_tech_orgs": 5,
-    "market": 14,
+    "market": 10,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 17,
+    "ai_tech": 16,
     "ai_tech_orgs": 7,
-    "market": 24,
+    "market": 22,
     "market_orgs": 7
    },
    {
@@ -56,15 +56,15 @@
     "group": "투자 거장",
     "ai_tech": -39,
     "ai_tech_orgs": 10,
-    "market": -45,
+    "market": -42,
     "market_orgs": 8
    },
    {
     "group": "중앙은행·국제기구",
-    "ai_tech": -19,
+    "ai_tech": -25,
     "ai_tech_orgs": 4,
-    "market": -33,
-    "market_orgs": 3
+    "market": -50,
+    "market_orgs": 2
    }
   ],
   "weekly": [
@@ -112,21 +112,21 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -12,
-    "ai_tech_orgs": 8,
-    "market": 0,
-    "market_orgs": 5
+    "ai_tech": -4,
+    "ai_tech_orgs": 13,
+    "market": 6,
+    "market_orgs": 8
    }
   ],
   "args": {
    "caution": [
     {
-     "tag": "밸류에이션",
+     "tag": "투자 회수",
      "n": 25
     },
     {
-     "tag": "투자 회수",
-     "n": 23
+     "tag": "밸류에이션",
+     "n": 24
     },
     {
      "tag": "자금 조달·신용",
@@ -138,15 +138,15 @@
     },
     {
      "tag": "금리·거시",
-     "n": 16
+     "n": 17
     },
     {
      "tag": "수요·채택",
-     "n": 6
+     "n": 7
     },
     {
      "tag": "정책·지정학",
-     "n": 5
+     "n": 6
     },
     {
      "tag": "전력·공급 제약",
@@ -154,37 +154,37 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 3
+     "n": 2
     }
    ],
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 44
+     "n": 43
     },
     {
      "tag": "투자 회수",
-     "n": 30
+     "n": 29
     },
     {
      "tag": "밸류에이션",
      "n": 22
     },
     {
-     "tag": "금리·거시",
-     "n": 20
+     "tag": "경쟁·해자",
+     "n": 18
     },
     {
-     "tag": "경쟁·해자",
-     "n": 19
+     "tag": "금리·거시",
+     "n": 18
     },
     {
      "tag": "자금 조달·신용",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "전력·공급 제약",
-     "n": 9
+     "n": 10
     },
     {
      "tag": "정책·지정학",
@@ -192,7 +192,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 9
+     "n": 8
     }
    ]
   },
@@ -232,6 +232,145 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-michael-burry-is-almost-all-long-but-he-wants-yo",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry는 거의 전부 매수 포지션이지만, AI 부채 경고를 먼저 읽어보라고 한다",
+   "title_orig": "Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First",
+   "url": "https://247wallst.com/investing/2026/11/30/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first",
+   "outlet": "24/7 Wall St.",
+   "published_kst": "2026-11-30T17:43:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "Burry는 AI 신용 위험을 다룬 비관적 에세이를 11월 29일 다시 올리며 시장 개장 전에 꼭 읽으라고 했지만, 그 내용이 자신의 견해는 아니라고 선을 그었다. 11월 25일 점검에서는 일시적으로 거의 전부 매수 포지션이고 현금이 약 25%이며, 보통주 공매도는 불리한 비대칭이라고 말했다.",
+   "points": [
+    "Burry는 11월 29일 일요일 밤 AI 신용을 다룬 에세이를 다시 올리면서, 이번 주 시장이 본격적으로 열리기 전에 반드시 읽어야 하니 맨 위로 다시 올려 두라고 했다.",
+    "추수감사절 밤 게시물에서 Burry는 반드시 읽어야 할 글이라고 하면서, 그 글은 자신의 생각이 아니지만 그래도 읽혀야 한다고 말했다.",
+    "11월 25일 점검에서 Burry는 자신이 일시적으로 거의 전부 매수 포지션이며 공매도 기회는 계속 살피고 있다고 밝혔고, 현금 비중은 약 25%였다.",
+    "Burry는 보통주를 공매도하는 것이 불리한 쪽으로 비대칭이라고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Burry는 보통주를 공매도하는 것이 불리한 쪽으로 비대칭이라고 말했다.",
+     "orig": "He also called shorting common stock “asymmetric the wrong way.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "chanos-jim-chanos-says-iren-s-higher-ai-contract-prices",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": null,
+   "kind": "report",
+   "title": "Jim Chanos, IREN의 더 높은 AI 계약 가격은 재무제표에 \"실제로는 나타나지 않는다\"고 말하다",
+   "title_orig": "Jim Chanos Says IREN’s Higher AI Contract Prices “Never Actually Show Up” in Its Financials",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-chanos-says-iren-higher-160837508.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-11-30T17:08:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "Jim Chanos는 IREN이 내세우는 높은 AI 계약 단가가 재무제표나 단기 가이던스에는 실제로 나타나지 않는다고 지적했다. 그는 이를 투자자에게 팔기 좋은 서사라고 평가했다.",
+   "points": [
+    "이런 금액이 IREN의 재무제표나 단기 가이던스에 실제로는 전혀 나타나지 않는다는 점이 안타깝다. 하지만 투자자에게 팔기에는 훌륭한 서사다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "el-erian-famed-economist-mohamed-el-erian-details-the-4-b",
+   "group": "투자 거장",
+   "org": "Mohamed El-Erian",
+   "person": null,
+   "kind": "report",
+   "title": "저명 경제학자 Mohamed El-Erian, 2027년 투자자가 직면할 4대 최대 위험을 상세히 설명",
+   "title_orig": "Famed economist Mohamed El-Erian details the 4 biggest risks he sees for investors in 2027",
+   "url": "https://finance.yahoo.com/economy/policy/articles/famed-economist-mohamed-el-erian-145319494.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-11-30T15:53:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "투자 회수",
+    "정책·지정학"
+   ],
+   "summary": "El-Erian은 2027년이 좋든 나쁘든 시장이 '돌파'하는 해가 될 것이라며 무질서한 변동성을 경고했다. 시장의 '빌려온 회복력'이 소진될 위험, 높은 금리의 둔탁한 부담, AI 생산성 붐에 대한 시장의 인내 상실, AI 충격이 촉발할 경기침체 가능성을 4대 위험으로 꼽았다. 정책당국과 기업 지도자가 시장에 떠밀려 무질서한 재조정을 겪기 전에 행동해야 한다고 했다.",
+   "points": [
+    "최근 몇 주간의 격렬한 시장 변동은 2027년 글로벌 경제와 시장이 씨름해야 할 과제를 부각시켰다. 올해가 반복되는 압박 속에서도 '버텨내는' 인상적인 능력으로 규정되는 해였다면, 내년은 좋든 나쁘든 '돌파의 해'가 될 전망이다.",
+    "일부 시장의 회복력은 '빌려온' 것이다. 이란 전쟁 속에서 각국이 원유 비축량에 크게 의존했고, 부채 조달이 AI 트레이드 전반을 떠받쳐 왔다는 취지다.",
+    "빌려온 회복력은 유한하다. 에너지 공급에 새로운 차질이 생기면 특히 큰 타격이 될 것이다.",
+    "이자 지급액이 늘고 국방비 지출도 증가하는 세상에서, 프랑스·일본·영국 등 G-7 3개국이 직면한 부채 문제는 쉽게 억제될 수 없다.",
+    "체계적으로 중요한 국가들의 거시정책 조합이 불균형해 보인다. 많은 나라가 재정 건전성이 '불충분'하고 생산성을 높일 조치도 '불충분'하며, 인플레이션을 잡으려는 금리 인상이라는 통화정책 수단은 '너무 무딜' 수 있다.",
+    "AI 투자 논리는 생산성 급증에 기대 왔지만, 투자자들이 AI의 완전한 효과를 보는 데 필요한 인내심을 잃을 위험이 있다. 미국 내 데이터센터 건설 반발은 '충분한 사회적·정치적 동의를 확보하지 못한' 데서 오는, 시장 인내가 시험받고 있다는 신호의 하나다.",
+    "Google의 최근 연구에 따르면 기업과 정부가 AI를 폭넓게 업무에 도입하고 있지만 사용이 여전히 '얕아서' '상승 여력'을 제한한다.",
+    "마지막으로, 시스템은 금융 사고든 기술 사고든 AI 충격에 점점 취약해지고 있으며, 이는 시장과 기업 투자에 큰 타격을 주고 경기침체 가능성을 높인다. 2027년에는 정책당국과 기업 지도자가 시장에 떠밀리고 누적된 부담이 무질서한 재조정을 강요하기 전에 행동해야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "morgan-stanley-morgan-stanley-sees-the-next-leg-of-the-bull-mar",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "Morgan Stanley, 강세장의 다음 국면은 고베타 종목이 이끈다고 전망",
+   "title_orig": "Morgan Stanley sees the next leg of the bull market led by higher-beta names",
+   "url": "https://www.msn.com/en-us/news/other/morgan-stanley-sees-the-next-leg-of-the-bull-market-led-by-higher-beta-names/ar-AA2iyizt",
+   "outlet": "Seeking Alpha on MSN",
+   "published_kst": "2026-11-30T15:36:34+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "수요·채택",
+    "밸류에이션",
+    "투자 회수"
+   ],
+   "summary": "Morgan Stanley는 수요일 장을 직전 주에 짚은 저점의 성공적인 재시험으로 보고 강세 시장 기조를 재확인했다. 경기민감주와 고베타주로 주도권이 옮겨갈 것으로 보며, AI 설비투자 수혜주 일부를 'Fresh Money Buy List'에 추가했다. 심리가 여전히 바닥권이라 우량 반도체 관련주가 내년까지 신고가에 도달할 여지가 있다고 본다.",
+   "points": [
+    "Morgan Stanley는 수요일 장을 직전 주에 짚어둔 저점의 성공적인 재시험으로 보고 주식에 대해 더 건설적인 입장을 취하게 되었다.",
+    "이 확인이 새로운 상승의 토대를 마련한다고 보며 강세 시장 입장을 재확인했다. 애널리스트들은 강세장의 다음 국면에서 주도권이 더 경기민감적이고 베타가 높은 종목으로 옮겨갈 것으로 예상한다.",
+    "이 틀 안에서 우량 경기민감주와 AI 설비투자의 일부 수혜주를 'Fresh Money Buy List'에 추가하고 있다.",
+    "6월 반도체 약세 속에서 더 신중한 자세를 취했으나, 이제는 그 조정이 끝났다고 보며 적어도 급반등을 예상한다. 심리가 여전히 바닥권이어서 우량 반도체 및 관련 종목이 내년까지 신고가에 이를 여지가 있다고 본다.",
+    "비중확대 등급으로 새로 추가한 종목은 Broadcom, Taiwan Semiconductor, ASML, Seagate Technology, Lam Research, Alphabet, Lowe's, Bloom Energy, Hut 8, GE Vernova이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "deutsche-bank-deutsche-bank-warns-ai-stocks-are-entering-a-cri",
@@ -368,6 +507,39 @@
    "judged": {
     "basis": "headline_only",
     "tier": "light"
+   }
+  },
+  {
+   "id": "theory-scoring-2026-s-predictions",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "2026년 예측 채점",
+   "title_orig": "Scoring 2026's Predictions",
+   "url": "https://tomtunguz.com/scoring-2026-predictions",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-11-30T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "경쟁·해자",
+    "전력·공급 제약"
+   ],
+   "summary": "화자는 2026년 예측 12개를 채점해 9.3/12점을 받았다고 밝히며, AI 에이전트 지출·자율 작업 시간·구글의 AI 경쟁력·데이터센터 투자 등이 대체로 예측대로 확대되었다고 본다. 기업 AI 예산 점검과 일부 범주의 상품화 같은 마찰은 있었지만, 2027년에는 AI가 모두에게 더 야심찬 예측을 요구한다고 결론짓는다.",
+   "points": [
+    "기업의 AI 에이전트 지출이 급증해 컴퓨팅 비용이 인건비를 넘어서는 사례가 나타났다.",
+    "AI 모델의 자율 작업 수행 시간이 하루 업무시간을 크게 넘어섰다.",
+    "데이터센터 등 AI 관련 투자는 GDP 대비 2.5%로 평균의 약 두 배지만 예측한 3.5%에는 못 미쳤다.",
+    "구글은 클라우드 성장률과 추론 효율에서 경쟁사와 격차를 벌렸다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
    }
   },
   {
