@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-01T02:36:23+09:00",
+ "updated_kst": "2026-12-01T05:37:36+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,18 +8,18 @@
    "value": 4,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 144
+   "items": 142
   },
   "market": {
    "value": -8,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 103
+   "items": 102
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 43,
+    "ai_tech": 42,
     "ai_tech_orgs": 10,
     "market": -17,
     "market_orgs": 3
@@ -33,16 +33,16 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 2,
+    "ai_tech": 3,
     "ai_tech_orgs": 5,
     "market": 10,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 16,
+    "ai_tech": 17,
     "ai_tech_orgs": 7,
-    "market": 22,
+    "market": 19,
     "market_orgs": 7
    },
    {
@@ -112,9 +112,9 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -4,
+    "ai_tech": -2,
     "ai_tech_orgs": 13,
-    "market": 6,
+    "market": 0,
     "market_orgs": 8
    }
   ],
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 43
+     "n": 42
     },
     {
      "tag": "투자 회수",
@@ -168,15 +168,15 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 22
-    },
-    {
-     "tag": "경쟁·해자",
-     "n": 18
+     "n": 21
     },
     {
      "tag": "금리·거시",
      "n": 18
+    },
+    {
+     "tag": "경쟁·해자",
+     "n": 17
     },
     {
      "tag": "자금 조달·신용",
@@ -270,6 +270,27 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "ubs-nvda-could-soar-50-before-2027-market-crash-ex-u",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": null,
+   "kind": "report",
+   "title": "전 UBS 전략가 \"2027년 시장 폭락 전 엔비디아 50% 급등 가능\"",
+   "title_orig": "NVDA could soar 50% before 2027 market crash, ex-UBS strategist says",
+   "url": "https://www.msn.com/en-us/money/top-stocks/nvda-could-soar-50-before-2027-market-crash-ex-ubs-strategist-says/ar-AA2iyt6U",
+   "outlet": "Benzinga on MSN",
+   "published_kst": "2026-11-30T17:25:09+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": -1
+   },
+   "args": [],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "chanos-jim-chanos-says-iren-s-higher-ai-contract-prices",
