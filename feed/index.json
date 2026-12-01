@@ -1,7 +1,35 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-01T17:31:09+09:00",
+ "generated_kst": "2026-12-01T20:16:43+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-ceo-3",
+   "type": "article",
+   "title": "식스시그마 : 로봇 100억 대는 D램 20년치를 먹는데, 메모리 공급사의 수요 예측에는 로봇이 없다",
+   "companies": [
+    {
+     "name": "피규어(Figure)",
+     "ticker": null
+    },
+    {
+     "name": "테슬라",
+     "ticker": null
+    },
+    {
+     "name": "마이크론",
+     "ticker": null
+    },
+    {
+     "name": "유니트리",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T20:16:43+09:00",
+   "revised_kst": "2026-12-01T20:16:43+09:00",
+   "revision": 1,
+   "summary": "피규어의 선계약과 테슬라의 램 사양 번복은 휴머노이드가 메모리 병목을 만난다는 신호로 읽힌다. 그러나 '20년치'는 2040년 100억 대를 올해 생산량에 대입한 시나리오이고, 로봇당 메모리 가정이 12~200GB로 갈려 결과도 크게 달라진다. 방향은 믿을 만하나 규모와 시점은 영상만으로 검증되지 않는다.",
+   "path": "reports/sixsigma-ceo-3.json"
+  },
   {
    "slug": "ark-big-ideas-2026-review-multiomics-with-ovid-amadi",
    "type": "article",
