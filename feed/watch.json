@@ -110,11 +110,6 @@
      "verdict": "supported",
      "recent": [
       {
-       "when": "2026-11-25",
-       "daily": true,
-       "verdict": "supported"
-      },
-      {
        "when": "2026-11-26",
        "daily": true,
        "verdict": "mixed"
@@ -146,6 +141,11 @@
       },
       {
        "when": "2026-12-01",
+       "daily": true,
+       "verdict": "supported"
+      },
+      {
+       "when": "2026-12-02",
        "daily": true,
        "verdict": "supported"
       }
@@ -540,11 +540,6 @@
      "verdict": "mixed",
      "recent": [
       {
-       "when": "2026-11-25",
-       "daily": true,
-       "verdict": "mixed"
-      },
-      {
        "when": "2026-11-26",
        "daily": true,
        "verdict": "mixed"
@@ -576,6 +571,11 @@
       },
       {
        "when": "2026-12-01",
+       "daily": true,
+       "verdict": "mixed"
+      },
+      {
+       "when": "2026-12-02",
        "daily": true,
        "verdict": "mixed"
       }
@@ -4070,11 +4070,6 @@
      "verdict": "mixed",
      "recent": [
       {
-       "when": "2026-11-25",
-       "daily": true,
-       "verdict": "mixed"
-      },
-      {
        "when": "2026-11-26",
        "daily": true,
        "verdict": "mixed"
@@ -4106,6 +4101,11 @@
       },
       {
        "when": "2026-12-01",
+       "daily": true,
+       "verdict": "mixed"
+      },
+      {
+       "when": "2026-12-02",
        "daily": true,
        "verdict": "mixed"
       }
@@ -4118,11 +4118,6 @@
      "verdict": "supported",
      "recent": [
       {
-       "when": "2026-11-25",
-       "daily": true,
-       "verdict": "supported"
-      },
-      {
        "when": "2026-11-26",
        "daily": true,
        "verdict": "mixed"
@@ -4154,6 +4149,11 @@
       },
       {
        "when": "2026-12-01",
+       "daily": true,
+       "verdict": "supported"
+      },
+      {
+       "when": "2026-12-02",
        "daily": true,
        "verdict": "supported"
       }
