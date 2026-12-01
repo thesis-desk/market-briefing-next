@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-01T08:19:27+09:00",
+ "updated_kst": "2026-12-01T11:22:05+09:00",
  "items": [
   {
    "id": "blackrock-ai-investing-what-s-driving-the-next-phase-of-th",
@@ -98,6 +98,42 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "morgan-stanley-morgan-stanley-says-correction-is-over-calls-it",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "Morgan Stanley, \"조정은 끝났다\"며 매수 기회로 규정 — Broadcom·Alphabet 추천",
+   "title_orig": "Morgan Stanley Says Correction Is Over, Calls It a Buying Opportunity — Touts Broadcom, Alphabet",
+   "url": "https://finance.biggo.com/news/b93f651e-55df-4e92-a10e-6a0de0bc073d",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-01T01:35:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션",
+    "수요·채택"
+   ],
+   "summary": "Morgan Stanley의 Mike Wilson 팀은 6월에 시작된 조정이 끝났고 강세장의 다음 국면이 시작되고 있다고 주장했다. 2027년까지 견조한 이익 성장과 연준이 시장 예상만큼 금리를 올리지 않을 것이라는 전망을 근거로, 순환주와 Broadcom·Alphabet 등 AI 관련주 매수를 권했다. 지난주에는 매도세가 바닥을 쳤고 기업 이익과 밸류에이션이 주가 반등을 뒷받침한다고 밝혔다.",
+   "points": [
+    "Mike Wilson이 이끄는 Morgan Stanley 전략팀은 최근 보고서에서 \"6월에 시작된 조정은 끝났다\"며 \"강세장의 다음 국면이 시작되고 있다\"고 밝혔다.",
+    "이러한 낙관은 견조한 소비 지출, AI 도입 확대, 산업 성장, 에너지 가격 하락, 금리 변동성 축소를 바탕으로 2027년까지 이익이 탄탄하게 성장할 것이라는 전망에 근거한다.",
+    "연준은 \"시장이 예상하는 만큼 금리를 올리지 않을 것\"이며, \"금융 여건이 이미 2022년 수준으로 긴축된 만큼 연준은 내년에 더 완화적인 정책을 펼 수 있다\"고 보았다.",
+    "투자자들은 연준의 다음 행보를 둘러싼 불확실성이 해소될 때까지 기다리지 말아야 한다고 강조했다.",
+    "보고서는 \"망설임은 흔히 투자자에게 고통과 손실을 안긴다\"며 \"지금은 과정을 믿고 시장에 발을 들일 때\"라고 말했다.",
+    "구체적인 매수 대상으로 순환주와 함께 Broadcom, Alphabet 같은 AI 관련주를 꼽았다.",
+    "Morgan Stanley는 지난주 매도세가 바닥을 쳤으며 기업 이익과 밸류에이션 모두 주가 반등을 뒷받침한다고 밝혔다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ackman-wall-street-is-bracing-for-another-fed-rate-hike",

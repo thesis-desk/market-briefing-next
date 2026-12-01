@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-01T08:39:13+09:00",
+ "updated_kst": "2026-12-01T11:26:33+09:00",
  "trend": {
   "updated_kst": "2026-12-01T08:36:20+09:00",
   "rule": {
@@ -29455,7 +29455,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-01T08:39:13+09:00",
+  "updated_kst": "2026-12-01T11:26:33+09:00",
   "as_of": "2026-11-30",
   "sectors": [
    {
@@ -29610,7 +29610,7 @@
     },
     "next_earnings": {
      "date": "2027-01-28",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "microsoft-1q27-earnings",
@@ -30808,7 +30808,7 @@
     },
     "next_earnings": {
      "date": "2027-02-26",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "coreweave-3q26-earnings",
@@ -32305,7 +32305,7 @@
     },
     "next_earnings": {
      "date": "2027-03-04",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "jd-3q26-earnings",
@@ -32425,7 +32425,7 @@
     },
     "next_earnings": {
      "date": "2027-03-25",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "pdd-3q26-earnings",
@@ -32545,7 +32545,7 @@
     },
     "next_earnings": {
      "date": "2027-02-25",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "nvidia-3q27-earnings",
@@ -32740,7 +32740,7 @@
     },
     "next_earnings": {
      "date": "2027-02-03",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "amd-3q26-earnings",
@@ -32944,7 +32944,7 @@
     "next_earnings": {
      "date": "2026-12-10",
      "confirmed": true,
-     "period": null
+     "period": "4Q26"
     },
     "report": "broadcom-3q26-earnings",
     "weekly": [
@@ -33549,7 +33549,7 @@
     "next_earnings": {
      "date": "2026-12-18",
      "confirmed": true,
-     "period": null
+     "period": "1Q27"
     },
     "report": "micron-4q26-earnings",
     "weekly": [
@@ -33747,7 +33747,7 @@
     },
     "next_earnings": {
      "date": "2027-01-14",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "tsmc-3q26-earnings",
@@ -33946,7 +33946,7 @@
     },
     "next_earnings": {
      "date": "2027-02-11",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "smic-3q26-earnings",
@@ -34066,7 +34066,7 @@
     },
     "next_earnings": {
      "date": "2027-02-11",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "hua-hong-3q26-earnings",
@@ -34515,7 +34515,7 @@
     },
     "next_earnings": {
      "date": "2027-02-10",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "vertiv-3q26-earnings",
@@ -34910,7 +34910,7 @@
     "next_earnings": {
      "date": "2026-12-02",
      "confirmed": true,
-     "period": null
+     "period": "3Q27"
     },
     "report": "marvell-2q27-earnings",
     "weekly": [
@@ -35104,7 +35104,7 @@
     },
     "next_earnings": {
      "date": "2027-01-29",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "intel-3q26-earnings",
@@ -35614,7 +35614,7 @@
     },
     "next_earnings": {
      "date": "2027-01-29",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "kla-1q27-earnings",
@@ -36975,7 +36975,7 @@
     },
     "next_earnings": {
      "date": "2027-01-21",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "samsung-electro-mechanics-3q26-earnings",
@@ -37552,7 +37552,7 @@
     },
     "next_earnings": {
      "date": "2027-02-18",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "quanta-services-3q26-earnings",
@@ -38257,7 +38257,7 @@
     },
     "next_earnings": {
      "date": "2027-02-25",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "talen-energy-3q26-earnings",
@@ -38452,7 +38452,7 @@
     },
     "next_earnings": {
      "date": "2027-02-02",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "eaton-3q26-earnings",
@@ -38647,7 +38647,7 @@
     },
     "next_earnings": {
      "date": "2027-03-16",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "oklo-3q26-earnings",
@@ -38768,7 +38768,7 @@
     },
     "next_earnings": {
      "date": "2027-02-26",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "dell-3q27-earnings",
@@ -38963,7 +38963,7 @@
     },
     "next_earnings": {
      "date": "2027-03-03",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "hpe-4q26-earnings",
@@ -39158,7 +39158,7 @@
     },
     "next_earnings": {
      "date": "2027-02-03",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "super-micro-1q27-earnings",
@@ -40129,7 +40129,7 @@
     },
     "next_earnings": {
      "date": "2027-01-28",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "celestica-3q26-earnings",
@@ -40707,7 +40707,7 @@
     "next_earnings": {
      "date": "2026-12-17",
      "confirmed": true,
-     "period": null
+     "period": "1Q27"
     },
     "report": "accenture-4q26-earnings",
     "weekly": [
@@ -40901,7 +40901,7 @@
     },
     "next_earnings": {
      "date": "2027-01-28",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "ibm-3q26-earnings",
@@ -41096,7 +41096,7 @@
     },
     "next_earnings": {
      "date": "2027-02-03",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "cognizant-3q26-earnings",
@@ -41876,7 +41876,7 @@
     },
     "next_earnings": {
      "date": "2027-01-28",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "samsung-sds-3q26-earnings",
@@ -42270,7 +42270,7 @@
     },
     "next_earnings": {
      "date": "2027-02-02",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "palantir-3q26-earnings",
@@ -42747,7 +42747,7 @@
     },
     "next_earnings": {
      "date": "2027-02-10",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "unity-3q26-earnings",
@@ -42890,7 +42890,7 @@
     },
     "next_earnings": {
      "date": "2027-02-12",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "pinterest-3q26-earnings",
@@ -43033,7 +43033,7 @@
     },
     "next_earnings": {
      "date": "2027-02-26",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "duolingo-3q26-earnings",
@@ -43582,7 +43582,7 @@
     },
     "next_earnings": {
      "date": "2027-01-27",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "ch-robinson-3q26-earnings",
@@ -43726,7 +43726,7 @@
     "next_earnings": {
      "date": "2027-01-14",
      "confirmed": true,
-     "period": null
+     "period": "4Q26"
     },
     "report": "jpmorgan-3q26-earnings",
     "weekly": [
