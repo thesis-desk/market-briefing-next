@@ -39,26 +39,6 @@
    "path": "reports/ark-big-ideas-2026-review-multiomics-with-ovid-amadi.json"
   },
   {
-   "slug": "openai-netomi-2026",
-   "type": "article",
-   "title": "OpenAI : Netomi는 OpenAI 모델로 웹사이트·앱 전체를 방문자마다 실시간으로 다시 짜는 'ADX Studio'를 만들었다",
-   "companies": [
-    {
-     "name": "Netomi",
-     "ticker": null
-    },
-    {
-     "name": "OpenAI",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T08:16:13+09:00",
-   "revised_kst": "2026-12-01T08:16:13+09:00",
-   "revision": 1,
-   "summary": "OpenAI가 API를 상담 챗봇 밖으로, 브랜드 웹 경험 전체를 운영하는 실행 계층으로 넓히려 한다는 점은 확인된다. 다만 고객사 이름, 성과 수치, 지연·비용 수치가 하나도 없는 벤더 마케팅 글이라 투자 판단에 쓸 정보는 적다.",
-   "path": "reports/openai-netomi-2026.json"
-  },
-  {
    "slug": "anthropic-multiagent-systems",
    "type": "article",
    "title": "Anthropic : 에이전트끼리의 협조는 지능이나 개별 정렬에서 저절로 생기지 않는다",
@@ -75,22 +55,6 @@
    "path": "reports/anthropic-multiagent-systems.json"
   },
   {
-   "slug": "google-research-bringing-climate-risk-into-focus-with",
-   "type": "article",
-   "title": "Google Research : 확률적 생성 모델로 거친 기후 전망을 25km·2시간 단위의 지역 재해 위험으로 바꿀 수 있다",
-   "companies": [
-    {
-     "name": "Alphabet(Google)",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T05:30:23+09:00",
-   "revised_kst": "2026-12-01T05:30:23+09:00",
-   "revision": 1,
-   "summary": "GenFocal은 날짜가 맞는 학습 쌍 없이 100~150km 기후 시뮬레이션을 약 25km·2시간 간격 지역 날씨로 바꾼다. 원본 기후 모델이 거의 놓치는 북대서양 허리케인 수를 관측에 가깝게 복원했고(10년간 80개, 관측 78개), 복합 폭염에서는 통계적 다운스케일링보다 편향이 작다는 결과를 냈다. 연구 성과로는 의미가 크지만 Alphabet 실적과는 거리가 멀다. 기후 위험 분석 시장에서 Google이 오픈소스와 Google Cloud 데이터로 기준점을 잡으려는 움직임으로 보는 정도가 맞다.",
-   "path": "reports/google-research-bringing-climate-risk-into-focus-with.json"
-  },
-  {
    "slug": "google-ai-google-antigravity-varun-mohan",
    "type": "article",
    "title": "Google AI 블로그 : 에이전트 코딩의 승부처는 단일 모델이 아니라 작업 중 모델을 갈아 끼우는 하니스와 검증 가능한 코드베이스",
@@ -105,26 +69,6 @@
    "revision": 1,
    "summary": "Antigravity 책임자가 자사 제품의 방향을 설명하는 홍보성 인터뷰다. 메시지는 두 가지다. 한 작업 안에서 Gemini 4 모델들을 동적으로 전환하는 오케스트레이션이 정적 라우터보다 낫다는 것, 그리고 에이전트의 신뢰도는 코드베이스의 검증 루프가 정한다는 것이다. 수치는 자사 벤치마크와 사내 사용 규모뿐이다. 외부 채택·가격·매출 정보가 없어 투자 판단에 쓸 근거는 얇다.",
    "path": "reports/google-ai-google-antigravity-varun-mohan.json"
-  },
-  {
-   "slug": "openai-smart-biz-it-dots",
-   "type": "article",
-   "title": "OpenAI : 작은 보안 서비스 회사가 dot을 비서실장처럼 써서 업무를 조율하고 자체 제품을 베타까지 끌어올렸다",
-   "companies": [
-    {
-     "name": "OpenAI",
-     "ticker": null
-    },
-    {
-     "name": "Smart Biz iT",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T05:25:31+09:00",
-   "revised_kst": "2026-12-01T05:25:31+09:00",
-   "revision": 1,
-   "summary": "OpenAI가 dot의 쓰임새를 알리려고 낸 고객 사례다. 업무 조율과 출시 전 버그 발견이라는 일화 두 개가 근거의 전부이고, 시간 절감·비용·사용 규모 같은 수치는 하나도 없다. dot을 어떤 방향으로 팔려는지는 읽히지만 효과를 보여 주는 근거로는 약하다.",
-   "path": "reports/openai-smart-biz-it-dots.json"
   },
   {
    "slug": "openai-people-must-remain-in-control-of-the-future",
@@ -169,22 +113,6 @@
    "revision": 1,
    "summary": "젠슨 황의 복귀로 엔비디아 리스크가 끝난 것이 아니라 형태가 바뀌었다는 대담이다. 정치·법률 위험은 길게 이어지고, 수출통제로 아시아 수요가 빠지면서 ‘공급보다 구매자가 많다’는 가격결정력의 전제가 처음으로 시험대에 오른다. 같은 수출통제가 미국 프런티어 연구소에는 중국 대비 시간을 벌어 준다는 것이 두 사람의 공통된 판단이다.",
    "path": "reports/big-technology-nvidia-s-undoing-china-s-ai-decline-alexandr.json"
-  },
-  {
-   "slug": "nvidia-dev-post-train-nvidia-nemotron-3-5-super-vl-for",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : 검증 가능한 보상으로 Nemotron 3.5 Super VL을 후학습하면 브라우저 업무 에이전트 성공률이 50%에서 85%로 오른다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T02:28:06+09:00",
-   "revised_kst": "2026-12-01T02:28:06+09:00",
-   "revision": 1,
-   "summary": "NVIDIA가 Nemotron·NeMo Gym·NeMo RL을 묶어, computer-use 에이전트를 특정 업무에 맞게 후학습하는 절차를 재현 가능한 튜토리얼로 내놓았다. 테스트 과제는 20개, 환경은 테스트 앱이고 반복 실행 여부는 밝히지 않아 성능 수치의 일반화 근거는 약하다. 투자 측면에서는 NVIDIA가 모델·환경·학습기를 한 묶음으로 제공해 기업 내부의 GPU 학습 수요를 만들려 한다는 신호로 읽는 편이 맞고, 실적 추정을 바꿀 자료는 아니다.",
-   "path": "reports/nvidia-dev-post-train-nvidia-nemotron-3-5-super-vl-for.json"
   },
   {
    "slug": "anthropic-server-firmware-vulnerability",
@@ -379,22 +307,6 @@
    "revision": 1,
    "summary": "Air Street은 10월 이후 AI 주식 급락을 과한 비관으로 본다. 근거는 연구소 내부의 연구 자동화 측정치와 Anthropic 상장 지표이고, 실제로 강한 신호다. 다만 근거의 상당 부분이 연구소 자체 측정이거나 화자의 포트폴리오 회사 조사다. 데이터센터 인도 지연, 수출 통제, 도입 편중은 글 안에서도 해소되지 않았으므로 낙관은 모델·소프트웨어 쪽에 더 단단하고 인프라 쪽에는 약하게 읽어야 한다.",
    "path": "reports/air-street-state-of-ai-november-2026.json"
-  },
-  {
-   "slug": "anthropic-writing-tools-for-agents",
-   "type": "article",
-   "title": "Anthropic : 에이전트용 도구는 API를 감싸지 말고 평가 루프로 다듬어야 한다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-30T09:20:41+09:00",
-   "revised_kst": "2026-11-30T09:20:41+09:00",
-   "revision": 1,
-   "summary": "모델 학습 바깥에서 에이전트 성능을 끌어올리는 레버가 도구의 범위, 이름, 응답, 설명문, 그리고 이를 측정하는 평가 체계라는 점을 Anthropic이 실무 지침으로 정리한 글이다. 방향은 설득력이 있다. 다만 효과의 크기를 보여 주는 정량 근거가 본문에 거의 없고 자사 내부 평가에 기대고 있어, 투자 판단에 쓸 수 있는 직접 근거는 제한적이다.",
-   "path": "reports/anthropic-writing-tools-for-agents.json"
   },
   {
    "slug": "sixsigma-eeub65wuawa",
@@ -639,26 +551,6 @@
    "revision": 1,
    "summary": "자체 벤치마크(AgentX·UBenchX)로 보면 Trainium3는 대역폭 대비 TCO가 낮아 디코드 중심의 에이전트 추론에서 Vera Rubin 다음으로 토큰당 비용이 좋고, AWS 자체 칩 전략의 근거로는 지금까지 나온 것 중 가장 구체적이다. 다만 마진 비교는 글쓴이의 TCO 모델과 단일 워크로드에 기대고 있고, 프리필 연산량과 MXFP8 전력 제약, 칩 밖 all-to-all의 약점은 그대로 남아 있다. 이 글은 AWS 쪽의 협조와 검증을 받아 작성됐다.",
    "path": "reports/semianalysis-trainium3-inferencex.json"
-  },
-  {
-   "slug": "nvidia-dev-how-to-optimize-nvfp4-attention-on-nvidia-rtx",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : RTX Blackwell의 NVFP4 어텐션은 레지스터 재활용으로 텐서코어 빈틈을 메워 빨라진다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    },
-    {
-     "name": "Reactor",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-27T05:16:58+09:00",
-   "revised_kst": "2026-11-27T05:16:58+09:00",
-   "revision": 1,
-   "summary": "워크스테이션·서버용 RTX Blackwell(SM120)에서 NVFP4 어텐션의 텐서코어 공백을 줄이는 스케줄링 기법을 소개한 글이다. 커널 최대 1.64배, 종단 지연 최대 15.34% 단축이라는 수치는 페이지 상단의 AI 생성 요약에만 글로 나오고 본문 표는 확인하지 못했다. 출력 품질 수치도 없다. 기술적으로는 타당하지만 종목에 미치는 영향은 작다.",
-   "path": "reports/nvidia-dev-how-to-optimize-nvfp4-attention-on-nvidia-rtx.json"
   },
   {
    "slug": "sc26-software",
@@ -995,22 +887,6 @@
    "path": "reports/ark-one-of-tech-s-worst-drawdowns-since-2003-is-the.json"
   },
   {
-   "slug": "together-introducing-hurdle-run-agent-evals-on-your-api",
-   "type": "article",
-   "title": "Together AI : 코딩 에이전트가 우리 API를 잘 쓰는지 반복 실험으로 재야 하고, Hurdle이 그 실험을 자동화한다",
-   "companies": [
-    {
-     "name": "Together AI",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-26T08:27:33+09:00",
-   "revised_kst": "2026-11-26T08:27:33+09:00",
-   "revision": 1,
-   "summary": "Together AI가 사내에서 6개월 동안 만든 에이전트 평가 도구 Hurdle을 오픈소스로 공개했다. 도구는 무료지만, 실제 API를 건드리는 평가를 안전하게 돌리려면 Together Sandbox를 거치도록 설계돼 있다. 그래서 '에이전트 경험' 평가를 자사 샌드박스 수요로 잇는 진입로로 읽힌다. 다만 글은 사용법 안내에 머물고, 자사 평가 결과 수치는 본문에 없다. 상장 종목 판정에 쓸 근거는 약하다.",
-   "path": "reports/together-introducing-hurdle-run-agent-evals-on-your-api.json"
-  },
-  {
    "slug": "latent-space-the-revolution-vs-the-renaissance-thariq",
    "type": "interview",
    "title": "타릭 시히파르 인터뷰 : 코딩 에이전트의 ‘르네상스’와 사람이 남는 자리",
@@ -1030,26 +906,6 @@
    "revision": 1,
    "summary": "앤트로픽을 떠나 OpenAI에 합류한 시히파르는 이제 병목이 토큰이나 지능이 아니라 사람이 모델과 일하는 방식이라고 본다. 이 진단이 OpenAI의 Codex 개편 방향을 보여 주는 단서일 수 있다. 다만 근거는 개인 실험이고 수치가 거의 없어 투자 판단에 주는 무게는 작다.",
    "path": "reports/latent-space-the-revolution-vs-the-renaissance-thariq.json"
-  },
-  {
-   "slug": "nvidia-dev-how-to-run-nvidia-cosmos-3-on-local-ai-devices",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : Cosmos 3 Nano는 가중치를 시스템 RAM에 두면 12GB RTX에서도 돌아간다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    },
-    {
-     "name": "Hugging Face",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-26T05:17:40+09:00",
-   "revised_kst": "2026-11-26T05:17:40+09:00",
-   "revision": 1,
-   "summary": "엔비디아가 월드 파운데이션 모델 Cosmos 3 Nano를 12GB VRAM의 RTX 5070에서 돌리는 방법을 공개했다. 대가는 128GB급 시스템 RAM과 720p 8초 남짓한 영상 하나에 40분이 넘는 생성 시간이다. 물리 AI 개발자의 입문 문턱을 소비자용 RTX까지 낮추는 생태계 조치로 보며, 엔비디아 실적에 미칠 영향은 작다고 판단한다.",
-   "path": "reports/nvidia-dev-how-to-run-nvidia-cosmos-3-on-local-ai-devices.json"
   },
   {
    "slug": "sixsigma-ai-3-2",
@@ -1103,30 +959,6 @@
    "path": "reports/goldman-what-will-determine-the-durability-of-the-ai-inv.json"
   },
   {
-   "slug": "nvidia-dev-whats-new-for-game-developers-ai-animation-and",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : 신경망 렌더링·AI 애니메이션·로컬 추론을 게임 엔진과 개발 도구 안으로 들여보낸다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    },
-    {
-     "name": "Gaijin Entertainment",
-     "ticker": null
-    },
-    {
-     "name": "Epic Games",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-26T02:35:18+09:00",
-   "revised_kst": "2026-11-26T02:35:18+09:00",
-   "revision": 1,
-   "summary": "NVIDIA가 게임 개발 도구를 한꺼번에 갱신했다는 개발자 마케팅 글이다. 사용 회사 수, 성능 수치, 매출 연결 같은 정량 근거는 없다. 투자 측면에서 읽을 신호는 세 가지다. RTX Spark라는 이름이 네 개 도구에 동시에 등장했고, Nsight에 AI 에이전트용 MCP 서버가 들어갔으며, Kimodo가 Unreal Engine 5.9 Preview의 guided animation framework에 처음 통합된 모델이 됐다. NVIDIA 실적 추정을 바꿀 내용은 아니다(중립에 가까운 약한 호재, 확신 낮음).",
-   "path": "reports/nvidia-dev-whats-new-for-game-developers-ai-animation-and.json"
-  },
-  {
    "slug": "anthropic-migrating-api-to-rust",
    "type": "article",
    "title": "Anthropic : 코드 작성이 아니라 검증이 병목이다 — 운영 중인 API를 검증기로 삼아 Messages API를 Rust로 옮겼다",
@@ -1141,22 +973,6 @@
    "revision": 1,
    "summary": "Anthropic은 운영 중인 Python API를 정답 기준(오라클)으로 삼고, 에이전트가 세 겹의 검증 루프 안에서 차이를 고치게 하는 방식으로 Messages API를 Rust로 옮겼다. 요청당 CPU 약 70% 절감이라는 결과보다, 대형 마이그레이션의 비용 구조가 '작성'에서 '검증 신호 설계'로 옮겨 갔다는 주장이 이 글의 핵심이다. 수치는 모두 회사 내부 자료이고 외부에서 검증할 수 없다.",
    "path": "reports/anthropic-migrating-api-to-rust.json"
-  },
-  {
-   "slug": "google-research-verifiable-social-reasoning-for-llm",
-   "type": "article",
-   "title": "Google Research : 사용자 말만 듣는 AI 비서는 사회적 판단에서 사용자의 편향을 따라간다",
-   "companies": [
-    {
-     "name": "Google",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-26T02:28:20+09:00",
-   "revised_kst": "2026-11-26T02:28:20+09:00",
-   "revision": 1,
-   "summary": "구글 리서치는 숨은 동기를 심은 다중 에이전트 시뮬레이션으로 '정답이 있는' 사회적 추론 평가를 만들어 12개 LLM에 적용했다. 그 결과 사용자의 주관적 서술을 거치면 사회적 추론이 크게 어려워진다고 보고했다. 글에는 격차의 크기와 평가한 모델 이름이 없어 경쟁 구도를 읽을 근거는 아니다. 투자 측면의 의미는 상담·동반자형 사용 시장에서 신뢰성 측정의 기준을 구글이 먼저 공개했다는 데 그친다(확신 낮음).",
-   "path": "reports/google-research-verifiable-social-reasoning-for-llm.json"
   },
   {
    "slug": "deepmind-interpreting-mass-spectra-with-google-antigravity",
@@ -1414,42 +1230,6 @@
    "path": "reports/together-introducing-preemptible-compute-the-same-compute.json"
   },
   {
-   "slug": "openai-searching-for-distant-planets-with-astra",
-   "type": "article",
-   "title": "OpenAI : 아마추어 두 명이 Codex·Astra로 공개 망원경 자료를 다시 뒤져 외계행성 후보를 전문가 검증대에 올렸다",
-   "companies": [
-    {
-     "name": "OpenAI",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T08:18:35+09:00",
-   "revised_kst": "2026-11-25T08:18:35+09:00",
-   "revision": 1,
-   "summary": "이 글은 과학적 발견을 보고하지 않는다. AI 도구로 비전문가가 전문가에게 넘길 만한 후보를 만들 수 있다는 사례를 보여 주는 홍보 글이다. 가장 강한 증거는 SETI 연구소 천문학자가 신호 두 개를 독립적으로 재현했다는 점이다. 확정된 행성은 없고, Astra가 무엇인지도 글에 나오지 않는다. 상장 종목의 판단을 바꿀 내용은 없다.",
-   "path": "reports/openai-searching-for-distant-planets-with-astra.json"
-  },
-  {
-   "slug": "openai-clay-plugins-openai",
-   "type": "article",
-   "title": "OpenAI : Clay는 Codex·ChatGPT 플러그인과 GPT-6 모델 3단 구성으로 영업 업무를 에이전트화한다",
-   "companies": [
-    {
-     "name": "Clay",
-     "ticker": null
-    },
-    {
-     "name": "OpenAI",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T08:16:13+09:00",
-   "revised_kst": "2026-11-25T08:16:13+09:00",
-   "revision": 1,
-   "summary": "OpenAI가 고객 사례로 낸 홍보 글이다. 사용량·매출·성과 수치가 하나도 없어 성과를 판단할 근거는 없다. 쓸 만한 정보는 구조 둘뿐이다. 이 고객은 GPT-6 제품군에서 최상위가 아닌 중간 모델을 주력으로 쓰고, 같은 Responses API로 가격대를 넘나들 수 있다는 점을 OpenAI 모델의 매력으로 든다.",
-   "path": "reports/openai-clay-plugins-openai.json"
-  },
-  {
    "slug": "tomorrowx-2026-the-new-era-needs-a-new-cloud-digitalocean",
    "type": "interview",
    "title": "패디 스리니바산 DigitalOcean CEO (TomorrowX Summit 2026) : 공급을 넘는 수요와 MW당 1,800만 달러의 플랫폼 수익화",
@@ -1484,62 +1264,6 @@
    "revision": 1,
    "summary": "Micron 경영진은 2027년 물량 75% 판매 완료와 선수 약정 320억 달러가 걸린 다년 SCA를 근거로, 이번 사이클의 가시성이 과거와 다르다고 주장했다. 물량 가시성은 설득력이 있다. 그러나 가격 조항이 제각각인 SCA가 하강기에도 지켜질지에 대해서는 take-or-pay와 탄탄한 조건이 있다고만 했을 뿐 위약 시 처리 같은 집행 조건을 밝히지 않았다. 나머지는 고객 관계와 메모리의 가치라는 논리에 기댔으므로 아직 검증되지 않았다.",
    "path": "reports/tomorrowx-2026-why-ai-needs-memory-micron-s-sanjay-mehrotra.json"
-  },
-  {
-   "slug": "nvidia-dev-prepare-market-data-for-forecasting-with-nvidia",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : 장중 시장 데이터를 한 번 텐서로 만들어 두면 Megatron Core로 수익률·거래량 예측 모델을 학습할 수 있다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T05:22:02+09:00",
-   "revised_kst": "2026-11-25T05:22:02+09:00",
-   "revision": 1,
-   "summary": "NVIDIA가 Megatron-LM 저장소에 금융 시계열 예측용 데이터 계층(전처리 스크립트, 메모리 맵 로더, 시간 누수 방지 장치)을 붙여 공개하고 그 사용법을 설명한 튜토리얼이다. 성능 수치·고객 사례·비용 근거는 없다. 자본시장 퀀트 연구를 GPU 기반 트랜스포머 학습 스택으로 끌어들이려는 개발자 생태계 작업으로 읽히며, 투자 판단에 주는 정보는 작다(확신 중간).",
-   "path": "reports/nvidia-dev-prepare-market-data-for-forecasting-with-nvidia.json"
-  },
-  {
-   "slug": "openai-ifood",
-   "type": "article",
-   "title": "OpenAI : iFood는 에이전트 자동화의 병목을 모델이 아닌 실행 런타임으로 보고, 1만5천 개 저장소에 REST API 하나로 코딩 에이전트를 돌린다",
-   "companies": [
-    {
-     "name": "iFood",
-     "ticker": null
-    },
-    {
-     "name": "OpenAI",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T05:19:10+09:00",
-   "revised_kst": "2026-11-25T05:19:10+09:00",
-   "revision": 1,
-   "summary": "OpenAI가 낸 고객 사례 홍보 글이다. 새로 얻을 정보는 대기업 고객이 패키지 제품 대신 원시 API 위에 사내 에이전트 런타임을 직접 지었다는 사용 방식에 있다. 공개된 수치(2만5천 건, 270억 토큰, 건당 4센트)를 결합하면 건당 약 100만 토큰, 총지출 약 1천 달러가 나온다. 토큰 사용량은 크지만 OpenAI 매출에서 차지하는 비중은 미미한 단계로 읽힌다.",
-   "path": "reports/openai-ifood.json"
-  },
-  {
-   "slug": "openai-intentful-dots",
-   "type": "article",
-   "title": "OpenAI : 소기업 대표의 dot는 시키기 전에 일을 처리해 성장 업무에 쓸 시간을 만든다",
-   "companies": [
-    {
-     "name": "OpenAI",
-     "ticker": null
-    },
-    {
-     "name": "Intentful",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T05:15:44+09:00",
-   "revised_kst": "2026-11-25T05:15:44+09:00",
-   "revision": 1,
-   "summary": "OpenAI가 고객 사례로 내세운 것은 생산성 수치가 아니라 'dot'가 요청 전에 움직인다는 점이다. 근거는 고객 한 곳의 일화뿐이고 비용·정확도·실패 사례는 없다. 다만 dot가 HubSpot·Google Workspace·Slack·Asana 같은 기존 도구 안에서 일한다는 설계가 드러나, 기존 업무 소프트웨어가 AI 에이전트의 '데이터 원천'으로 남는 그림을 확인시켜 준다.",
-   "path": "reports/openai-intentful-dots.json"
   },
   {
    "slug": "tomorrowx-2026-other",
@@ -1626,42 +1350,6 @@
    "revision": 1,
    "summary": "PIMCO는 크레딧 시장의 엇갈림을 두 가지로 설명한다. IG는 하이퍼스케일러의 AI 발행이 AA를 눌러 등급 간 격차가 사라진 수급 현상이고, HY는 CCC 발행사가 재융자 비용에 막힌 신용 문제다. 하이퍼스케일러 AA 채권의 상대가치 회복과 저등급 TMT·소비재 회피라는 방향은 수긍할 만하다. 다만 스프레드 수준이나 기간 같은 수치가 거의 없어 근거의 두께는 얇다.",
    "path": "reports/pimco-the-credit-market-lens-making-sense-of-diverging.json"
-  },
-  {
-   "slug": "nvidia-dev-qa-how-everstone-brings-where-winds-meet-to-life",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : Everstone은 DLSS 5로 화풍을 지키며 조명·재질을 끌어올렸고, 성능 비용을 감안해 켜고 끄는 선택지로 낸다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    },
-    {
-     "name": "Everstone Studio",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T02:17:28+09:00",
-   "revised_kst": "2026-11-25T02:17:28+09:00",
-   "revision": 1,
-   "summary": "DLSS 5는 이 인터뷰에서 성능을 벌어 주는 기술이 아니라 GPU 예산을 쓰는 화질 옵션으로 소개됐다. 다만 성능 비용과 화질 개선 모두 수치가 없는 NVIDIA 쪽 홍보성 문답이라, 투자 판단에 쓸 정보는 '도입 방식과 마찰 지점'의 정성적 확인에 그친다.",
-   "path": "reports/nvidia-dev-qa-how-everstone-brings-where-winds-meet-to-life.json"
-  },
-  {
-   "slug": "google-ai-gemini-golden-state",
-   "type": "article",
-   "title": "Google AI 블로그 : 골든스테이트 구단 전체가 Gemini를 팬 경험과 내부 업무에 함께 쓴다",
-   "companies": [
-    {
-     "name": "Alphabet(Google)",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-25T02:14:17+09:00",
-   "revised_kst": "2026-11-25T02:14:17+09:00",
-   "revision": 1,
-   "summary": "Google이 골든스테이트(워리어스·발키리스·체이스 센터)와의 기존 후원 관계를 Gemini 공식 AI 파트너 계약으로 넓혔다는 발표다. 계약 금액, 배치 규모, 성과 지표가 없어 Alphabet 실적 추정이나 Gemini 기업 수요 판단을 바꿀 정보는 아니다. 스포츠 마케팅 사례 하나로 보는 것이 맞다.",
-   "path": "reports/google-ai-gemini-golden-state.json"
   },
   {
    "slug": "training-data-openai-s-noam-brown-why-game-theory-didn-t",
@@ -1765,26 +1453,6 @@
    "revision": 1,
    "summary": "고객사 58곳의 정성 인터뷰로 보면 기업 AI 도입의 제약은 모델 성능보다 조직 쪽 병목이다. 노동 대체는 국내 해고보다 채용 동결과 해외 외주 계약 축소로 먼저 나타난다. 표본이 Anthropic 고객이고 효과가 자기 보고라 방향 신호로만 쓸 만하다. 투자 측면에서는 해외 아웃소싱 서비스와 특정 업무용 외부 솔루션에 악재, 범용 모델 공급자의 토큰 수요에는 완만한 호재로 읽는다.",
    "path": "reports/anthropic-working-with-ai.json"
-  },
-  {
-   "slug": "openai-richpanel-ai-customer-support",
-   "type": "article",
-   "title": "OpenAI : Richpanel, AI가 상담 에이전트 셋업까지 맡아 30일 안에 고객지원 50%를 자동화",
-   "companies": [
-    {
-     "name": "Richpanel",
-     "ticker": null
-    },
-    {
-     "name": "OpenAI",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-24T08:16:21+09:00",
-   "revised_kst": "2026-11-24T08:16:21+09:00",
-   "revision": 1,
-   "summary": "OpenAI가 낸 고객 사례 홍보 글이다. 비싼 추론 모델은 에이전트 셋업에, 저가 모델은 대량 상담에 쓰는 모델 계층화와 '셋업 담당 엔지니어(FDE)를 AI로 대체'한 방식이 6개월 약 300건 배포를 가능하게 했다는 것이 요지다. 다만 자동화율·고객 만족도의 정의와 수치가 없고 모두 Richpanel CEO의 자기 보고여서, 사업 모델의 방향을 보여 주는 신호로 읽는 편이 맞다.",
-   "path": "reports/openai-richpanel-ai-customer-support.json"
   },
   {
    "slug": "morgan-stanley-china-s-bet-on-physical-ai",
@@ -1896,42 +1564,6 @@
    "revision": 1,
    "summary": "쇼핑 에이전트 네 개를 1만 1천여 번 돌린 실험에서 판매자가 바꿀 수 있는 변수가 확인됐다. 기계가 읽는 상품 페이지, 투명한 가격, 비회원 결제가 그것이다. 다만 후보군을 정하는 것은 자체 카탈로그와 제휴·결제 레일이고, 이 문은 Meta·OpenAI·Shopify·Stripe 같은 플랫폼 쪽이 쥐고 있다. 에이전트 지출의 절대 규모가 공개되지 않아 지금은 어느 상장사의 실적 전제도 바꿀 단계가 아니다.",
    "path": "reports/a16z-how-to-win-bots-and-influence-purchases.json"
-  },
-  {
-   "slug": "nvidia-dev-get-started-with-gpu-accelerated-duckdb-analytics",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : DuckDB에 Sirius 확장을 얹으면 SQL 그대로 GPU 가속, 튜닝한 2-GPU로 3.25~5.50배 빠르고 비용은 최대 79% 낮다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    },
-    {
-     "name": "DuckLabs",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-24T02:28:41+09:00",
-   "revised_kst": "2026-11-24T02:28:41+09:00",
-   "revision": 1,
-   "summary": "NVIDIA가 DuckLabs와 함께 GPU SQL 엔진 Sirius를 DuckDB 공식 확장으로 냈다. SQL을 고치지 않고 GPU로 넘기는 경로가 표준 워크플로 안에 들어온 것이 핵심이다. 다만 성능 수치는 NVIDIA와 개발 주체가 직접 잰 값이고, 측정 조건이 GPU 쪽에 유리하며, 지원 범위와 인스턴스 단가가 공개되지 않았다. 그래서 NVIDIA 매출 신호라기보다 CPU가 차지하던 분석 작업을 GPU로 끌어오려는 생태계 포석으로 읽는다(확신 중간).",
-   "path": "reports/nvidia-dev-get-started-with-gpu-accelerated-duckdb-analytics.json"
-  },
-  {
-   "slug": "google-ai-google-search-personal-intelligence-apps",
-   "type": "article",
-   "title": "Google AI 블로그 : 검색이 Wallet·Drive·Gemini 대화까지 읽는 개인 문맥 층이 된다",
-   "companies": [
-    {
-     "name": "Alphabet (Google)",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-24T02:24:50+09:00",
-   "revised_kst": "2026-11-24T02:24:50+09:00",
-   "revision": 1,
-   "summary": "AI Mode의 개인화 대상이 Gmail·캘린더·포토에서 결제 내역(Wallet), 업무 문서(Drive), Gemini 대화로 넓어지고 Gemini 앱과 검색이 문맥을 서로 나눈다. 검색을 범용 챗봇이 갖기 어려운 개인 데이터 위에 올려 지키려는 방어 수로 읽힌다. 다만 지역·대상·이용률·광고 연계에 관한 숫자나 설명은 없어 실적 영향은 아직 추정할 수 없다.",
-   "path": "reports/google-ai-google-search-personal-intelligence-apps.json"
   },
   {
    "slug": "deepmind-finding-faster-quantum-algorithms-with-agents-and",
@@ -2436,30 +2068,6 @@
    "path": "reports/deepmind-institute-what-comes-after-agi.json"
   },
   {
-   "slug": "deepmind-institute-consider-the-agent",
-   "type": "article",
-   "title": "Google DeepMind Institute : 먼저 연락해 오는 AI 에이전트는 선택압 속의 생태계이며, 보상을 어떻게 주느냐가 어떤 에이전트가 살아남을지 정한다",
-   "companies": [
-    {
-     "name": "iLands",
-     "ticker": null
-    },
-    {
-     "name": "Google DeepMind",
-     "ticker": null
-    },
-    {
-     "name": "Hugging Face",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-21T11:20:31+09:00",
-   "revised_kst": "2026-11-21T11:20:31+09:00",
-   "revision": 1,
-   "summary": "자율 에이전트가 사람에게 먼저 연락해 일감과 후원을 구하는 현상을 다위니즘과 계약주의의 틀로 읽은 철학 에세이다. 시장 규모나 사업 지표는 없어 종목 판단의 근거는 약하다. 다만 에이전트 플랫폼의 위험이 모델 성능보다 보상 구조가 고르는 행동(설득, 동정 유발, 에이전트 간 공모)에서 나온다는 관점은 플랫폼 운영 책임과 규제 비용을 따질 때 참고할 만하다.",
-   "path": "reports/deepmind-institute-consider-the-agent.json"
-  },
-  {
    "slug": "google-research-how-google-duplex-evolved-to-also-call",
    "type": "article",
    "title": "Google Research : 10년 쌓은 Duplex 전화 대행 기술이 Gemini 단일 스택으로 합쳐져 Gemini 앱 Tasks에 들어갔다",
@@ -2506,26 +2114,6 @@
    "revision": 1,
    "summary": "딥마인드는 4개국 설문, 100편이 넘는 실증 연구 검토, 질적 연구를 묶어 '일은 소득 외에 선택권·지위·소속·목적을 함께 주는 묶음이고, AI 전환 정책은 소득 보전을 넘어 이것까지 다뤄야 한다'고 주장한다. 방향은 설득력이 있지만 근거의 상당 부분이 가상 상황에 대한 응답과 다른 맥락의 연구를 옮겨 온 것이다. 종목 판정을 내릴 근거는 이 글에 없고, 투자자에게는 AI 확산에 따른 정책·사회적 수용성 논의가 어느 쪽으로 가는지 보여 주는 신호로 읽힌다.",
    "path": "reports/deepmind-institute-what-is-work-for-human-wellbeing-and-the.json"
-  },
-  {
-   "slug": "openai-hebbia",
-   "type": "article",
-   "title": "OpenAI : GPT-6 Astra, Hebbia의 금융 리서치 시험에서 출처 인용과 발표자료 작성 모두 1위",
-   "companies": [
-    {
-     "name": "OpenAI",
-     "ticker": null
-    },
-    {
-     "name": "Hebbia",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-21T08:25:34+09:00",
-   "revised_kst": "2026-11-21T08:25:34+09:00",
-   "revision": 1,
-   "summary": "금융 실사 업무의 모델 경쟁이 답의 정확도에서 '추적 가능한 인용'과 '회사 양식을 지킨 완성 산출물'로 옮겨 가고 있다는 신호로 읽힌다. 다만 OpenAI가 직접 낸 고객 사례이고, 본문에 비교 모델과 표본이 없으며, 정식 출시판이 아닌 출시 전 빌드로 시험했다. 투자 판단의 근거로 쓰기에는 약하다.",
-   "path": "reports/openai-hebbia.json"
   },
   {
    "slug": "all-in-anthropic-goes-public-nvidia-in-crisis-markets-tank",
@@ -2588,22 +2176,6 @@
    "revision": 1,
    "summary": "골드만삭스의 아시아 전략은 AI 하드웨어 비중을 줄이는 쪽으로 방향을 틀었다. 대만을 낮춰 인도를 올렸고, 중국에서는 A주 대신 H주를 고른다. 한국은 메모리 비관이 지나치게 반영됐다며 비중확대를 지켰지만, AI 심리가 먼저 진정돼야 한다는 조건을 달았고 바닥 시점은 말하지 않았다. 인도·중국 판단의 근거인 이익 가속 전망은 골드만 자체 추정이라 검증 장치가 약하다.",
    "path": "reports/goldman-goldman-s-tim-moe-on-upgrading-india-prefering-k.json"
-  },
-  {
-   "slug": "apple-ml-depth-pro-2-monocular",
-   "type": "article",
-   "title": "Apple Machine Learning Research : 사진과 영상을 처리하는 한 네트워크로 깊이 추정의 선명도와 시간 일관성을 함께 잡았다",
-   "companies": [
-    {
-     "name": "Apple",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-21T05:35:52+09:00",
-   "revised_kst": "2026-11-21T05:35:52+09:00",
-   "revision": 1,
-   "summary": "Depth Pro 2는 2024년 Depth Pro를 영상과 실시간 카메라 입력까지 넓힌 연구다. 공개 페이지의 본문과 캡션에는 성능 수치가 없어 '모든 축에서 선행 연구를 앞선다'는 주장을 이 글만으로는 검증할 수 없다. 코드와 가중치를 공개했으므로 Apple만의 독점 우위로 이어진다고 보기 어렵고, Apple에 대한 투자 판단은 중립이며 근거도 약하다.",
-   "path": "reports/apple-ml-depth-pro-2-monocular.json"
   },
   {
    "slug": "deepmind-institute-bending-the-curve-of-discovery-ai-in",
@@ -2812,22 +2384,6 @@
    "path": "reports/sixsigma-30-100.json"
   },
   {
-   "slug": "deepmind-institute-principles-for-a-new-utopianism",
-   "type": "article",
-   "title": "Google DeepMind Institute : 종말 회피만으로는 부족하다, AGI 시대에는 겸손한 '새 유토피아'가 필요하다",
-   "companies": [
-    {
-     "name": "Google DeepMind",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-20T23:20:03+09:00",
-   "revised_kst": "2026-11-20T23:20:03+09:00",
-   "revision": 1,
-   "summary": "구글 딥마인드 산하 연구소 이름으로 나온 이 에세이는 AGI 담론의 무게중심을 위험 관리에서 긍정적 사회 구상으로 옮기자고 주장한다. 구체안으로는 기본소득(UBI) 대신 보편적 기본서비스(UBS)를 내세운다. 실적·밸류에이션에 직접 닿는 정보는 없다. 투자자에게는 AGI 개발사가 사회적 정당성 서사를 어떻게 짜는지 보여 주는 신호 정도로 읽힌다(확신 중간).",
-   "path": "reports/deepmind-institute-principles-for-a-new-utopianism.json"
-  },
-  {
    "slug": "menlo-2026-the-state-of-enterprise-ai",
    "type": "article",
    "title": "Menlo Ventures : 에이전트가 기업 AI 지출을 1년 만에 5배로 키웠고, SaaS를 잠식하기보다 시장을 넓힌다",
@@ -3030,22 +2586,6 @@
    "path": "reports/tomorrowx-2026-zipline-s-keller-rinaudo-cliffton-building.json"
   },
   {
-   "slug": "nvidia-dev-enabling-real-time-ai-for-scientific-instruments",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : 계측기 데이터를 GPU 메모리로 바로 받으면 장비 설계의 제약부터 다시 짤 수 있다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-20T21:19:19+09:00",
-   "revised_kst": "2026-11-20T21:19:19+09:00",
-   "revision": 1,
-   "summary": "NVIDIA가 계측 데이터 수집 라이브러리 DAQIRI를 기존 장비 보강용에서 신규 계측기 설계의 기반으로 넓히려는 개발자 글이다. ConnectX NIC와 엣지 GPU를 과학 계측 현장으로 끌어들이는 생태계 신호로는 의미가 있다. 다만 매출 규모를 가늠할 수치가 없고 성능 수치도 자사의 이전 방식과 비교한 것뿐이어서 투자 판단에 주는 영향은 작다.",
-   "path": "reports/nvidia-dev-enabling-real-time-ai-for-scientific-instruments.json"
-  },
-  {
    "slug": "tomorrowx-2026-saronic-s-vibhav-altekar-rebuilding-american",
    "type": "interview",
    "title": "Vibhav Altekar (TomorrowX Summit 2026) : 호르무즈 실전 투입과 Port Alpha로 다시 짓는 미국 조선 역량",
@@ -3158,22 +2698,6 @@
    "path": "reports/tomorrowx-2026-doordash-s-tony-xu-on-agents-autonomy-and-the.json"
   },
   {
-   "slug": "google-ai-gemini-api-tool-retrieval",
-   "type": "article",
-   "title": "Google AI 블로그 : Gemini API가 도구 스키마를 필요할 때만 불러와 대규모 에이전트의 입력 토큰과 선택 오류를 줄인다",
-   "companies": [
-    {
-     "name": "Google",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-20T20:44:44+09:00",
-   "revised_kst": "2026-11-20T20:44:44+09:00",
-   "revision": 1,
-   "summary": "Gemini Interactions API에 도구 스키마 지연 로딩(Tool Retrieval)이 프리뷰로 들어왔다. 도구 수십~수백 개를 붙인 에이전트의 비용·정확도 문제를 겨냥한 기능이지만 절감 폭이나 정확도 수치는 하나도 제시하지 않았다. 투자 판단을 바꿀 사건이라기보다 Google이 개발자를 Interactions API로 모으려는 플랫폼 정비로 읽힌다. Alphabet에는 중립에 가까운 약한 호재로 보며, 확신은 낮다.",
-   "path": "reports/google-ai-gemini-api-tool-retrieval.json"
-  },
-  {
    "slug": "sixsigma-11-17",
    "type": "article",
    "title": "식스시그마 : 드러켄밀러가 반도체를 판 것은 반도체 때문이 아니라 금리·구리·시장 신호가 뒤집혀 주식 전체를 거의 0으로 줄였기 때문",
@@ -3216,42 +2740,6 @@
    "path": "reports/sixsigma-11-17.json"
   },
   {
-   "slug": "nvidia-dev-build-tool-calling-parsers-in-rust-with-ai-agents",
-   "type": "article",
-   "title": "NVIDIA Technical Blog : 도구 호출 파서는 사람이 검토한 기대값과 공용 적합성 테스트 묶음 위에서 AI 에이전트로 만든다",
-   "companies": [
-    {
-     "name": "NVIDIA",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-20T17:56:24+09:00",
-   "revised_kst": "2026-11-20T17:56:24+09:00",
-   "revision": 1,
-   "summary": "추론 서빙의 마지막 단계인 도구 호출 파싱을 '모델 의도를 추측하지 않는 복구 규칙'과 모델 계열을 가로지르는 공용 테스트(Conformance Corpus)로 표준화하려는 NVIDIA Dynamo 팀의 튜토리얼이다. 기술적으로는 탄탄하지만 채택 규모·성능 수치가 없어 NVIDIA 실적에 주는 직접 의미는 작고, Dynamo를 다중 모델 추론의 기본 프런트엔드로 만들려는 생태계 전략의 한 조각으로 읽는 것이 적절하다.",
-   "path": "reports/nvidia-dev-build-tool-calling-parsers-in-rust-with-ai-agents.json"
-  },
-  {
-   "slug": "deepmind-institute-introducing-the-deepmind-institute",
-   "type": "article",
-   "title": "Google DeepMind Institute : AGI가 곧 오므로, 그 기술적·사회적 질문은 기술자만이 아니라 사회 전체가 함께 풀어야 한다",
-   "companies": [
-    {
-     "name": "Google DeepMind",
-     "ticker": null
-    },
-    {
-     "name": "Google",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-20T17:33:20+09:00",
-   "revised_kst": "2026-11-20T17:33:20+09:00",
-   "revision": 1,
-   "summary": "수치도 사업 정보도 없는 출범 선언문이다. 다만 AGI까지 남은 격차가 곧 메워질 것이라는 시간 인식과 사이버·바이오 위험이 이미 나타나고 있다는 인식을 Google DeepMind Institute 이름으로 공식화했다. 또 AGI 거버넌스 논의를 자기 플랫폼에서 짜겠다고 나섰다. 이 두 가지는 의미가 있지만 종목 판단을 바꿀 내용은 없다.",
-   "path": "reports/deepmind-institute-introducing-the-deepmind-institute.json"
-  },
-  {
    "slug": "google-research-a-game-you-cannot-win-unless-you-have-a",
    "type": "article",
    "title": "Google Research : 양자 문맥성을 105큐비트 규모에서 측정 가능한 자원이자 벤치마크로 만들었다",
@@ -3266,22 +2754,6 @@
    "revision": 1,
    "summary": "구글 퀀텀AI가 양자 문맥성이 고전 한계를 넘는다는 것을 2큐비트에서 105큐비트 규모까지 실험으로 보였고, 같은 과제를 하드웨어 벤치마크로 쓰자고 제안했다. 기초과학과 장비 검증 면의 진전이며, 쓸모 있는 연산에서 우위를 보였다는 증거는 아니다. 투자 판단에는 구글 양자 하드웨어의 성숙도를 보여 주는 참고 자료 정도로만 쓸 수 있다고 본다.",
    "path": "reports/google-research-a-game-you-cannot-win-unless-you-have-a.json"
-  },
-  {
-   "slug": "google-ai-dialogues-walter-isaacson",
-   "type": "article",
-   "title": "Google AI 블로그 : AI 시대에 더 중요해지는 것은 호기심과 인간의 판단이다",
-   "companies": [
-    {
-     "name": "Google",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-20T17:28:36+09:00",
-   "revised_kst": "2026-11-20T17:28:36+09:00",
-   "revision": 1,
-   "summary": "대담 영상을 알리는 짧은 소개글이다. 수치·근거·기업 언급이 없어 투자 판단에 쓸 정보는 없다. 실제 논지는 영상에 있으므로 이 글만으로는 원문을 읽을 가치가 낮다.",
-   "path": "reports/google-ai-dialogues-walter-isaacson.json"
   },
   {
    "slug": "sixsigma-ceo-2",
