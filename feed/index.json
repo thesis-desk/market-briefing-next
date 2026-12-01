@@ -1,7 +1,149 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-01T23:31:38+09:00",
+ "generated_kst": "2026-12-02T02:50:28+09:00",
  "reports": [
+  {
+   "slug": "anthropic-anthropic-economic-index-insights-from-claude",
+   "type": "article",
+   "title": "Anthropic : Claude 3.7 Sonnet 출시 뒤 코딩·교육·과학 사용 비중은 소폭 늘었고, 증강·자동화 균형은 그대로다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-02T02:42:02+09:00",
+   "revised_kst": "2026-12-02T02:42:02+09:00",
+   "revision": 1,
+   "summary": "Anthropic 자사 데이터에서 새로 보인 변화는 코딩 쏠림이 조금 더 심해졌다는 것과 학습형 대화가 늘었다는 것 정도다. 핵심 지표인 증강 비중 57%는 변하지 않았다. 출시 직후 11일치 무료·Pro 대화를 바뀐 분류 방법으로 집계한 비교라 추세 근거로는 약하고, 실적이나 밸류에이션에 바로 쓸 수치는 없다.",
+   "path": "reports/anthropic-anthropic-economic-index-insights-from-claude.json"
+  },
+  {
+   "slug": "anthropic-the-anthropic-economic-index",
+   "type": "article",
+   "title": "Anthropic : AI는 소프트웨어·글쓰기 과업에 몰려 있고, 일을 대신하기보다 거드는 쪽이 조금 더 많다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-02T02:39:19+09:00",
+   "revised_kst": "2026-12-02T02:39:19+09:00",
+   "revision": 1,
+   "summary": "Claude.ai 소비자 요금제 대화 약 100만 건을 O*NET 과업에 대응시킨 첫 스냅숏이다. 직업 단위의 완전 대체 증거는 없고 코딩 쏠림이 뚜렷하다. 다만 API·기업 사용이 빠져 있어 자동화 비중을 낮게 볼 수 있다. 투자 판단에 쓸 정보는 이번 수치보다 앞으로 나올 추이 데이터에 있다.",
+   "path": "reports/anthropic-the-anthropic-economic-index.json"
+  },
+  {
+   "slug": "mistral-voxtral-transcribe-3-tech-deep-dive",
+   "type": "article",
+   "title": "Mistral AI : Voxtral Transcribe 3는 전사·화자분리에서 최고 수준이며 음성 에이전트에 필요한 기능을 갖췄다",
+   "companies": [
+    {
+     "name": "Mistral AI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-02T02:36:49+09:00",
+   "revised_kst": "2026-12-02T02:36:49+09:00",
+   "revision": 1,
+   "summary": "Mistral은 자사 음성인식 3세대가 최고 성능이라고 주장한다. 그러나 독립 벤치마크(Artificial Analysis)에서는 Small 3위·Mini 5위이고 다국어 평균은 Microsoft와 동률이어서, 확인된 것은 '선두권'까지다. 투자 측면에서 더 의미 있는 것은 단일 모델의 성능보다 ASR→LLM→TTS를 모두 자사 모델로 채운 음성 에이전트 스택이다.",
+   "path": "reports/mistral-voxtral-transcribe-3-tech-deep-dive.json"
+  },
+  {
+   "slug": "deepmind-cellgemma-predicting-cell-responses-to-help",
+   "type": "article",
+   "title": "Google DeepMind : 세포 반응 예측 모델을 작은 모델·오픈 가중치로 내려 실험실 검증까지 통과했다",
+   "companies": [
+    {
+     "name": "Google DeepMind",
+     "ticker": null
+    }
+   ],
+   "event": "CellGemma 모델 공개 블로그",
+   "published_kst": "2026-12-02T02:32:39+09:00",
+   "revised_kst": "2026-12-02T02:32:39+09:00",
+   "revision": 1,
+   "summary": "DeepMind가 세포의 약물 반응을 예측하는 오픈 모델 CellGemma를 공개했다. 27B 모델의 6분의 1 크기로 워크스테이션 GPU 한 장에서 돌아가고 32개 벤치마크 전부에서 모집단 평균을 넘었다고 주장하며, 실험실에서 CAR T 저항성 종양세포를 민감화한 사례를 함께 제시했다. 상업적 수익 경로는 글에 없고, 가치는 Gemma 생태계 확장과 과학 영역 점유라는 간접 효과에 머문다.",
+   "path": "reports/deepmind-cellgemma-predicting-cell-responses-to-help.json"
+  },
+  {
+   "slug": "deepmind-scientific-data-curation-citation-verification-with",
+   "type": "article",
+   "title": "Google DeepMind : Antigravity의 과학 문헌 플러그인이 데이터 정리와 인용 검증을 출처 추적이 되는 에이전트 작업으로 바꾼다",
+   "companies": [
+    {
+     "name": "Google DeepMind",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-02T02:26:34+09:00",
+   "revised_kst": "2026-12-02T02:26:34+09:00",
+   "revision": 1,
+   "summary": "Gemini 4를 앞세운 과학 문헌 에이전트 두 개(데이터셋 정리, 인용 검증)를 공개한 제품 발표다. 인용 검증의 참고문헌 존재 확인은 precision 90.2%, recall 70.1%로 오탐을 줄이고 놓침을 감수하는 쪽이다. 데이터 정리는 평균 F1 0.65 수준이다. 두 기능 모두 사람의 검토를 돕는 도구로 읽는 것이 맞다. 다만 가격, 사용량, 경쟁사와의 비교 수치가 본문에 없어 Alphabet 실적에 주는 뜻은 아직 작고 확인되지 않았다.",
+   "path": "reports/deepmind-scientific-data-curation-citation-verification-with.json"
+  },
+  {
+   "slug": "openai-openai-aws-reinvent-2026",
+   "type": "article",
+   "title": "OpenAI : AWS Bedrock을 보안 모델·크레딧·공동 FDE로 엮어 기업 배치 경로로 키운다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Amazon Web Services",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent",
+   "published_kst": "2026-12-02T02:23:30+09:00",
+   "revised_kst": "2026-12-02T02:23:30+09:00",
+   "revision": 1,
+   "summary": "OpenAI의 이번 발표는 기능 목록보다 유통 전략에 가깝다. 보안(Daybreak) 모델로 Bedrock 안의 사용 사례를 먼저 확보하고, OpenAI가 비용을 대는 크레딧과 공동 FDE로 생산 배치까지 끌고 가겠다는 내용이다. 다만 성장과 고객 성과를 뒷받침하는 수치가 거의 없다. 그래서 AWS에는 약한 호재로 읽되 확신은 낮다.",
+   "path": "reports/openai-openai-aws-reinvent-2026.json"
+  },
+  {
+   "slug": "semafor-bill-ackman-on-jensen-huang-anthropic-s-ipo-building",
+   "type": "interview",
+   "title": "빌 애크먼 인터뷰 : 엔비디아 이사회와 앤트로픽 IPO의 지배구조, 하워드 휴즈의 버크셔 모델",
+   "companies": [
+    {
+     "name": "Pershing Square",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "Howard Hughes",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-02T02:20:42+09:00",
+   "revised_kst": "2026-12-02T02:20:42+09:00",
+   "revision": 1,
+   "summary": "애크먼은 AI 컴퓨트 수요가 무한에 가깝다고 보면서도 종목은 가격으로 거른다. 기대수익률을 비교해 구글을 팔고 마이크로소프트를 샀다. 앤트로픽은 이기고 있다고 보면서도 지금 자본 10%를 넣는 것은 '너무 어려운' 질문이라며 보류했고, 이유는 특정하지 않았다. 이번 대담에서 가장 구체적으로 새로 나온 것은 하워드 휴즈를 보험 플로트 기반의 복리 비히클로 바꾸는 계획이다. AI 수요 주장은 회사 안 일화에 기대고 있어 근거가 약하다.",
+   "path": "reports/semafor-bill-ackman-on-jensen-huang-anthropic-s-ipo-building.json"
+  },
   {
    "slug": "anthropic-anthropic-education-report-how-university-students",
    "type": "article",
@@ -10687,11 +10829,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-01T23:31:38+09:00",
+  "updated_kst": "2026-12-02T02:50:28+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-01T10:20:31+09:00",
+  "updated_kst": "2026-12-02T02:42:30+09:00",
   "path": "calendar.json"
  },
  "watch": {

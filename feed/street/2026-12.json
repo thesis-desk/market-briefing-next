@@ -1,8 +1,70 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-01T23:31:38+09:00",
+ "updated_kst": "2026-12-02T02:49:44+09:00",
  "items": [
+  {
+   "id": "bofa-bofa-global-research-sees-steady-global-economic",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "BofA Global Research, 지속적인 AI 설비투자에 힘입어 2027년 세계 경제 성장세가 안정적일 것으로 전망",
+   "title_orig": "BofA Global Research Sees Steady Global Economic Growth in 2027, Boosted by Continued Strong AI Capex",
+   "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612011130PR_NEWS_USPRX____NY09506-1",
+   "outlet": "FT Markets",
+   "published_kst": "2026-12-01T17:30:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "BofA Global Research는 2027년 세계 경제가 3.4%로 안정적으로 성장하고, AI 설비투자가 성장과 이익을 계속 뒷받침할 것으로 본다. 핵심 미국 AI 주식은 버블 위험 임계치 아래에 있어 AI 랠리가 이어질 여지가 있으며, S&P 500은 연말 7800, 신용은 한 자릿수 후반 총수익률을 예상한다. 다만 AI 주도 조정 가능성과 AI 투자 둔화 시 성장 지원 약화 위험은 남아 있다고 본다.",
+   "points": [
+    "기사 요약에 따르면 세계 경제 성장률은 2027년 3.4%로 2026년의 3.5%에서 소폭 낮아지며 안정적일 전망이다. AI 투자가 일부 국가의 성장을 다른 국가보다 더 크게 끌어올린다.",
+    "AI 설비투자 지출은 세계 성장을 계속 이끄는 데 도움이 되겠지만, 투자 둔화는 이 지원을 위험에 빠뜨릴 수 있다. 핵심 미국 AI 주식은 BofA Global Research의 버블 위험 임계치 아래에 머물러 있다.",
+    "BofA Global Research는 S&P 500이 연말 7800에 이를 것으로 전망하며, 이익 성장은 둔화하지만 강한 수준을 유지할 것으로 본다. 글로벌 신용은 한 자릿수 후반의 총수익률을 낼 것으로 보며, AI 부채가 2027년의 투자 매력 요소가 될 것으로 본다.",
+    "Candace Browning(BofA Global Research 헤드)은 팀이 또 한 해의 탄탄한 세계 성장을 예상하지만 세계 경제와 기업 이익이 항상 보조를 맞추어 움직이지는 않는다고 말했다. S&P 500 이익이 2027년 14% 늘 것으로 보는데, 이는 2026년의 예외적 성과보다 낮아진 것이나 여전히 강한 이익 성장이라고 했다. AI 주도 조정은 여전히 위험이지만 이코노미스트도 스트래티지스트도 기본 시나리오에 의미 있는 AI 둔화를 반영하지 않았다고 했다. 금리 인상이 끝나면 많은 위험자산에 '골디락스' 환경이 올 수 있다고 했다.",
+    "Claudio Irigoyen(글로벌 경제 헤드)은 2027년 세계 GDP가 3.4% 성장할 것으로 본다. 미국은 소비와 AI 투자가 성장 엔진을 받치며 GDP 2.3%로 전망하고, 견조한 성장이 AI 붐의 수혜 경제에 점점 더 집중된다고 말했다. 유로 지역과 중국은 컨센서스보다 덜 낙관적으로 각각 0.8%, 4.2%를 전망한다.",
+    "Savita Subramanian(미국 주식·계량 전략 헤드)은 S&P 500 연말 7800과 2027년 주당순이익 14% 증가를 전망한다. 2026년 35%에서 둔화하지만 여전히 강한 증가이며, 지속적인 AI 투자, 제조업 강세, 생산성 향상이 이익을 뒷받침하고 성장은 다양한 업종의 폭넓은 기업에 걸쳐 나타난다고 했다.",
+    "BofA Global Research는 AI 랠리가 이어질 여지가 있다고 본다. 투기적 구간이 있을 수 있고 시장 서사가 힘을 얻으면 투자자 관심이 펀더멘털보다 시장 행동을 더 좌우할 수 있지만, Ben Bowler가 산출한 버블 위험 지표는 과거 버블 진입을 알리던 임계치를 아직 넘지 않았다.",
+    "Michael Hartnett(최고투자전략가)는 2027년 소프트랜딩과 주식·신용의 플러스 수익률을 예상한다. 금리 인상이 끝난다면 3~4월경 위험자산이 다시 상승할 여지가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "pimco-pimco-s-karoui-sees-ai-driving-ig-credit-divide",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": null,
+   "kind": "report",
+   "title": "핌코의 카루이, AI가 투자등급(IG) 신용시장의 격차를 키운다고 봐",
+   "title_orig": "Pimco's Karoui Sees AI Driving IG Credit Divide",
+   "url": "https://www.marketscreener.com/news/pimco-s-karoui-sees-ai-driving-ig-credit-divide-ce7851dfde88f12c",
+   "outlet": "MarketScreener",
+   "published_kst": "2026-12-01T16:03:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "apollo-fed-risks-2011-style-error-by-hiking-on-backward",
    "group": "PE·대체투자",
@@ -113,6 +175,39 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "theory-2027-predictions",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "2027년 예측",
+   "title_orig": "2027 Predictions",
+   "url": "https://tomtunguz.com/2027-predictions",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-01T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "경쟁·해자",
+    "정책·지정학"
+   ],
+   "summary": "화자는 2027년에도 AI 수요가 계속 커진다고 본다. GPU 임대료가 다시 두 배가 되고, 벤처 투자 기업 M&A도 4,000억 달러를 넘길 것이라고 예측한다. 엔비디아 점유율은 맞춤형 칩 때문에 떨어지지만 시장은 계속 커지고, 데이터센터 인허가 규제가 공급의 제약이 될 것이라고 본다.",
+   "points": [
+    "프런티어 학습과 상시 추론 수요가 GPU 임대료를 계속 끌어올려 2027년에 다시 두 배가 된다고 본다.",
+    "맞춤형 칩이 엔비디아 점유율을 잠식하지만 시장 자체는 계속 커진다고 본다.",
+    "AI 팀에 대한 인수 수요가 이어져, 밸류에이션이 식어도 2027년 M&A가 2026년에 근접한다고 본다.",
+    "지역 주민 반대와 모라토리엄 움직임이 데이터센터 신규 건설의 제약 요인이 된다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "deutsche-bank-ai-stocks-flash-3-red-flags-deutsche-bank-warns",

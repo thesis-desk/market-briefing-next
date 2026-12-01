@@ -1,25 +1,25 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-01T23:31:38+09:00",
+ "updated_kst": "2026-12-02T02:50:28+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 4,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 143
+   "items": 146
   },
   "market": {
-   "value": -10,
+   "value": -7,
    "label": "엇갈림",
-   "orgs": 29,
+   "orgs": 28,
    "items": 101
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 33,
+    "ai_tech": 39,
     "ai_tech_orgs": 11,
     "market": -17,
     "market_orgs": 3
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 16,
+    "ai_tech": 18,
     "ai_tech_orgs": 7,
-    "market": 15,
+    "market": 18,
     "market_orgs": 7
    },
    {
@@ -54,10 +54,10 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -39,
+    "ai_tech": -38,
     "ai_tech_orgs": 10,
-    "market": -40,
-    "market_orgs": 8
+    "market": -33,
+    "market_orgs": 7
    },
    {
     "group": "중앙은행·국제기구",
@@ -98,8 +98,8 @@
    },
    {
     "week": "2026-11-16",
-    "ai_tech": 9,
-    "ai_tech_orgs": 33,
+    "ai_tech": 12,
+    "ai_tech_orgs": 34,
     "market": 4,
     "market_orgs": 24
    },
@@ -112,10 +112,10 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -5,
-    "ai_tech_orgs": 16,
-    "market": -7,
-    "market_orgs": 12
+    "ai_tech": -7,
+    "ai_tech_orgs": 18,
+    "market": -1,
+    "market_orgs": 13
    }
   ],
   "args": {
@@ -125,16 +125,16 @@
      "n": 25
     },
     {
+     "tag": "자금 조달·신용",
+     "n": 24
+    },
+    {
      "tag": "밸류에이션",
      "n": 24
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 23
-    },
-    {
      "tag": "쏠림",
-     "n": 21
+     "n": 22
     },
     {
      "tag": "금리·거시",
@@ -146,7 +146,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 6
+     "n": 7
     },
     {
      "tag": "전력·공급 제약",
@@ -160,23 +160,23 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 47
     },
     {
      "tag": "투자 회수",
-     "n": 27
+     "n": 29
     },
     {
      "tag": "밸류에이션",
-     "n": 21
+     "n": 22
     },
     {
      "tag": "금리·거시",
-     "n": 18
+     "n": 19
     },
     {
      "tag": "경쟁·해자",
-     "n": 17
+     "n": 18
     },
     {
      "tag": "자금 조달·신용",
@@ -184,11 +184,11 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 10
+     "n": 12
     },
     {
      "tag": "전력·공급 제약",
-     "n": 9
+     "n": 10
     },
     {
      "tag": "쏠림",
@@ -199,6 +199,68 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "bofa-bofa-global-research-sees-steady-global-economic",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "BofA Global Research, 지속적인 AI 설비투자에 힘입어 2027년 세계 경제 성장세가 안정적일 것으로 전망",
+   "title_orig": "BofA Global Research Sees Steady Global Economic Growth in 2027, Boosted by Continued Strong AI Capex",
+   "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612011130PR_NEWS_USPRX____NY09506-1",
+   "outlet": "FT Markets",
+   "published_kst": "2026-12-01T17:30:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "BofA Global Research는 2027년 세계 경제가 3.4%로 안정적으로 성장하고, AI 설비투자가 성장과 이익을 계속 뒷받침할 것으로 본다. 핵심 미국 AI 주식은 버블 위험 임계치 아래에 있어 AI 랠리가 이어질 여지가 있으며, S&P 500은 연말 7800, 신용은 한 자릿수 후반 총수익률을 예상한다. 다만 AI 주도 조정 가능성과 AI 투자 둔화 시 성장 지원 약화 위험은 남아 있다고 본다.",
+   "points": [
+    "기사 요약에 따르면 세계 경제 성장률은 2027년 3.4%로 2026년의 3.5%에서 소폭 낮아지며 안정적일 전망이다. AI 투자가 일부 국가의 성장을 다른 국가보다 더 크게 끌어올린다.",
+    "AI 설비투자 지출은 세계 성장을 계속 이끄는 데 도움이 되겠지만, 투자 둔화는 이 지원을 위험에 빠뜨릴 수 있다. 핵심 미국 AI 주식은 BofA Global Research의 버블 위험 임계치 아래에 머물러 있다.",
+    "BofA Global Research는 S&P 500이 연말 7800에 이를 것으로 전망하며, 이익 성장은 둔화하지만 강한 수준을 유지할 것으로 본다. 글로벌 신용은 한 자릿수 후반의 총수익률을 낼 것으로 보며, AI 부채가 2027년의 투자 매력 요소가 될 것으로 본다.",
+    "Candace Browning(BofA Global Research 헤드)은 팀이 또 한 해의 탄탄한 세계 성장을 예상하지만 세계 경제와 기업 이익이 항상 보조를 맞추어 움직이지는 않는다고 말했다. S&P 500 이익이 2027년 14% 늘 것으로 보는데, 이는 2026년의 예외적 성과보다 낮아진 것이나 여전히 강한 이익 성장이라고 했다. AI 주도 조정은 여전히 위험이지만 이코노미스트도 스트래티지스트도 기본 시나리오에 의미 있는 AI 둔화를 반영하지 않았다고 했다. 금리 인상이 끝나면 많은 위험자산에 '골디락스' 환경이 올 수 있다고 했다.",
+    "Claudio Irigoyen(글로벌 경제 헤드)은 2027년 세계 GDP가 3.4% 성장할 것으로 본다. 미국은 소비와 AI 투자가 성장 엔진을 받치며 GDP 2.3%로 전망하고, 견조한 성장이 AI 붐의 수혜 경제에 점점 더 집중된다고 말했다. 유로 지역과 중국은 컨센서스보다 덜 낙관적으로 각각 0.8%, 4.2%를 전망한다.",
+    "Savita Subramanian(미국 주식·계량 전략 헤드)은 S&P 500 연말 7800과 2027년 주당순이익 14% 증가를 전망한다. 2026년 35%에서 둔화하지만 여전히 강한 증가이며, 지속적인 AI 투자, 제조업 강세, 생산성 향상이 이익을 뒷받침하고 성장은 다양한 업종의 폭넓은 기업에 걸쳐 나타난다고 했다.",
+    "BofA Global Research는 AI 랠리가 이어질 여지가 있다고 본다. 투기적 구간이 있을 수 있고 시장 서사가 힘을 얻으면 투자자 관심이 펀더멘털보다 시장 행동을 더 좌우할 수 있지만, Ben Bowler가 산출한 버블 위험 지표는 과거 버블 진입을 알리던 임계치를 아직 넘지 않았다.",
+    "Michael Hartnett(최고투자전략가)는 2027년 소프트랜딩과 주식·신용의 플러스 수익률을 예상한다. 금리 인상이 끝난다면 3~4월경 위험자산이 다시 상승할 여지가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "pimco-pimco-s-karoui-sees-ai-driving-ig-credit-divide",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": null,
+   "kind": "report",
+   "title": "핌코의 카루이, AI가 투자등급(IG) 신용시장의 격차를 키운다고 봐",
+   "title_orig": "Pimco's Karoui Sees AI Driving IG Credit Divide",
+   "url": "https://www.marketscreener.com/news/pimco-s-karoui-sees-ai-driving-ig-credit-divide-ce7851dfde88f12c",
+   "outlet": "MarketScreener",
+   "published_kst": "2026-12-01T16:03:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "apollo-fed-risks-2011-style-error-by-hiking-on-backward",
    "group": "PE·대체투자",
@@ -309,6 +371,39 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "theory-2027-predictions",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "2027년 예측",
+   "title_orig": "2027 Predictions",
+   "url": "https://tomtunguz.com/2027-predictions",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-01T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "경쟁·해자",
+    "정책·지정학"
+   ],
+   "summary": "화자는 2027년에도 AI 수요가 계속 커진다고 본다. GPU 임대료가 다시 두 배가 되고, 벤처 투자 기업 M&A도 4,000억 달러를 넘길 것이라고 예측한다. 엔비디아 점유율은 맞춤형 칩 때문에 떨어지지만 시장은 계속 커지고, 데이터센터 인허가 규제가 공급의 제약이 될 것이라고 본다.",
+   "points": [
+    "프런티어 학습과 상시 추론 수요가 GPU 임대료를 계속 끌어올려 2027년에 다시 두 배가 된다고 본다.",
+    "맞춤형 칩이 엔비디아 점유율을 잠식하지만 시장 자체는 계속 커진다고 본다.",
+    "AI 팀에 대한 인수 수요가 이어져, 밸류에이션이 식어도 2027년 M&A가 2026년에 근접한다고 본다.",
+    "지역 주민 반대와 모라토리엄 움직임이 데이터센터 신규 건설의 제약 요인이 된다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "deutsche-bank-ai-stocks-flash-3-red-flags-deutsche-bank-warns",
@@ -966,6 +1061,44 @@
      "ko": "Baker는 Nvidia를 '최후의 훈련자(trainer of last resort)'라고 부르며, Nvidia가 자체 오픈소스 훈련을 앞두고 있다고 했다.",
      "orig": "Baker calls it the \"trainer of last resort,\" with open-source training runs of its own coming"
     }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "dalio-ray-dalio-warns-of-the-ai-bubble-bursting-is-the",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "Ray Dalio, AI 버블 붕괴를 경고하다: 전후 80년 경제 성장이 역전되려 하는가?",
+   "title_orig": "Ray Dalio Warns of the AI Bubble Bursting: Is the 80-Year Postwar Economic Growth About to Go into Reverse?",
+   "url": "https://note.com/rofp/n/n495c5c3fcd54?hl=en",
+   "outlet": "note",
+   "published_kst": "2026-11-30T08:52:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "쏠림",
+    "정책·지정학"
+   ],
+   "summary": "Dalio는 AI를 인류 역사를 바꿀 혁명적 기술로 인정하면서도, 혁명적 기술이 확산되던 과거에도 주식 거품은 붕괴했다는 점에서 AI 주식이 급락할 수 있다고 본다. 자산과 돈은 다르다는 점을 들어 신용 수축의 위험을 설명하고, 주식 공급 증가에도 주목한다. 장기 부채 사이클과 세계 질서 변화, 부의 분배 문제도 함께 짚었다.",
+   "points": [
+    "Dalio는 AI의 미래 가능성을 부정하지 않으며, AI를 인류 역사를 바꿀 혁명적 기술로 인정한다.",
+    "1920년대의 전기·자동차·라디오·가전, 1990년대 후반의 인터넷은 모두 사회를 크게 바꿨지만 주식시장에서는 그럼에도 거품이 붕괴했다. 이는 AI에도 똑같이 적용되며, AI가 미래를 바꾼다는 사실과 현재 AI 주식의 밸류에이션이 정당한가는 전혀 별개의 문제라는 취지다.",
+    "Dalio의 설명에서 특히 흥미로운 점은 자산과 돈을 구분한 것이다. 주가가 오르면 담보가치가 늘어 더 빌릴 수 있지만, 주가가 떨어져도 부채는 줄지 않아 신용 수축이 일어난다는 논리로 이어진다.",
+    "Dalio는 주식시장을 이야기하는 사람들이 매수 수요에만 집중하는 것과 달리 주식의 공급에도 주목한다. 주가가 오르면 IPO와 공모 증자가 늘고 창업자와 기존 주주의 매도 유인도 커진다.",
+    "Dalio는 싱가포르와 북유럽 국가를 예로 들며, 사회 구성원이 일정 수준 이하의 생활 수준으로 떨어지지 않도록 하는 장치의 중요성을 이야기한다.",
+    "Dalio는 장기 부채 사이클과 세계 질서를 설명한다. 번영한 나라는 결국 과도한 부채를 지고, 빈부 격차가 벌어지며, 국내 정치 갈등이 심해진다.",
+    "Dalio는 미국이 전 세계를 지배하는 질서에서 여러 강대국이 각자의 지역에서 영향력을 행사하는 질서로 전환될 가능성을 지적한다.",
+    "Dalio는 장기적으로 현금의 구매력이 인플레이션에 의해 잠식된다고 지적한다."
    ],
    "judged": {
     "basis": "full_text",
@@ -4870,6 +5003,50 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "gavin-baker-gavin-baker-says-nvidia-is-cheap-and-jensen-huan",
+   "group": "벤처캐피털",
+   "org": "Atreides Management",
+   "person": "Gavin Baker",
+   "kind": "report",
+   "title": "Gavin Baker, 엔비디아는 싸고 젠슨 황이 복직해야 한다고 말하다",
+   "title_orig": "Gavin Baker Says Nvidia Is Cheap and Jensen Huang Should Get His Job Back",
+   "url": "https://finance.biggo.com/news/2b5211f6f060cb41",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-11-19T07:08:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "Baker는 엔비디아 급락이 프런티어 랩 매출만 계산에 넣고 기업들의 AI 서버 구매와 오픈소스 모델 수요를 빠뜨린 잘못된 셈에 근거한다고 주장한다. 2027년 가이던스가 나오면 흐름이 바뀔 것이며 엔비디아와 대부분의 AI 주식이 가이던스 대비 저렴하다고 본다. 젠슨 황의 복귀 가능성을 열어두자고 하고, 중국 제재가 화웨이 생태계를 키울 수 있다고 경고한다.",
+   "points": [
+    "시장의 계산은 AI 지출 총액을 소수 프런티어 랩의 매출과 비교해 투자 수익이 설비투자를 정당화하지 못한다고 결론 내리는 단순한 셈이며, 이것이 급락의 바탕이라고 Baker는 주장한다.",
+    "약 1조~2조 달러의 설비투자 대비 Anthropic 매출 약 800억 달러, OpenAI 보고 매출 약 400억 달러에 Grok, Muse, Gemini를 넉넉히 더해도 2,000억 달러 미만이며, 시장은 이 암묵적 수익률로 거래하고 있다고 그는 계산해 보인다. 이는 수요 채널을 하나만 센 것이어서 틀렸다고 말한다.",
+    "현재 현장의 매우 강한 펀더멘털과 주가가 반영하고 있는 내용 사이에 불연속이 있는 것처럼 느껴진다고 말했다.",
+    "그는 워런 버핏의 표현을 빌려, 시장은 지금은 투표 기계지만 궁극적으로는 저울이라고 본다. 기업들이 2027년 가이던스를 제시하기 시작할 때 흐름이 바뀔 것으로 예상한다.",
+    "성장률이 연 5~10%에 그치더라도 엔비디아와 대부분의 AI 주식은 가이던스에 비해 싸다고 그는 말한다.",
+    "젠슨 황이 중국에 대해 한 말은 미국이 중국을 이기는 것이 절대적으로 중요하다는 것뿐이며, 그가 조국을 배신할 사람이라고는 믿지 않는다고 말했다.",
+    "화웨이 하드웨어를 모든 중국 AI 랩이 쓰게 되면 성능이 매우 빠르게 좋아질 수 있다고 그는 생각한다.",
+    "SpaceX의 자체 AI 사업 규모가 100억 달러에 꽤 근접했다고 생각한다고 말했다. 이 수치는 공개된 숫자가 아니라 제3자 데이터에 기반한 본인의 추정이라고 밝혔다."
+   ],
+   "evidence": [
+    {
+     "ko": "그는 워런 버핏의 표현을 빌려, 시장은 지금은 투표 기계지만 궁극적으로는 저울이라고 본다. 기업들이 2027년 가이던스를 제시하기 시작할 때 흐름이 바뀔 것으로 예상한다.",
+     "orig": "His framing for the moment is Warren Buffett's: the market is a voting machine now, but ultimately a weighing machine. He expects the turn when companies start guiding for 2027."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "pimco-charting-the-year-ahead-investment-ideas-for-202",

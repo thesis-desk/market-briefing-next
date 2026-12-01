@@ -1,0 +1,317 @@
+{
+ "schema": 1,
+ "slug": "deepmind-scientific-data-curation-citation-verification-with",
+ "type": "article",
+ "title": "Google DeepMind : Antigravity의 과학 문헌 플러그인이 데이터 정리와 인용 검증을 출처 추적이 되는 에이전트 작업으로 바꾼다",
+ "summary": "Gemini 4를 앞세운 과학 문헌 에이전트 두 개(데이터셋 정리, 인용 검증)를 공개한 제품 발표다. 인용 검증의 참고문헌 존재 확인은 precision 90.2%, recall 70.1%로 오탐을 줄이고 놓침을 감수하는 쪽이다. 데이터 정리는 평균 F1 0.65 수준이다. 두 기능 모두 사람의 검토를 돕는 도구로 읽는 것이 맞다. 다만 가격, 사용량, 경쟁사와의 비교 수치가 본문에 없어 Alphabet 실적에 주는 뜻은 아직 작고 확인되지 않았다.",
+ "companies": [
+  {
+   "name": "Google DeepMind",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-02T02:26:34+09:00",
+ "revised_kst": "2026-12-02T02:26:34+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google DeepMind — Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 기준(게시 표기는 2026-12-01). 그림 14개 속 글자와 수치는 확인하지 못했고 캡션만 확인함. 따라서 Claude Code·OpenAI Codex 하네스와의 비교 수치, 이전 모델 대비 개선 폭, 연구자 추천사 문구는 읽지 못함. 본문이 가리키는 화이트페이퍼는 읽지 않음."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Google DeepMind는 에이전트형 과학 작업대 Antigravity의 Scientific Literature 플러그인에 Dataset Curator와 Citation Checker를 추가했다. 문헌 수집 기능인 Paper Finder도 함께 개선했다. 두 기능은 모두 엄격한 출처 추적(provenance)을 설계의 중심에 둔다. Dataset Curator는 몇 주 걸리던 수작업 스프레드시트 정리를 몇 시간으로, Citation Checker는 몇 시간 걸리던 인용 검토를 몇 분으로 줄인다고 주장한다.",
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "explain",
+     "text": "제품 발표 블로그 한 편이다. 성능 수치는 회사의 자체 벤치마크에서 나왔고, 세부 방법론은 별도 화이트페이퍼로 미뤄 두었다. 이 리포트는 웹 본문만 읽었으며 그림 속 수치와 화이트페이퍼는 확인하지 않았다."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "흩어진 논문 수치를 출처가 붙은 데이터셋으로 바꾸며, Gemini 4에서 정확도가 크게 올랐다고 본다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "문제 정의: 핵심 측정값이 본문, 그림, PDF 표, 탭이 여러 개인 Excel 부록에 흩어져 있고 단위와 용어도 제각각이다. 수작업 정리에는 전문가 시간이 수백 시간 든다.",
+      "범용 LLM과 임시 스크립트의 실패 유형: 열린 프롬프트에서 스키마를 말없이 가정한다. 초록만 읽고 멈춘다. .xlsx·.cif 같은 부록 파일이나 통합문서의 두 번째 이후 탭에 손을 뻗지 않는다. 페이지를 넘어가는 PDF 표에서 행을 빠뜨린다."
+     ],
+     "src": 1,
+     "loc": "Valuable data is trapped across text, figures, and supplements"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "작업 흐름: 과학자와 에이전트가 함께 목표 JSON 스키마(측정 항목, 단위, 실험 조건, 온톨로지 매핑)를 정한다. 오케스트레이터가 오픈 액세스 원문이나 사용자가 올린 원문과 부록을 가져온다. 이어서 병렬 서브에이전트가 논문 묶음별로 추출한다.",
+      "서브에이전트는 정규화한 값과 함께 원문 문자열 그대로, 페이지, 표·그림 또는 스프레드시트 셀 좌표를 남긴다.",
+      "Curated Dataset Viewer: 행이 들어오는 대로 결과를 보여 주고, 각 칸을 누르면 원문 논문의 해당 위치로 이동해 박스로 강조한다. 내장 검증은 모든 항목이 지정된 원문 텍스트나 그림과 일치하는지 결정론적으로 확인한다. 결과는 CSV와 .xlsx로 내보낼 수 있다."
+     ],
+     "src": 1,
+     "loc": "The workflow / Automatic verification in the Curated Dataset Viewer"
+    },
+    {
+     "kind": "fact",
+     "text": "평가: 자연·물리·사회과학 분야에서 사람이 직접 정리한 벤치마크 12개(논문 1,036편)를 썼다. LLM 자동 채점기 없이 효소 반응 상수, 결정 치수, 외계행성 질량, 경제 탄력성 같은 정답 필드를 프로그램으로 대조해 precision·recall·F1을 냈다. Gemini 4 두 모델 모두 원문과 부록을 더 꼼꼼히 파싱하고 대상이 아닌 레코드를 걸러 낸다. 이전 모델이 .cif·.xlsx 파일을 자주 빠뜨리던 문제도 고쳤다고 한다.",
+     "src": 1,
+     "loc": "Dataset Curator — Performance metrics"
+    },
+    {
+     "kind": "fact_table",
+     "title": "다중 논문 일괄 정리 정확도와 논문당 비용 (Antigravity 기준)",
+     "head": [
+      "모델",
+      "평균 F1",
+      "논문당 API 비용"
+     ],
+     "rows": [
+      [
+       "Gemini 4 Carbon",
+       "0.65",
+       "약 $1.05"
+      ],
+      [
+       "Gemini 4 Neon",
+       "0.63",
+       "약 $0.38"
+      ]
+     ],
+     "note": "2026-12-01 공시 정가 기준이며 프롬프트 캐싱과 thinking 토큰을 포함한다. Antigravity, Claude Code, OpenAI Codex의 하네스 요금은 제외했다. 경쟁 하네스의 수치는 그림 안에 있어 확인하지 못했다.",
+     "src": 1,
+     "loc": "Dataset Curator — Performance metrics"
+    },
+    {
+     "kind": "view",
+     "items": [
+      "F1 0.65는 전문가가 정리한 데이터셋을 셋 중 하나꼴로 틀리거나 빠뜨린다는 뜻이다. 이 기능의 실질 가치는 정확도보다 칸마다 원문 위치로 이어지는 검증 동선에 있다고 본다. 회사가 자동 완성이 아니라 사람과 에이전트의 협업으로 내세우는 것도 같은 이유로 읽힌다.",
+      "Neon은 Carbon보다 F1이 0.02 낮고 비용은 약 2.8배 싸다. 1,036편 규모라면 Carbon은 약 $1,090, Neon은 약 $390이다. 수백 시간의 전문가 인건비와 비교하면 두 모델 모두 비용은 사실상 문제가 되지 않는다.",
+      "'이전 모델 대비 대폭 개선'의 크기와 경쟁 하네스와의 격차는 본문에 숫자가 없다. 우위가 있는지는 판단을 보류한다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "인용 검증을 존재 확인과 함의 확인의 두 단계로 나눠, 몇 시간 걸리던 검토를 몇 분으로 줄인다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "문제 정의: 출판량이 늘고 생성형 AI가 글쓰기에 쓰이면서 두 위험이 커졌다. 하나는 서지 환각(존재하지 않거나 맞지 않는 참고문헌)이고, 다른 하나는 근거 없는 귀속(실제 논문을 인용했지만 그 논문이 주장을 뒷받침하지 않는 경우)이다.",
+      "1단계, 참고문헌 존재 확인: 각 항목을 CrossRef, OpenAlex, 웹 검색의 가장 가까운 결과와 비교해 주요 불일치와 경미한 불일치(학술지, 판본 등)로 표시한다. 올바른 서식의 참고문헌도 제시한다.",
+      "2단계, 주장 함의 확인: 일치한 참고문헌의 오픈 액세스 원문을 가져와, 인용된 논문이 그 주장을 뒷받침하는지 검사한다. 결정적 근거를 찾지 못한 주장은 'Inconclusive'로 남겨 사람이 다시 보게 한다.",
+      "Citation Check Viewer는 원고 PDF 위에 주장과 참고문헌을 강조하고, 분류 근거가 된 문구를 원문 그대로 보여 준다."
+     ],
+     "src": 1,
+     "loc": "Citation Checker — The workflow / Interactive auditing"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Google DeepMind 블로그",
+     "text": "사람의 판단을 대체하기보다, 연구자가 에이전트와 함께 일하면서 이 확인을 스스로 하도록 돕는 것이 목표다.",
+     "src": 1,
+     "loc": "Interactive auditing in the Citation Check Viewer"
+    },
+    {
+     "kind": "fact_table",
+     "title": "Citation Checker 구성 요소별 성능",
+     "head": [
+      "단계",
+      "모델",
+      "Precision",
+      "Recall",
+      "기타"
+     ],
+     "rows": [
+      [
+       "참고문헌 존재 확인",
+       "Gemini 4 Argon",
+       "90.2% (±0.7%)",
+       "70.1% (±1.8%)",
+       "논문 17편, 참고문헌 969개"
+      ],
+      [
+       "귀속 주장 식별",
+       "Gemini 4 Carbon",
+       "74.1%",
+       "90.8%",
+       "인용 논문 내 근거성 89.1%"
+      ],
+      [
+       "귀속 주장 검증",
+       "Gemini 4 Carbon",
+       "95.1%",
+       "76.2%",
+       "정확도 86.0%, 평가자 간 일치도 수준에서 포화"
+      ]
+     ],
+     "src": 1,
+     "loc": "Citation Checker — Performance metrics"
+    },
+    {
+     "kind": "fact",
+     "text": "존재 확인 표본은 GPTZero가 문제로 지목한 논문 8편과 ICLR 2026 게재 논문 9편(대조군)으로 구성됐다. 참고문헌 969개 가운데 문제가 있는 것이 74개, 정상이 895개다.",
+     "src": 1,
+     "loc": "Citation Checker — Performance metrics"
+    },
+    {
+     "kind": "calc",
+     "text": "존재 확인 결과를 건수로 풀면 이렇다. 문제 참고문헌 74개 중 약 52개를 잡고 약 22개를 놓친다. 표시된 약 57건 가운데 오탐은 약 6건으로, 정상 참고문헌 895개의 0.6% 남짓이다.",
+     "inputs": [
+      {
+       "name": "문제 참고문헌",
+       "value": "74"
+      },
+      {
+       "name": "정상 참고문헌",
+       "value": "895"
+      },
+      {
+       "name": "recall",
+       "value": "70.1%"
+      },
+      {
+       "name": "precision",
+       "value": "90.2%"
+      }
+     ],
+     "formula": "적발 = 74 × 0.701 ≈ 52; 표시 건수 = 적발 ÷ 0.902 ≈ 57.5; 오탐 = 표시 − 적발 ≈ 5.6; 놓침 = 74 − 적발 ≈ 22"
+    },
+    {
+     "kind": "view",
+     "items": [
+      "오탐을 줄이고 놓침을 감수한 설정이다. 자동 거절 도구로는 약하고, '표시된 것은 대체로 진짜'라는 신뢰를 주는 1차 선별 도구에 맞다.",
+      "표본의 문제 비율(74/969 ≈ 7.6%)은 GPTZero가 지목한 논문을 넣어 일부러 높인 값이다. 실제 원고는 문제 비율이 낮을 것이므로 현장의 precision은 이보다 내려갈 가능성이 있다. 다만 정상 참고문헌의 오탐률이 0.6% 수준이라면, 본문 예시처럼 참고문헌이 60개인 원고에서 잘못 표시되는 것은 평균 1건이 안 된다(추정).",
+      "주장 검증의 precision과 recall은 어느 쪽을 양성으로 정의했는지가 본문에 없어 해석을 보류한다. '평가자 간 일치도에서 포화'라는 표현은 사람끼리도 의견이 갈리는 과제라는 뜻으로, 이 수치 이상을 기대하기 어렵다는 신호로 읽는다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "수집 단계는 스크립트가 맡고 유료 장벽은 넘지 않는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Paper Finder는 DOI, PMID, PMCID, arXiv ID, 제목으로 오픈 액세스 원문, 그림, 부록을 가져온다. 스크립트 기반 파이프라인이 기본이고 에이전트는 필요할 때만 불러 토큰 사용을 줄인다.",
+      "처음 설정할 때 OpenAlex API 키나 Unpaywall·NCBI용 이메일 같은 선택적 polite-pool 자격 증명을 등록해 요청 속도 제한을 관리한다.",
+      "유료 장벽이나 로그인 뒤에만 있는 논문은 접근을 시도하지 않고 사용자에게 알리도록 지시돼 있다. 대신 사용자가 원문을 직접 올릴 수 있다.",
+      "배포: Customizations Marketplace의 Science Shelf에서 플러그인을 설치해 오늘부터 쓸 수 있다. 기업 사용자는 'Use Business Account'를 고르고 Google Cloud 자격 증명으로 로그인하면 된다.",
+      "관련 기능으로 Teamwork의 Document Review가 있다. Google Deep Review를 Antigravity에 구현한 것으로, Google Deep Review는 주요 컴퓨터과학·머신러닝 학회 원고 16,000편 이상에 피드백을 제공했다고 한다."
+     ],
+     "src": 1,
+     "loc": "Efficient, responsible literature retrieval / Advancing trustworthy, literature-grounded science"
+    },
+    {
+     "kind": "view",
+     "text": "오픈 액세스만 다루는 설계는 법적 위험을 줄인다. 대신 유료 저널 비중이 큰 분야(임상, 화학 일부)에서는 사용자가 원문을 직접 올려야 해 Citation Checker의 함의 확인 범위가 좁아진다. 기업 계정이 Google Cloud 자격 증명에 묶여 있다는 점이 수익화 경로로 드러난 유일한 단서다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "근거는 어디서 왔나",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "정량 근거: 자체 구축한 벤치마크 12개(논문 1,036편), 인용 표본 17편(참고문헌 969개), 주장 식별·검증 평가. 방법론은 별도 화이트페이퍼에 있다고 한다.",
+      "정성 근거: Sainsbury Laboratory, Duke, Nottingham, Simon Fraser, Oxford, Aalborg, Imperial, Tübingen, Makerere 소속 연구자들의 추천사(그림 슬라이드).",
+      "외부 출처가 개입한 지점: 문제 논문 선정에 GPTZero의 지목을 썼다. 참고문헌 대조에는 CrossRef와 OpenAlex를 쓴다."
+     ],
+     "src": 1,
+     "loc": "Performance metrics / 추천사 슬라이드"
+    },
+    {
+     "kind": "view",
+     "text": "독자가 바로 검증할 수 있는 것은 없다. 벤치마크와 표본은 회사가 구성했고 공개 리더보드가 아니다. 추천사 일부는 감사의 글에 협력 기관으로 오른 곳(Sainsbury Laboratory, Duke, Nottingham)에서 나왔다. 화이트페이퍼에서 벤치마크 구성과 경쟁 하네스 비교 수치를 확인하기 전까지 정량 우위 주장은 회사 측 자료로만 취급한다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "누가 득을 보고 누가 손해를 보는가",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "본문은 득실을 따로 지목하지 않는다. 비교 대상으로 Claude Code와 OpenAI Codex 하네스를 언급하지만 결과 수치는 그림 안에 있다. 인프라로는 CrossRef, OpenAlex, Unpaywall, NCBI가 언급되고, 주 대상 사용자는 저자, 심사자, 독자, 데이터베이스 큐레이터다.",
+     "src": 1,
+     "loc": "Performance metrics 그림 캡션 / Paper Finder"
+    },
+    {
+     "kind": "view",
+     "text": "상장 종목과 직접 이어지는 대상은 Alphabet뿐이다. 학술 출판사나 표절·AI 탐지 업체에 미칠 영향은 본문에 근거가 없어 판정하지 않는다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "전제 1: 자체 벤치마크가 실제 큐레이션 과제를 대표해야 한다. 자연·물리·사회과학에 걸친 벤치마크 12개, 논문 1,036편은 넓지만, 사람이 정답을 정리한 데이터셋이 이미 존재하는 과제로 표본이 기울었을 가능성이 있다.",
+      "전제 2: '몇 주를 몇 시간으로', '몇 시간을 몇 분으로'라는 주장은 측정 방법이 본문에 없다. 사람이 결과를 다시 검증하는 시간을 포함했는지도 알 수 없다. F1이 0.65 수준이면 검증 시간이 무시할 수준은 아니다.",
+      "빠진 반대 근거: 경쟁 에이전트(Claude Code, Codex)와의 수치 비교를 그림에만 두었다. 이전 Gemini 세대 대비 개선 폭도 숫자로 적지 않았다.",
+      "이해관계: 글쓴이는 제품과 모델을 파는 당사자다. 비용 비교는 API 정가만 적고 Antigravity·Claude Code·Codex 세 하네스의 요금을 모두 뺐다. 제외는 똑같이 적용됐지만, 사용자가 실제로 내는 총비용은 이 수치로 비교할 수 없다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "투자자 관점의 정리",
+   "layer": "investor",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "확인된 것: 과학 문헌 작업에서 Google은 범용 챗봇이 아니라 출처 추적과 검증 뷰어를 묶은 전문 에이전트로 차별화하려 한다. 참고문헌 존재 확인은 오탐을 줄이고 놓침을 감수하는 설정(precision 90.2%, recall 70.1%)이다. 사람이 최종 판단한다는 전제의 전략과 맞는다. 다만 주장 식별은 반대로 recall(90.8%)이 precision(74.1%)보다 높아, 모든 단계가 정밀도 우선인 것은 아니다. 확신: 중간.",
+      "새로 나온 것: Gemini 4 모델별(Carbon, Neon, Argon) 과제 성능과 논문당 약 $0.38~$1.05(API 정가, 하네스 요금 제외)라는 단가가 공개됐다. 단가가 낮아 토큰 매출보다는 Antigravity와 Google Cloud 기업 계정으로 사용자를 묶어 두는 효과가 더 중요하다고 본다. 확신: 낮음.",
+      "답하지 않은 것: 플러그인 가격, 사용자 수, 기업 계약, 경쟁 하네스 대비 격차가 모두 빠졌다. 실적 추정이나 밸류에이션 전제를 바꿀 정보는 없다.",
+      "종목 판정: Alphabet은 약한 호재다. 과학·연구 시장에서 에이전트 도구 경쟁력을 보여 주는 정성적 신호지만, 매출 규모와 연결되는 수치가 없다. 주가·배수 자료가 없어 시장 반영 정도는 판단하지 않는다. 확신: 낮음. Anthropic과 OpenAI는 비상장이고 비교 수치를 읽지 못해 판정하지 않는다. 학술 출판사, GPTZero, 기타 업체는 본문에 근거가 없어 판정하지 않는다.",
+      "판정을 바꿀 확인 지점: 화이트페이퍼에 나온 Claude Code·Codex 대비 F1 격차, 실제 원고처럼 문제 비율이 낮은 환경에서의 Citation Checker precision, 기업 계정 요금제와 Google Cloud 매출 공시에서 연구용 에이전트 사용량이 따로 언급되는지."
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-02T02:25:06+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-02T02:26:34+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토에서는 비판 절에서 '벤치마크 12개'를 '분야 12개'로 잘못 쓴 사실 오류를 고쳤다. 그 밖에 정밀도 우선 일반화를 참고문헌 존재 확인에 한정했고, 하네스 요금 제외가 세 하네스에 똑같이 적용됐음을 밝혔으며, 근거 없던 '처음 공개' 표현을 뺐다. 이번 확인에서는 고친 곳 다섯 곳의 수치와 조건을 원문의 Performance metrics와 그림 캡션에 대조했고, 요약·투자자 관점 절과 어긋나는 곳이 없음을 확인했다.",
+  "history": []
+ }
+}

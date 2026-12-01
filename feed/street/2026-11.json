@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-11",
- "updated_kst": "2026-12-01T05:37:36+09:00",
+ "updated_kst": "2026-12-02T02:50:28+09:00",
  "items": [
   {
    "id": "ubs-house-view-daily-fundamentals-remain-constructiv",
@@ -401,6 +401,44 @@
      "ko": "Baker는 Nvidia를 '최후의 훈련자(trainer of last resort)'라고 부르며, Nvidia가 자체 오픈소스 훈련을 앞두고 있다고 했다.",
      "orig": "Baker calls it the \"trainer of last resort,\" with open-source training runs of its own coming"
     }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "dalio-ray-dalio-warns-of-the-ai-bubble-bursting-is-the",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "Ray Dalio, AI 버블 붕괴를 경고하다: 전후 80년 경제 성장이 역전되려 하는가?",
+   "title_orig": "Ray Dalio Warns of the AI Bubble Bursting: Is the 80-Year Postwar Economic Growth About to Go into Reverse?",
+   "url": "https://note.com/rofp/n/n495c5c3fcd54?hl=en",
+   "outlet": "note",
+   "published_kst": "2026-11-30T08:52:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "쏠림",
+    "정책·지정학"
+   ],
+   "summary": "Dalio는 AI를 인류 역사를 바꿀 혁명적 기술로 인정하면서도, 혁명적 기술이 확산되던 과거에도 주식 거품은 붕괴했다는 점에서 AI 주식이 급락할 수 있다고 본다. 자산과 돈은 다르다는 점을 들어 신용 수축의 위험을 설명하고, 주식 공급 증가에도 주목한다. 장기 부채 사이클과 세계 질서 변화, 부의 분배 문제도 함께 짚었다.",
+   "points": [
+    "Dalio는 AI의 미래 가능성을 부정하지 않으며, AI를 인류 역사를 바꿀 혁명적 기술로 인정한다.",
+    "1920년대의 전기·자동차·라디오·가전, 1990년대 후반의 인터넷은 모두 사회를 크게 바꿨지만 주식시장에서는 그럼에도 거품이 붕괴했다. 이는 AI에도 똑같이 적용되며, AI가 미래를 바꾼다는 사실과 현재 AI 주식의 밸류에이션이 정당한가는 전혀 별개의 문제라는 취지다.",
+    "Dalio의 설명에서 특히 흥미로운 점은 자산과 돈을 구분한 것이다. 주가가 오르면 담보가치가 늘어 더 빌릴 수 있지만, 주가가 떨어져도 부채는 줄지 않아 신용 수축이 일어난다는 논리로 이어진다.",
+    "Dalio는 주식시장을 이야기하는 사람들이 매수 수요에만 집중하는 것과 달리 주식의 공급에도 주목한다. 주가가 오르면 IPO와 공모 증자가 늘고 창업자와 기존 주주의 매도 유인도 커진다.",
+    "Dalio는 싱가포르와 북유럽 국가를 예로 들며, 사회 구성원이 일정 수준 이하의 생활 수준으로 떨어지지 않도록 하는 장치의 중요성을 이야기한다.",
+    "Dalio는 장기 부채 사이클과 세계 질서를 설명한다. 번영한 나라는 결국 과도한 부채를 지고, 빈부 격차가 벌어지며, 국내 정치 갈등이 심해진다.",
+    "Dalio는 미국이 전 세계를 지배하는 질서에서 여러 강대국이 각자의 지역에서 영향력을 행사하는 질서로 전환될 가능성을 지적한다.",
+    "Dalio는 장기적으로 현금의 구매력이 인플레이션에 의해 잠식된다고 지적한다."
    ],
    "judged": {
     "basis": "full_text",
@@ -4305,6 +4343,50 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "gavin-baker-gavin-baker-says-nvidia-is-cheap-and-jensen-huan",
+   "group": "벤처캐피털",
+   "org": "Atreides Management",
+   "person": "Gavin Baker",
+   "kind": "report",
+   "title": "Gavin Baker, 엔비디아는 싸고 젠슨 황이 복직해야 한다고 말하다",
+   "title_orig": "Gavin Baker Says Nvidia Is Cheap and Jensen Huang Should Get His Job Back",
+   "url": "https://finance.biggo.com/news/2b5211f6f060cb41",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-11-19T07:08:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "Baker는 엔비디아 급락이 프런티어 랩 매출만 계산에 넣고 기업들의 AI 서버 구매와 오픈소스 모델 수요를 빠뜨린 잘못된 셈에 근거한다고 주장한다. 2027년 가이던스가 나오면 흐름이 바뀔 것이며 엔비디아와 대부분의 AI 주식이 가이던스 대비 저렴하다고 본다. 젠슨 황의 복귀 가능성을 열어두자고 하고, 중국 제재가 화웨이 생태계를 키울 수 있다고 경고한다.",
+   "points": [
+    "시장의 계산은 AI 지출 총액을 소수 프런티어 랩의 매출과 비교해 투자 수익이 설비투자를 정당화하지 못한다고 결론 내리는 단순한 셈이며, 이것이 급락의 바탕이라고 Baker는 주장한다.",
+    "약 1조~2조 달러의 설비투자 대비 Anthropic 매출 약 800억 달러, OpenAI 보고 매출 약 400억 달러에 Grok, Muse, Gemini를 넉넉히 더해도 2,000억 달러 미만이며, 시장은 이 암묵적 수익률로 거래하고 있다고 그는 계산해 보인다. 이는 수요 채널을 하나만 센 것이어서 틀렸다고 말한다.",
+    "현재 현장의 매우 강한 펀더멘털과 주가가 반영하고 있는 내용 사이에 불연속이 있는 것처럼 느껴진다고 말했다.",
+    "그는 워런 버핏의 표현을 빌려, 시장은 지금은 투표 기계지만 궁극적으로는 저울이라고 본다. 기업들이 2027년 가이던스를 제시하기 시작할 때 흐름이 바뀔 것으로 예상한다.",
+    "성장률이 연 5~10%에 그치더라도 엔비디아와 대부분의 AI 주식은 가이던스에 비해 싸다고 그는 말한다.",
+    "젠슨 황이 중국에 대해 한 말은 미국이 중국을 이기는 것이 절대적으로 중요하다는 것뿐이며, 그가 조국을 배신할 사람이라고는 믿지 않는다고 말했다.",
+    "화웨이 하드웨어를 모든 중국 AI 랩이 쓰게 되면 성능이 매우 빠르게 좋아질 수 있다고 그는 생각한다.",
+    "SpaceX의 자체 AI 사업 규모가 100억 달러에 꽤 근접했다고 생각한다고 말했다. 이 수치는 공개된 숫자가 아니라 제3자 데이터에 기반한 본인의 추정이라고 밝혔다."
+   ],
+   "evidence": [
+    {
+     "ko": "그는 워런 버핏의 표현을 빌려, 시장은 지금은 투표 기계지만 궁극적으로는 저울이라고 본다. 기업들이 2027년 가이던스를 제시하기 시작할 때 흐름이 바뀔 것으로 예상한다.",
+     "orig": "His framing for the moment is Warren Buffett's: the market is a voting machine now, but ultimately a weighing machine. He expects the turn when companies start guiding for 2027."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "pimco-charting-the-year-ahead-investment-ideas-for-202",
