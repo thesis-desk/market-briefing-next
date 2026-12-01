@@ -1,8 +1,43 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-02T02:49:44+09:00",
+ "updated_kst": "2026-12-02T05:24:55+09:00",
  "items": [
+  {
+   "id": "ubs-what-ubs-says-leopold-aschenbrenner-got-wrong-in",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": null,
+   "kind": "report",
+   "title": "UBS가 꼽은 레오폴드 아셴브레너의 AI 예측 3가지 오류",
+   "title_orig": "What UBS says Leopold Aschenbrenner got wrong in 3 of his AI predictions",
+   "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-situational-awareness-ai-predictions-got-wrong-2026-11",
+   "outlet": "Insider",
+   "published_kst": "2026-12-01T20:46:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "경쟁·해자",
+    "투자 회수"
+   ],
+   "summary": "UBS 글로벌 주식 총괄 울리케 호프만-부르카르디는 아셴브레너의 AI 예측이 '터무니없지는 않다'면서도 투자 논거로는 유용하지 않다고 봤다. 실물경제의 도입 속도, AI 업계의 가격 경쟁에 따른 낮은 마진, 기존 기업의 AI 수혜 가능성을 근거로 들었고, AI 건설 관련주 밸류에이션이 빠른 성장을 이미 반영했다면 지연 시 주가가 하락할 수 있다고 경고했다.",
+   "points": [
+    "아셴브레너의 예측 중 일부는 '터무니없지는 않다'고 평가했지만, 투자 논거로 반드시 유용한 것은 아니며 몇 가지 중요한 요인을 고려하지 않는다고 월요일 고객 노트에서 밝혔다.",
+    "최첨단 모델이 내일 당장 회계 부서 전체를 대체할 수 있게 되더라도, 포춘 500대 기업이 다음 주에 운영을 개편한다는 뜻은 아니다.",
+    "AI 건설 관련주의 밸류에이션이 아셴브레너가 예상하는 단기간의 빠른 성장을 반영하고 있다면, 그 전망이 지연될 경우 주가가 하락할 수 있다.",
+    "최첨단 AI 연구소와 오픈소스 경쟁자들이 공격적인 가격 전쟁을 벌이면 어떻게 될까? 수요는 폭발하더라도 최첨단 모델의 이익률은 계속 낮을 수 있다.",
+    "아셴브레너의 예측은 인간이 만든 경쟁우위인 사업 관계와 유통망을 고려하지 않으며, AI는 이를 재현할 수 없다. 기업들은 오히려 AI를 자사에 유리하게 활용할 수 있다.",
+    "사실 일부 기존 기업은 값싼 지능의 가장 큰 수혜자가 될 수 있다. 이를 수익화하는 데 필요한 고객, 자본, 인프라를 이미 갖추고 있기 때문이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "bofa-bofa-global-research-sees-steady-global-economic",
    "group": "투자은행",
