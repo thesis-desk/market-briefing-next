@@ -11411,45 +11411,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "gavin-baker-the-1-trillion-ai-buildout-buys-commodities-gavi",
-   "group": "벤처캐피털",
-   "org": "Atreides Management",
-   "person": "Gavin Baker",
-   "kind": "report",
-   "title": "1조 달러 규모 AI 구축은 상품을 산다. Gavin Baker는 두 개 계층이 가치를 지킨다고 말한다",
-   "title_orig": "The $1 Trillion AI Buildout Buys Commodities. Gavin Baker Says Two Layers Keep the Value",
-   "url": "https://www.ainvest.com/news/1-trillion-ai-buildout-buys-commodities-gavin-baker-layers-2611",
-   "outlet": "ainvest",
-   "published_kst": "2026-11-01T17:56:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "경쟁·해자",
-    "투자 회수",
-    "자금 조달·신용",
-    "수요·채택"
-   ],
-   "summary": "Gavin Baker는 AI 스택에서 모델·데이터센터·에너지는 상품화되고 가치는 데이터 해자와 강화학습 두 곳에 남는다고 주장했다. 한편 Anthropic이 연말까지 연환산 반복매출 1,000억 달러에 이를 수 있다고 보았고, 토큰 가격 하락이 시장에 해가 된다는 견해는 부정했다. 선지급, 현물 가격 책정, 더 빨리 배치되는 시스템으로 설비를 조달하고, 뮤추얼펀드·국부펀드와 SpaceX·Anthropic 상장이 다음 단계 구축 자금을 댈 것으로 내다봤다.",
-   "points": [
-    "AI 모델은 0으로 수렴할 것이다. 데이터센터는 상품이고 에너지도 상품이다. 스택 전체에서 진짜 가치가 있는 것은 데이터 해자와 강화학습 두 가지뿐이다.",
-    "Anthropic이 연말까지 연환산 반복매출(ARR) 기준 1,000억 달러 수준에 이를 수 있다고 주장했으며, 토큰 가격 하락이 시장에 해를 끼친다는 생각을 반박했다.",
-    "선지급, 현물시장 가격 책정, 더 빨리 배치되는 시스템을 설비 조달 수단으로 보고 있으며, 뮤추얼펀드와 국부펀드, 그리고 SpaceX와 Anthropic의 상장이 구축의 다음 단계에 자금을 댈 것으로 예상한다."
-   ],
-   "evidence": [
-    {
-     "ko": "AI 모델은 0으로 수렴할 것이다. 데이터센터는 상품이고 에너지도 상품이다. 스택 전체에서 진짜 가치가 있는 것은 데이터 해자와 강화학습 두 가지뿐이다.",
-     "orig": "AI models will go to zero. Data centers are commodity. Energy is commodity. Only two things in the whole stack have real value: data moats and reinforcement learning."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
