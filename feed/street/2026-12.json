@@ -1,8 +1,119 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-01T17:17:20+09:00",
+ "updated_kst": "2026-12-01T23:31:38+09:00",
  "items": [
+  {
+   "id": "apollo-fed-risks-2011-style-error-by-hiking-on-backward",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "아폴로, 후행 인플레이션 데이터로 금리를 올리면 2011년식 실수를 반복할 위험이 있다고 경고",
+   "title_orig": "Fed Risks 2011-style error by hiking on backward-looking inflation data, Apollo says",
+   "url": "https://seekingalpha.com/news/4677939-fed-risks-2011-style-error-by-hiking-on-backward-looking-inflation-data-apollo-says",
+   "outlet": "Seeking Alpha",
+   "published_kst": "2026-12-01T15:19:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "blackrock-blackrock-sees-india-growth-easing-to-7-in-2027",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock, 정책 완충 약화로 인도 성장률이 2027년 7%로 둔화될 것으로 전망",
+   "title_orig": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
+   "url": "https://www.business-standard.com/markets/news/blackrock-sees-india-growth-easing-to-7-in-2027-as-policy-buffers-fade-126120101137_1.html",
+   "outlet": "Business Standard",
+   "published_kst": "2026-12-01T14:59:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "BlackRock Investment Institute는 2027년 인도 성장률이 정책 완충 약화와 물가 상승으로 약 7%까지 둔화할 것으로 본다. 하이퍼스케일러 투자 급증이 곧 경제적 가치는 아니라고 짚으면서도, 2027년에는 AI가 기업 이익을 끌어올리는 증거가 늘어날 것으로 전망한다. 인도 주식은 5년 이상 기준으로 비중 확대를 선호하고, 미국과 신흥국 주식도 비중 확대로 돌아섰다.",
+   "points": [
+    "BlackRock Investment Institute(BII)는 2027 글로벌 전망 보고서에서 정책 완충이 약해지고 물가가 오르면서 인도의 경제 성장률이 2026년 8% 가까운 수준에서 2027년 약 7%로 둔화될 가능성이 크다고 밝혔다.",
+    "보고서는 인도가 투자처로서 AI 관련 종목이 적다는 이유로 'short-AI' 거래로 취급되어 매도됐다고 설명했다.",
+    "보고서에 따르면 2030년까지의 하이퍼스케일러 지출 계획은 1년 사이 2조 달러에서 6조 달러에 가깝게 늘었지만, 토큰 사용량이 곧 경제적 가치를 의미하지는 않는다.",
+    "AI 인프라 구축 속도가 더뎌지면 인도에 유리하게 작용하고 루피화에 가해지는 압력도 완화될 수 있다.",
+    "BII의 아시아태평양·중동 최고 투자전략가 Ben Powell은 2027년에 AI가 기업 이익을 끌어올린다는 증거가 더 많이 나올 것이라고 말했다. 또한 글로벌 투자자가 인도에 대한 시각을 '비중 축소'에서 '중립'으로 바꾸면 수백억 달러가 유입될 것이라고 했다.",
+    "보고서는 AI를 활용하는 은행과 인터넷 플랫폼, 그리고 유틸리티·전력망·산업재·방산 같은 AI 수혜 기반 업종에서 기회를 본다고 밝혔다.",
+    "BII는 5년 이상 기간에 걸쳐 인도 주식을 벤치마크보다 많이 담는 것을 선호하며, 인도의 이익 성장률이 아시아에서 가장 강한 수준인 10%대 중반으로 가속할 것으로 예상한다.",
+    "BII는 시장의 초점이 AI 도입으로 옮겨가면서 미국 주식과 신흥국 주식에 대한 투자의견을 '비중 확대'로 상향했다."
+   ],
+   "evidence": [
+    {
+     "ko": "보고서는 인도가 투자처로서 AI 관련 종목이 적다는 이유로 'short-AI' 거래로 취급되어 매도됐다고 설명했다.",
+     "orig": "India (from an investment destination perspective) was sold as the \"short-AI\" trade due to its few artificial intelligence (AI)-linked stocks, the report said."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "dalio-billionaire-ray-dalio-says-rising-bond-yields-ar-2",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "억만장자 레이 달리오, 채권금리 상승이 주식시장의 쿠션을 줄이고 있다고 말해 — 캐나다 투자자가 배울 점",
+   "title_orig": "Billionaire Ray Dalio says rising bond yields are shrinking the stock market's cushion — what Canadian investors can learn",
+   "url": "https://www.msn.com/en-ca/money/economy/billionaire-ray-dalio-says-rising-bond-yields-are-shrinking-the-stock-market-s-cushion-what-canadian-investors-can-learn/ar-AA2iCqDD",
+   "outlet": "Money.ca on MSN",
+   "published_kst": "2026-12-01T14:15:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "쏠림",
+    "자금 조달·신용"
+   ],
+   "summary": "Dalio는 미국 국채 금리가 오르면서 주식과 채권의 기대수익률 차이(안전 쿠션)가 좁아졌고 주식이 비싸 보인다고 말했다. 정부 부채 누적으로 3년 안에 미국 부채 위기가 올 것으로 보며, 주식시장의 쏠림도 우려했다. 다만 주식을 팔라는 말은 아니며, AI로 비용을 줄이거나 매출을 키우는 기업이 다음 수익처가 될 수 있다고 보았다.",
+   "points": [
+    "10월 6일 블룸버그 TV 인터뷰에서 달리오는 채권금리 상승으로 주식과 채권의 기대수익률이 훨씬 가까워졌다고 말했다. 그는 두 기대수익률 사이의 쿠션이 좁아졌다고 했다.",
+    "달리오는 워싱턴이 연간 약 7조 달러를 지출하면서 걷어 들이는 돈은 약 5조 달러여서, 거둬들이는 것보다 약 40% 더 많이 쓰고 있다고 설명했다.",
+    "달리오는 부채가 갚는 속도보다 빠르게 쌓이면 부채 상환 비용이 늘어난다고 말했다.",
+    "달리오는 지출이 수입을 넘는 추세가 이어지는 점을 근거로, 앞으로 3년 안에 미국에서 부채 위기가 올 것으로 예상한다.",
+    "달리오는 다른 자산군, 특히 주식이 금리에 더 민감해질 것으로 예상하며, 이는 추가 보상 없이 주식시장의 위험을 더 키운다.",
+    "달리오는 주가 상승과 채권금리 상승이라는 두 힘이 위험 프리미엄을 압박한다고 보았다. 채권과 주식의 기대수익률이 가까워져 주식이 비싸 보인다고 말했다.",
+    "달리오가 우려하는 또 다른 점은 현재 주식시장의 쏠림이다.",
+    "달리오는 AI를 활용해 비용을 줄이거나 매출을 늘리는 기업에서 다음 수익이 나올 수 있다고 보며, 이런 기업들이 충분히 주목받지 못했다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "달리오는 AI를 활용해 비용을 줄이거나 매출을 늘리는 기업에서 다음 수익이 나올 수 있다고 보며, 이런 기업들이 충분히 주목받지 못했다고 말했다.",
+     "orig": "He believes the next gains may come from companies using AI to cut costs or grow revenue — businesses he said have “been under looked.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "deutsche-bank-ai-stocks-flash-3-red-flags-deutsche-bank-warns",
    "group": "투자은행",
@@ -165,6 +276,29 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "gurley-snowflake-trades-on-sales-which-bill-gurley-call",
+   "group": "벤처캐피털",
+   "org": "Benchmark",
+   "person": "Bill Gurley",
+   "kind": "report",
+   "title": "빌 거얼리, 매출 기준 거래를 '어리석은' 지표라 비판…스노우플레이크 12월 2일 실적은 현금흐름을 입증해야",
+   "title_orig": "Snowflake Trades on Sales, Which Bill Gurley Calls Idiotic. Its December 2 Report Must Show Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-trades-sales-bill-gurley-134004430.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-01T01:59:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "morgan-stanley-morgan-stanley-says-correction-is-over-calls-it",

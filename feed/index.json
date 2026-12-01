@@ -1,7 +1,63 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-01T20:52:36+09:00",
+ "generated_kst": "2026-12-01T23:31:38+09:00",
  "reports": [
+  {
+   "slug": "anthropic-anthropic-education-report-how-university-students",
+   "type": "article",
+   "title": "Anthropic : 대학생은 Claude에 고차 인지 작업을 맡기고 있고, 그 쓰임은 전공과 상호작용 방식에 따라 갈린다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T23:28:05+09:00",
+   "revised_kst": "2026-12-01T23:28:05+09:00",
+   "revision": 1,
+   "summary": "Anthropic이 자사 서비스의 학생 대화 약 57만 건을 분석해 '컴퓨터과학 쏠림'과 'AI가 창작·분석을 대신하는 역피라미드'를 보여 준 자기 데이터 보고서다. 관찰 자료로서는 드물지만 18일 표본·자사 분류기·전역 계정 대비 미국 학위 분모라는 한계가 커서 비율은 방향 정도로 읽어야 하고, 상장 종목 판단으로 바로 이어질 근거는 없다.",
+   "path": "reports/anthropic-anthropic-education-report-how-university-students.json"
+  },
+  {
+   "slug": "anthropic-anthropic-public-record",
+   "type": "article",
+   "title": "Anthropic : 미국인은 AI의 혜택을 원하면서 일자리를 걱정하고, 판단은 AI 기업이 아니라 규제에 맡기려 한다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T23:25:03+09:00",
+   "revised_kst": "2026-12-01T23:25:03+09:00",
+   "revision": 1,
+   "summary": "5만 2천 명 규모 조사에서 확인된 것은 대부분의 문항에서 정당·지역·학력에 크게 갈리지 않는 폭넓은 합의다. 일자리 걱정이 가장 크고(64%), 정부 개입 지지가 높으며(71%), AI 기업에 대한 신뢰는 가장 낮다(15%). 투자자에게 이 자료는 수요의 신호라기보다 법적 책임·프라이버시·아동 안전 규제가 정치적으로 쉬운 의제가 됐다는 신호로 읽힌다. 다만 조사를 낸 Anthropic이 같은 방향의 정책을 제안하고 있고 조사 시점이 1년 전이라는 점은 감안해야 한다.",
+   "path": "reports/anthropic-anthropic-public-record.json"
+  },
+  {
+   "slug": "semianalysis-yt-ep-045-stolen-api-keys-are-worth-more-than",
+   "type": "interview",
+   "title": "SemiAnalysis 대담 : AI가 만든 사이버 위기와 ‘병 주고 약 파는’ 랩의 방어 매출",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Hugging Face",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-01T23:21:23+09:00",
+   "revised_kst": "2026-12-01T23:21:23+09:00",
+   "revision": 1,
+   "summary": "AI 랩이 공격 능력과 방어 수요를 함께 만들고 있다는 대담이다. 공격 단가는 떨어지고, 네오클라우드·추론 중개로 이어지는 신뢰 사슬은 허술하다. 그래서 방어 지출이 랩 쪽으로 몰린다는 것이 결론이다. 다만 2027년 ARR 500억 달러 전망과 RSA·격자 기반 암호 해독 소문은 추정이거나 미확인이어서 이를 투자 판단으로 옮길 때의 확신은 낮다.",
+   "path": "reports/semianalysis-yt-ep-045-stolen-api-keys-are-worth-more-than.json"
+  },
   {
    "slug": "sixsigma-ceo-3",
    "type": "article",
@@ -10631,7 +10687,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-01T17:17:20+09:00",
+  "updated_kst": "2026-12-01T23:31:38+09:00",
   "path": "street.json"
  },
  "calendar": {
