@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-01T17:31:09+09:00",
+ "updated_kst": "2026-12-02T08:49:08+09:00",
  "trend": {
-  "updated_kst": "2026-12-01T17:29:34+09:00",
+  "updated_kst": "2026-12-02T08:45:58+09:00",
   "rule": {
    "days": 200,
    "band_pct": 3,
@@ -24,18 +24,18 @@
      "series": "^GSPC",
      "url": "https://finance.yahoo.com/quote/^GSPC"
     },
-    "date": "2026-11-30",
-    "close": 7344.73,
-    "from_high_pct": -6.1,
+    "date": "2026-12-01",
+    "close": 7404.2,
+    "from_high_pct": -5.3,
     "state": "cash",
-    "average": 7356.83,
-    "line": 7577.54,
-    "gap_pct": -3.1,
+    "average": 7359.67,
+    "line": 7580.46,
+    "gap_pct": -2.3,
     "since": {
      "date": "2026-11-20",
      "trade_date": "2026-11-23",
      "trade_close": 7237.17,
-     "change_pct": 1.5
+     "change_pct": 2.3
     },
     "turns": [
      {
@@ -104,12 +104,6 @@
      }
     ],
     "daily": [
-     [
-      "2024-12-02",
-      6047.15,
-      5460.26,
-      5296.45
-     ],
      [
       "2024-12-03",
       6049.88,
@@ -3103,11 +3097,17 @@
       7344.73,
       7356.83,
       7577.54
+     ],
+     [
+      "2026-12-01",
+      7404.2,
+      7359.67,
+      7580.46
      ]
     ],
     "backtest": {
      "from": "1950-10-19",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "years": 76.1,
      "in_stock_pct": 72,
      "trades_per_year": 1,
@@ -3142,18 +3142,18 @@
      "series": "^IXIC",
      "url": "https://finance.yahoo.com/quote/^IXIC"
     },
-    "date": "2026-11-30",
-    "close": 24479.21,
-    "from_high_pct": -11.3,
+    "date": "2026-12-01",
+    "close": 24800.05,
+    "from_high_pct": -10.1,
     "state": "cash",
-    "average": 25182.37,
-    "line": 25937.84,
-    "gap_pct": -5.6,
+    "average": 25193.64,
+    "line": 25949.45,
+    "gap_pct": -4.4,
     "since": {
      "date": "2026-11-05",
      "trade_date": "2026-11-06",
      "trade_close": 24579.43,
-     "change_pct": -0.4
+     "change_pct": 0.9
     },
     "turns": [
      {
@@ -3222,12 +3222,6 @@
      }
     ],
     "daily": [
-     [
-      "2024-12-02",
-      19403.95,
-      17307.65,
-      16788.42
-     ],
      [
       "2024-12-03",
       19480.91,
@@ -6221,11 +6215,17 @@
       24479.21,
       25182.37,
       25937.84
+     ],
+     [
+      "2026-12-01",
+      24800.05,
+      25193.64,
+      25949.45
      ]
     ],
     "backtest": {
      "from": "1971-11-19",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "years": 55,
      "in_stock_pct": 70,
      "trades_per_year": 1.4,
@@ -6260,18 +6260,18 @@
      "series": "^SOX",
      "url": "https://finance.yahoo.com/quote/^SOX"
     },
-    "date": "2026-11-30",
-    "close": 9438.71,
-    "from_high_pct": -35.5,
+    "date": "2026-12-01",
+    "close": 9883.19,
+    "from_high_pct": -32.5,
     "state": "cash",
-    "average": 10946.85,
-    "line": 11275.25,
-    "gap_pct": -16.3,
+    "average": 10955.57,
+    "line": 11284.24,
+    "gap_pct": -12.4,
     "since": {
      "date": "2026-11-02",
      "trade_date": "2026-11-03",
      "trade_close": 10600.4,
-     "change_pct": -11
+     "change_pct": -6.8
     },
     "turns": [
      {
@@ -6340,12 +6340,6 @@
      }
     ],
     "daily": [
-     [
-      "2024-12-02",
-      5055.32,
-      5038.69,
-      5189.86
-     ],
      [
       "2024-12-03",
       5035.86,
@@ -9339,20 +9333,26 @@
       9438.71,
       10946.85,
       11275.25
+     ],
+     [
+      "2026-12-01",
+      9883.19,
+      10955.57,
+      11284.24
      ]
     ],
     "backtest": {
      "from": "1995-02-16",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "years": 31.8,
      "in_stock_pct": 65,
      "trades_per_year": 2.2,
      "hold": {
-      "cagr": 13.6,
+      "cagr": 13.8,
       "mdd": -87.1
      },
      "mixed": {
-      "cagr": 15.3,
+      "cagr": 15.4,
       "mdd": -71
      },
      "trend": {
@@ -9378,18 +9378,18 @@
      "series": "^KS11",
      "url": "https://finance.yahoo.com/quote/^KS11"
     },
-    "date": "2026-12-01",
-    "close": 5284.58,
-    "from_high_pct": -42,
+    "date": "2026-11-30",
+    "close": 5221.17,
+    "from_high_pct": -42.7,
     "state": "cash",
-    "average": 6516.08,
-    "line": 6711.56,
-    "gap_pct": -21.3,
+    "average": 6516.51,
+    "line": 6712.01,
+    "gap_pct": -22.2,
     "since": {
      "date": "2026-10-13",
      "trade_date": "2026-10-14",
      "trade_close": 6008.81,
-     "change_pct": -12.1
+     "change_pct": -13.1
     },
     "turns": [
      {
@@ -9458,6 +9458,12 @@
      }
     ],
     "daily": [
+     [
+      "2024-11-11",
+      2531.66,
+      2665.07,
+      2745.02
+     ],
      [
       "2024-11-12",
       2482.57,
@@ -12451,22 +12457,16 @@
       5221.17,
       6516.51,
       6712.01
-     ],
-     [
-      "2026-12-01",
-      5284.58,
-      6516.08,
-      6711.56
      ]
     ],
     "backtest": {
      "from": "1997-10-09",
-     "to": "2026-12-01",
+     "to": "2026-11-30",
      "years": 29.1,
      "in_stock_pct": 56,
      "trades_per_year": 1.6,
      "hold": {
-      "cagr": 7.7,
+      "cagr": 7.6,
       "mdd": -55.7
      },
      "mixed": {
@@ -12492,7 +12492,7 @@
   "missing": {}
  },
  "macro": {
-  "updated_kst": "2026-12-01T17:26:34+09:00",
+  "updated_kst": "2026-12-02T08:42:48+09:00",
   "groups": [
    {
     "key": "rates",
@@ -12528,24 +12528,23 @@
     "id": "us10y",
     "label": "미국 10년물",
     "group": "rates",
-    "value": 4.94,
+    "value": 4.93,
     "unit": "%",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": 9,
-     "w1": 2,
-     "m1": -5,
-     "m3": 27,
-     "ytd": 76
+     "d1": -1,
+     "w1": 1,
+     "m1": -1,
+     "m3": 20,
+     "ytd": 75
     },
     "range_52w": {
      "low": 3.97,
      "high": 5.31
     },
     "weekly": [
-     4.14,
      4.19,
      4.16,
      4.14,
@@ -12596,7 +12595,8 @@
      4.86,
      5.15,
      4.92,
-     4.94
+     4.94,
+     4.93
     ],
     "home": true,
     "source": {
@@ -12609,24 +12609,23 @@
     "id": "us10y-real",
     "label": "미국 실질금리(10년)",
     "group": "rates",
-    "value": 2.79,
+    "value": 2.78,
     "unit": "%",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": 6,
-     "w1": 2,
-     "m1": 15,
-     "m3": 45,
-     "ytd": 86
+     "d1": -1,
+     "w1": -1,
+     "m1": 18,
+     "m3": 36,
+     "ytd": 85
     },
     "range_52w": {
      "low": 1.72,
      "high": 2.95
     },
     "weekly": [
-     1.88,
      1.93,
      1.92,
      1.91,
@@ -12677,7 +12676,8 @@
      2.63,
      2.91,
      2.77,
-     2.79
+     2.79,
+     2.78
     ],
     "home": true,
     "source": {
@@ -12690,24 +12690,23 @@
     "id": "us2y",
     "label": "미국 2년물",
     "group": "rates",
-    "value": 4.69,
+    "value": 4.74,
     "unit": "%",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": 8,
-     "w1": 6,
-     "m1": -1,
-     "m3": 49,
-     "ytd": 122
+     "d1": 5,
+     "w1": 11,
+     "m1": 18,
+     "m3": 40,
+     "ytd": 127
     },
     "range_52w": {
      "low": 3.38,
      "high": 4.92
     },
     "weekly": [
-     3.56,
      3.52,
      3.48,
      3.46,
@@ -12758,7 +12757,8 @@
      4.51,
      4.88,
      4.63,
-     4.69
+     4.69,
+     4.74
     ],
     "home": false,
     "source": {
@@ -12771,24 +12771,23 @@
     "id": "fed-funds",
     "label": "미국 기준금리(실효)",
     "group": "rates",
-    "value": 3.88,
+    "value": 3.89,
     "unit": "%",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": 0,
-     "w1": 0,
-     "m1": 0,
-     "m3": 25,
-     "ytd": 24
+     "d1": 1,
+     "w1": 1,
+     "m1": 1,
+     "m3": 26,
+     "ytd": 25
     },
     "range_52w": {
      "low": 3.62,
      "high": 3.89
     },
     "weekly": [
-     3.89,
      3.64,
      3.64,
      3.64,
@@ -12839,7 +12838,8 @@
      3.88,
      3.88,
      3.88,
-     3.88
+     3.88,
+     3.89
     ],
     "home": false,
     "source": {
@@ -12852,24 +12852,23 @@
     "id": "us2y-less-ff",
     "label": "2년물 − 기준금리",
     "group": "rates",
-    "value": 0.81,
+    "value": 0.85,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": 8,
-     "w1": 6,
-     "m1": -1,
-     "m3": 24,
-     "ytd": 98
+     "d1": 4,
+     "w1": 10,
+     "m1": 17,
+     "m3": 14,
+     "ytd": 102
     },
     "range_52w": {
-     "low": -0.42,
+     "low": -0.4,
      "high": 1.11
     },
     "weekly": [
-     -0.33,
      -0.12,
      -0.16,
      -0.18,
@@ -12920,7 +12919,8 @@
      0.63,
      1,
      0.75,
-     0.81
+     0.81,
+     0.85
     ],
     "home": true,
     "source": {
@@ -13098,17 +13098,17 @@
     "id": "brent",
     "label": "브렌트유",
     "group": "inflation",
-    "value": 95.66,
+    "value": 91.82,
     "unit": "달러",
     "decimals": 1,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "pct",
     "delta": {
-     "d1": 0.23,
-     "w1": 7.04,
-     "m1": -18.68,
-     "m3": 7.11,
-     "ytd": 57.21
+     "d1": -4.01,
+     "w1": 0.46,
+     "m1": -21.95,
+     "m3": -2.99,
+     "ytd": 50.9
     },
     "range_52w": {
      "low": 58.92,
@@ -13166,7 +13166,7 @@
      95.84,
      92.57,
      95.44,
-     95.66
+     91.82
     ],
     "home": true,
     "source": {
@@ -13179,24 +13179,23 @@
     "id": "ig-oas",
     "label": "미국 IG 스프레드",
     "group": "credit",
-    "value": 0.97,
+    "value": 0.96,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": -2,
+     "d1": -1,
      "w1": -1,
-     "m1": 9,
-     "m3": 18,
-     "ytd": 18
+     "m1": 2,
+     "m3": 17,
+     "ytd": 17
     },
     "range_52w": {
      "low": 0.73,
      "high": 0.99
     },
     "weekly": [
-     0.79,
      0.8,
      0.8,
      0.79,
@@ -13247,7 +13246,8 @@
      0.93,
      0.89,
      0.98,
-     0.97
+     0.97,
+     0.96
     ],
     "home": true,
     "source": {
@@ -13260,24 +13260,23 @@
     "id": "hy-oas",
     "label": "미국 HY 스프레드",
     "group": "credit",
-    "value": 3.68,
+    "value": 3.6,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "change": "bp",
     "delta": {
-     "d1": -9,
-     "w1": -8,
-     "m1": 50,
-     "m3": 105,
-     "ytd": 87
+     "d1": -8,
+     "w1": -3,
+     "m1": 16,
+     "m3": 100,
+     "ytd": 79
     },
     "range_52w": {
      "low": 2.6,
      "high": 3.77
     },
     "weekly": [
-     2.85,
      2.91,
      2.9,
      2.86,
@@ -13328,7 +13327,8 @@
      3.42,
      3.23,
      3.76,
-     3.68
+     3.68,
+     3.6
     ],
     "home": true,
     "source": {
@@ -13341,17 +13341,17 @@
     "id": "oracle-spread",
     "label": "오라클 5.5% 2035",
     "group": "aicredit",
-    "value": 3.6742,
+    "value": 3.7753,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": -9.3,
-     "w1": 34.7,
-     "m1": 97.3,
-     "m3": 162.1,
-     "ytd": 204.1
+     "d1": 10,
+     "w1": 14.4,
+     "m1": 107.4,
+     "m3": 171.9,
+     "ytd": 214.2
     },
     "range_52w": {
      "low": 1.3433,
@@ -13409,7 +13409,7 @@
      2.9919,
      3.4346,
      3.7667,
-     3.6742
+     3.7753
     ],
     "home": false,
     "source": {
@@ -13421,7 +13421,7 @@
      "isin": "US68389XDA00",
      "coupon": 5.5,
      "maturity": "2035-08-03",
-     "ytm": 8.56,
+     "ytm": 8.66,
      "years": 8.7,
      "venue": "Baader Trading",
      "since": "2025-12-02"
@@ -13431,17 +13431,17 @@
     "id": "meta-spread",
     "label": "메타 4.75% 2034",
     "group": "aicredit",
-    "value": 1.0365,
+    "value": 1.0914,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": 0.5,
-     "w1": -5.9,
-     "m1": -2.1,
-     "m3": 18.2,
-     "ytd": 46.6
+     "d1": 6,
+     "w1": -2.3,
+     "m1": 3.3,
+     "m3": 21.1,
+     "ytd": 52.1
     },
     "range_52w": {
      "low": 0.5424,
@@ -13499,7 +13499,7 @@
      0.9882,
      1.1475,
      1.0317,
-     1.0365
+     1.0914
     ],
     "home": false,
     "source": {
@@ -13511,7 +13511,7 @@
      "isin": "US30303M8U95",
      "coupon": 4.75,
      "maturity": "2034-08-15",
-     "ytm": 5.88,
+     "ytm": 5.94,
      "years": 7.7,
      "venue": "Baader Trading",
      "since": "2025-12-02"
@@ -13521,75 +13521,75 @@
     "id": "alphabet-spread",
     "label": "알파벳 4.5% 2035",
     "group": "aicredit",
-    "value": 0.6868,
+    "value": 0.8151,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": 5.1,
-     "w1": -4,
-     "m1": -2.7,
-     "m3": 16.1,
-     "ytd": 30
+     "d1": 7.7,
+     "w1": 2,
+     "m1": 6.6,
+     "m3": 25.2,
+     "ytd": 37
     },
     "range_52w": {
-     "low": 0.2901,
-     "high": 0.7516
+     "low": 0.3627,
+     "high": 0.8151
     },
     "weekly": [
-     0.4165,
-     0.4144,
-     0.3642,
-     0.4105,
-     0.3947,
-     0.3446,
-     0.3676,
-     0.3907,
-     0.442,
-     0.4795,
-     0.4503,
-     0.4793,
-     0.4528,
-     0.5091,
-     0.2901,
+     0.4416,
+     0.4527,
+     0.4263,
+     0.4563,
+     0.4179,
+     0.4011,
      0.3896,
-     0.3592,
-     0.3704,
-     0.3589,
-     0.421,
-     0.454,
-     0.4172,
-     0.3615,
-     0.36,
-     0.3597,
-     0.3708,
-     0.3674,
-     0.3772,
-     0.4357,
-     0.36,
-     0.4873,
-     0.4568,
-     0.5416,
-     0.4868,
-     0.5276,
-     0.5525,
-     0.5525,
-     0.5253,
-     0.5595,
-     0.5379,
-     0.4889,
-     0.5545,
-     0.5163,
-     0.5092,
-     0.5578,
-     0.6398,
-     0.7141,
-     0.6506,
-     0.611,
-     0.7516,
-     0.6357,
-     0.6868
+     0.4114,
+     0.4736,
+     0.5134,
+     0.4836,
+     0.4991,
+     0.4817,
+     0.5441,
+     0.4841,
+     0.4706,
+     0.4007,
+     0.4053,
+     0.3916,
+     0.445,
+     0.4379,
+     0.4366,
+     0.3855,
+     0.3897,
+     0.382,
+     0.3863,
+     0.4111,
+     0.406,
+     0.4638,
+     0.3861,
+     0.5009,
+     0.4862,
+     0.5658,
+     0.511,
+     0.5459,
+     0.5791,
+     0.5852,
+     0.5461,
+     0.5835,
+     0.5691,
+     0.495,
+     0.5607,
+     0.5483,
+     0.5483,
+     0.5911,
+     0.6616,
+     0.7491,
+     0.7054,
+     0.6354,
+     0.8073,
+     0.7208,
+     0.8151
     ],
     "home": false,
     "source": {
@@ -13601,9 +13601,9 @@
      "isin": "US02079KAL17",
      "coupon": 4.5,
      "maturity": "2035-05-15",
-     "ytm": 5.56,
+     "ytm": 5.69,
      "years": 8.5,
-     "venue": "Commerzbank",
+     "venue": "Baader Trading",
      "since": "2025-12-02"
     }
    },
@@ -13611,30 +13611,62 @@
     "id": "amazon-spread",
     "label": "아마존 4.875% 2036",
     "group": "aicredit",
-    "value": 0.9065,
+    "value": 0.979,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": 0.7,
-     "w1": -9.6,
-     "m1": 2.3,
-     "m3": null,
+     "d1": 8.5,
+     "w1": 0.8,
+     "m1": 1.4,
+     "m3": 13.9,
      "ytd": null
     },
     "range_52w": {
-     "low": 0.7662,
-     "high": 1.0278
+     "low": 0.5875,
+     "high": 1.0102
     },
     "weekly": [
-     0.8456,
-     0.8835,
-     0.9059,
-     0.7968,
-     1.0278,
-     0.8999,
-     0.9065
+     0.7245,
+     0.7067,
+     0.6835,
+     0.6225,
+     0.6368,
+     0.6431,
+     0.6686,
+     0.6707,
+     0.6788,
+     0.6193,
+     0.6055,
+     0.5953,
+     0.6121,
+     0.6528,
+     0.685,
+     0.6919,
+     0.636,
+     0.8025,
+     0.7656,
+     0.8786,
+     0.7946,
+     0.8131,
+     0.8304,
+     0.8131,
+     0.804,
+     0.834,
+     0.83,
+     0.7515,
+     0.7823,
+     0.754,
+     0.7654,
+     0.8089,
+     0.885,
+     0.9653,
+     0.924,
+     0.8419,
+     0.9709,
+     0.8842,
+     0.979
     ],
     "home": false,
     "source": {
@@ -13646,27 +13678,27 @@
      "isin": "US023135DF00",
      "coupon": 4.875,
      "maturity": "2036-03-13",
-     "ytm": 5.82,
+     "ytm": 5.89,
      "years": 9.3,
-     "venue": "Hannover",
-     "since": "2026-10-20"
+     "venue": "Baader Trading",
+     "since": "2026-03-12"
     }
    },
    {
     "id": "microsoft-spread",
     "label": "마이크로소프트 3.5% 2035",
     "group": "aicredit",
-    "value": 0.2999,
+    "value": 0.3731,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": 1.8,
-     "w1": -6.5,
-     "m1": -10.4,
-     "m3": 5.2,
-     "ytd": 13.5
+     "d1": 7.5,
+     "w1": 0,
+     "m1": -3.1,
+     "m3": 9.1,
+     "ytd": 20.8
     },
     "range_52w": {
      "low": 0.0903,
@@ -13724,7 +13756,7 @@
      0.2513,
      0.3996,
      0.2819,
-     0.2999
+     0.3731
     ],
     "home": false,
     "source": {
@@ -13736,7 +13768,7 @@
      "isin": "US594918BC73",
      "coupon": 3.5,
      "maturity": "2035-02-12",
-     "ytm": 5.17,
+     "ytm": 5.24,
      "years": 8.2,
      "venue": "Baader Trading",
      "since": "2025-12-02"
@@ -13746,17 +13778,17 @@
     "id": "coreweave-spread",
     "label": "코어위브 9% 2031",
     "group": "aicredit",
-    "value": 12.569,
+    "value": 11.9104,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": 1.4,
-     "w1": 75.3,
-     "m1": 271.5,
-     "m3": 500.5,
-     "ytd": 454.1
+     "d1": -63.9,
+     "w1": 25.9,
+     "m1": 205.7,
+     "m3": 406.4,
+     "ytd": 388.2
     },
     "range_52w": {
      "low": 4.3985,
@@ -13814,7 +13846,7 @@
      10.6079,
      11.292,
      12.5549,
-     12.569
+     11.9104
     ],
     "home": false,
     "source": {
@@ -13826,7 +13858,7 @@
      "isin": "USU2069EAB66",
      "coupon": 9,
      "maturity": "2031-02-01",
-     "ytm": 17.3,
+     "ytm": 16.66,
      "years": 4.2,
      "venue": "Frankfurt",
      "since": "2025-12-02"
@@ -13836,46 +13868,47 @@
     "id": "spacex-spread",
     "label": "스페이스X 5.875% 2036",
     "group": "aicredit",
-    "value": 2.9531,
+    "value": 2.8809,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": 3.3,
-     "w1": 9.4,
-     "m1": 40.1,
-     "m3": 98.9,
+     "d1": 5.7,
+     "w1": -6.1,
+     "m1": 20.6,
+     "m3": 92.4,
      "ytd": null
     },
     "range_52w": {
-     "low": 1.4831,
-     "high": 2.9957
+     "low": 1.5418,
+     "high": 2.998
     },
     "weekly": [
-     1.5684,
-     1.7862,
-     1.8568,
-     2.1295,
-     2.0371,
-     2.0356,
-     1.8998,
-     1.9615,
-     1.9637,
-     2.007,
-     1.8844,
-     1.787,
-     1.8987,
-     1.8949,
-     2.0003,
-     2.0932,
-     2.4132,
-     2.552,
-     2.7246,
-     2.5431,
-     2.8112,
-     2.9202,
-     2.9531
+     1.5519,
+     1.5522,
+     1.847,
+     1.892,
+     2.1785,
+     2.0101,
+     2.0023,
+     1.9392,
+     1.9811,
+     1.9434,
+     1.9807,
+     1.8747,
+     1.8423,
+     1.9568,
+     1.8743,
+     1.9299,
+     2.1092,
+     2.5924,
+     2.6746,
+     2.7174,
+     2.503,
+     2.8402,
+     2.8394,
+     2.8809
     ],
     "home": false,
     "source": {
@@ -13887,26 +13920,26 @@
      "isin": "USU8531HAC44",
      "coupon": 5.875,
      "maturity": "2036-07-15",
-     "ytm": 7.88,
+     "ytm": 7.8,
      "years": 9.6,
-     "venue": "Hannover",
-     "since": "2026-06-30"
+     "venue": "Baader Trading",
+     "since": "2026-06-26"
     }
    },
    {
     "id": "nebius-spread",
     "label": "네비우스 4.5% 2034 전환사채",
     "group": "aicredit",
-    "value": 10.3107,
+    "value": 9.9678,
     "unit": "%p",
     "decimals": 2,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "bp",
     "delta": {
-     "d1": -27,
-     "w1": -27.3,
-     "m1": 492.4,
-     "m3": 776.7,
+     "d1": -33.4,
+     "w1": 56.1,
+     "m1": 458.1,
+     "m3": 700.4,
      "ytd": null
     },
     "range_52w": {
@@ -13928,7 +13961,7 @@
      7.2827,
      9.66,
      10.5804,
-     10.3107
+     9.9678
     ],
     "home": false,
     "source": {
@@ -13940,7 +13973,7 @@
      "isin": "US63954QAQ91",
      "coupon": 4.5,
      "maturity": "2034-02-15",
-     "ytm": 15.14,
+     "ytm": 14.8,
      "years": 7.2,
      "venue": "Frankfurt",
      "since": "2026-08-26",
@@ -14031,8 +14064,8 @@
      "tenor": 5,
      "trades": 1,
      "firm": 1,
-     "days": 210,
-     "since": "2025-10-27"
+     "days": 209,
+     "since": "2025-10-28"
     }
    },
    {
@@ -14887,17 +14920,17 @@
     "id": "spx",
     "label": "S&P 500",
     "group": "equity",
-    "value": 7344.73,
+    "value": 7404.2,
     "unit": "",
     "decimals": 0,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "pct",
     "delta": {
-     "d1": 0.65,
-     "w1": 1.49,
-     "m1": -3.1,
-     "m3": -4.76,
-     "ytd": 7.29
+     "d1": 0.81,
+     "w1": 2.82,
+     "m1": -2.32,
+     "m3": -2.98,
+     "ytd": 8.16
     },
     "range_52w": {
      "low": 6343.72,
@@ -14955,7 +14988,7 @@
      7561.67,
      6910.39,
      7297.49,
-     7344.73
+     7404.2
     ],
     "home": true,
     "source": {
@@ -14968,17 +15001,17 @@
     "id": "sox",
     "label": "필라델피아 반도체",
     "group": "equity",
-    "value": 9438.71,
+    "value": 9883.19,
     "unit": "",
     "decimals": 0,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "pct",
     "delta": {
-     "d1": 2.74,
-     "w1": -1.56,
-     "m1": -11.7,
-     "m3": -17.71,
-     "ytd": 33.26
+     "d1": 4.71,
+     "w1": 11.9,
+     "m1": -7.54,
+     "m3": -12.45,
+     "ytd": 39.53
     },
     "range_52w": {
      "low": 6695.31,
@@ -15036,7 +15069,7 @@
      10146.32,
      8408.59,
      9186.71,
-     9438.71
+     9883.19
     ],
     "home": true,
     "source": {
@@ -15049,17 +15082,17 @@
     "id": "sox-vs-spx",
     "label": "반도체 ÷ S&P 500",
     "group": "equity",
-    "value": 1.2851,
+    "value": 1.33481,
     "unit": "",
     "decimals": 3,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "pct",
     "delta": {
-     "d1": 2.08,
-     "w1": -3,
-     "m1": -8.87,
-     "m3": -13.59,
-     "ytd": 24.2
+     "d1": 3.87,
+     "w1": 8.83,
+     "m1": -5.34,
+     "m3": -9.76,
+     "ytd": 29
     },
     "range_52w": {
      "low": 0.99611,
@@ -15117,7 +15150,7 @@
      1.34181,
      1.2168,
      1.25889,
-     1.2851
+     1.33481
     ],
     "home": false,
     "source": {
@@ -15133,20 +15166,20 @@
     "id": "kospi",
     "label": "코스피",
     "group": "equity",
-    "value": 5284.58,
+    "value": 5221.17,
     "unit": "",
     "decimals": 0,
-    "date": "2026-12-01",
+    "date": "2026-11-30",
     "change": "pct",
     "delta": {
-     "d1": 1.21,
-     "w1": 5.56,
-     "m1": -7.79,
-     "m3": -22.69,
-     "ytd": 25.4
+     "d1": 6.21,
+     "w1": 10.89,
+     "m1": -8.89,
+     "m3": -23.09,
+     "ytd": 23.9
     },
     "range_52w": {
-     "low": 3994.51,
+     "low": 3920.37,
      "high": 9114.55
     },
     "weekly": [
@@ -15201,7 +15234,7 @@
      5290.53,
      4869.96,
      4915.68,
-     5284.58
+     5221.17
     ],
     "home": false,
     "source": {
@@ -15214,17 +15247,17 @@
     "id": "vix",
     "label": "VIX",
     "group": "equity",
-    "value": 21.96,
+    "value": 19.26,
     "unit": "",
     "decimals": 1,
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "change": "pt",
     "delta": {
-     "d1": -1.85,
-     "w1": -4.66,
-     "m1": 2.54,
-     "m3": 7.53,
-     "ytd": 7.01
+     "d1": -2.7,
+     "w1": -7.1,
+     "m1": -0.16,
+     "m3": 2.92,
+     "ytd": 4.31
     },
     "range_52w": {
      "low": 13.47,
@@ -15282,7 +15315,7 @@
      19.3,
      35.89,
      23.81,
-     21.96
+     19.26
     ],
     "home": false,
     "source": {
@@ -15295,7 +15328,7 @@
   "missing": {}
  },
  "cycle": {
-  "updated_kst": "2026-12-01T17:28:04+09:00",
+  "updated_kst": "2026-12-02T08:44:21+09:00",
   "rule": {
    "months": 120,
    "direction_months": 3,
@@ -15337,34 +15370,34 @@
     "basis": null,
     "group": "us",
     "kind": "fact",
-    "period": "2026-10",
-    "value": 55.5,
+    "period": "2026-11",
+    "value": 55.4,
     "unit": "",
     "decimals": 1,
     "neutral": 50,
     "delta": {
-     "m1": 1,
-     "m3": -0.1,
-     "m6": 2.8,
-     "y1": 6.7
+     "m1": -0.1,
+     "m3": 0.8,
+     "m6": 1.4,
+     "y1": 7.4
     },
-    "trend": 0.57,
+    "trend": 0.63,
     "side": "above",
-    "side_months": 10,
+    "side_months": 11,
     "dir": "up",
     "run": {
-     "dir": "up",
+     "dir": "down",
      "months": 1
     },
     "phase": "expansion",
     "side_label": null,
     "stale": false,
-    "released": "2026-11-02",
-    "seen": null,
+    "released": "2026-12-01",
+    "seen": "2026-12-02T08:44:00+09:00",
     "range": {
      "low": 46.4,
      "high": 55.6,
-     "months": 41
+     "months": 42
     },
     "monthly": [
      [
@@ -15530,6 +15563,10 @@
      [
       "2026-10",
       55.5
+     ],
+     [
+      "2026-11",
+      55.4
      ]
     ],
     "home": true,
@@ -15539,7 +15576,7 @@
     "source": {
      "name": "ISM",
      "series": "제조업 PMI",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html"
+     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     }
    },
    {
@@ -15548,34 +15585,34 @@
     "basis": null,
     "group": "us",
     "kind": "fact",
-    "period": "2026-10",
-    "value": 55.5,
+    "period": "2026-11",
+    "value": 56.9,
     "unit": "",
     "decimals": 1,
     "neutral": 50,
     "delta": {
-     "m1": 0.2,
-     "m3": -1.2,
-     "m6": 1.4,
-     "y1": 6.8
+     "m1": 1.4,
+     "m3": 3.2,
+     "m6": 0.1,
+     "y1": 9.6
     },
-    "trend": -1.67,
+    "trend": 0.43,
     "side": "above",
-    "side_months": 10,
-    "dir": "down",
+    "side_months": 11,
+    "dir": "up",
     "run": {
      "dir": "up",
-     "months": 2
+     "months": 3
     },
-    "phase": "downturn",
+    "phase": "expansion",
     "side_label": null,
     "stale": false,
-    "released": "2026-11-02",
-    "seen": null,
+    "released": "2026-12-01",
+    "seen": "2026-12-02T08:44:00+09:00",
     "range": {
      "low": 44.6,
      "high": 57.1,
-     "months": 33
+     "months": 34
     },
     "monthly": [
      [
@@ -15709,6 +15746,10 @@
      [
       "2026-10",
       55.5
+     ],
+     [
+      "2026-11",
+      56.9
      ]
     ],
     "home": false,
@@ -15718,7 +15759,7 @@
     "source": {
      "name": "ISM",
      "series": "제조업 New Orders",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html"
+     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     }
    },
    {
@@ -15727,34 +15768,34 @@
     "basis": null,
     "group": "us",
     "kind": "fact",
-    "period": "2026-10",
-    "value": 51.4,
+    "period": "2026-11",
+    "value": 51,
     "unit": "",
     "decimals": 1,
     "neutral": 50,
     "delta": {
-     "m1": 2.8,
-     "m3": 0.2,
-     "m6": 2.4,
-     "y1": 4.7
+     "m1": -0.4,
+     "m3": 0.4,
+     "m6": 1.1,
+     "y1": 2.5
     },
-    "trend": -0.63,
+    "trend": -0.73,
     "side": "above",
-    "side_months": 1,
+    "side_months": 2,
     "dir": "down",
     "run": {
-     "dir": "up",
+     "dir": "down",
      "months": 1
     },
     "phase": null,
     "side_label": "증가",
     "stale": false,
-    "released": "2026-11-02",
-    "seen": null,
+    "released": "2026-12-01",
+    "seen": "2026-12-02T08:44:00+09:00",
     "range": {
      "low": 43.2,
      "high": 53.4,
-     "months": 33
+     "months": 34
     },
     "monthly": [
      [
@@ -15888,6 +15929,10 @@
      [
       "2026-10",
       51.4
+     ],
+     [
+      "2026-11",
+      51
      ]
     ],
     "home": false,
@@ -15897,7 +15942,7 @@
     "source": {
      "name": "ISM",
      "series": "제조업 Inventories",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html"
+     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     }
    },
    {
@@ -15906,33 +15951,33 @@
     "basis": "두 지수의 차",
     "group": "us",
     "kind": "calc",
-    "period": "2026-10",
-    "value": 4.1,
+    "period": "2026-11",
+    "value": 5.9,
     "unit": "p",
     "decimals": 1,
     "neutral": 0,
     "delta": {
-     "m1": -2.6,
-     "m3": -1.4,
+     "m1": 1.8,
+     "m3": 2.8,
      "m6": -1,
-     "y1": 2.1
+     "y1": 7.1
     },
-    "trend": -1.03,
+    "trend": 1.17,
     "side": "above",
-    "side_months": 11,
-    "dir": "down",
+    "side_months": 12,
+    "dir": "up",
     "run": {
-     "dir": "down",
+     "dir": "up",
      "months": 1
     },
-    "phase": "downturn",
+    "phase": "expansion",
     "side_label": null,
     "stale": false,
-    "seen": null,
+    "seen": "2026-12-02T08:44:00+09:00",
     "range": {
      "low": -8.2,
      "high": 9.5,
-     "months": 33
+     "months": 34
     },
     "monthly": [
      [
@@ -16066,6 +16111,10 @@
      [
       "2026-10",
       4.1
+     ],
+     [
+      "2026-11",
+      5.9
      ]
     ],
     "home": false,
@@ -16087,31 +16136,34 @@
     "basis": null,
     "group": "us",
     "kind": "fact",
-    "period": "2026-10",
-    "value": 41.6,
+    "period": "2026-11",
+    "value": 42.6,
     "unit": "",
     "decimals": 1,
     "neutral": 50,
     "delta": {
-     "m1": 0,
-     "m3": 0.9,
-     "m6": 2.5,
-     "y1": -2.3
+     "m1": 1,
+     "m3": -0.2,
+     "m6": -0.1,
+     "y1": -2.1
     },
-    "trend": 0.1,
+    "trend": 0,
     "side": "below",
-    "side_months": 25,
+    "side_months": 26,
     "dir": "up",
-    "run": null,
+    "run": {
+     "dir": "up",
+     "months": 1
+    },
     "phase": null,
     "side_label": "부족",
     "stale": false,
-    "released": "2026-11-02",
-    "seen": null,
+    "released": "2026-12-01",
+    "seen": "2026-12-02T08:44:00+09:00",
     "range": {
      "low": 38.7,
      "high": 50,
-     "months": 33
+     "months": 34
     },
     "monthly": [
      [
@@ -16245,6 +16297,10 @@
      [
       "2026-10",
       41.6
+     ],
+     [
+      "2026-11",
+      42.6
      ]
     ],
     "home": false,
@@ -16254,7 +16310,7 @@
     "source": {
      "name": "ISM",
      "series": "제조업 Customers' Inventories",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html"
+     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     }
    },
    {
@@ -16263,34 +16319,34 @@
     "basis": null,
     "group": "us",
     "kind": "fact",
-    "period": "2026-10",
-    "value": 75.2,
+    "period": "2026-11",
+    "value": 70.2,
     "unit": "",
     "decimals": 1,
     "neutral": 50,
     "delta": {
-     "m1": -2.7,
-     "m3": 4.1,
-     "m6": -9.4,
-     "y1": 17.2
+     "m1": -5,
+     "m3": -0.9,
+     "m6": -11.9,
+     "y1": 11.7
     },
-    "trend": -0.67,
+    "trend": 2.7,
     "side": "above",
-    "side_months": 25,
-    "dir": "down",
+    "side_months": 26,
+    "dir": "up",
     "run": {
      "dir": "down",
-     "months": 1
+     "months": 2
     },
     "phase": null,
     "side_label": "상승",
     "stale": false,
-    "released": "2026-11-02",
-    "seen": null,
+    "released": "2026-12-01",
+    "seen": "2026-12-02T08:44:00+09:00",
     "range": {
      "low": 48.3,
      "high": 84.6,
-     "months": 33
+     "months": 34
     },
     "monthly": [
      [
@@ -16424,6 +16480,10 @@
      [
       "2026-10",
       75.2
+     ],
+     [
+      "2026-11",
+      70.2
      ]
     ],
     "home": false,
@@ -16433,7 +16493,7 @@
     "source": {
      "name": "ISM",
      "series": "제조업 Prices",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html"
+     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     }
    },
    {
@@ -23813,7 +23873,7 @@
     "baseline": 50,
     "overlay": {
      "label": "필라델피아 반도체 지수 전년 대비",
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "yoy": [
       [
        "2023-06",
@@ -23982,6 +24042,10 @@
       [
        "2026-11",
        34.4
+      ],
+      [
+       "2026-12",
+       39.5
       ]
      ],
      "source": {
@@ -24022,7 +24086,7 @@
     "baseline": 50,
     "overlay": {
      "label": "코스피 전년 대비",
-     "date": "2026-12-01",
+     "date": "2026-11-30",
      "yoy": [
       [
        "2016-11",
@@ -24507,10 +24571,6 @@
       [
        "2026-11",
        33
-      ],
-      [
-       "2026-12",
-       25.4
       ]
      ],
      "source": {
@@ -25063,7 +25123,7 @@
   "missing": {}
  },
  "pref_gap": {
-  "updated_kst": "2026-12-01T17:29:46+09:00",
+  "updated_kst": "2026-12-02T08:46:11+09:00",
   "rule": {
    "anchor_days": 365,
    "daily_days": 500
@@ -25078,19 +25138,19 @@
     "label": "삼성전자",
     "common": {
      "code": "005930",
-     "close": 193000,
+     "close": 194800,
      "url": "https://finance.naver.com/item/sise.naver?code=005930"
     },
     "pref": {
      "code": "005935",
-     "close": 157800,
+     "close": 159700,
      "url": "https://finance.naver.com/item/sise.naver?code=005935"
     },
     "date": "2026-12-01",
-    "gap_pct": 18.24,
+    "gap_pct": 18.02,
     "foreign_pct": {
-     "common": 46,
-     "pref": 74.62
+     "common": 46.04,
+     "pref": 74.65
     },
     "periods": [
      {
@@ -25107,7 +25167,7 @@
        "date": "1998-02-13",
        "value": 78.2
       },
-      "pct": 17
+      "pct": 16
      },
      {
       "label": "액면분할 뒤",
@@ -25123,7 +25183,7 @@
        "date": "2026-05-27",
        "value": 37.5
       },
-      "pct": 63
+      "pct": 61
      },
      {
       "label": "최근 1년",
@@ -25142,13 +25202,13 @@
       "pct": 1
      }
     ],
-    "to_median_pct": 1.4,
+    "to_median_pct": 1.1,
     "anchor": {
      "date": "2026-05-27",
      "gap": 37.46,
-     "common_change": -37.1,
-     "pref_change": -17.8,
-     "beta_pref_change": -32.9
+     "common_change": -36.5,
+     "pref_change": -16.8,
+     "beta_pref_change": -32.3
     },
     "beta": {
      "value": 0.858,
@@ -25156,7 +25216,7 @@
      "to": "2026-05-26",
      "days": 1975
     },
-    "beta_gap_pct": 33.2,
+    "beta_gap_pct": 33.29,
     "monthly": [
      [
       "1990-03",
@@ -26924,7 +26984,7 @@
      ],
      [
       "2026-12",
-      18.24
+      18.02
      ]
     ],
     "daily": [
@@ -29425,8 +29485,8 @@
      ],
      [
       "2026-12-01",
-      18.24,
-      33.2
+      18.02,
+      33.29
      ]
     ],
     "missing": {}
@@ -29435,7 +29495,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-01T17:31:09+09:00",
+  "updated_kst": "2026-12-02T08:49:08+09:00",
   "as_of": "2026-12-01",
   "sectors": [
    {
@@ -29539,30 +29599,30 @@
     "ticker": "MSFT",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 487.200012,
-     "date": "2026-11-30",
+     "close": 475.459991,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 3618042076386.189,
-    "market_cap_usd": 3618042076386,
+    "market_cap": 3530858398237.668,
+    "market_cap_usd": 3530858398238,
     "returns": {
-     "d1": -1.15,
-     "w1": -1.08,
-     "m1": -6.65,
-     "m3": -5.13,
-     "ytd": 0.74
+     "d1": -2.41,
+     "w1": -4.17,
+     "m1": -8.9,
+     "m3": -5.1,
+     "ytd": -1.69
     },
-    "from_high_pct": -12.34,
+    "from_high_pct": -14.45,
     "range_52w": {
      "low": 352.829987,
      "high": 555.799988
     },
     "per": {
-     "ntm": 22.3,
-     "fy0": 24.3,
-     "fy1": 20.1
+     "ntm": 21.8,
+     "fy0": 23.7,
+     "fy1": 19.6
     },
     "fy": {
      "fy0_end": "2027-06-30",
@@ -29571,7 +29631,7 @@
     "eps": {
      "fy0": 20.0853,
      "fy1": 24.2581,
-     "ntm": 21.8344,
+     "ntm": 21.8459,
      "growth": 20.78,
      "currency": "USD"
     },
@@ -29582,11 +29642,11 @@
     },
     "revenue": {
      "growth": 20.84,
-     "psr_ntm": 8.4
+     "psr_ntm": 8.2
     },
     "target": {
      "mean": 636.17645,
-     "upside": 30.58
+     "upside": 33.8
     },
     "next_earnings": {
      "date": "2027-01-28",
@@ -29646,7 +29706,7 @@
      523.88,
      484.52,
      492.85,
-     487.2
+     475.46
     ],
     "per_history": [
      [
@@ -29728,6 +29788,10 @@
      [
       "2026-12-01",
       22.3
+     ],
+     [
+      "2026-12-02",
+      21.8
      ]
     ],
     "missing": {}
@@ -29738,30 +29802,30 @@
     "ticker": "AMZN",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 258.73999,
-     "date": "2026-11-30",
+     "close": 262.480011,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 2797791299697.386,
-    "market_cap_usd": 2797791299697,
+    "market_cap": 2838232661355.5654,
+    "market_cap_usd": 2838232661356,
     "returns": {
-     "d1": 1.82,
-     "w1": 1.31,
-     "m1": 7.65,
-     "m3": -2.89,
-     "ytd": 12.1
+     "d1": 1.45,
+     "w1": 4.04,
+     "m1": 9.21,
+     "m3": 2.97,
+     "ytd": 13.72
     },
-    "from_high_pct": -8.9,
+    "from_high_pct": -7.58,
     "range_52w": {
      "low": 198.789993,
      "high": 284.019989
     },
     "per": {
-     "ntm": 23.8,
-     "fy0": 20.2,
-     "fy1": 24.2
+     "ntm": 24.2,
+     "fy0": 20.5,
+     "fy1": 24.6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -29770,22 +29834,22 @@
     "eps": {
      "fy0": 12.7986,
      "fy1": 10.6704,
-     "ntm": 10.8512,
+     "ntm": 10.8453,
      "growth": -16.63,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.8,
-     "d90": 1.37
+     "d30": -0.09,
+     "d90": 1.17
     },
     "revenue": {
      "growth": 15.84,
-     "psr_ntm": 2.9
+     "psr_ntm": 3
     },
     "target": {
      "mean": 326.34033,
-     "upside": 26.13
+     "upside": 24.33
     },
     "next_earnings": {
      "date": "2027-02-05",
@@ -29845,7 +29909,7 @@
      266.66,
      246.82,
      254.12,
-     258.74
+     262.48
     ],
     "per_history": [
      [
@@ -29927,6 +29991,10 @@
      [
       "2026-12-01",
       23.8
+     ],
+     [
+      "2026-12-02",
+      24.2
      ]
     ],
     "missing": {}
@@ -29937,30 +30005,30 @@
     "ticker": "GOOGL",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 295.160004,
-     "date": "2026-11-30",
+     "close": 299.975006,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 3628697085021.9727,
-    "market_cap_usd": 3628697085022,
+    "market_cap": 3687892725036.621,
+    "market_cap_usd": 3687892725037,
     "returns": {
-     "d1": 7.35,
-     "w1": 4.63,
-     "m1": 5.47,
-     "m3": -14.84,
-     "ytd": -5.7
+     "d1": 1.63,
+     "w1": 7.5,
+     "m1": 7.2,
+     "m3": -10.46,
+     "ytd": -4.16
     },
-    "from_high_pct": -26.69,
+    "from_high_pct": -25.49,
     "range_52w": {
      "low": 265.290009,
      "high": 402.619995
     },
     "per": {
-     "ntm": 19.3,
-     "fy0": 15.1,
-     "fy1": 19.8
+     "ntm": 19.6,
+     "fy0": 15.4,
+     "fy1": 20.1
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -29969,22 +30037,22 @@
     "eps": {
      "fy0": 19.5393,
      "fy1": 14.8967,
-     "ntm": 15.291,
+     "ntm": 15.2783,
      "growth": -23.76,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": -0.28,
-     "d90": -0.34
+     "d90": -0.32
     },
     "revenue": {
      "growth": 27.38,
-     "psr_ntm": 5.8
+     "psr_ntm": 5.9
     },
     "target": {
      "mean": 394.33185,
-     "upside": 33.6
+     "upside": 31.45
     },
     "next_earnings": {
      "date": "2027-02-04",
@@ -30044,7 +30112,7 @@
      295.77,
      265.29,
      274.96,
-     295.16
+     299.975
     ],
     "per_history": [
      [
@@ -30126,6 +30194,10 @@
      [
       "2026-12-01",
       19.3
+     ],
+     [
+      "2026-12-02",
+      19.6
      ]
     ],
     "missing": {}
@@ -30136,30 +30208,30 @@
     "ticker": "META",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 633.469971,
-     "date": "2026-11-30",
+     "close": 647.969971,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 1619302071648.0295,
-    "market_cap_usd": 1619302071648,
+    "market_cap": 1656367569816.5295,
+    "market_cap_usd": 1656367569817,
     "returns": {
-     "d1": 0.72,
-     "w1": 6,
-     "m1": 3,
-     "m3": 9.59,
-     "ytd": -4.03
+     "d1": 2.29,
+     "w1": 9.86,
+     "m1": 5.36,
+     "m3": 12,
+     "ytd": -1.84
     },
-    "from_high_pct": -18.53,
+    "from_high_pct": -16.67,
     "range_52w": {
      "low": 525.719971,
      "high": 777.590027
     },
     "per": {
-     "ntm": 19,
-     "fy0": 21.8,
-     "fy1": 18.7
+     "ntm": 19.4,
+     "fy0": 22.3,
+     "fy1": 19.2
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -30168,22 +30240,22 @@
     "eps": {
      "fy0": 29.0053,
      "fy1": 33.7879,
-     "ntm": 33.3817,
+     "ntm": 33.3948,
      "growth": 16.49,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": -0.4,
-     "d90": -0.93
+     "d90": -0.91
     },
     "revenue": {
      "growth": 21.95,
-     "psr_ntm": 5.2
+     "psr_ntm": 5.4
     },
     "target": {
-     "mean": 842.53656,
-     "upside": 33
+     "mean": 844.2607,
+     "upside": 30.29
     },
     "next_earnings": {
      "date": "2027-01-28",
@@ -30243,7 +30315,7 @@
      641.69,
      560.84,
      628.96,
-     633.47
+     647.97
     ],
     "per_history": [
      [
@@ -30325,6 +30397,10 @@
      [
       "2026-12-01",
       19
+     ],
+     [
+      "2026-12-02",
+      19.4
      ]
     ],
     "missing": {}
@@ -30335,30 +30411,30 @@
     "ticker": "AAPL",
     "sector": "staples",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 354,
-     "date": "2026-11-30",
+     "close": 351.190002,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 5144392428000,
-    "market_cap_usd": 5144392428000,
+    "market_cap": 5103557032058.96,
+    "market_cap_usd": 5103557032059,
     "returns": {
-     "d1": -1.27,
-     "w1": 1.41,
-     "m1": 2.72,
-     "m3": 10.73,
-     "ytd": 30.21
+     "d1": -0.79,
+     "w1": -0.81,
+     "m1": 1.9,
+     "m3": 8.02,
+     "ytd": 29.18
     },
-    "from_high_pct": -1.27,
+    "from_high_pct": -2.05,
     "range_52w": {
      "low": 246.630005,
      "high": 358.540009
     },
     "per": {
-     "ntm": 36.7,
-     "fy0": 37.5,
-     "fy1": 33.4
+     "ntm": 36.4,
+     "fy0": 37.2,
+     "fy1": 33.1
     },
     "fy": {
      "fy0_end": "2027-09-26",
@@ -30367,7 +30443,7 @@
     "eps": {
      "fy0": 9.4294,
      "fy1": 10.5991,
-     "ntm": 9.6377,
+     "ntm": 9.6409,
      "growth": 12.4,
      "currency": "USD"
     },
@@ -30378,11 +30454,11 @@
     },
     "revenue": {
      "growth": 8.12,
-     "psr_ntm": 9.6
+     "psr_ntm": 9.5
     },
     "target": {
      "mean": 347.35843,
-     "upside": -1.88
+     "upside": -1.09
     },
     "next_earnings": {
      "date": "2027-01-29",
@@ -30442,7 +30518,7 @@
      356.27,
      342.56,
      358.54,
-     354
+     351.19
     ],
     "per_history": [
      [
@@ -30524,6 +30600,10 @@
      [
       "2026-12-01",
       36.7
+     ],
+     [
+      "2026-12-02",
+      36.4
      ]
     ],
     "missing": {}
@@ -30534,30 +30614,30 @@
     "ticker": "ORCL",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 110.440002,
-     "date": "2026-11-30",
+     "close": 109.230003,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 344319684211.8319,
-    "market_cap_usd": 344319684212,
+    "market_cap": 340547260330.51886,
+    "market_cap_usd": 340547260331,
     "returns": {
-     "d1": 3.09,
-     "w1": -2.85,
-     "m1": -15.48,
-     "m3": -26.79,
-     "ytd": -43.34
+     "d1": -1.1,
+     "w1": -0.25,
+     "m1": -16.41,
+     "m3": -22.71,
+     "ytd": -43.96
     },
-    "from_high_pct": -55.49,
+    "from_high_pct": -55.98,
     "range_52w": {
      "low": 101.190002,
      "high": 248.149994
     },
     "per": {
-     "ntm": 11.5,
-     "fy0": 13.6,
-     "fy1": 10
+     "ntm": 11.4,
+     "fy0": 13.4,
+     "fy1": 9.9
     },
     "fy": {
      "fy0_end": "2027-05-31",
@@ -30566,13 +30646,13 @@
     "eps": {
      "fy0": 8.1505,
      "fy1": 11.0588,
-     "ntm": 9.6086,
+     "ntm": 9.6166,
      "growth": 35.68,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.4,
+     "d30": 0.41,
      "d90": 1.27
     },
     "revenue": {
@@ -30581,7 +30661,7 @@
     },
     "target": {
      "mean": 236.184,
-     "upside": 113.86
+     "upside": 116.23
     },
     "next_earnings": {
      "date": "2026-12-15",
@@ -30641,7 +30721,7 @@
      125.35,
      101.19,
      107.13,
-     110.44
+     109.23
     ],
     "per_history": [
      [
@@ -30727,6 +30807,10 @@
      [
       "2026-12-01",
       11.5
+     ],
+     [
+      "2026-12-02",
+      11.4
      ]
     ],
     "missing": {}
@@ -30737,22 +30821,22 @@
     "ticker": "CRWV",
     "sector": "neocloud",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 47.959999,
-     "date": "2026-11-30",
+     "close": 51.029999,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 26671789213.891693,
-    "market_cap_usd": 26671789214,
+    "market_cap": 28379095016.85559,
+    "market_cap_usd": 28379095017,
     "returns": {
-     "d1": 8.63,
-     "w1": -0.77,
-     "m1": -12.59,
-     "m3": -43.06,
-     "ytd": -33.03
+     "d1": 6.4,
+     "w1": 19.77,
+     "m1": -7,
+     "m3": -37.65,
+     "ytd": -28.74
     },
-    "from_high_pct": -65.24,
+    "from_high_pct": -63.02,
     "range_52w": {
      "low": 39.509998,
      "high": 137.979996
@@ -30767,9 +30851,9 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": -4.7391,
-     "fy1": -3.5991,
-     "ntm": -3.6959,
+     "fy0": -4.7063,
+     "fy1": -3.5303,
+     "ntm": -3.627,
      "growth": null,
      "currency": "USD"
     },
@@ -30779,12 +30863,12 @@
      "d90": null
     },
     "revenue": {
-     "growth": 106.88,
-     "psr_ntm": 1
+     "growth": 107,
+     "psr_ntm": 1.1
     },
     "target": {
-     "mean": 114.44737,
-     "upside": 138.63
+     "mean": 112.66667,
+     "upside": 120.79
     },
     "next_earnings": {
      "date": "2027-02-26",
@@ -30844,7 +30928,7 @@
      53.13,
      39.51,
      44.15,
-     47.96
+     51.03
     ],
     "per_history": [],
     "missing": {
@@ -30858,30 +30942,30 @@
     "ticker": "SPCX",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 137.919998,
-     "date": "2026-11-30",
+     "close": 137.5,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 1873100281877.6096,
-    "market_cap_usd": 1873100281878,
+    "market_cap": 1867396259987.5,
+    "market_cap_usd": 1867396259988,
     "returns": {
-     "d1": 3.24,
-     "w1": 3.43,
-     "m1": 2.38,
-     "m3": -2.53,
+     "d1": -0.3,
+     "w1": 9.29,
+     "m1": 2.06,
+     "m3": -3.33,
      "ytd": null
     },
-    "from_high_pct": -34.76,
+    "from_high_pct": -34.95,
     "range_52w": {
      "low": 108.269997,
      "high": 211.389999
     },
     "per": {
-     "ntm": 35.3,
-     "fy0": 440.8,
-     "fy1": 32.6
+     "ntm": 35.1,
+     "fy0": 439.5,
+     "fy1": 32.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -30890,22 +30974,22 @@
     "eps": {
      "fy0": 0.3129,
      "fy1": 4.2349,
-     "ntm": 3.9018,
+     "ntm": 3.9126,
      "growth": 1253.62,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 5.26,
-     "d90": 138.49
+     "d30": 5.25,
+     "d90": 138.46
     },
     "revenue": {
      "growth": 270.67,
-     "psr_ntm": 11
+     "psr_ntm": 10.9
     },
     "target": {
      "mean": 255.19263,
-     "upside": 85.03
+     "upside": 85.59
     },
     "next_earnings": {
      "date": "2027-02-10",
@@ -30939,7 +31023,7 @@
      139.11,
      127.79,
      133.59,
-     137.92
+     137.5
     ],
     "per_history": [
      [
@@ -31021,6 +31105,10 @@
      [
       "2026-12-01",
       35.3
+     ],
+     [
+      "2026-12-02",
+      35.1
      ]
     ],
     "missing": {}
@@ -31031,17 +31119,17 @@
     "ticker": "ANT",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 106.449997,
-     "date": "2026-11-30",
+     "close": 110.760002,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 1422879029275.545,
-    "market_cap_usd": 1422879029276,
+    "market_cap": 1480489326822.4685,
+    "market_cap_usd": 1480489326822,
     "returns": {
-     "d1": 15.86,
-     "w1": 21.46,
+     "d1": 4.05,
+     "w1": 35.22,
      "m1": null,
      "m3": null,
      "ytd": null
@@ -31049,22 +31137,22 @@
     "from_high_pct": 0,
     "range_52w": {
      "low": 81.910004,
-     "high": 106.449997
+     "high": 110.760002
     },
     "per": {
-     "ntm": 184,
-     "fy0": 161.3,
-     "fy1": 186.5
+     "ntm": 217.8,
+     "fy0": 179.9,
+     "fy1": 222
     },
     "fy": {
      "fy0_end": "2026-12-31",
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 0.6598,
-     "fy1": 0.5709,
-     "ntm": 0.5784,
-     "growth": -13.47,
+     "fy0": 0.6158,
+     "fy1": 0.4988,
+     "ntm": 0.5085,
+     "growth": -18.99,
      "currency": "USD"
     },
     "revision": {
@@ -31073,19 +31161,19 @@
      "d90": null
     },
     "revenue": {
-     "growth": 136.93,
-     "psr_ntm": 11.5
+     "growth": 139.41,
+     "psr_ntm": 11.9
     },
     "target": {
-     "mean": 133.23734,
-     "upside": 25.16
+     "mean": 131.09177,
+     "upside": 18.36
     },
     "next_earnings": null,
     "report": null,
     "weekly": [
      88.91,
      91.88,
-     106.45
+     110.76
     ],
     "per_history": [
      [
@@ -31095,6 +31183,10 @@
      [
       "2026-12-01",
       184
+     ],
+     [
+      "2026-12-02",
+      217.8
      ]
     ],
     "missing": {
@@ -31107,22 +31199,22 @@
     "ticker": "NBIS",
     "sector": "neocloud",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 95.330002,
-     "date": "2026-11-30",
+     "close": 103.639999,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 27922386804.97032,
-    "market_cap_usd": 27922386805,
+    "market_cap": 30356405075.42656,
+    "market_cap_usd": 30356405075,
     "returns": {
-     "d1": 6.56,
-     "w1": -2.53,
-     "m1": -38.15,
-     "m3": -54.43,
-     "ytd": 13.89
+     "d1": 8.72,
+     "w1": 18.7,
+     "m1": -32.76,
+     "m3": -48.06,
+     "ytd": 23.82
     },
-    "from_high_pct": -66.75,
+    "from_high_pct": -63.85,
     "range_52w": {
      "low": 73.870003,
      "high": 286.690002
@@ -31137,9 +31229,9 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": -0.2938,
-     "fy1": -5.3059,
-     "ntm": -4.8802,
+     "fy0": -0.1313,
+     "fy1": -5.2904,
+     "ntm": -4.8663,
      "growth": null,
      "currency": "USD"
     },
@@ -31149,12 +31241,12 @@
      "d90": null
     },
     "revenue": {
-     "growth": 289.82,
-     "psr_ntm": 2.4
+     "growth": 291.39,
+     "psr_ntm": 2.6
     },
     "target": {
      "mean": 231.6,
-     "upside": 142.95
+     "upside": 123.47
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -31214,7 +31306,7 @@
      115.88,
      81.31,
      89.46,
-     95.33
+     103.64
     ],
     "per_history": [],
     "missing": {
@@ -31228,22 +31320,22 @@
     "ticker": "IREN",
     "sector": "neocloud",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 14.89,
-     "date": "2026-11-30",
+     "close": 15.78,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 6318681548.781545,
-    "market_cap_usd": 6318681549,
+    "market_cap": 6696359358.864354,
+    "market_cap_usd": 6696359359,
     "returns": {
-     "d1": 9.4,
-     "w1": 1.71,
-     "m1": -37.83,
-     "m3": -58,
-     "ytd": -60.58
+     "d1": 5.98,
+     "w1": 21.85,
+     "m1": -34.11,
+     "m3": -57.14,
+     "ytd": -58.22
     },
-    "from_high_pct": -78.05,
+    "from_high_pct": -76.74,
     "range_52w": {
      "low": 11.82,
      "high": 67.839996
@@ -31251,7 +31343,7 @@
     "per": {
      "ntm": null,
      "fy0": null,
-     "fy1": 55.1
+     "fy1": 58.4
     },
     "fy": {
      "fy0_end": "2027-06-30",
@@ -31260,7 +31352,7 @@
     "eps": {
      "fy0": -1.66,
      "fy1": 0.27,
-     "ntm": -0.851,
+     "ntm": -0.8457,
      "growth": null,
      "currency": "USD"
     },
@@ -31275,7 +31367,7 @@
     },
     "target": {
      "mean": 52.74,
-     "upside": 254.2
+     "upside": 234.22
     },
     "next_earnings": {
      "date": "2027-02-05",
@@ -31335,7 +31427,7 @@
      18.17,
      11.82,
      13.61,
-     14.89
+     15.78
     ],
     "per_history": [],
     "missing": {
@@ -31349,30 +31441,30 @@
     "ticker": "DOCN",
     "sector": "neocloud",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 76.93,
-     "date": "2026-11-30",
+     "close": 83.709999,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 9077495013.95977,
-    "market_cap_usd": 9077495014,
+    "market_cap": 9877513275.62069,
+    "market_cap_usd": 9877513276,
     "returns": {
-     "d1": 4.7,
-     "w1": -2.6,
-     "m1": -14.19,
-     "m3": -30.82,
-     "ytd": 59.87
+     "d1": 8.81,
+     "w1": 13.11,
+     "m1": -6.63,
+     "m3": -23.15,
+     "ytd": 73.96
     },
-    "from_high_pct": -57.57,
+    "from_high_pct": -53.83,
     "range_52w": {
      "low": 43.900002,
      "high": 181.289993
     },
     "per": {
-     "ntm": 39.6,
-     "fy0": 47.1,
-     "fy1": 39.1
+     "ntm": 43.1,
+     "fy0": 51.3,
+     "fy1": 42.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -31381,22 +31473,22 @@
     "eps": {
      "fy0": 1.632,
      "fy1": 1.9696,
-     "ntm": 1.9409,
+     "ntm": 1.9418,
      "growth": 20.69,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 7.93,
-     "d90": 6.77
+     "d30": 7.92,
+     "d90": 6.75
     },
     "revenue": {
      "growth": 61.64,
-     "psr_ntm": 4.8
+     "psr_ntm": 5.2
     },
     "target": {
      "mean": 159.93333,
-     "upside": 107.89
+     "upside": 91.06
     },
     "next_earnings": {
      "date": "2027-02-23",
@@ -31456,7 +31548,7 @@
      86.32,
      66.76,
      73.48,
-     76.93
+     83.71
     ],
     "per_history": [
      [
@@ -31486,6 +31578,10 @@
      [
       "2026-12-01",
       39.6
+     ],
+     [
+      "2026-12-02",
+      43.1
      ]
     ],
     "missing": {}
@@ -31496,7 +31592,7 @@
     "ticker": "9984.T",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 3235,
      "date": "2026-12-01",
@@ -31665,6 +31761,10 @@
      [
       "2026-12-01",
       288.9
+     ],
+     [
+      "2026-12-02",
+      288.9
      ]
     ],
     "missing": {}
@@ -31675,7 +31775,7 @@
     "ticker": "035420.KS",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 164600,
      "date": "2026-12-01",
@@ -31864,6 +31964,10 @@
      [
       "2026-12-01",
       12.7
+     ],
+     [
+      "2026-12-02",
+      12.7
      ]
     ],
     "missing": {}
@@ -31874,22 +31978,22 @@
     "ticker": "BABA",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 88.029999,
-     "date": "2026-11-30",
+     "close": 88.550003,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 218996183943.37198,
-    "market_cap_usd": 218996183943,
+    "market_cap": 220289821940.44507,
+    "market_cap_usd": 220289821940,
     "returns": {
-     "d1": -1.84,
-     "w1": 2.31,
-     "m1": -10.21,
-     "m3": -25.96,
-     "ytd": -39.94
+     "d1": 0.59,
+     "w1": 4.35,
+     "m1": -9.68,
+     "m3": -21.53,
+     "ytd": -39.59
     },
-    "from_high_pct": -50.32,
+    "from_high_pct": -50.02,
     "range_52w": {
      "low": 81.080002,
      "high": 177.179993
@@ -31906,22 +32010,22 @@
     "eps": {
      "fy0": 43.6932,
      "fy1": 61.0844,
-     "ntm": 55.3191,
+     "ntm": 55.3668,
      "growth": 39.8,
      "currency": "CNY"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -1.6,
-     "d90": -2.38
+     "d30": -1.71,
+     "d90": -2.41
     },
     "revenue": {
      "growth": 11.14,
      "psr_ntm": null
     },
     "target": {
-     "mean": 157.81868,
-     "upside": 79.28
+     "mean": 157.82307,
+     "upside": 78.23
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -31981,7 +32085,7 @@
      94.38,
      81.08,
      89.68,
-     88.03
+     88.55
     ],
     "per_history": [],
     "missing": {
@@ -31994,22 +32098,22 @@
     "ticker": "0700.HK",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 359.200012,
-     "date": "2026-11-30",
+     "close": 350,
+     "date": "2026-12-01",
      "currency": "HKD"
     },
     "market_cap": 3151612660350,
     "market_cap_usd": 402636450787,
     "returns": {
-     "d1": 2.05,
-     "w1": 4.42,
-     "m1": -6.36,
-     "m3": -21.09,
-     "ytd": -40.03
+     "d1": -2.56,
+     "w1": 2.46,
+     "m1": -8.76,
+     "m3": -20.71,
+     "ytd": -41.57
     },
-    "from_high_pct": -43.25,
+    "from_high_pct": -44.71,
     "range_52w": {
      "low": 337.399994,
      "high": 633
@@ -32026,22 +32130,22 @@
     "eps": {
      "fy0": 28.37,
      "fy1": 28.3991,
-     "ntm": 28.3966,
+     "ntm": 28.3967,
      "growth": 0.1,
      "currency": "CNY"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -5.7,
-     "d90": -7.91
+     "d30": -5.71,
+     "d90": -7.92
     },
     "revenue": {
      "growth": 8.72,
      "psr_ntm": null
     },
     "target": {
-     "mean": 610.30585,
-     "upside": 69.91
+     "mean": 609.2691,
+     "upside": 74.08
     },
     "next_earnings": {
      "date": "2027-03-17",
@@ -32101,7 +32205,7 @@
      386.6,
      344,
      352,
-     359.2
+     350
     ],
     "per_history": [],
     "missing": {
@@ -32114,22 +32218,22 @@
     "ticker": "BIDU",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 64.540001,
-     "date": "2026-11-30",
+     "close": 65.470001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 21945235754.902496,
-    "market_cap_usd": 21945235755,
+    "market_cap": 22261459424.869995,
+    "market_cap_usd": 22261459425,
     "returns": {
-     "d1": 1.65,
-     "w1": -1.21,
-     "m1": -15.52,
-     "m3": -33.55,
-     "ytd": -50.6
+     "d1": 1.44,
+     "w1": 3.09,
+     "m1": -14.31,
+     "m3": -30.98,
+     "ytd": -49.89
     },
-    "from_high_pct": -60.29,
+    "from_high_pct": -59.72,
     "range_52w": {
      "low": 61.900002,
      "high": 162.520004
@@ -32146,22 +32250,22 @@
     "eps": {
      "fy0": 32.9608,
      "fy1": 38.3933,
-     "ntm": 37.932,
+     "ntm": 37.9468,
      "growth": 16.48,
      "currency": "CNY"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -16.85,
-     "d90": -27.22
+     "d30": -16.86,
+     "d90": -27.24
     },
     "revenue": {
      "growth": 5.61,
      "psr_ntm": null
     },
     "target": {
-     "mean": 117.59074,
-     "upside": 82.2
+     "mean": 117.49839,
+     "upside": 79.47
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -32221,7 +32325,7 @@
      78.14,
      61.9,
      63.49,
-     64.54
+     65.47
     ],
     "per_history": [],
     "missing": {
@@ -32234,22 +32338,22 @@
     "ticker": "JD",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 26.6,
-     "date": "2026-11-30",
+     "close": 26.065001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 35923300515.174866,
-    "market_cap_usd": 35923300515,
+    "market_cap": 35200783221.24481,
+    "market_cap_usd": 35200783221,
     "returns": {
-     "d1": -2.74,
-     "w1": 5.1,
-     "m1": 3.58,
-     "m3": -7.45,
-     "ytd": -7.32
+     "d1": -2.01,
+     "w1": 1.3,
+     "m1": 1.5,
+     "m3": -6.58,
+     "ytd": -9.18
     },
-    "from_high_pct": -21.23,
+    "from_high_pct": -22.82,
     "range_52w": {
      "low": 24.9,
      "high": 33.77
@@ -32266,22 +32370,22 @@
     "eps": {
      "fy0": 20.5468,
      "fy1": 28.2765,
-     "ntm": 27.62,
+     "ntm": 27.6411,
      "growth": 37.62,
      "currency": "CNY"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 4.27,
-     "d90": -0.61
+     "d30": 4.39,
+     "d90": -0.59
     },
     "revenue": {
      "growth": 14.82,
      "psr_ntm": null
     },
     "target": {
-     "mean": 36.85096,
-     "upside": 38.54
+     "mean": 36.851215,
+     "upside": 41.38
     },
     "next_earnings": {
      "date": "2027-03-04",
@@ -32341,7 +32445,7 @@
      27.91,
      24.9,
      27.35,
-     26.6
+     26.065
     ],
     "per_history": [],
     "missing": {
@@ -32354,22 +32458,22 @@
     "ticker": "PDD",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 88.160004,
-     "date": "2026-11-30",
+     "close": 88.695,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 125486637302.55353,
-    "market_cap_usd": 125486637303,
+    "market_cap": 126248148762.70387,
+    "market_cap_usd": 126248148763,
     "returns": {
-     "d1": -0.31,
-     "w1": 1.17,
-     "m1": 12.15,
-     "m3": 2.88,
-     "ytd": -22.25
+     "d1": 0.61,
+     "w1": 1.69,
+     "m1": 12.83,
+     "m3": 6.64,
+     "ytd": -21.78
     },
-    "from_high_pct": -28.13,
+    "from_high_pct": -27.69,
     "range_52w": {
      "low": 73.300003,
      "high": 122.660004
@@ -32386,13 +32490,13 @@
     "eps": {
      "fy0": 71.9136,
      "fy1": 84.2402,
-     "ntm": 83.1933,
+     "ntm": 83.227,
      "growth": 17.14,
      "currency": "CNY"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 2.22,
+     "d30": 2.21,
      "d90": 1.37
     },
     "revenue": {
@@ -32400,8 +32504,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 113.93877,
-     "upside": 29.24
+     "mean": 113.949036,
+     "upside": 28.47
     },
     "next_earnings": {
      "date": "2027-03-25",
@@ -32461,7 +32565,7 @@
      78.97,
      83.68,
      88.43,
-     88.16
+     88.695
     ],
     "per_history": [],
     "missing": {
@@ -32474,30 +32578,30 @@
     "ticker": "NVDA",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 152.550003,
-     "date": "2026-11-30",
+     "close": 156.669998,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 3683624923690.796,
-    "market_cap_usd": 3683624923691,
+    "market_cap": 3783110445785.5225,
+    "market_cap_usd": 3783110445786,
     "returns": {
-     "d1": 1.37,
-     "w1": -7.57,
-     "m1": -25.45,
-     "m3": -29.88,
-     "ytd": -18.2
+     "d1": 2.7,
+     "w1": 0.83,
+     "m1": -23.44,
+     "m3": -27.95,
+     "ytd": -15.99
     },
-    "from_high_pct": -36.24,
+    "from_high_pct": -34.51,
     "range_52w": {
      "low": 125.529999,
      "high": 239.240005
     },
     "per": {
-     "ntm": 9.8,
-     "fy0": 15.8,
-     "fy1": 9.2
+     "ntm": 10.1,
+     "fy0": 16.2,
+     "fy1": 9.4
     },
     "fy": {
      "fy0_end": "2027-01-25",
@@ -32506,22 +32610,22 @@
     "eps": {
      "fy0": 9.6725,
      "fy1": 16.6053,
-     "ntm": 15.5416,
+     "ntm": 15.5606,
      "growth": 71.68,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 4.29,
-     "d90": 25.03
+     "d30": 4.3,
+     "d90": 25.08
     },
     "revenue": {
      "growth": 71.07,
-     "psr_ntm": 5.4
+     "psr_ntm": 5.6
     },
     "target": {
-     "mean": 242.25832,
-     "upside": 58.81
+     "mean": 239.10759,
+     "upside": 52.62
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -32581,7 +32685,7 @@
      162.85,
      125.53,
      150.49,
-     152.55
+     156.67
     ],
     "per_history": [
      [
@@ -32659,6 +32763,10 @@
      [
       "2026-12-01",
       9.8
+     ],
+     [
+      "2026-12-02",
+      10.1
      ]
     ],
     "missing": {}
@@ -32669,30 +32777,30 @@
     "ticker": "AMD",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 427.779999,
-     "date": "2026-11-30",
+     "close": 463.700012,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 708003948797.5963,
-    "market_cap_usd": 708003948798,
+    "market_cap": 767453926403.5371,
+    "market_cap_usd": 767453926404,
     "returns": {
-     "d1": 0.76,
-     "w1": -5.66,
-     "m1": -15.26,
-     "m3": -8.12,
-     "ytd": 99.75
+     "d1": 8.4,
+     "w1": 12.2,
+     "m1": -8.14,
+     "m3": 0.89,
+     "ytd": 116.52
     },
-    "from_high_pct": -34.13,
+    "from_high_pct": -28.6,
     "range_52w": {
      "low": 190.949997,
      "high": 649.419983
     },
     "per": {
-     "ntm": 25.3,
-     "fy0": 52.9,
-     "fy1": 24.3
+     "ntm": 27.4,
+     "fy0": 57.3,
+     "fy1": 26.3
     },
     "fy": {
      "fy0_end": "2026-12-27",
@@ -32701,22 +32809,22 @@
     "eps": {
      "fy0": 8.0868,
      "fy1": 17.6061,
-     "ntm": 16.902,
+     "ntm": 16.9281,
      "growth": 117.71,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 10.19,
-     "d90": 14.56
+     "d30": 10.2,
+     "d90": 14.57
     },
     "revenue": {
      "growth": 83.34,
-     "psr_ntm": 7.7
+     "psr_ntm": 8.3
     },
     "target": {
      "mean": 646.82446,
-     "upside": 51.2
+     "upside": 39.49
     },
     "next_earnings": {
      "date": "2027-02-03",
@@ -32776,7 +32884,7 @@
      534.06,
      424.39,
      424.54,
-     427.78
+     463.7
     ],
     "per_history": [
      [
@@ -32862,6 +32970,10 @@
      [
       "2026-12-01",
       25.3
+     ],
+     [
+      "2026-12-02",
+      27.4
      ]
     ],
     "missing": {}
@@ -32872,30 +32984,30 @@
     "ticker": "AVGO",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 324.299988,
-     "date": "2026-11-30",
+     "close": 341.859985,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 1548088106947.6511,
-    "market_cap_usd": 1548088106948,
+    "market_cap": 1631913035722.6812,
+    "market_cap_usd": 1631913035723,
     "returns": {
-     "d1": 3.83,
-     "w1": 3.43,
-     "m1": -0.55,
-     "m3": -12.06,
-     "ytd": -6.3
+     "d1": 5.41,
+     "w1": 13.54,
+     "m1": 4.84,
+     "m3": -7.53,
+     "ytd": -1.23
     },
-    "from_high_pct": -32.66,
+    "from_high_pct": -29.01,
     "range_52w": {
      "low": 291.529999,
      "high": 481.570007
     },
     "per": {
-     "ntm": 16.8,
-     "fy0": 27.8,
-     "fy1": 16.8
+     "ntm": 17.7,
+     "fy0": 29.3,
+     "fy1": 17.7
     },
     "fy": {
      "fy0_end": "2026-11-02",
@@ -32915,11 +33027,11 @@
     },
     "revenue": {
      "growth": 64.69,
-     "psr_ntm": 8.9
+     "psr_ntm": 9.4
     },
     "target": {
      "mean": 522.2168,
-     "upside": 61.03
+     "upside": 52.76
     },
     "next_earnings": {
      "date": "2026-12-10",
@@ -32979,7 +33091,7 @@
      347.01,
      304.41,
      312.34,
-     324.3
+     341.86
     ],
     "per_history": [
      [
@@ -33061,6 +33173,10 @@
      [
       "2026-12-01",
       16.8
+     ],
+     [
+      "2026-12-02",
+      17.7
      ]
     ],
     "missing": {}
@@ -33071,7 +33187,7 @@
     "ticker": "005930.KS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 193200,
      "date": "2026-12-01",
@@ -33101,24 +33217,24 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 47566.152,
-     "fy1": 77362.21,
-     "ntm": 74913.2189,
-     "growth": 62.64,
+     "fy0": 47598.71,
+     "fy1": 77028.18,
+     "ntm": 74609.3195,
+     "growth": 61.83,
      "currency": "KRW"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 1.49,
-     "d90": 10.63
+     "d30": 1.08,
+     "d90": 10.18
     },
     "revenue": {
-     "growth": 40.94,
+     "growth": 40.87,
      "psr_ntm": 1.3
     },
     "target": {
-     "mean": 454611.12,
-     "upside": 135.31
+     "mean": 446694.44,
+     "upside": 131.21
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -33264,6 +33380,10 @@
      [
       "2026-12-01",
       2.6
+     ],
+     [
+      "2026-12-02",
+      2.6
      ]
     ],
     "missing": {}
@@ -33274,7 +33394,7 @@
     "ticker": "000660.KS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 1260000,
      "date": "2026-12-01",
@@ -33304,24 +33424,24 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 359079.9,
-     "fy1": 538484.25,
-     "ntm": 523738.687,
-     "growth": 49.96,
+     "fy0": 358807,
+     "fy1": 538425.4,
+     "ntm": 523662.2438,
+     "growth": 50.06,
      "currency": "KRW"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 1.98,
-     "d90": 14.29
+     "d30": 1.97,
+     "d90": 14.28
     },
     "revenue": {
-     "growth": 60.65,
+     "growth": 60.31,
      "psr_ntm": 1.6
     },
     "target": {
-     "mean": 2898178,
-     "upside": 130.01
+     "mean": 2875101,
+     "upside": 128.18
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -33467,6 +33587,10 @@
      [
       "2026-12-01",
       2.4
+     ],
+     [
+      "2026-12-02",
+      2.4
      ]
     ],
     "missing": {}
@@ -33477,30 +33601,30 @@
     "ticker": "MU",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 690.460022,
-     "date": "2026-11-30",
+     "close": 731.580017,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 783626770691.5015,
-    "market_cap_usd": 783626770692,
+    "market_cap": 830295264100.3901,
+    "market_cap_usd": 830295264100,
     "returns": {
-     "d1": 6.73,
-     "w1": -2.44,
-     "m1": -21.96,
-     "m3": -25.98,
-     "ytd": 141.92
+     "d1": 5.96,
+     "w1": 16.16,
+     "m1": -17.31,
+     "m3": -21.63,
+     "ytd": 156.33
     },
-    "from_high_pct": -43.1,
+    "from_high_pct": -39.72,
     "range_52w": {
      "low": 225.520004,
      "high": 1213.560059
     },
     "per": {
-     "ntm": 3.8,
-     "fy0": 3.9,
-     "fy1": 3.4
+     "ntm": 4,
+     "fy0": 4.2,
+     "fy1": 3.6
     },
     "fy": {
      "fy0_end": "2027-09-03",
@@ -33509,22 +33633,22 @@
     "eps": {
      "fy0": 174.8357,
      "fy1": 203.9942,
-     "ntm": 181.8657,
+     "ntm": 181.9456,
      "growth": 16.68,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -0.73,
-     "d90": 13.8
+     "d30": -0.74,
+     "d90": 13.82
     },
     "revenue": {
      "growth": 14.69,
-     "psr_ntm": 2.8
+     "psr_ntm": 2.9
     },
     "target": {
      "mean": 1503.0222,
-     "upside": 117.68
+     "upside": 105.45
     },
     "next_earnings": {
      "date": "2026-12-18",
@@ -33584,7 +33708,7 @@
      778.31,
      594.51,
      646.95,
-     690.46
+     731.58
     ],
     "per_history": [
      [
@@ -33666,6 +33790,10 @@
      [
       "2026-12-01",
       3.8
+     ],
+     [
+      "2026-12-02",
+      4
      ]
     ],
     "missing": {}
@@ -33676,30 +33804,30 @@
     "ticker": "TSM",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 365.369995,
-     "date": "2026-11-30",
+     "close": 378.320007,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 1894981612493.2048,
-    "market_cap_usd": 1894981612493,
+    "market_cap": 1962146501076.9429,
+    "market_cap_usd": 1962146501077,
     "returns": {
-     "d1": 3.4,
-     "w1": 0.49,
-     "m1": -10.04,
-     "m3": -12.49,
-     "ytd": 20.23
+     "d1": 3.54,
+     "w1": 8.34,
+     "m1": -6.85,
+     "m3": -8.62,
+     "ytd": 24.49
     },
-    "from_high_pct": -24.79,
+    "from_high_pct": -22.12,
     "range_52w": {
      "low": 276.959991,
      "high": 485.799988
     },
     "per": {
-     "ntm": 15.9,
-     "fy0": 20.9,
-     "fy1": 15.6
+     "ntm": 16.5,
+     "fy0": 21.6,
+     "fy1": 16.2
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -33708,22 +33836,22 @@
     "eps": {
      "fy0": 17.5043,
      "fy1": 23.4153,
-     "ntm": 22.9133,
+     "ntm": 22.9295,
      "growth": 33.77,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": 0.12,
-     "d90": 7.27
+     "d90": 7.28
     },
     "revenue": {
      "growth": 38.09,
      "psr_ntm": null
     },
     "target": {
-     "mean": 586.693,
-     "upside": 60.58
+     "mean": 590.09296,
+     "upside": 55.98
     },
     "next_earnings": {
      "date": "2027-01-14",
@@ -33783,7 +33911,7 @@
      398.73,
      318.71,
      353.34,
-     365.37
+     378.32
     ],
     "per_history": [
      [
@@ -33865,6 +33993,10 @@
      [
       "2026-12-01",
       15.9
+     ],
+     [
+      "2026-12-02",
+      16.5
      ]
     ],
     "missing": {}
@@ -33875,22 +34007,22 @@
     "ticker": "0981.HK",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 55.700001,
-     "date": "2026-11-30",
+     "close": 53.299999,
+     "date": "2026-12-01",
      "currency": "HKD"
     },
-    "market_cap": 455949891127.5,
-    "market_cap_usd": 58250193055,
+    "market_cap": 456378006558.37726,
+    "market_cap_usd": 58304887238,
     "returns": {
-     "d1": 4.31,
-     "w1": 14.28,
-     "m1": 29.6,
-     "m3": -20.6,
-     "ytd": -21.93
+     "d1": -4.31,
+     "w1": 8.78,
+     "m1": 24.01,
+     "m3": -22.59,
+     "ytd": -25.3
     },
-    "from_high_pct": -37.7,
+    "from_high_pct": -40.38,
     "range_52w": {
      "low": 42.619999,
      "high": 89.400002
@@ -33907,22 +34039,22 @@
     "eps": {
      "fy0": 0.1868,
      "fy1": 0.2419,
-     "ntm": 0.2372,
+     "ntm": 0.2373,
      "growth": 29.47,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 5.62,
-     "d90": 7.32
+     "d30": 5.63,
+     "d90": 7.33
     },
     "revenue": {
      "growth": 24.22,
      "psr_ntm": null
     },
     "target": {
-     "mean": 90.380264,
-     "upside": 62.26
+     "mean": 90.39214,
+     "upside": 69.59
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -33982,7 +34114,7 @@
      48.52,
      49.12,
      53.4,
-     55.7
+     53.3
     ],
     "per_history": [],
     "missing": {
@@ -33995,22 +34127,22 @@
     "ticker": "1347.HK",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 79.800003,
-     "date": "2026-11-30",
+     "close": 76.800003,
+     "date": "2026-12-01",
      "currency": "HKD"
     },
-    "market_cap": 147722698277.7505,
-    "market_cap_usd": 18872415282,
+    "market_cap": 148108406064.49905,
+    "market_cap_usd": 18921691647,
     "returns": {
-     "d1": 2.11,
-     "w1": 7.26,
-     "m1": 31.47,
-     "m3": -33.83,
-     "ytd": 7.69
+     "d1": -3.76,
+     "w1": 1.65,
+     "m1": 26.52,
+     "m3": -36.48,
+     "ytd": 3.64
     },
-    "from_high_pct": -62.92,
+    "from_high_pct": -64.31,
     "range_52w": {
      "low": 59.349998,
      "high": 215.199997
@@ -34027,22 +34159,22 @@
     "eps": {
      "fy0": 0.1723,
      "fy1": 0.3095,
-     "ntm": 0.2979,
+     "ntm": 0.2983,
      "growth": 79.61,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 96.25,
-     "d90": 93.74
+     "d30": 96.38,
+     "d90": 93.87
     },
     "revenue": {
      "growth": 44.17,
      "psr_ntm": null
     },
     "target": {
-     "mean": 130.13625,
-     "upside": 63.08
+     "mean": 130.15733,
+     "upside": 69.48
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -34102,7 +34234,7 @@
      72.3,
      75.1,
      78.15,
-     79.8
+     76.8
     ],
     "per_history": [],
     "missing": {
@@ -34115,30 +34247,30 @@
     "ticker": "688825.SS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 39.82,
-     "date": "2026-11-30",
+     "close": 39.27,
+     "date": "2026-12-01",
      "currency": "CNY"
     },
     "market_cap": 2665808601828.6646,
     "market_cap_usd": 400031302795,
     "returns": {
-     "d1": 7.83,
-     "w1": 10.92,
-     "m1": -4.74,
-     "m3": -32.05,
+     "d1": -1.38,
+     "w1": 8.3,
+     "m1": -6.05,
+     "m3": -30.5,
      "ytd": null
     },
-    "from_high_pct": -35.57,
+    "from_high_pct": -36.46,
     "range_52w": {
      "low": 32.689999,
      "high": 61.799999
     },
     "per": {
-     "ntm": 8.9,
-     "fy0": 14.2,
-     "fy1": 8.6
+     "ntm": 8.8,
+     "fy0": 14,
+     "fy1": 8.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -34147,13 +34279,13 @@
     "eps": {
      "fy0": 2.7988,
      "fy1": 4.6313,
-     "ntm": 4.4756,
+     "ntm": 4.4806,
      "growth": 65.47,
      "currency": "CNY"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -2.63,
+     "d30": -2.61,
      "d90": 10.81
     },
     "revenue": {
@@ -34162,7 +34294,7 @@
     },
     "target": {
      "mean": 69.80714,
-     "upside": 75.31
+     "upside": 77.76
     },
     "next_earnings": null,
     "report": "cxmt-3q26-earnings",
@@ -34185,7 +34317,7 @@
      39.98,
      35.16,
      36.93,
-     39.82
+     39.27
     ],
     "per_history": [
      [
@@ -34235,6 +34367,10 @@
      [
       "2026-12-01",
       8.9
+     ],
+     [
+      "2026-12-02",
+      8.8
      ]
     ],
     "missing": {}
@@ -34245,30 +34381,30 @@
     "ticker": "BE",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 192.419998,
-     "date": "2026-11-30",
+     "close": 227.220001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 56890259556.01643,
-    "market_cap_usd": 56890259556,
+    "market_cap": 67179113235.489044,
+    "market_cap_usd": 67179113235,
     "returns": {
-     "d1": 18.03,
-     "w1": 14.43,
-     "m1": -5.29,
-     "m3": -8.71,
-     "ytd": 121.45
+     "d1": 18.09,
+     "w1": 45.27,
+     "m1": 11.84,
+     "m3": 6.36,
+     "ytd": 161.5
     },
-    "from_high_pct": -44.36,
+    "from_high_pct": -34.3,
     "range_52w": {
      "low": 76.970001,
      "high": 345.850006
     },
     "per": {
-     "ntm": 37.2,
-     "fy0": 58.9,
-     "fy1": 35.9
+     "ntm": 43.8,
+     "fy0": 69.5,
+     "fy1": 42.4
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -34277,22 +34413,22 @@
     "eps": {
      "fy0": 3.2686,
      "fy1": 5.3541,
-     "ntm": 5.1769,
+     "ntm": 5.1827,
      "growth": 63.8,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.87,
-     "d90": 9.27
+     "d30": 0.61,
+     "d90": 8.98
     },
     "revenue": {
      "growth": 58.8,
-     "psr_ntm": 8.2
+     "psr_ntm": 9.6
     },
     "target": {
      "mean": 279.30768,
-     "upside": 45.16
+     "upside": 22.92
     },
     "next_earnings": {
      "date": "2027-02-05",
@@ -34352,7 +34488,7 @@
      191.99,
      142.39,
      163.02,
-     192.42
+     227.22
     ],
     "per_history": [
      [
@@ -34434,6 +34570,10 @@
      [
       "2026-12-01",
       37.2
+     ],
+     [
+      "2026-12-02",
+      43.8
      ]
     ],
     "missing": {}
@@ -34444,30 +34584,30 @@
     "ticker": "VRT",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 187.740005,
-     "date": "2026-11-30",
+     "close": 202.649994,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 72291245553.74007,
-    "market_cap_usd": 72291245554,
+    "market_cap": 78032491965.4277,
+    "market_cap_usd": 78032491965,
     "returns": {
-     "d1": 5.05,
-     "w1": 0.75,
-     "m1": -19.25,
-     "m3": -26.97,
-     "ytd": 15.88
+     "d1": 7.94,
+     "w1": 16.59,
+     "m1": -12.84,
+     "m3": -20.83,
+     "ytd": 25.08
     },
-    "from_high_pct": -50.1,
+    "from_high_pct": -46.14,
     "range_52w": {
      "low": 149.830002,
      "high": 376.230011
     },
     "per": {
-     "ntm": 19.4,
-     "fy0": 26.1,
-     "fy1": 19
+     "ntm": 20.9,
+     "fy0": 28.2,
+     "fy1": 20.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -34476,22 +34616,22 @@
     "eps": {
      "fy0": 7.1907,
      "fy1": 9.9061,
-     "ntm": 9.6755,
+     "ntm": 9.6829,
      "growth": 37.76,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 1.14,
+     "d30": 1.13,
      "d90": 8.77
     },
     "revenue": {
      "growth": 33.11,
-     "psr_ntm": 3.8
+     "psr_ntm": 4.1
     },
     "target": {
      "mean": 326.886,
-     "upside": 74.12
+     "upside": 61.31
     },
     "next_earnings": {
      "date": "2027-02-10",
@@ -34551,7 +34691,7 @@
      202.07,
      166.24,
      178.71,
-     187.74
+     202.65
     ],
     "per_history": [
      [
@@ -34633,6 +34773,10 @@
      [
       "2026-12-01",
       19.4
+     ],
+     [
+      "2026-12-02",
+      20.9
      ]
     ],
     "missing": {}
@@ -34643,7 +34787,7 @@
     "ticker": "298040.KS",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 1985000,
      "date": "2026-12-01",
@@ -34828,6 +34972,10 @@
      [
       "2026-12-01",
       17.2
+     ],
+     [
+      "2026-12-02",
+      17.2
      ]
     ],
     "missing": {}
@@ -34838,30 +34986,30 @@
     "ticker": "MRVL",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 144.929993,
-     "date": "2026-11-30",
+     "close": 153.669998,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 130403062688.17786,
-    "market_cap_usd": 130403062688,
+    "market_cap": 138267021439.41946,
+    "market_cap_usd": 138267021439,
     "returns": {
-     "d1": 3.12,
-     "w1": 0.13,
-     "m1": -26.21,
-     "m3": -33.09,
-     "ytd": 70.55
+     "d1": 6.03,
+     "w1": 16.8,
+     "m1": -21.76,
+     "m3": -26.96,
+     "ytd": 80.83
     },
-    "from_high_pct": -54.2,
+    "from_high_pct": -51.44,
     "range_52w": {
      "low": 73.730003,
      "high": 316.429993
     },
     "per": {
-     "ntm": 21.2,
-     "fy0": 34.4,
-     "fy1": 19.6
+     "ntm": 22.4,
+     "fy0": 36.4,
+     "fy1": 20.8
     },
     "fy": {
      "fy0_end": "2027-01-31",
@@ -34870,22 +35018,22 @@
     "eps": {
      "fy0": 4.2191,
      "fy1": 7.3761,
-     "ntm": 6.8399,
+     "ntm": 6.8485,
      "growth": 74.83,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": 0.58,
-     "d90": 8.95
+     "d90": 8.97
     },
     "revenue": {
      "growth": 63.88,
-     "psr_ntm": 7.1
+     "psr_ntm": 7.5
     },
     "target": {
      "mean": 285.9418,
-     "upside": 97.3
+     "upside": 86.08
     },
     "next_earnings": {
      "date": "2026-12-02",
@@ -34945,7 +35093,7 @@
      156.76,
      122.28,
      140.54,
-     144.93
+     153.67
     ],
     "per_history": [
      [
@@ -35023,6 +35171,10 @@
      [
       "2026-12-01",
       21.2
+     ],
+     [
+      "2026-12-02",
+      22.4
      ]
     ],
     "missing": {}
@@ -35033,30 +35185,30 @@
     "ticker": "INTC",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 59.200001,
-     "date": "2026-11-30",
+     "close": 62.540001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 314648004055.0232,
-    "market_cap_usd": 314648004055,
+    "market_cap": 332400104866.02783,
+    "market_cap_usd": 332400104866,
     "returns": {
-     "d1": 3.14,
-     "w1": -0.77,
-     "m1": -9.98,
-     "m3": -33.83,
-     "ytd": 60.43
+     "d1": 5.64,
+     "w1": 14.12,
+     "m1": -4.9,
+     "m3": -29.71,
+     "ytd": 69.49
     },
-    "from_high_pct": -58,
+    "from_high_pct": -55.63,
     "range_52w": {
      "low": 36.049999,
      "high": 140.940002
     },
     "per": {
-     "ntm": 33.5,
-     "fy0": 39.8,
-     "fy1": 33.1
+     "ntm": 35.4,
+     "fy0": 42.1,
+     "fy1": 35
     },
     "fy": {
      "fy0_end": "2026-12-27",
@@ -35065,22 +35217,22 @@
     "eps": {
      "fy0": 1.4857,
      "fy1": 1.7883,
-     "ntm": 1.7659,
+     "ntm": 1.7667,
      "growth": 20.37,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -0.87,
-     "d90": -11.57
+     "d30": -0.86,
+     "d90": -11.59
     },
     "revenue": {
      "growth": 11.91,
-     "psr_ntm": 4.6
+     "psr_ntm": 4.8
     },
     "target": {
      "mean": 89.2093,
-     "upside": 50.69
+     "upside": 42.64
     },
     "next_earnings": {
      "date": "2027-01-29",
@@ -35140,7 +35292,7 @@
      59.66,
      51.28,
      57.4,
-     59.2
+     62.54
     ],
     "per_history": [
      [
@@ -35218,6 +35370,10 @@
      [
       "2026-12-01",
       33.5
+     ],
+     [
+      "2026-12-02",
+      35.4
      ]
     ],
     "missing": {}
@@ -35228,22 +35384,22 @@
     "ticker": "ASML",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 1316.130005,
-     "date": "2026-11-30",
+     "close": 1332.5,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 507259854660.38257,
-    "market_cap_usd": 507259854660,
+    "market_cap": 513569141215,
+    "market_cap_usd": 513569141215,
     "returns": {
-     "d1": -0.73,
-     "w1": -4.89,
-     "m1": -15.95,
-     "m3": -22.41,
-     "ytd": 23.02
+     "d1": 1.24,
+     "w1": -0.27,
+     "m1": -14.91,
+     "m3": -19.98,
+     "ytd": 24.55
     },
-    "from_high_pct": -33.84,
+    "from_high_pct": -33.02,
     "range_52w": {
      "low": 1015.429993,
      "high": 1989.439941
@@ -35260,7 +35416,7 @@
     "eps": {
      "fy0": 41.3712,
      "fy1": 56.9816,
-     "ntm": 55.6558,
+     "ntm": 55.6986,
      "growth": 37.73,
      "currency": "EUR"
     },
@@ -35274,8 +35430,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 2081.663,
-     "upside": 58.17
+     "mean": 2073.3242,
+     "upside": 55.6
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -35335,7 +35491,7 @@
      1495.16,
      1266.22,
      1325.8199,
-     1316.13
+     1332.5
     ],
     "per_history": [],
     "missing": {
@@ -35348,30 +35504,30 @@
     "ticker": "ASM.AS",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 618.599976,
-     "date": "2026-11-27",
+     "close": 633.400024,
+     "date": "2026-11-30",
      "currency": "EUR"
     },
-    "market_cap": 30739234050,
-    "market_cap_usd": 33608014137,
+    "market_cap": 31266192347.999996,
+    "market_cap_usd": 34184151522,
     "returns": {
-     "d1": 1.98,
-     "w1": -3.28,
-     "m1": -16.77,
-     "m3": -25.24,
-     "ytd": 19.51
+     "d1": 2.39,
+     "w1": -8.55,
+     "m1": -13.21,
+     "m3": -23.3,
+     "ytd": 22.37
     },
-    "from_high_pct": -42.67,
+    "from_high_pct": -41.3,
     "range_52w": {
      "low": 469.299988,
      "high": 1079
     },
     "per": {
-     "ntm": 18.4,
-     "fy0": 25.5,
-     "fy1": 17.9
+     "ntm": 18.8,
+     "fy0": 26.2,
+     "fy1": 18.3
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -35380,22 +35536,22 @@
     "eps": {
      "fy0": 24.2203,
      "fy1": 34.623,
-     "ntm": 33.654,
+     "ntm": 33.7395,
      "growth": 42.95,
      "currency": "EUR"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 3.34,
-     "d90": 12.73
+     "d30": 3.35,
+     "d90": 12.8
     },
     "revenue": {
      "growth": 37.11,
-     "psr_ntm": 5.4
+     "psr_ntm": 5.5
     },
     "target": {
      "mean": 1150.7,
-     "upside": 86.02
+     "upside": 81.67
     },
     "next_earnings": {
      "date": "2027-02-24",
@@ -35404,7 +35560,6 @@
     },
     "report": "asm-international-3q26-earnings",
     "weekly": [
-     517.2,
      516.2,
      509.4,
      512.6,
@@ -35455,7 +35610,8 @@
      651,
      694.6,
      639.6,
-     618.6
+     618.6,
+     633.4
     ],
     "per_history": [
      [
@@ -35533,6 +35689,10 @@
      [
       "2026-12-01",
       18.4
+     ],
+     [
+      "2026-12-02",
+      18.8
      ]
     ],
     "missing": {}
@@ -35543,30 +35703,30 @@
     "ticker": "KLAC",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 145.970001,
-     "date": "2026-11-30",
+     "close": 152.660004,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 190193428227.48032,
-    "market_cap_usd": 190193428227,
+    "market_cap": 198910250098.69095,
+    "market_cap_usd": 198910250099,
     "returns": {
-     "d1": 3.63,
-     "w1": 0.08,
-     "m1": -7.56,
-     "m3": -16.85,
-     "ytd": 20.13
+     "d1": 4.58,
+     "w1": 14.22,
+     "m1": -3.32,
+     "m3": -10.67,
+     "ytd": 25.64
     },
-    "from_high_pct": -51.62,
+    "from_high_pct": -49.4,
     "range_52w": {
-     "low": 115.718002,
+     "low": 117.202003,
      "high": 301.709991
     },
     "per": {
-     "ntm": 23.1,
-     "fy0": 25.3,
-     "fy1": 20.5
+     "ntm": 24.1,
+     "fy0": 26.5,
+     "fy1": 21.5
     },
     "fy": {
      "fy0_end": "2027-06-30",
@@ -35575,7 +35735,7 @@
     "eps": {
      "fy0": 5.7696,
      "fy1": 7.1128,
-     "ntm": 6.3326,
+     "ntm": 6.3363,
      "growth": 23.28,
      "currency": "USD"
     },
@@ -35586,11 +35746,11 @@
     },
     "revenue": {
      "growth": 19.79,
-     "psr_ntm": 9.3
+     "psr_ntm": 9.7
     },
     "target": {
      "mean": 216.15385,
-     "upside": 48.08
+     "upside": 41.59
     },
     "next_earnings": {
      "date": "2027-01-29",
@@ -35650,7 +35810,7 @@
      152.32,
      126.87,
      140.86,
-     145.97
+     152.66
     ],
     "per_history": [
      [
@@ -35728,6 +35888,10 @@
      [
       "2026-12-01",
       23.1
+     ],
+     [
+      "2026-12-02",
+      24.1
      ]
     ],
     "missing": {}
@@ -35738,30 +35902,30 @@
     "ticker": "AMAT",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 331.630005,
-     "date": "2026-11-30",
+     "close": 345.559998,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 263180723897.0775,
-    "market_cap_usd": 263180723897,
+    "market_cap": 274235530465.58624,
+    "market_cap_usd": 274235530466,
     "returns": {
-     "d1": 2.98,
-     "w1": -4.39,
-     "m1": -14.99,
-     "m3": -28.17,
-     "ytd": 29.04
+     "d1": 4.2,
+     "w1": 6.73,
+     "m1": -11.42,
+     "m3": -21.79,
+     "ytd": 34.46
     },
-    "from_high_pct": -54.13,
+    "from_high_pct": -52.2,
     "range_52w": {
      "low": 248.270004,
      "high": 723
     },
     "per": {
-     "ntm": 16.7,
-     "fy0": 17.2,
-     "fy1": 13.4
+     "ntm": 17.4,
+     "fy0": 17.9,
+     "fy1": 13.9
     },
     "fy": {
      "fy0_end": "2027-10-25",
@@ -35770,22 +35934,22 @@
     "eps": {
      "fy0": 19.2806,
      "fy1": 24.7743,
-     "ntm": 19.8225,
+     "ntm": 19.8375,
      "growth": 28.49,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 3.52,
+     "d30": 3.51,
      "d90": 4.18
     },
     "revenue": {
      "growth": 21.21,
-     "psr_ntm": 5.4
+     "psr_ntm": 5.6
     },
     "target": {
      "mean": 557.37146,
-     "upside": 68.07
+     "upside": 61.3
     },
     "next_earnings": {
      "date": "2027-02-12",
@@ -35845,7 +36009,7 @@
      370.5,
      302.63,
      322.04,
-     331.63
+     345.56
     ],
     "per_history": [
      [
@@ -35923,6 +36087,10 @@
      [
       "2026-12-01",
       16.7
+     ],
+     [
+      "2026-12-02",
+      17.4
      ]
     ],
     "missing": {}
@@ -35933,7 +36101,7 @@
     "ticker": "8035.T",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 8605,
      "date": "2026-12-01",
@@ -36118,6 +36286,10 @@
      [
       "2026-12-01",
       17.8
+     ],
+     [
+      "2026-12-02",
+      17.8
      ]
     ],
     "missing": {}
@@ -36128,30 +36300,30 @@
     "ticker": "LRCX",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 198.080002,
-     "date": "2026-11-30",
+     "close": 207.139999,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 247435793967.3004,
-    "market_cap_usd": 247435793967,
+    "market_cap": 258753280177.56653,
+    "market_cap_usd": 258753280178,
     "returns": {
-     "d1": 2.8,
-     "w1": -5.57,
-     "m1": -17.16,
-     "m3": -34.39,
-     "ytd": 15.71
+     "d1": 4.57,
+     "w1": 5.6,
+     "m1": -13.37,
+     "m3": -28.62,
+     "ytd": 21.01
     },
-    "from_high_pct": -54.29,
+    "from_high_pct": -52.2,
     "range_52w": {
-     "low": 154.789993,
+     "low": 154.979996,
      "high": 433.329987
     },
     "per": {
-     "ntm": 18.4,
-     "fy0": 20.5,
-     "fy1": 16.2
+     "ntm": 19.2,
+     "fy0": 21.5,
+     "fy1": 16.9
     },
     "fy": {
      "fy0_end": "2027-06-28",
@@ -36160,22 +36332,22 @@
     "eps": {
      "fy0": 9.6556,
      "fy1": 12.2568,
-     "ntm": 10.7602,
+     "ntm": 10.7673,
      "growth": 26.94,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": 0.56,
-     "d90": 3.96
+     "d90": 3.97
     },
     "revenue": {
      "growth": 20.6,
-     "psr_ntm": 6.4
+     "psr_ntm": 6.7
     },
     "target": {
      "mean": 360.43332,
-     "upside": 81.96
+     "upside": 74
     },
     "next_earnings": {
      "date": "2027-01-28",
@@ -36235,7 +36407,7 @@
      225.92,
      183.27,
      192.69,
-     198.08
+     207.14
     ],
     "per_history": [
      [
@@ -36313,6 +36485,10 @@
      [
       "2026-12-01",
       18.4
+     ],
+     [
+      "2026-12-02",
+      19.2
      ]
     ],
     "missing": {}
@@ -36323,7 +36499,7 @@
     "ticker": "285A.T",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 9480,
      "date": "2026-12-01",
@@ -36508,6 +36684,10 @@
      [
       "2026-12-01",
       2.1
+     ],
+     [
+      "2026-12-02",
+      2.1
      ]
     ],
     "missing": {}
@@ -36518,22 +36698,22 @@
     "ticker": "SNDK",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 94.394997,
-     "date": "2026-11-19",
+     "close": 93.870003,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 102254829263.59999,
-    "market_cap_usd": 102254829264,
+    "market_cap": 106853624666.8753,
+    "market_cap_usd": 106853624667,
     "returns": {
-     "d1": -2.71,
-     "w1": -19.45,
-     "m1": -44.92,
-     "m3": -51.87,
-     "ytd": 218.12
+     "d1": -0.56,
+     "w1": -0.56,
+     "m1": -34.75,
+     "m3": -51.14,
+     "ytd": 216.35
     },
-    "from_high_pct": -67.66,
+    "from_high_pct": -67.84,
     "range_52w": {
      "low": 24.297501,
      "high": 291.875
@@ -36541,7 +36721,7 @@
     "per": {
      "ntm": 3,
      "fy0": 3.3,
-     "fy1": 2.7
+     "fy1": 2.6
     },
     "fy": {
      "fy0_end": "2027-07-03",
@@ -36549,23 +36729,23 @@
     },
     "eps": {
      "fy0": 28.3975,
-     "fy1": 35.4797,
-     "ntm": 31.0946,
+     "fy1": 35.4795,
+     "ntm": 31.3273,
      "growth": 24.94,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -0.83,
-     "d90": 6.59
+     "d30": -0.87,
+     "d90": 6.63
     },
     "revenue": {
      "growth": 22.62,
-     "psr_ntm": 1.9
+     "psr_ntm": 2
     },
     "target": {
      "mean": 238.91667,
-     "upside": 153.1
+     "upside": 154.52
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -36624,7 +36804,8 @@
      143.8613,
      104.3825,
      110.6263,
-     94.395
+     94.395,
+     93.87
     ],
     "per_history": [
      [
@@ -36702,6 +36883,10 @@
      [
       "2026-12-01",
       3
+     ],
+     [
+      "2026-12-02",
+      3
      ]
     ],
     "missing": {}
@@ -36712,30 +36897,30 @@
     "ticker": "LITE",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 550.73999,
-     "date": "2026-11-30",
+     "close": 580.349976,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 49943808650.76514,
-    "market_cap_usd": 49943808651,
+    "market_cap": 52628987625.91284,
+    "market_cap_usd": 52628987626,
     "returns": {
-     "d1": 7.02,
-     "w1": 1.17,
-     "m1": -34.49,
-     "m3": -38.46,
-     "ytd": 49.42
+     "d1": 5.38,
+     "w1": 19.14,
+     "m1": -30.97,
+     "m3": -33.21,
+     "ytd": 57.45
     },
-    "from_high_pct": -51.41,
+    "from_high_pct": -48.8,
     "range_52w": {
      "low": 302.809998,
      "high": 1133.400024
     },
     "per": {
-     "ntm": 17.5,
-     "fy0": 22,
-     "fy1": 13.8
+     "ntm": 18.4,
+     "fy0": 23.2,
+     "fy1": 14.5
     },
     "fy": {
      "fy0_end": "2027-06-27",
@@ -36744,22 +36929,22 @@
     "eps": {
      "fy0": 25.0394,
      "fy1": 40,
-     "ntm": 31.4335,
+     "ntm": 31.4745,
      "growth": 59.75,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 13.24,
-     "d90": 18.06
+     "d30": 13.23,
+     "d90": 18.07
     },
     "revenue": {
      "growth": 58.43,
-     "psr_ntm": 6
+     "psr_ntm": 6.3
     },
     "target": {
      "mean": 1022.37885,
-     "upside": 85.64
+     "upside": 76.17
     },
     "next_earnings": {
      "date": "2027-02-02",
@@ -36819,7 +37004,7 @@
      596.62,
      460.54,
      514.63,
-     550.74
+     580.35
     ],
     "per_history": [
      [
@@ -36893,6 +37078,10 @@
      [
       "2026-12-01",
       17.5
+     ],
+     [
+      "2026-12-02",
+      18.4
      ]
     ],
     "missing": {}
@@ -36903,7 +37092,7 @@
     "ticker": "009150.KS",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 941000,
      "date": "2026-12-01",
@@ -36925,7 +37114,7 @@
     },
     "per": {
      "ntm": 19.6,
-     "fy0": 41.7,
+     "fy0": 41.6,
      "fy1": 18.7
     },
     "fy": {
@@ -36933,19 +37122,19 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 22567.701,
-     "fy1": 50276.832,
-     "ntm": 47999.3692,
-     "growth": 122.78,
+     "fy0": 22604.475,
+     "fy1": 50345.55,
+     "ntm": 48065.4616,
+     "growth": 122.72,
      "currency": "KRW"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 14.96,
-     "d90": 20.16
+     "d30": 1.86,
+     "d90": 17.49
     },
     "revenue": {
-     "growth": 37.91,
+     "growth": 37.95,
      "psr_ntm": 3.7
     },
     "target": {
@@ -37088,6 +37277,10 @@
      [
       "2026-12-01",
       19.6
+     ],
+     [
+      "2026-12-02",
+      19.6
      ]
     ],
     "missing": {}
@@ -37098,7 +37291,7 @@
     "ticker": "007660.KS",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 78100,
      "date": "2026-12-01",
@@ -37275,6 +37468,10 @@
      [
       "2026-12-01",
       13
+     ],
+     [
+      "2026-12-02",
+      13
      ]
     ],
     "missing": {}
@@ -37285,30 +37482,30 @@
     "ticker": "GEV",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 776.26001,
-     "date": "2026-11-30",
+     "close": 802.719971,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 205458221837.89697,
-    "market_cap_usd": 205458221838,
+    "market_cap": 212461566665.30908,
+    "market_cap_usd": 212461566665,
     "returns": {
-     "d1": 5.57,
-     "w1": 2.58,
-     "m1": -9.51,
-     "m3": -14.88,
-     "ytd": 18.77
+     "d1": 3.41,
+     "w1": 11.39,
+     "m1": -6.43,
+     "m3": -10.66,
+     "ytd": 22.82
     },
-    "from_high_pct": -33.93,
+    "from_high_pct": -31.68,
     "range_52w": {
-     "low": 576.900024,
+     "low": 601.580017,
      "high": 1174.859985
     },
     "per": {
-     "ntm": 29.1,
-     "fy0": 24.4,
-     "fy1": 29.6
+     "ntm": 30.1,
+     "fy0": 25.2,
+     "fy1": 30.6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -37317,22 +37514,22 @@
     "eps": {
      "fy0": 31.7965,
      "fy1": 26.235,
-     "ntm": 26.7073,
+     "ntm": 26.6921,
      "growth": -17.49,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 7.05,
-     "d90": 6.89
+     "d30": 7.06,
+     "d90": 6.9
     },
     "revenue": {
      "growth": 13.96,
-     "psr_ntm": 3.9
+     "psr_ntm": 4
     },
     "target": {
      "mean": 1148.464,
-     "upside": 47.95
+     "upside": 43.07
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -37392,7 +37589,7 @@
      803.13,
      699.33,
      735.31,
-     776.26
+     802.72
     ],
     "per_history": [
      [
@@ -37470,6 +37667,10 @@
      [
       "2026-12-01",
       29.1
+     ],
+     [
+      "2026-12-02",
+      30.1
      ]
     ],
     "missing": {}
@@ -37480,30 +37681,30 @@
     "ticker": "PWR",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 596.25,
-     "date": "2026-11-30",
+     "close": 652.429993,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 89841247706.25,
-    "market_cap_usd": 89841247706,
+    "market_cap": 98306288608.75763,
+    "market_cap_usd": 98306288609,
     "returns": {
-     "d1": 2.7,
-     "w1": -2.09,
-     "m1": -3.94,
-     "m3": -1.07,
-     "ytd": 41.27
+     "d1": 9.42,
+     "w1": 10.65,
+     "m1": 5.11,
+     "m3": 6.71,
+     "ytd": 54.58
     },
-    "from_high_pct": -24.07,
+    "from_high_pct": -16.91,
     "range_52w": {
      "low": 413.170013,
      "high": 785.23999
     },
     "per": {
-     "ntm": 27.8,
-     "fy0": 32.8,
-     "fy1": 27.4
+     "ntm": 30.4,
+     "fy0": 35.9,
+     "fy1": 30
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -37512,22 +37713,22 @@
     "eps": {
      "fy0": 18.1848,
      "fy1": 21.7231,
-     "ntm": 21.4226,
+     "ntm": 21.4323,
      "growth": 19.46,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": 9.18,
-     "d90": 10.46
+     "d90": 10.47
     },
     "revenue": {
      "growth": 18.07,
-     "psr_ntm": 1.9
+     "psr_ntm": 2
     },
     "target": {
      "mean": 769.7837,
-     "upside": 29.1
+     "upside": 17.99
     },
     "next_earnings": {
      "date": "2027-02-18",
@@ -37587,7 +37788,7 @@
      602.01,
      559.03,
      580.6,
-     596.25
+     652.43
     ],
     "per_history": [
      [
@@ -37665,6 +37866,10 @@
      [
       "2026-12-01",
       27.8
+     ],
+     [
+      "2026-12-02",
+      30.4
      ]
     ],
     "missing": {}
@@ -37675,22 +37880,22 @@
     "ticker": "CCJ",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 65.639999,
-     "date": "2026-11-30",
+     "close": 66.529999,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 28588384475.731766,
-    "market_cap_usd": 28588384476,
+    "market_cap": 28976008561.21353,
+    "market_cap_usd": 28976008561,
     "returns": {
-     "d1": 2.61,
-     "w1": 6.73,
-     "m1": -14.65,
-     "m3": -34.37,
-     "ytd": -28.25
+     "d1": 1.36,
+     "w1": 11.27,
+     "m1": -13.5,
+     "m3": -30.89,
+     "ytd": -27.28
     },
-    "from_high_pct": -51.05,
+    "from_high_pct": -50.38,
     "range_52w": {
      "low": 58,
      "high": 134.089996
@@ -37707,22 +37912,22 @@
     "eps": {
      "fy0": 1.1656,
      "fy1": 2.3503,
-     "ntm": 2.2497,
+     "ntm": 2.253,
      "growth": 101.65,
      "currency": "CAD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -11.91,
-     "d90": -10.41
+     "d30": -11.9,
+     "d90": -10.39
     },
     "revenue": {
      "growth": 15.6,
      "psr_ntm": null
     },
     "target": {
-     "mean": 113.71945,
-     "upside": 73.25
+     "mean": 113.5362,
+     "upside": 70.65
     },
     "next_earnings": {
      "date": "2027-02-12",
@@ -37782,7 +37987,7 @@
      70.73,
      58,
      63.97,
-     65.64
+     66.53
     ],
     "per_history": [],
     "missing": {
@@ -37795,54 +38000,54 @@
     "ticker": "CEG",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 239.699997,
-     "date": "2026-11-30",
+     "close": 253.429993,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 84280557335.776,
-    "market_cap_usd": 84280557336,
+    "market_cap": 89108140593.4624,
+    "market_cap_usd": 89108140593,
     "returns": {
-     "d1": 0.67,
-     "w1": -4.78,
-     "m1": -8.64,
-     "m3": -13.39,
-     "ytd": -32.15
+     "d1": 5.73,
+     "w1": 3.51,
+     "m1": -3.41,
+     "m3": -9.59,
+     "ytd": -28.26
     },
-    "from_high_pct": -36.69,
+    "from_high_pct": -33.06,
     "range_52w": {
      "low": 235.279999,
      "high": 378.600006
     },
     "per": {
-     "ntm": 18,
-     "fy0": 19.1,
-     "fy1": 17.9
+     "ntm": 19,
+     "fy0": 20.1,
+     "fy1": 18.9
     },
     "fy": {
      "fy0_end": "2026-12-31",
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 12.5759,
-     "fy1": 13.4009,
-     "ntm": 13.3309,
-     "growth": 6.56,
+     "fy0": 12.5954,
+     "fy1": 13.4095,
+     "ntm": 13.3426,
+     "growth": 6.46,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.35,
-     "d90": 0.44
+     "d30": 0.42,
+     "d90": 0.5
     },
     "revenue": {
      "growth": 1.81,
-     "psr_ntm": 2.3
+     "psr_ntm": 2.4
     },
     "target": {
      "mean": 337.8626,
-     "upside": 40.95
+     "upside": 33.32
     },
     "next_earnings": {
      "date": "2027-02-24",
@@ -37902,7 +38107,7 @@
      280.2,
      237.41,
      238.1,
-     239.7
+     253.43
     ],
     "per_history": [
      [
@@ -37980,6 +38185,10 @@
      [
       "2026-12-01",
       18
+     ],
+     [
+      "2026-12-02",
+      19
      ]
     ],
     "missing": {}
@@ -37990,30 +38199,30 @@
     "ticker": "VST",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 126.870003,
-     "date": "2026-11-30",
+     "close": 131.009995,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 43059004364.38534,
-    "market_cap_usd": 43059004364,
+    "market_cap": 44464095555.479324,
+    "market_cap_usd": 44464095555,
     "returns": {
-     "d1": 3.44,
-     "w1": 2.42,
-     "m1": -8.31,
-     "m3": -7.45,
-     "ytd": -21.36
+     "d1": 3.26,
+     "w1": 8.52,
+     "m1": -5.32,
+     "m3": -5.12,
+     "ytd": -18.79
     },
-    "from_high_pct": -29.59,
+    "from_high_pct": -27.29,
     "range_52w": {
      "low": 112.889999,
      "high": 180.179993
     },
     "per": {
-     "ntm": 12.7,
-     "fy0": 13.7,
-     "fy1": 12.6
+     "ntm": 13.1,
+     "fy0": 14.1,
+     "fy1": 13
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -38022,22 +38231,22 @@
     "eps": {
      "fy0": 9.2854,
      "fy1": 10.0727,
-     "ntm": 10.0059,
+     "ntm": 10.008,
      "growth": 8.48,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -2.31,
-     "d90": -2.68
+     "d30": -2.19,
+     "d90": -3.32
     },
     "revenue": {
      "growth": 7.3,
-     "psr_ntm": 1.8
+     "psr_ntm": 1.9
     },
     "target": {
      "mean": 197.05217,
-     "upside": 55.32
+     "upside": 50.41
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -38097,7 +38306,7 @@
      133.01,
      115.25,
      122.65,
-     126.87
+     131.01
     ],
     "per_history": [
      [
@@ -38175,6 +38384,10 @@
      [
       "2026-12-01",
       12.7
+     ],
+     [
+      "2026-12-02",
+      13.1
      ]
     ],
     "missing": {}
@@ -38185,30 +38398,30 @@
     "ticker": "TLN",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 372.399994,
-     "date": "2026-11-30",
+     "close": 381.359985,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 16201377923.264648,
-    "market_cap_usd": 16201377923,
+    "market_cap": 16591185147.035156,
+    "market_cap_usd": 16591185147,
     "returns": {
-     "d1": 3.55,
-     "w1": 2.07,
-     "m1": 8.53,
-     "m3": 25.77,
-     "ytd": -0.65
+     "d1": 2.41,
+     "w1": 9.69,
+     "m1": 11.14,
+     "m3": 29.83,
+     "ytd": 1.74
     },
-    "from_high_pct": -15,
+    "from_high_pct": -12.96,
     "range_52w": {
      "low": 282.149994,
      "high": 438.119995
     },
     "per": {
-     "ntm": 11.3,
-     "fy0": 15.5,
-     "fy1": 11.1
+     "ntm": 11.6,
+     "fy0": 15.9,
+     "fy1": 11.3
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -38217,22 +38430,22 @@
     "eps": {
      "fy0": 23.9567,
      "fy1": 33.66,
-     "ntm": 32.8359,
+     "ntm": 32.8625,
      "growth": 40.5,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": 8.59,
-     "d90": 9.27
+     "d90": 9.28
     },
     "revenue": {
      "growth": 14.65,
-     "psr_ntm": 3.2
+     "psr_ntm": 3.3
     },
     "target": {
      "mean": 452.65,
-     "upside": 21.55
+     "upside": 18.69
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -38292,7 +38505,7 @@
      376.01,
      332.92,
      359.64,
-     372.4
+     381.36
     ],
     "per_history": [
      [
@@ -38370,6 +38583,10 @@
      [
       "2026-12-01",
       11.3
+     ],
+     [
+      "2026-12-02",
+      11.6
      ]
     ],
     "missing": {}
@@ -38380,30 +38597,30 @@
     "ticker": "ETN",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 330.459991,
-     "date": "2026-11-30",
+     "close": 351.359985,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 128383706680.29785,
-    "market_cap_usd": 128383706680,
+    "market_cap": 136503354309.08203,
+    "market_cap_usd": 136503354309,
     "returns": {
-     "d1": 1.39,
-     "w1": -1.75,
-     "m1": -10.68,
-     "m3": -17.96,
-     "ytd": 3.75
+     "d1": 6.32,
+     "w1": 10.05,
+     "m1": -5.03,
+     "m3": -10.07,
+     "ytd": 10.31
     },
-    "from_high_pct": -28.15,
+    "from_high_pct": -23.61,
     "range_52w": {
      "low": 311.329987,
      "high": 459.959991
     },
     "per": {
-     "ntm": 20.3,
-     "fy0": 24,
-     "fy1": 20
+     "ntm": 21.6,
+     "fy0": 25.5,
+     "fy1": 21.3
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -38412,7 +38629,7 @@
     "eps": {
      "fy0": 13.7917,
      "fy1": 16.4926,
-     "ntm": 16.2632,
+     "ntm": 16.2706,
      "growth": 19.58,
      "currency": "USD"
     },
@@ -38423,11 +38640,11 @@
     },
     "revenue": {
      "growth": 12.08,
-     "psr_ntm": 3.4
+     "psr_ntm": 3.6
     },
     "target": {
      "mean": 465.66666,
-     "upside": 40.91
+     "upside": 32.53
     },
     "next_earnings": {
      "date": "2027-02-02",
@@ -38487,7 +38704,7 @@
      352.97,
      311.33,
      325.92,
-     330.46
+     351.36
     ],
     "per_history": [
      [
@@ -38565,6 +38782,10 @@
      [
       "2026-12-01",
       20.3
+     ],
+     [
+      "2026-12-02",
+      21.6
      ]
     ],
     "missing": {}
@@ -38575,22 +38796,22 @@
     "ticker": "OKLO",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 21.639999,
-     "date": "2026-11-30",
+     "close": 23.059999,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 4226066673.324692,
-    "market_cap_usd": 4226066673,
+    "market_cap": 4503377910.284105,
+    "market_cap_usd": 4503377910,
     "returns": {
-     "d1": 3.79,
-     "w1": 4.19,
-     "m1": -14.3,
-     "m3": -46.09,
-     "ytd": -69.84
+     "d1": 6.56,
+     "w1": 20.1,
+     "m1": -8.67,
+     "m3": -40.15,
+     "ytd": -67.87
     },
-    "from_high_pct": -80.62,
+    "from_high_pct": -79.35,
     "range_52w": {
      "low": 19.200001,
      "high": 111.650002
@@ -38605,9 +38826,9 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": -0.9374,
-     "fy1": -1.1193,
-     "ntm": -1.1039,
+     "fy0": -0.927,
+     "fy1": -1.1493,
+     "ntm": -1.131,
      "growth": null,
      "currency": "USD"
     },
@@ -38618,11 +38839,11 @@
     },
     "revenue": {
      "growth": 108.81,
-     "psr_ntm": 487.9
+     "psr_ntm": 519.2
     },
     "target": {
      "mean": 55.42857,
-     "upside": 156.14
+     "upside": 140.37
     },
     "next_earnings": {
      "date": "2027-03-16",
@@ -38682,7 +38903,7 @@
      23.92,
      19.85,
      20.85,
-     21.64
+     23.06
     ],
     "per_history": [],
     "missing": {
@@ -38696,54 +38917,54 @@
     "ticker": "DELL",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 328.399994,
-     "date": "2026-11-30",
+     "close": 353.01001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 208800903219.30695,
-    "market_cap_usd": 208800903219,
+    "market_cap": 224448265086.6089,
+    "market_cap_usd": 224448265087,
     "returns": {
-     "d1": 3.61,
-     "w1": -1.94,
-     "m1": -22.6,
-     "m3": -28.02,
-     "ytd": 160.88
+     "d1": 7.49,
+     "w1": 19.55,
+     "m1": -16.8,
+     "m3": -16.94,
+     "ytd": 180.43
     },
-    "from_high_pct": -44.19,
+    "from_high_pct": -40.01,
     "range_52w": {
      "low": 111.07,
      "high": 588.400024
     },
     "per": {
-     "ntm": 10.8,
-     "fy0": 11,
-     "fy1": 10.8
+     "ntm": 11.6,
+     "fy0": 11.8,
+     "fy1": 11.6
     },
     "fy": {
      "fy0_end": "2027-01-30",
      "fy1_end": "2028-01"
     },
     "eps": {
-     "fy0": 29.8663,
+     "fy0": 29.8631,
      "fy1": 30.4896,
-     "ntm": 30.3854,
-     "growth": 2.09,
+     "ntm": 30.3866,
+     "growth": 2.1,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 9.23,
-     "d90": 52.48
+     "d30": 9.21,
+     "d90": 44.23
     },
     "revenue": {
-     "growth": 21.23,
+     "growth": 21.82,
      "psr_ntm": 0.9
     },
     "target": {
-     "mean": 493.96,
-     "upside": 50.41
+     "mean": 476.16,
+     "upside": 34.89
     },
     "next_earnings": {
      "date": "2027-02-26",
@@ -38803,7 +39024,7 @@
      344.53,
      278.02,
      316.96,
-     328.4
+     353.01
     ],
     "per_history": [
      [
@@ -38881,6 +39102,10 @@
      [
       "2026-12-01",
       10.8
+     ],
+     [
+      "2026-12-02",
+      11.6
      ]
     ],
     "missing": {}
@@ -38891,54 +39116,54 @@
     "ticker": "HPE",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 44.650002,
-     "date": "2026-11-30",
+     "close": 46.669998,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 58759402008.05664,
-    "market_cap_usd": 58759402008,
+    "market_cap": 61417717590.33203,
+    "market_cap_usd": 61417717590,
     "returns": {
-     "d1": 4.42,
-     "w1": -7.02,
-     "m1": -18.95,
-     "m3": -14.64,
-     "ytd": 85.89
+     "d1": 4.52,
+     "w1": 16.12,
+     "m1": -15.28,
+     "m3": -8.26,
+     "ytd": 94.3
     },
-    "from_high_pct": -39.22,
+    "from_high_pct": -36.47,
     "range_52w": {
      "low": 20,
      "high": 73.459999
     },
     "per": {
-     "ntm": 8.4,
-     "fy0": 8.4,
-     "fy1": 7.5
+     "ntm": 8.9,
+     "fy0": 9,
+     "fy1": 7.8
     },
     "fy": {
      "fy0_end": "2027-10-31",
      "fy1_end": "2028-10-31"
     },
     "eps": {
-     "fy0": 5.2898,
+     "fy0": 5.2003,
      "fy1": 5.9716,
-     "ntm": 5.3458,
-     "growth": 12.89,
+     "ntm": 5.2658,
+     "growth": 14.83,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 12.39,
-     "d90": 28.83
+     "d30": 10.15,
+     "d90": 26.98
     },
     "revenue": {
-     "growth": 7.62,
-     "psr_ntm": 0.9
+     "growth": 9.98,
+     "psr_ntm": 1
     },
     "target": {
      "mean": 65.82095,
-     "upside": 47.42
+     "upside": 41.03
     },
     "next_earnings": {
      "date": "2027-03-03",
@@ -38998,7 +39223,7 @@
      48.29,
      40.91,
      42.76,
-     44.65
+     46.67
     ],
     "per_history": [
      [
@@ -39076,6 +39301,10 @@
      [
       "2026-12-01",
       8.4
+     ],
+     [
+      "2026-12-02",
+      8.9
      ]
     ],
     "missing": {}
@@ -39086,30 +39315,30 @@
     "ticker": "SMCI",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 23.780001,
-     "date": "2026-11-30",
+     "close": 25.625,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 15676427239.91551,
-    "market_cap_usd": 15676427240,
+    "market_cap": 16892701279.375,
+    "market_cap_usd": 16892701279,
     "returns": {
-     "d1": 0.08,
-     "w1": -3.06,
-     "m1": -27.83,
-     "m3": -35.87,
-     "ytd": -18.76
+     "d1": 7.76,
+     "w1": 13.28,
+     "m1": -22.23,
+     "m3": -30.2,
+     "ytd": -12.45
     },
-    "from_high_pct": -52.6,
+    "from_high_pct": -48.92,
     "range_52w": {
      "low": 20.530001,
      "high": 50.169998
     },
     "per": {
-     "ntm": 3.5,
-     "fy0": 3.6,
-     "fy1": 3.4
+     "ntm": 3.8,
+     "fy0": 3.9,
+     "fy1": 3.7
     },
     "fy": {
      "fy0_end": "2027-06-30",
@@ -39118,14 +39347,14 @@
     "eps": {
      "fy0": 6.5223,
      "fy1": 6.9451,
-     "ntm": 6.6995,
+     "ntm": 6.7007,
      "growth": 6.48,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 32.69,
-     "d90": 41.45
+     "d30": 32.64,
+     "d90": 41.39
     },
     "revenue": {
      "growth": 11.34,
@@ -39133,7 +39362,7 @@
     },
     "target": {
      "mean": 43.6,
-     "upside": 83.35
+     "upside": 70.15
     },
     "next_earnings": {
      "date": "2027-02-03",
@@ -39193,7 +39422,7 @@
      26.87,
      21.65,
      23.76,
-     23.78
+     25.625
     ],
     "per_history": [
      [
@@ -39271,6 +39500,10 @@
      [
       "2026-12-01",
       3.5
+     ],
+     [
+      "2026-12-02",
+      3.8
      ]
     ],
     "missing": {}
@@ -39281,30 +39514,30 @@
     "ticker": "2382.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 277.5,
-     "date": "2026-11-30",
+     "close": 276.5,
+     "date": "2026-12-01",
      "currency": "TWD"
     },
     "market_cap": 1133516837600,
     "market_cap_usd": 34362428706,
     "returns": {
-     "d1": -0.18,
-     "w1": 7.98,
-     "m1": -12.74,
-     "m3": -16.54,
-     "ytd": 2.02
+     "d1": -0.36,
+     "w1": -2.12,
+     "m1": -13.05,
+     "m3": -19.15,
+     "ytd": 1.65
     },
-    "from_high_pct": -33.45,
+    "from_high_pct": -33.69,
     "range_52w": {
      "low": 252,
      "high": 417
     },
     "per": {
-     "ntm": 8.9,
+     "ntm": 8.8,
      "fy0": 10.5,
-     "fy1": 8.8
+     "fy1": 8.7
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -39313,7 +39546,7 @@
     "eps": {
      "fy0": 26.3747,
      "fy1": 31.7025,
-     "ntm": 31.25,
+     "ntm": 31.2646,
      "growth": 20.2,
      "currency": "TWD"
     },
@@ -39328,7 +39561,7 @@
     },
     "target": {
      "mean": 391.85,
-     "upside": 41.21
+     "upside": 41.72
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -39388,7 +39621,7 @@
      276.5,
      252,
      278,
-     277.5
+     276.5
     ],
     "per_history": [
      [
@@ -39466,6 +39699,10 @@
      [
       "2026-12-01",
       8.9
+     ],
+     [
+      "2026-12-02",
+      8.8
      ]
     ],
     "missing": {}
@@ -39476,22 +39713,22 @@
     "ticker": "2317.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 227.5,
-     "date": "2026-11-30",
+     "close": 226.5,
+     "date": "2026-12-01",
      "currency": "TWD"
     },
     "market_cap": 3187820664403.5,
     "market_cap_usd": 96638405954,
     "returns": {
-     "d1": 3.88,
-     "w1": 10.44,
-     "m1": -7.33,
-     "m3": -10.08,
-     "ytd": -1.3
+     "d1": -0.44,
+     "w1": 0,
+     "m1": -7.74,
+     "m3": -11.52,
+     "ytd": -1.74
     },
-    "from_high_pct": -26.38,
+    "from_high_pct": -26.7,
     "range_52w": {
      "low": 187.5,
      "high": 309
@@ -39508,7 +39745,7 @@
     "eps": {
      "fy0": 19.43,
      "fy1": 24.3592,
-     "ntm": 23.9406,
+     "ntm": 23.9541,
      "growth": 25.37,
      "currency": "TWD"
     },
@@ -39523,7 +39760,7 @@
     },
     "target": {
      "mean": 340.9,
-     "upside": 49.85
+     "upside": 50.51
     },
     "next_earnings": {
      "date": "2027-03-16",
@@ -39583,7 +39820,7 @@
      241,
      210,
      219,
-     227.5
+     226.5
     ],
     "per_history": [
      [
@@ -39661,6 +39898,10 @@
      [
       "2026-12-01",
       9.5
+     ],
+     [
+      "2026-12-02",
+      9.5
      ]
     ],
     "missing": {}
@@ -39671,30 +39912,30 @@
     "ticker": "6669.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 1735,
-     "date": "2026-11-30",
+     "close": 1660,
+     "date": "2026-12-01",
      "currency": "TWD"
     },
     "market_cap": 969483022220,
     "market_cap_usd": 29389763017,
     "returns": {
-     "d1": 3.89,
-     "w1": 26.18,
-     "m1": -4.14,
-     "m3": -28.12,
-     "ytd": 15.39
+     "d1": -4.32,
+     "w1": 9.93,
+     "m1": -8.29,
+     "m3": -36.52,
+     "ytd": 10.4
     },
-    "from_high_pct": -33.65,
+    "from_high_pct": -36.52,
     "range_52w": {
      "low": 1106.345093,
      "high": 2614.997314
     },
     "per": {
-     "ntm": 9.1,
-     "fy0": 12.9,
-     "fy1": 8.9
+     "ntm": 8.7,
+     "fy0": 12.4,
+     "fy1": 8.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -39703,13 +39944,13 @@
     "eps": {
      "fy0": 134.3701,
      "fy1": 195.6635,
-     "ntm": 190.4577,
+     "ntm": 190.6256,
      "growth": 45.62,
      "currency": "TWD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 4.45,
+     "d30": 4.46,
      "d90": 9.65
     },
     "revenue": {
@@ -39718,7 +39959,7 @@
     },
     "target": {
      "mean": 2679.9216,
-     "upside": 54.46
+     "upside": 61.44
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -39778,7 +40019,7 @@
      1635,
      1325,
      1670,
-     1735
+     1660
     ],
     "per_history": [
      [
@@ -39856,6 +40097,10 @@
      [
       "2026-12-01",
       9.1
+     ],
+     [
+      "2026-12-02",
+      8.7
      ]
     ],
     "missing": {}
@@ -39866,19 +40111,19 @@
     "ticker": "3231.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 167,
-     "date": "2026-11-30",
+     "date": "2026-12-01",
      "currency": "TWD"
     },
     "market_cap": 572783655750,
     "market_cap_usd": 17363868698,
     "returns": {
-     "d1": 3.09,
-     "w1": 12.46,
+     "d1": 0,
+     "w1": 2.45,
      "m1": -8.99,
-     "m3": -6.18,
+     "m3": -8.24,
      "ytd": 10.96
     },
     "from_high_pct": -15.66,
@@ -39898,14 +40143,14 @@
     "eps": {
      "fy0": 18.9556,
      "fy1": 28.411,
-     "ntm": 27.608,
+     "ntm": 27.6339,
      "growth": 49.88,
      "currency": "TWD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 14.87,
-     "d90": 20.45
+     "d30": 14.88,
+     "d90": 20.47
     },
     "revenue": {
      "growth": 64.49,
@@ -40047,6 +40292,10 @@
      [
       "2026-12-01",
       6
+     ],
+     [
+      "2026-12-02",
+      6
      ]
     ],
     "missing": {}
@@ -40057,30 +40306,30 @@
     "ticker": "CLS",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 220.350006,
-     "date": "2026-11-30",
+     "close": 230.289993,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 27788737662.52539,
-    "market_cap_usd": 27788737663,
+    "market_cap": 29042287417.62207,
+    "market_cap_usd": 29042287418,
     "returns": {
-     "d1": 8.42,
-     "w1": 3.3,
-     "m1": -17.02,
-     "m3": -26.23,
-     "ytd": -25.46
+     "d1": 4.51,
+     "w1": 17.11,
+     "m1": -13.27,
+     "m3": -21.29,
+     "ytd": -22.1
     },
-    "from_high_pct": -53.36,
+    "from_high_pct": -51.25,
     "range_52w": {
      "low": 191.949997,
      "high": 472.399994
     },
     "per": {
-     "ntm": 10.5,
-     "fy0": 19,
-     "fy1": 10.1
+     "ntm": 11,
+     "fy0": 19.9,
+     "fy1": 10.6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -40089,22 +40338,22 @@
     "eps": {
      "fy0": 11.5718,
      "fy1": 21.7826,
-     "ntm": 20.9154,
+     "ntm": 20.9434,
      "growth": 88.24,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 11.35,
-     "d90": 12.03
+     "d30": 11.37,
+     "d90": 12.05
     },
     "revenue": {
      "growth": 91.38,
-     "psr_ntm": 0.7
+     "psr_ntm": 0.8
     },
     "target": {
      "mean": 454.30313,
-     "upside": 106.17
+     "upside": 97.27
     },
     "next_earnings": {
      "date": "2027-01-28",
@@ -40164,7 +40413,7 @@
      240.34,
      201.8,
      203.24,
-     220.35
+     230.29
     ],
     "per_history": [
      [
@@ -40242,6 +40491,10 @@
      [
       "2026-12-01",
       10.5
+     ],
+     [
+      "2026-12-02",
+      11
      ]
     ],
     "missing": {}
@@ -40252,30 +40505,30 @@
     "ticker": "CSCO",
     "sector": "server",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 98.129997,
-     "date": "2026-11-30",
+     "close": 101.68,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 386872429467.66266,
-    "market_cap_usd": 386872429468,
+    "market_cap": 400868132552.2597,
+    "market_cap_usd": 400868132552,
     "returns": {
-     "d1": 1.12,
-     "w1": 1.37,
-     "m1": -6.1,
-     "m3": -10.73,
-     "ytd": 27.39
+     "d1": 3.62,
+     "w1": 8.18,
+     "m1": -2.71,
+     "m3": -7.34,
+     "ytd": 32
     },
-    "from_high_pct": -24.52,
+    "from_high_pct": -21.78,
     "range_52w": {
      "low": 73.349998,
      "high": 130
     },
     "per": {
-     "ntm": 17.3,
-     "fy0": 17.9,
-     "fy1": 16.2
+     "ntm": 17.9,
+     "fy0": 18.6,
+     "fy1": 16.8
     },
     "fy": {
      "fy0_end": "2027-07-25",
@@ -40284,7 +40537,7 @@
     "eps": {
      "fy0": 5.4757,
      "fy1": 6.0493,
-     "ntm": 5.6768,
+     "ntm": 5.6784,
      "growth": 10.48,
      "currency": "USD"
     },
@@ -40295,11 +40548,11 @@
     },
     "revenue": {
      "growth": 8.52,
-     "psr_ntm": 5
+     "psr_ntm": 5.2
     },
     "target": {
      "mean": 129.04167,
-     "upside": 31.5
+     "upside": 26.91
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -40359,7 +40612,7 @@
      95.64,
      90.64,
      97.04,
-     98.13
+     101.68
     ],
     "per_history": [
      [
@@ -40433,6 +40686,10 @@
      [
       "2026-12-01",
       17.3
+     ],
+     [
+      "2026-12-02",
+      17.9
      ]
     ],
     "missing": {}
@@ -40443,30 +40700,30 @@
     "ticker": "ANET",
     "sector": "server",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 182.130005,
-     "date": "2026-11-30",
+     "close": 195.710007,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 230103473442.5067,
-    "market_cap_usd": 230103473443,
+    "market_cap": 247260479465.16547,
+    "market_cap_usd": 247260479465,
     "returns": {
-     "d1": 4.24,
-     "w1": 2.14,
-     "m1": 7.86,
-     "m3": -6.78,
-     "ytd": 39
+     "d1": 7.46,
+     "w1": 16.11,
+     "m1": 15.9,
+     "m3": 3.41,
+     "ytd": 49.36
     },
-    "from_high_pct": -15.97,
+    "from_high_pct": -9.7,
     "range_52w": {
      "low": 116.129997,
      "high": 216.740005
     },
     "per": {
-     "ntm": 30.9,
-     "fy0": 41.6,
-     "fy1": 30.2
+     "ntm": 33.2,
+     "fy0": 44.7,
+     "fy1": 32.4
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -40475,22 +40732,22 @@
     "eps": {
      "fy0": 4.3769,
      "fy1": 6.037,
-     "ntm": 5.896,
+     "ntm": 5.9006,
      "growth": 37.93,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 14.27,
-     "d90": 16.26
+     "d30": 14.29,
+     "d90": 16.29
     },
     "revenue": {
      "growth": 40.07,
-     "psr_ntm": 12.6
+     "psr_ntm": 13.5
     },
     "target": {
      "mean": 248.61214,
-     "upside": 36.5
+     "upside": 27.03
     },
     "next_earnings": {
      "date": "2027-02-10",
@@ -40550,7 +40807,7 @@
      197.29,
      167.62,
      174.73,
-     182.13
+     195.71
     ],
     "per_history": [
      [
@@ -40624,6 +40881,10 @@
      [
       "2026-12-01",
       30.9
+     ],
+     [
+      "2026-12-02",
+      33.2
      ]
     ],
     "missing": {}
@@ -40634,54 +40895,54 @@
     "ticker": "ACN",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 238.350006,
-     "date": "2026-11-30",
+     "close": 227.660004,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 140802280771.8254,
-    "market_cap_usd": 140802280772,
+    "market_cap": 134487295721.84525,
+    "market_cap_usd": 134487295722,
     "returns": {
-     "d1": -1.44,
-     "w1": 7.22,
-     "m1": -7.7,
-     "m3": 25.71,
-     "ytd": -11.16
+     "d1": -4.49,
+     "w1": -2.01,
+     "m1": -11.84,
+     "m3": 21.04,
+     "ytd": -15.15
     },
-    "from_high_pct": -17.39,
+    "from_high_pct": -21.1,
     "range_52w": {
      "low": 124.440002,
      "high": 288.540009
     },
     "per": {
-     "ntm": 15.9,
-     "fy0": 16.2,
-     "fy1": 15
+     "ntm": 15.2,
+     "fy0": 15.5,
+     "fy1": 14.3
     },
     "fy": {
      "fy0_end": "2027-08-31",
      "fy1_end": "2028-08-31"
     },
     "eps": {
-     "fy0": 14.6747,
-     "fy1": 15.9001,
-     "ntm": 14.9802,
-     "growth": 8.35,
+     "fy0": 14.6665,
+     "fy1": 15.8869,
+     "ntm": 14.9741,
+     "growth": 8.32,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.08,
-     "d90": 0.45
+     "d30": 0.02,
+     "d90": 0.39
     },
     "revenue": {
-     "growth": 5.1,
-     "psr_ntm": 1.8
+     "growth": 5.15,
+     "psr_ntm": 1.7
     },
     "target": {
-     "mean": 237.2436,
-     "upside": -0.46
+     "mean": 239.1636,
+     "upside": 5.05
     },
     "next_earnings": {
      "date": "2026-12-17",
@@ -40741,7 +41002,7 @@
      250.49,
      221.17,
      241.84,
-     238.35
+     227.66
     ],
     "per_history": [
      [
@@ -40819,6 +41080,10 @@
      [
       "2026-12-01",
       15.9
+     ],
+     [
+      "2026-12-02",
+      15.2
      ]
     ],
     "missing": {}
@@ -40829,30 +41094,30 @@
     "ticker": "IBM",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 245.240005,
-     "date": "2026-11-30",
+     "close": 246.539993,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 231781431409.90363,
-    "market_cap_usd": 231781431410,
+    "market_cap": 233010076919.28442,
+    "market_cap_usd": 233010076919,
     "returns": {
-     "d1": -1.14,
-     "w1": 5.25,
-     "m1": -4.88,
-     "m3": 4.1,
-     "ytd": -17.21
+     "d1": 0.53,
+     "w1": 4.63,
+     "m1": -4.37,
+     "m3": 6.54,
+     "ytd": -16.77
     },
-    "from_high_pct": -25.51,
+    "from_high_pct": -25.12,
     "range_52w": {
      "low": 205.770004,
      "high": 329.230011
     },
     "per": {
-     "ntm": 18.6,
-     "fy0": 19.8,
-     "fy1": 18.5
+     "ntm": 18.7,
+     "fy0": 19.9,
+     "fy1": 18.6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -40861,7 +41126,7 @@
     "eps": {
      "fy0": 12.4164,
      "fy1": 13.2427,
-     "ntm": 13.1725,
+     "ntm": 13.1748,
      "growth": 6.65,
      "currency": "USD"
     },
@@ -40876,7 +41141,7 @@
     },
     "target": {
      "mean": 260.52042,
-     "upside": 6.23
+     "upside": 5.67
     },
     "next_earnings": {
      "date": "2027-01-28",
@@ -40936,7 +41201,7 @@
      247.13,
      224.44,
      248.08,
-     245.24
+     246.54
     ],
     "per_history": [
      [
@@ -41014,6 +41279,10 @@
      [
       "2026-12-01",
       18.6
+     ],
+     [
+      "2026-12-02",
+      18.7
      ]
     ],
     "missing": {}
@@ -41024,30 +41293,30 @@
     "ticker": "CTSH",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 63.389999,
-     "date": "2026-11-30",
+     "close": 62.700001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 28337258367.90428,
-    "market_cap_usd": 28337258368,
+    "market_cap": 28028807988.557148,
+    "market_cap_usd": 28028807989,
     "returns": {
-     "d1": -0.05,
-     "w1": 8.23,
-     "m1": -2.64,
-     "m3": -1.01,
-     "ytd": -23.63
+     "d1": -1.09,
+     "w1": 2.82,
+     "m1": -3.7,
+     "m3": -1.09,
+     "ytd": -24.46
     },
-    "from_high_pct": -26.89,
+    "from_high_pct": -27.68,
     "range_52w": {
      "low": 38.73,
      "high": 86.699997
     },
     "per": {
-     "ntm": 10.2,
-     "fy0": 11,
-     "fy1": 10.1
+     "ntm": 10.1,
+     "fy0": 10.9,
+     "fy1": 10
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -41056,14 +41325,14 @@
     "eps": {
      "fy0": 5.7686,
      "fy1": 6.2747,
-     "ntm": 6.2317,
+     "ntm": 6.2331,
      "growth": 8.77,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": -0.11,
-     "d90": -0.46
+     "d90": -0.54
     },
     "revenue": {
      "growth": 3.91,
@@ -41071,7 +41340,7 @@
     },
     "target": {
      "mean": 69.424,
-     "upside": 9.52
+     "upside": 10.72
     },
     "next_earnings": {
      "date": "2027-02-03",
@@ -41131,7 +41400,7 @@
      63.01,
      58.06,
      63.42,
-     63.39
+     62.7
     ],
     "per_history": [
      [
@@ -41209,6 +41478,10 @@
      [
       "2026-12-01",
       10.2
+     ],
+     [
+      "2026-12-02",
+      10.1
      ]
     ],
     "missing": {}
@@ -41219,46 +41492,46 @@
     "ticker": "CAP.PA",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 121.75,
-     "date": "2026-11-27",
+     "close": 119.5,
+     "date": "2026-11-30",
      "currency": "EUR"
     },
-    "market_cap": 19400301858.358765,
-    "market_cap_usd": 21210860949,
+    "market_cap": 19547273340,
+    "market_cap_usd": 21371548740,
     "returns": {
-     "d1": 0.62,
-     "w1": 3.44,
-     "m1": -0.86,
-     "m3": 11.19,
-     "ytd": -14.41
+     "d1": -1.85,
+     "w1": 1.96,
+     "m1": -6.38,
+     "m3": 9.18,
+     "ytd": -15.99
     },
-    "from_high_pct": -19.82,
+    "from_high_pct": -21.3,
     "range_52w": {
      "low": 86.059998,
      "high": 151.850006
     },
     "per": {
-     "ntm": 11.2,
-     "fy0": 9.5,
-     "fy1": 11.4
+     "ntm": 11,
+     "fy0": 9.3,
+     "fy1": 11.2
     },
     "fy": {
      "fy0_end": "2026-12-31",
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 12.8736,
-     "fy1": 10.696,
-     "ntm": 10.8989,
-     "growth": -16.92,
+     "fy0": 12.8811,
+     "fy1": 10.7061,
+     "ntm": 10.8908,
+     "growth": -16.88,
      "currency": "EUR"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.39,
-     "d90": 1.37
+     "d30": 0.49,
+     "d90": 1.46
     },
     "revenue": {
      "growth": 4.84,
@@ -41266,7 +41539,7 @@
     },
     "target": {
      "mean": 150.90765,
-     "upside": 23.95
+     "upside": 26.28
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -41275,7 +41548,6 @@
     },
     "report": "capgemini-3q26-earnings",
     "weekly": [
-     144.5,
      147.6,
      145.6,
      141.65,
@@ -41326,7 +41598,8 @@
      126.9,
      127.4,
      117.7,
-     121.75
+     121.75,
+     119.5
     ],
     "per_history": [
      [
@@ -41404,6 +41677,10 @@
      [
       "2026-12-01",
       11.2
+     ],
+     [
+      "2026-12-02",
+      11
      ]
     ],
     "missing": {}
@@ -41414,29 +41691,29 @@
     "ticker": "INFY",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 12.95,
-     "date": "2026-11-30",
+     "close": 12.89,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 52452375692.40198,
-    "market_cap_usd": 52452375692,
+    "market_cap": 52209355261.876434,
+    "market_cap_usd": 52209355262,
     "returns": {
-     "d1": -0.92,
-     "w1": 7.02,
-     "m1": 3.19,
-     "m3": 7.47,
-     "ytd": -27.33
+     "d1": -0.46,
+     "w1": 3.2,
+     "m1": 2.71,
+     "m3": 7.42,
+     "ytd": -27.67
     },
-    "from_high_pct": -35.95,
+    "from_high_pct": -36.25,
     "range_52w": {
      "low": 10.49,
      "high": 20.219999
     },
     "per": {
-     "ntm": 15.6,
-     "fy0": 16.2,
+     "ntm": 15.5,
+     "fy0": 16.1,
      "fy1": 15.3
     },
     "fy": {
@@ -41446,7 +41723,7 @@
     "eps": {
      "fy0": 0.8018,
      "fy1": 0.8437,
-     "ntm": 0.8298,
+     "ntm": 0.8299,
      "growth": 5.23,
      "currency": "USD"
     },
@@ -41456,12 +41733,12 @@
      "d90": -0.54
     },
     "revenue": {
-     "growth": 3.29,
+     "growth": 3.25,
      "psr_ntm": null
     },
     "target": {
      "mean": 12.43258,
-     "upside": -4
+     "upside": -3.55
     },
     "next_earnings": {
      "date": "2027-01-13",
@@ -41521,7 +41798,7 @@
      12.29,
      12.03,
      13.07,
-     12.95
+     12.89
     ],
     "per_history": [
      [
@@ -41599,6 +41876,10 @@
      [
       "2026-12-01",
       15.6
+     ],
+     [
+      "2026-12-02",
+      15.5
      ]
     ],
     "missing": {}
@@ -41609,14 +41890,14 @@
     "ticker": "TCS.NS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 2600.199951,
      "date": "2026-11-30",
      "currency": "INR"
     },
-    "market_cap": 9326344018484.17,
-    "market_cap_usd": 100296211541,
+    "market_cap": 9497841543501.799,
+    "market_cap_usd": 102140508944,
     "returns": {
      "d1": 1.08,
      "w1": 5.7,
@@ -41794,6 +42075,10 @@
      [
       "2026-12-01",
       16.4
+     ],
+     [
+      "2026-12-02",
+      16.4
      ]
     ],
     "missing": {}
@@ -41804,7 +42089,7 @@
     "ticker": "018260.KS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 214500,
      "date": "2026-12-01",
@@ -41993,6 +42278,10 @@
      [
       "2026-12-01",
       19.2
+     ],
+     [
+      "2026-12-02",
+      19.2
      ]
     ],
     "missing": {}
@@ -42003,7 +42292,7 @@
     "ticker": "181710.KS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 64600,
      "date": "2026-12-01",
@@ -42188,6 +42477,10 @@
      [
       "2026-12-01",
       13.9
+     ],
+     [
+      "2026-12-02",
+      13.9
      ]
     ],
     "missing": {}
@@ -42198,54 +42491,54 @@
     "ticker": "PLTR",
     "sector": "it_services",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 168.389999,
-     "date": "2026-11-30",
+     "close": 180.550003,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 405735278176.2195,
-    "market_cap_usd": 405735278176,
+    "market_cap": 435034776283.9027,
+    "market_cap_usd": 435034776284,
     "returns": {
-     "d1": -2.2,
-     "w1": 5.67,
-     "m1": -8.54,
-     "m3": -9.61,
-     "ytd": -5.27
+     "d1": 7.22,
+     "w1": 12.02,
+     "m1": -1.93,
+     "m3": 0.35,
+     "ytd": 1.58
     },
-    "from_high_pct": -19.45,
+    "from_high_pct": -13.63,
     "range_52w": {
      "low": 107.269997,
      "high": 209.050003
     },
     "per": {
-     "ntm": 68.1,
-     "fy0": 98.8,
-     "fy1": 66.2
+     "ntm": 72.4,
+     "fy0": 105.8,
+     "fy1": 70.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 1.7046,
-     "fy1": 2.5449,
-     "ntm": 2.4735,
-     "growth": 49.29,
+     "fy0": 1.7066,
+     "fy1": 2.5625,
+     "ntm": 2.4921,
+     "growth": 50.16,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 8.12,
-     "d90": 9.75
+     "d30": 8.84,
+     "d90": 10.48
     },
     "revenue": {
-     "growth": 54.08,
-     "psr_ntm": 31.7
+     "growth": 54.47,
+     "psr_ntm": 33.9
     },
     "target": {
-     "mean": 221.92654,
-     "upside": 31.79
+     "mean": 223.06032,
+     "upside": 23.54
     },
     "next_earnings": {
      "date": "2027-02-02",
@@ -42305,7 +42598,7 @@
      167.99,
      143.49,
      172.17,
-     168.39
+     180.55
     ],
     "per_history": [
      [
@@ -42379,6 +42672,10 @@
      [
       "2026-12-01",
       68.1
+     ],
+     [
+      "2026-12-02",
+      72.4
      ]
     ],
     "missing": {}
@@ -42389,30 +42686,30 @@
     "ticker": "APP",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 408.899994,
-     "date": "2026-11-30",
+     "close": 427.820007,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 135477591582.97058,
-    "market_cap_usd": 135477591583,
+    "market_cap": 141746209558.4353,
+    "market_cap_usd": 141746209558,
     "returns": {
-     "d1": 2.43,
-     "w1": 9.35,
-     "m1": 78.95,
-     "m3": 28.68,
-     "ytd": -39.32
+     "d1": 4.63,
+     "w1": 12.26,
+     "m1": 87.23,
+     "m3": 37.24,
+     "ytd": -36.51
     },
-    "from_high_pct": -44.26,
+    "from_high_pct": -41.68,
     "range_52w": {
      "low": 228.5,
      "high": 733.599976
     },
     "per": {
-     "ntm": 20,
-     "fy0": 25.1,
-     "fy1": 19.7
+     "ntm": 21,
+     "fy0": 26.3,
+     "fy1": 20.6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -42421,7 +42718,7 @@
     "eps": {
      "fy0": 16.2876,
      "fy1": 20.7807,
-     "ntm": 20.3991,
+     "ntm": 20.4114,
      "growth": 27.59,
      "currency": "USD"
     },
@@ -42432,11 +42729,11 @@
     },
     "revenue": {
      "growth": 25.69,
-     "psr_ntm": 13.2
+     "psr_ntm": 13.8
     },
     "target": {
      "mean": 459.2713,
-     "upside": 12.32
+     "upside": 7.35
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -42496,7 +42793,7 @@
      409.1,
      348.29,
      399.21,
-     408.9
+     427.82
     ],
     "per_history": [
      [
@@ -42522,6 +42819,10 @@
      [
       "2026-12-01",
       20
+     ],
+     [
+      "2026-12-02",
+      21
      ]
     ],
     "missing": {}
@@ -42532,54 +42833,54 @@
     "ticker": "SHOP",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 136.860001,
-     "date": "2026-11-30",
+     "close": 140.880005,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 176073403347.55072,
-    "market_cap_usd": 176073403348,
+    "market_cap": 181245227332.40576,
+    "market_cap_usd": 181245227332,
     "returns": {
-     "d1": -3.47,
-     "w1": 1.91,
-     "m1": -13.1,
-     "m3": -10.49,
-     "ytd": -14.98
+     "d1": 2.94,
+     "w1": 6.48,
+     "m1": -10.55,
+     "m3": 0.76,
+     "ytd": -12.48
     },
-    "from_high_pct": -23.64,
+    "from_high_pct": -21.39,
     "range_52w": {
      "low": 95.400002,
      "high": 179.220001
     },
     "per": {
-     "ntm": 56.7,
-     "fy0": 71.8,
-     "fy1": 55.6
+     "ntm": 58.3,
+     "fy0": 74,
+     "fy1": 57.3
     },
     "fy": {
      "fy0_end": "2026-12-31",
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 1.9056,
-     "fy1": 2.46,
-     "ntm": 2.4129,
-     "growth": 29.09,
+     "fy0": 1.9036,
+     "fy1": 2.4605,
+     "ntm": 2.4147,
+     "growth": 29.26,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.03,
-     "d90": 0.27
+     "d30": 0.05,
+     "d90": 0.29
     },
     "revenue": {
-     "growth": 26.46,
-     "psr_ntm": 9.3
+     "growth": 26.53,
+     "psr_ntm": 9.5
     },
     "target": {
-     "mean": 177.18408,
-     "upside": 29.46
+     "mean": 177.08205,
+     "upside": 25.7
     },
     "next_earnings": {
      "date": "2027-02-10",
@@ -42639,7 +42940,7 @@
      147.09,
      123.72,
      141.78,
-     136.86
+     140.88
     ],
     "per_history": [
      [
@@ -42665,6 +42966,10 @@
      [
       "2026-12-01",
       56.7
+     ],
+     [
+      "2026-12-02",
+      58.3
      ]
     ],
     "missing": {}
@@ -42675,30 +42980,30 @@
     "ticker": "U",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 51.32,
-     "date": "2026-11-30",
+     "close": 53.610001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 22777289210.434227,
-    "market_cap_usd": 22777289210,
+    "market_cap": 23793657360.381546,
+    "market_cap_usd": 23793657360,
     "returns": {
-     "d1": 2.03,
-     "w1": 8.09,
-     "m1": 36.13,
-     "m3": 18.49,
-     "ytd": 16.19
+     "d1": 4.46,
+     "w1": 10.83,
+     "m1": 42.2,
+     "m3": 31.01,
+     "ytd": 21.37
     },
-    "from_high_pct": -2.82,
+    "from_high_pct": 0,
     "range_52w": {
      "low": 17.129999,
-     "high": 52.810001
+     "high": 53.610001
     },
     "per": {
-     "ntm": 20.2,
-     "fy0": 34.7,
-     "fy1": 19.4
+     "ntm": 21,
+     "fy0": 36.3,
+     "fy1": 20.3
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -42707,22 +43012,22 @@
     "eps": {
      "fy0": 1.4783,
      "fy1": 2.6458,
-     "ntm": 2.5466,
+     "ntm": 2.5498,
      "growth": 78.98,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 50.16,
-     "d90": 52.06
+     "d30": 50.22,
+     "d90": 52.13
     },
     "revenue": {
      "growth": 34.22,
-     "psr_ntm": 7.3
+     "psr_ntm": 7.6
     },
     "target": {
      "mean": 62.482,
-     "upside": 21.75
+     "upside": 16.55
     },
     "next_earnings": {
      "date": "2027-02-10",
@@ -42782,7 +43087,7 @@
      52.81,
      44.75,
      50.3,
-     51.32
+     53.61
     ],
     "per_history": [
      [
@@ -42808,6 +43113,10 @@
      [
       "2026-12-01",
       20.2
+     ],
+     [
+      "2026-12-02",
+      21
      ]
     ],
     "missing": {}
@@ -42818,30 +43127,30 @@
     "ticker": "PINS",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 20.07,
-     "date": "2026-11-30",
+     "close": 21.290001,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 11510302173.779297,
-    "market_cap_usd": 11510302174,
+    "market_cap": 12209982438.66211,
+    "market_cap_usd": 12209982439,
     "returns": {
-     "d1": -1.23,
-     "w1": 18.76,
-     "m1": 3.67,
-     "m3": -13.45,
-     "ytd": -22.48
+     "d1": 6.08,
+     "w1": 15.08,
+     "m1": 9.97,
+     "m3": 0.19,
+     "ytd": -17.77
     },
-    "from_high_pct": -27.78,
+    "from_high_pct": -23.39,
     "range_52w": {
      "low": 15.42,
      "high": 27.790001
     },
     "per": {
-     "ntm": 9,
-     "fy0": 10.3,
-     "fy1": 8.8
+     "ntm": 9.5,
+     "fy0": 10.9,
+     "fy1": 9.4
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -42850,22 +43159,22 @@
     "eps": {
      "fy0": 1.9519,
      "fy1": 2.2681,
-     "ntm": 2.2412,
+     "ntm": 2.2421,
      "growth": 16.2,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -5.05,
-     "d90": -5.52
+     "d30": -5.06,
+     "d90": -5.53
     },
     "revenue": {
      "growth": 11.85,
-     "psr_ntm": 2.2
+     "psr_ntm": 2.3
     },
     "target": {
      "mean": 25.02778,
-     "upside": 24.7
+     "upside": 17.56
     },
     "next_earnings": {
      "date": "2027-02-12",
@@ -42925,7 +43234,7 @@
      19.15,
      16.33,
      20.32,
-     20.07
+     21.29
     ],
     "per_history": [
      [
@@ -42951,6 +43260,10 @@
      [
       "2026-12-01",
       9
+     ],
+     [
+      "2026-12-02",
+      9.5
      ]
     ],
     "missing": {}
@@ -42961,30 +43274,30 @@
     "ticker": "DUOL",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 151.729996,
-     "date": "2026-11-30",
+     "close": 158.539993,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 7158357188.232727,
-    "market_cap_usd": 7158357188,
+    "market_cap": 7479641023.651428,
+    "market_cap_usd": 7479641024,
     "returns": {
-     "d1": -2.32,
-     "w1": 3.15,
-     "m1": 15.31,
-     "m3": 3.23,
-     "ytd": -13.54
+     "d1": 4.49,
+     "w1": 7.91,
+     "m1": 20.48,
+     "m3": -0.14,
+     "ytd": -9.66
     },
-    "from_high_pct": -27.43,
+    "from_high_pct": -24.17,
     "range_52w": {
      "low": 90.029999,
      "high": 209.080002
     },
     "per": {
-     "ntm": 19.9,
-     "fy0": 22.9,
-     "fy1": 19.7
+     "ntm": 20.8,
+     "fy0": 23.9,
+     "fy1": 20.6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -42993,7 +43306,7 @@
     "eps": {
      "fy0": 6.6292,
      "fy1": 7.7092,
-     "ntm": 7.6175,
+     "ntm": 7.6205,
      "growth": 16.29,
      "currency": "USD"
     },
@@ -43004,11 +43317,11 @@
     },
     "revenue": {
      "growth": 14.26,
-     "psr_ntm": 5.2
+     "psr_ntm": 5.4
     },
     "target": {
      "mean": 155.03833,
-     "upside": 2.18
+     "upside": -2.21
     },
     "next_earnings": {
      "date": "2027-02-26",
@@ -43068,7 +43381,7 @@
      165.31,
      145.02,
      155.34,
-     151.73
+     158.54
     ],
     "per_history": [
      [
@@ -43094,6 +43407,10 @@
      [
       "2026-12-01",
       19.9
+     ],
+     [
+      "2026-12-02",
+      20.8
      ]
     ],
     "missing": {}
@@ -43104,30 +43421,30 @@
     "ticker": "KLAR",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 13.51,
-     "date": "2026-11-30",
+     "close": 14.01,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 5138530667.595242,
-    "market_cap_usd": 5138530668,
+    "market_cap": 5328705744.595242,
+    "market_cap_usd": 5328705745,
     "returns": {
-     "d1": -1.17,
-     "w1": 3.52,
-     "m1": 1.58,
-     "m3": -4.86,
-     "ytd": -53.27
+     "d1": 3.7,
+     "w1": 5.58,
+     "m1": 5.34,
+     "m3": -1.68,
+     "ytd": -51.54
     },
-    "from_high_pct": -58.43,
+    "from_high_pct": -56.89,
     "range_52w": {
      "low": 12.01,
      "high": 32.5
     },
     "per": {
-     "ntm": 31.3,
+     "ntm": 32.1,
      "fy0": null,
-     "fy1": 28.4
+     "fy1": 29.2
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -43135,23 +43452,23 @@
     },
     "eps": {
      "fy0": -0.0533,
-     "fy1": 0.4763,
-     "ntm": 0.4313,
+     "fy1": 0.4803,
+     "ntm": 0.4364,
      "growth": null,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -13.07,
-     "d90": -12.49
+     "d30": -9.7,
+     "d90": -11.56
     },
     "revenue": {
      "growth": 14.63,
      "psr_ntm": 1.1
     },
     "target": {
-     "mean": 19.01304,
-     "upside": 40.73
+     "mean": 19.14348,
+     "upside": 36.64
     },
     "next_earnings": {
      "date": "2027-02-18",
@@ -43211,7 +43528,7 @@
      13.8,
      12.01,
      13.67,
-     13.51
+     14.01
     ],
     "per_history": [
      [
@@ -43237,6 +43554,10 @@
      [
       "2026-12-01",
       31.3
+     ],
+     [
+      "2026-12-02",
+      32.1
      ]
     ],
     "missing": {}
@@ -43247,30 +43568,30 @@
     "ticker": "UPST",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 17.440001,
-     "date": "2026-11-30",
+     "close": 17.57,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 1724967048.342922,
-    "market_cap_usd": 1724967048,
+    "market_cap": 1737825090.875473,
+    "market_cap_usd": 1737825091,
     "returns": {
-     "d1": -0.8,
-     "w1": 2.71,
-     "m1": -24.24,
-     "m3": -40.03,
-     "ytd": -60.12
+     "d1": 0.75,
+     "w1": 4.77,
+     "m1": -23.68,
+     "m3": -35.85,
+     "ytd": -59.82
     },
-    "from_high_pct": -65.6,
+    "from_high_pct": -65.35,
     "range_52w": {
      "low": 15.66,
      "high": 50.700001
     },
     "per": {
-     "ntm": 6.1,
+     "ntm": 6.2,
      "fy0": 9.5,
-     "fy1": 5.9
+     "fy1": 6
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -43279,14 +43600,14 @@
     "eps": {
      "fy0": 1.8436,
      "fy1": 2.9396,
-     "ntm": 2.8465,
+     "ntm": 2.8495,
      "growth": 59.45,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -17.86,
-     "d90": -13.96
+     "d30": -17.85,
+     "d90": -13.95
     },
     "revenue": {
      "growth": 28.81,
@@ -43294,7 +43615,7 @@
     },
     "target": {
      "mean": 30.93333,
-     "upside": 77.37
+     "upside": 76.06
     },
     "next_earnings": {
      "date": "2027-02-09",
@@ -43354,7 +43675,7 @@
      19.56,
      15.66,
      17.58,
-     17.44
+     17.57
     ],
     "per_history": [
      [
@@ -43380,6 +43701,10 @@
      [
       "2026-12-01",
       6.1
+     ],
+     [
+      "2026-12-02",
+      6.2
      ]
     ],
     "missing": {}
@@ -43390,22 +43715,22 @@
     "ticker": "SPOT",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 622.549988,
-     "date": "2026-11-30",
+     "close": 625.150024,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 127949868878.84436,
-    "market_cap_usd": 127949868879,
+    "market_cap": 128484242585.81128,
+    "market_cap_usd": 128484242586,
     "returns": {
-     "d1": 0.35,
-     "w1": 6.28,
-     "m1": 4.91,
-     "m3": 13.71,
-     "ytd": 7.2
+     "d1": 0.42,
+     "w1": 4.24,
+     "m1": 5.34,
+     "m3": 14.89,
+     "ytd": 7.65
     },
-    "from_high_pct": -0.81,
+    "from_high_pct": -0.4,
     "range_52w": {
      "low": 412.75,
      "high": 627.659973
@@ -43422,7 +43747,7 @@
     "eps": {
      "fy0": 11.8587,
      "fy1": 15.2355,
-     "ntm": 14.9487,
+     "ntm": 14.958,
      "growth": 28.48,
      "currency": "EUR"
     },
@@ -43436,8 +43761,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 633.1764,
-     "upside": 1.71
+     "mean": 630.2186,
+     "upside": 0.81
     },
     "next_earnings": {
      "date": "2027-02-09",
@@ -43497,7 +43822,7 @@
      612.63,
      577.03,
      620.38,
-     622.55
+     625.15
     ],
     "per_history": [],
     "missing": {
@@ -43510,30 +43835,30 @@
     "ticker": "CHRW",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 143.679993,
-     "date": "2026-11-30",
+     "close": 145.479996,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 16658492405.538147,
-    "market_cap_usd": 16658492406,
+    "market_cap": 16867187691.56392,
+    "market_cap_usd": 16867187692,
     "returns": {
-     "d1": -2.25,
-     "w1": 4.75,
-     "m1": 15.3,
-     "m3": -4.46,
-     "ytd": -10.62
+     "d1": 1.25,
+     "w1": 3.52,
+     "m1": 16.75,
+     "m3": -1.62,
+     "ytd": -9.5
     },
-    "from_high_pct": -31.39,
+    "from_high_pct": -30.53,
     "range_52w": {
      "low": 124.610001,
      "high": 209.419998
     },
     "per": {
-     "ntm": 19.5,
-     "fy0": 22.6,
-     "fy1": 19.2
+     "ntm": 19.7,
+     "fy0": 22.9,
+     "fy1": 19.5
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -43542,14 +43867,14 @@
     "eps": {
      "fy0": 6.3616,
      "fy1": 7.4683,
-     "ntm": 7.3743,
+     "ntm": 7.3773,
      "growth": 17.4,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
      "d30": -0.07,
-     "d90": -0.13
+     "d90": -0.14
     },
     "revenue": {
      "growth": 6.66,
@@ -43557,7 +43882,7 @@
     },
     "target": {
      "mean": 179.30435,
-     "upside": 24.79
+     "upside": 23.25
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -43617,7 +43942,7 @@
      134.46,
      134,
      146.98,
-     143.68
+     145.48
     ],
     "per_history": [
      [
@@ -43643,6 +43968,10 @@
      [
       "2026-12-01",
       19.5
+     ],
+     [
+      "2026-12-02",
+      19.7
      ]
     ],
     "missing": {}
@@ -43653,29 +43982,29 @@
     "ticker": "JPM",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 322.309998,
-     "date": "2026-11-30",
+     "close": 324.109985,
+     "date": "2026-12-01",
      "currency": "USD"
     },
-    "market_cap": 855929494362.3684,
-    "market_cap_usd": 855929494362,
+    "market_cap": 860709559061.4601,
+    "market_cap_usd": 860709559061,
     "returns": {
-     "d1": -0.2,
-     "w1": 1.78,
-     "m1": -4.37,
-     "m3": -9.87,
-     "ytd": 0.03
+     "d1": 0.56,
+     "w1": 2.21,
+     "m1": -3.84,
+     "m3": -8.69,
+     "ytd": 0.59
     },
-    "from_high_pct": -11.74,
+    "from_high_pct": -11.25,
     "range_52w": {
      "low": 282.839996,
      "high": 365.179993
     },
     "per": {
      "ntm": 12.7,
-     "fy0": 13.5,
+     "fy0": 13.6,
      "fy1": 12.6
     },
     "fy": {
@@ -43684,23 +44013,23 @@
     },
     "eps": {
      "fy0": 23.9132,
-     "fy1": 25.5731,
-     "ntm": 25.4321,
-     "growth": 6.94,
+     "fy1": 25.6804,
+     "ntm": 25.5351,
+     "growth": 7.39,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.21,
-     "d90": 2.2
+     "d30": 0.5,
+     "d90": 2.61
     },
     "revenue": {
-     "growth": 4.58,
+     "growth": 4.91,
      "psr_ntm": 4
     },
     "target": {
-     "mean": 373.65216,
-     "upside": 15.93
+     "mean": 374.125,
+     "upside": 15.43
     },
     "next_earnings": {
      "date": "2027-01-14",
@@ -43760,7 +44089,7 @@
      346.19,
      310.53,
      322.96,
-     322.31
+     324.11
     ],
     "per_history": [
      [
@@ -43786,6 +44115,10 @@
      [
       "2026-12-01",
       12.7
+     ],
+     [
+      "2026-12-02",
+      12.7
      ]
     ],
     "missing": {}
@@ -43796,7 +44129,7 @@
     "ticker": "017670.KS",
     "sector": "telecom",
     "watch": false,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
      "close": 67100,
      "date": "2026-12-01",
@@ -43826,24 +44159,24 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 6430.5005,
-     "fy1": 6635.7803,
-     "ntm": 6618.908,
-     "growth": 3.19,
+     "fy0": 6430.292,
+     "fy1": 6651.8716,
+     "ntm": 6633.6596,
+     "growth": 3.45,
      "currency": "KRW"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 3.2,
-     "d90": 3.87
+     "d30": 2.99,
+     "d90": 4.31
     },
     "revenue": {
-     "growth": 2.17,
+     "growth": 2.19,
      "psr_ntm": 0.8
     },
     "target": {
-     "mean": 108058.336,
-     "upside": 61.04
+     "mean": 107683.336,
+     "upside": 60.48
     },
     "next_earnings": {
      "date": "2027-02-04",
@@ -43985,6 +44318,10 @@
      [
       "2026-12-01",
       10.1
+     ],
+     [
+      "2026-12-02",
+      10.1
      ]
     ],
     "missing": {}
@@ -43995,30 +44332,30 @@
     "ticker": "2454.TW",
     "sector": "extra",
     "watch": true,
-    "snapshot_date": "2026-12-01",
+    "snapshot_date": "2026-12-02",
     "price": {
-     "close": 3995,
-     "date": "2026-11-30",
+     "close": 4160,
+     "date": "2026-12-01",
      "currency": "TWD"
     },
     "market_cap": 6644060059520,
     "market_cap_usd": 201413893944,
     "returns": {
-     "d1": 8.56,
-     "w1": 8.41,
-     "m1": 2.04,
-     "m3": 0.25,
-     "ytd": 179.37
+     "d1": 4.13,
+     "w1": 2.72,
+     "m1": 6.26,
+     "m3": -3.59,
+     "ytd": 190.91
     },
-    "from_high_pct": -24.41,
+    "from_high_pct": -21.29,
     "range_52w": {
      "low": 1380,
      "high": 5285
     },
     "per": {
-     "ntm": 26.9,
-     "fy0": 54.7,
-     "fy1": 25.7
+     "ntm": 28,
+     "fy0": 56.9,
+     "fy1": 26.8
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -44027,13 +44364,13 @@
     "eps": {
      "fy0": 73.0983,
      "fy1": 155.3475,
-     "ntm": 148.3619,
+     "ntm": 148.5873,
      "growth": 112.52,
      "currency": "TWD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -0.54,
+     "d30": -0.57,
      "d90": 7.21
     },
     "revenue": {
@@ -44042,7 +44379,7 @@
     },
     "target": {
      "mean": 6132.654,
-     "upside": 53.51
+     "upside": 47.42
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -44102,7 +44439,7 @@
      4120,
      3350,
      3680,
-     3995
+     4160
     ],
     "per_history": [
      [
@@ -44176,6 +44513,10 @@
      [
       "2026-12-01",
       26.9
+     ],
+     [
+      "2026-12-02",
+      28
      ]
     ],
     "missing": {}
