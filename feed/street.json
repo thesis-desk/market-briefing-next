@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 4,
+   "value": 3,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 143
+   "items": 141
   },
   "market": {
    "value": -9,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 101
+   "items": 99
   },
   "by_group": [
    {
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -39,
+    "ai_tech": -41,
     "ai_tech_orgs": 10,
     "market": -40,
     "market_orgs": 8
@@ -126,7 +126,7 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 24
+     "n": 23
     },
     {
      "tag": "자금 조달·신용",
@@ -142,7 +142,7 @@
     },
     {
      "tag": "수요·채택",
-     "n": 8
+     "n": 7
     },
     {
      "tag": "정책·지정학",
@@ -154,7 +154,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 2
+     "n": 1
     }
    ],
    "optimism": [
