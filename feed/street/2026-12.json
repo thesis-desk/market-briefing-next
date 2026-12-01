@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-01T11:22:05+09:00",
+ "updated_kst": "2026-12-01T14:18:14+09:00",
  "items": [
   {
    "id": "blackrock-ai-investing-what-s-driving-the-next-phase-of-th",
@@ -98,6 +98,36 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "burry-michael-burry-sees-more-pain-ahead-if-nvidia-chi",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry, 엔비디아 칩 임대료가 정말 붕괴 중이라면 고통이 더 이어질 것으로 봐: '가격이 따라잡아야 할 부분이 있다'",
+   "title_orig": "Michael Burry sees more pain ahead if Nvidia chip rental rates really are collapsing: 'Prices have some catching up to do'",
+   "url": "https://www.msn.com/en-us/money/economy/michael-burry-sees-more-pain-ahead-if-nvidia-chip-rental-rates-really-are-collapsing-prices-have-some-catching-up-to-do/ar-AA2iAOkm",
+   "outlet": "Benzinga on MSN",
+   "published_kst": "2026-12-01T04:07:15+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "Michael Burry는 엔비디아 AI 칩의 임대료가 급락했다는 보도가 사실이라면 가격이 더 조정받아야 한다고 X에 게시했다. 칩 임대 가격 하락에 따른 추가 하락 압력을 시사한 것이다.",
+   "points": [
+    "엔비디아 AI 칩 임대료가 급락했다는 보도가 사실이라면 가격이 더 조정(하락)되어야 할 여지가 있다고 월요일 X 게시글에서 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "morgan-stanley-morgan-stanley-says-correction-is-over-calls-it",
