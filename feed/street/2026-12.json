@@ -1,8 +1,42 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-02T11:23:06+09:00",
+ "updated_kst": "2026-12-02T14:34:02+09:00",
  "items": [
+  {
+   "id": "doubleline-robert-cohen-a-renaissance-of-security-selection",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Robert Cohen",
+   "kind": "publication",
+   "title": "Robert Cohen: 종목 선별의 르네상스 | Bloomberg의 The Credit Edge",
+   "title_orig": "Robert Cohen: A Renaissance of Security Selection | Bloomberg’s The Credit Edge",
+   "url": "https://www.youtube.com/watch?v=JG-0h8Tl7hM",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-02T12:50:57+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "Cohen은 1년 전 AI 부채 조달 열기를 경고했지만, 스프레드가 크게 벌어진 지금은 가격이 위험을 반영한다며 '강세론자에 가깝다'고 말한다. 현금흐름이 탄탄한 하이퍼스케일러 채권은 싸다고 보고, 코어위브 같은 투기적 네오클라우드는 피한다. 시장 전반은 이미 타이트해 큰 거시 매매는 없다고 보고, 섹터 베팅보다 종목 선별을 강조한다.",
+   "points": [
+    "재조정을 거쳐 대부분의 자산이 적정가 이상으로 싸게 가격에 반영돼, 과거 약세 입장에서 건설적 입장으로 바뀌었다.",
+    "우량 하이퍼스케일러는 AA급 위험에 BBB 스프레드를 받을 수 있어 단기 매매가 아닌 장기 투자로 매력적이다.",
+    "코어위브 무담보채는 GPU 노후화 위험과 자본구조의 지속 가능성이 불분명해 투기적 한계를 넘었다고 본다.",
+    "거시 테마 베팅보다 종목별 신용 분석이 전략이어야 하며, 이는 주식과 신용 모두에 해당한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-can-robots-make-america-build-again",
    "group": "투자은행",
@@ -40,6 +74,46 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "burry-michael-burry-warns-the-stock-market-is-obviousl-2",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry, 주식시장이 '분명히' 2008년식 폭락의 1단계에 있다고 경고 — 2단계까지 6~9개월 남아",
+   "title_orig": "Michael Burry warns the stock market is 'obviously' in the first stage of a 2008-style crash — with just 6 to 9 months to go until stage 2",
+   "url": "https://www.msn.com/en-us/money/economy/michael-burry-warns-the-stock-market-is-obviously-in-the-first-stage-of-a-2008-style-crash-with-just-6-to-9-months-to-go-until-stage-2/ar-AA2iFkNL",
+   "outlet": "Moneywise on MSN",
+   "published_kst": "2026-12-02T01:30:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -2
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "밸류에이션"
+   ],
+   "summary": "Burry는 주식시장이 2000년과 2008년처럼 붕괴 전 '부정' 단계에 있으며 이 단계가 6~9개월 지속된다고 주장했다. 그는 타임라인을 앞당기고 있다며 Nvidia, Palantir, Micron 풋옵션으로 공매도 포지션의 레버리지를 키우려 한다. 또한 칩 개발 속도와 데이터센터 수명의 불일치, 하이퍼스케일러의 3조 달러 장부 외 약정을 들어 AI 붐이 힘을 잃을 것으로 본다.",
+   "points": [
+    "주식시장은 분명히 슬픔의 첫 단계인 '부정' 단계에 있으며, 2000년과 2008년의 사례에 따르면 이 단계는 6~9개월 지속된다고 X에 썼다.",
+    "근본적으로 자신은 타임라인을 앞당기고 있으며, 그래서 공매도 포지션에 더 많은 레버리지를 쓰고 싶다고 말했다. 타임라인이 더 좋아지면 레버리지를 쓰기가 더 받아들일 만해진다는 것이다.",
+    "주식 공매도를 Nvidia, Palantir, Micron 포지션에 대한 풋옵션으로 바꿨으며, 이 옵션들은 내년 중 서로 다른 시점에 만기가 된다고 말했다.",
+    "AI 붐이 힘을 잃을 것으로 본다고 말했다. 근거는 빠른 칩 개발 속도와 데이터센터의 긴 수명 사이의 불일치다.",
+    "AI 설비 확충을 주도하는 하이퍼스케일러들이 재무상태표에 반영되지 않은 3조 달러 규모의 재무적 약정을 안고 있다고 지적했다."
+   ],
+   "evidence": [
+    {
+     "ko": "주식시장은 분명히 슬픔의 첫 단계인 '부정' 단계에 있으며, 2000년과 2008년의 사례에 따르면 이 단계는 6~9개월 지속된다고 X에 썼다.",
+     "orig": "The stock market is quite obviously in its first stage of grief, denial,” Burry recently wrote on X. “Per 2000 and 2008, this stage lasts 6-9 months."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "carlyle-carlyle-warns-concentrated-ai-credit-bets-could",

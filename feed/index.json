@@ -1,7 +1,84 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T11:31:14+09:00",
+ "generated_kst": "2026-12-02T14:41:00+09:00",
  "reports": [
+  {
+   "slug": "doubleline-robert-cohen-a-renaissance-of-security-selection",
+   "type": "article",
+   "title": "DoubleLine 로버트 코언 : AI 회사채는 이제 위험만큼 값이 매겨졌다, 이제는 종목 선별의 시대",
+   "companies": [
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Alphabet",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Oracle",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "CoreWeave",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "event": "Bloomberg The Credit Edge 팟캐스트 출연",
+   "published_kst": "2026-12-02T14:41:00+09:00",
+   "revised_kst": "2026-12-02T14:41:00+09:00",
+   "revision": 1,
+   "summary": "1년 전 AI 부채 과열을 경고했던 코언이 재평가 이후 입장을 바꿨다. AA 하이퍼스케일러 채권은 싸고 SpaceX·오라클은 하이일드로 보면 값이 맞는다고 보며, CoreWeave 무담보채와 네오클라우드, 약한 임차인·높은 건설 위험의 데이터센터만 선 밖에 남겼다. 하이퍼스케일러 채권이 신용 위험이 아니라 공급 불확실성 때문에 싸다는 논리는 설득력이 있지만, 같은 불확실성이 스프레드를 더 넓힐 수 있다는 점은 코언도 인정한다.",
+   "path": "reports/doubleline-robert-cohen-a-renaissance-of-security-selection.json"
+  },
+  {
+   "slug": "marvell-3q27-earnings",
+   "type": "earnings",
+   "title": "Marvell 3Q27 실적발표 : FY28 $22B로 재상향, 스케일업은 이더넷으로",
+   "companies": [
+    {
+     "name": "Marvell",
+     "ticker": "MRVL"
+    }
+   ],
+   "event": "3Q27 실적 발표",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T14:30:28+09:00",
+   "revised_kst": "2026-12-02T14:30:28+09:00",
+   "revision": 1,
+   "summary": "3Q27 매출은 가이던스 중앙과 거의 같았다. 이번 분기의 무게는 전망에 있다. 4Q $3.9B, FY28 매출 $22B 초과, non-GAAP EPS $9 근접은 모두 발표 전 컨센서스(FY28 매출 $19.83B, EPS $7.39)를 크게 웃돈다. 남은 변수는 통신·기타의 약세, 4Q 영업비용 급증, Lumentum 합병의 실행이다.",
+   "path": "reports/marvell-3q27-earnings.json"
+  },
+  {
+   "slug": "sixsigma-cfo-ubs",
+   "type": "article",
+   "title": "식스시그마 : 엔비디아 수요·경쟁력은 그대로, 흔들리는 것은 고객 인증을 기다리는 출하",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026 엔비디아 대담",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T14:18:22+09:00",
+   "revised_kst": "2026-12-02T14:18:22+09:00",
+   "revision": 1,
+   "summary": "크레스 CFO의 답은 수요·경쟁력 유지라는 주장에 머물고, 인증 대기가 출하에 미칠 규모와 시점은 숫자로 나오지 않았다. 채널의 결론은 대체로 맞지만, 마진 하향과 SEC 조사까지 '출하 하나'로 좁혀 읽으면 위험을 덜 보게 된다(해석).",
+   "path": "reports/sixsigma-cfo-ubs.json"
+  },
   {
    "slug": "reinvent-2026-amzn",
    "type": "interview",
@@ -10389,11 +10466,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-02T11:23:06+09:00",
+  "updated_kst": "2026-12-02T14:34:02+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-02T11:19:47+09:00",
+  "updated_kst": "2026-12-02T14:19:53+09:00",
   "path": "calendar.json"
  },
  "watch": {

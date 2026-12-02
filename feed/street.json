@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-02T11:23:06+09:00",
+ "updated_kst": "2026-12-02T14:34:02+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 5,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 143
+   "items": 144
   },
   "market": {
    "value": -9,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 99
+   "items": 101
   },
   "by_group": [
    {
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 4,
+    "ai_tech": 8,
     "ai_tech_orgs": 5,
     "market": 3,
     "market_orgs": 6
@@ -54,9 +54,9 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -38,
+    "ai_tech": -39,
     "ai_tech_orgs": 10,
-    "market": -33,
+    "market": -36,
     "market_orgs": 7
    },
    {
@@ -112,10 +112,10 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -10,
-    "ai_tech_orgs": 20,
-    "market": -7,
-    "market_orgs": 15
+    "ai_tech": -8,
+    "ai_tech_orgs": 21,
+    "market": -11,
+    "market_orgs": 16
    }
   ],
   "args": {
@@ -126,7 +126,7 @@
     },
     {
      "tag": "자금 조달·신용",
-     "n": 25
+     "n": 26
     },
     {
      "tag": "밸류에이션",
@@ -164,11 +164,11 @@
     },
     {
      "tag": "투자 회수",
-     "n": 27
+     "n": 28
     },
     {
      "tag": "밸류에이션",
-     "n": 21
+     "n": 22
     },
     {
      "tag": "경쟁·해자",
@@ -180,7 +180,7 @@
     },
     {
      "tag": "자금 조달·신용",
-     "n": 13
+     "n": 14
     },
     {
      "tag": "정책·지정학",
@@ -192,13 +192,47 @@
     },
     {
      "tag": "쏠림",
-     "n": 6
+     "n": 7
     }
    ]
   },
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "doubleline-robert-cohen-a-renaissance-of-security-selection",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Robert Cohen",
+   "kind": "publication",
+   "title": "Robert Cohen: 종목 선별의 르네상스 | Bloomberg의 The Credit Edge",
+   "title_orig": "Robert Cohen: A Renaissance of Security Selection | Bloomberg’s The Credit Edge",
+   "url": "https://www.youtube.com/watch?v=JG-0h8Tl7hM",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-02T12:50:57+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "Cohen은 1년 전 AI 부채 조달 열기를 경고했지만, 스프레드가 크게 벌어진 지금은 가격이 위험을 반영한다며 '강세론자에 가깝다'고 말한다. 현금흐름이 탄탄한 하이퍼스케일러 채권은 싸다고 보고, 코어위브 같은 투기적 네오클라우드는 피한다. 시장 전반은 이미 타이트해 큰 거시 매매는 없다고 보고, 섹터 베팅보다 종목 선별을 강조한다.",
+   "points": [
+    "재조정을 거쳐 대부분의 자산이 적정가 이상으로 싸게 가격에 반영돼, 과거 약세 입장에서 건설적 입장으로 바뀌었다.",
+    "우량 하이퍼스케일러는 AA급 위험에 BBB 스프레드를 받을 수 있어 단기 매매가 아닌 장기 투자로 매력적이다.",
+    "코어위브 무담보채는 GPU 노후화 위험과 자본구조의 지속 가능성이 불분명해 투기적 한계를 넘었다고 본다.",
+    "거시 테마 베팅보다 종목별 신용 분석이 전략이어야 하며, 이는 주식과 신용 모두에 해당한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-can-robots-make-america-build-again",
    "group": "투자은행",
@@ -236,6 +270,46 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "burry-michael-burry-warns-the-stock-market-is-obviousl-2",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry, 주식시장이 '분명히' 2008년식 폭락의 1단계에 있다고 경고 — 2단계까지 6~9개월 남아",
+   "title_orig": "Michael Burry warns the stock market is 'obviously' in the first stage of a 2008-style crash — with just 6 to 9 months to go until stage 2",
+   "url": "https://www.msn.com/en-us/money/economy/michael-burry-warns-the-stock-market-is-obviously-in-the-first-stage-of-a-2008-style-crash-with-just-6-to-9-months-to-go-until-stage-2/ar-AA2iFkNL",
+   "outlet": "Moneywise on MSN",
+   "published_kst": "2026-12-02T01:30:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -2
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "밸류에이션"
+   ],
+   "summary": "Burry는 주식시장이 2000년과 2008년처럼 붕괴 전 '부정' 단계에 있으며 이 단계가 6~9개월 지속된다고 주장했다. 그는 타임라인을 앞당기고 있다며 Nvidia, Palantir, Micron 풋옵션으로 공매도 포지션의 레버리지를 키우려 한다. 또한 칩 개발 속도와 데이터센터 수명의 불일치, 하이퍼스케일러의 3조 달러 장부 외 약정을 들어 AI 붐이 힘을 잃을 것으로 본다.",
+   "points": [
+    "주식시장은 분명히 슬픔의 첫 단계인 '부정' 단계에 있으며, 2000년과 2008년의 사례에 따르면 이 단계는 6~9개월 지속된다고 X에 썼다.",
+    "근본적으로 자신은 타임라인을 앞당기고 있으며, 그래서 공매도 포지션에 더 많은 레버리지를 쓰고 싶다고 말했다. 타임라인이 더 좋아지면 레버리지를 쓰기가 더 받아들일 만해진다는 것이다.",
+    "주식 공매도를 Nvidia, Palantir, Micron 포지션에 대한 풋옵션으로 바꿨으며, 이 옵션들은 내년 중 서로 다른 시점에 만기가 된다고 말했다.",
+    "AI 붐이 힘을 잃을 것으로 본다고 말했다. 근거는 빠른 칩 개발 속도와 데이터센터의 긴 수명 사이의 불일치다.",
+    "AI 설비 확충을 주도하는 하이퍼스케일러들이 재무상태표에 반영되지 않은 3조 달러 규모의 재무적 약정을 안고 있다고 지적했다."
+   ],
+   "evidence": [
+    {
+     "ko": "주식시장은 분명히 슬픔의 첫 단계인 '부정' 단계에 있으며, 2000년과 2008년의 사례에 따르면 이 단계는 6~9개월 지속된다고 X에 썼다.",
+     "orig": "The stock market is quite obviously in its first stage of grief, denial,” Burry recently wrote on X. “Per 2000 and 2008, this stage lasts 6-9 months."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "carlyle-carlyle-warns-concentrated-ai-credit-bets-could",
@@ -11828,42 +11902,6 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "gundlach-i-just-want-out-billionaire-investor-jeffrey-gun",
-   "group": "투자 거장",
-   "org": "DoubleLine Capital",
-   "person": "Jeffrey Gundlach",
-   "kind": "report",
-   "title": "나는 빠지고 싶다: 2007년 주택시장 붕괴를 예견한 억만장자 투자자 Jeffrey Gundlach, AI 주식은 거의 갖지 말아야 한다고 말하다",
-   "title_orig": "I just want out: Billionaire investor Jeffrey Gundlach, who called the housing bust in 2007, says you should have almost nothing in AI stocks",
-   "url": "https://www.msn.com/en-us/money/top-stocks/i-just-want-out-billionaire-investor-jeffrey-gundlach-who-called-the-housing-bust-in-2007-says-you-should-have-almost-nothing-in-ai-stocks/ar-AA2gAJVV",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-02T13:30:00+09:00",
-   "stance": {
-    "ai_tech": -2,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "Gundlach은 AI에 대한 서사가 낙관에서 우려로 바뀌고 있는데도 밸류에이션이 매우 높다며 AI 주식에서 빠지겠다고 밝혔다. AI 경쟁의 패자가 나오면서 위험자산이 크게 하락할 것으로 보고, 전량 매도나 공매도는 하지 않되 AI와 무관한 균등가중 주식, 채권, 실물자산 중심으로 구성할 것을 권한다. 내년 중 인플레이션이나 공급 충격이 올 가능성도 언급했다.",
-   "points": [
-    "과거에는 다른 형태의 주식 상품을 통해 AI를 일부 보유하는 것이 전혀 문제없다고 생각했다. 그러나 AI의 능력에 대한 우려와 속도 조절 요구가 나오는 지금은 \"나는 빠지고 싶다\"고 말했다.",
-    "어떤 것이 잘 굴러가고 사람들의 믿음이 크며 돈도 많이 벌리는 와중에, 서사가 \"이것이 우리 모두를 죽일 것\"이라는 식으로 상당히 급격하게 바뀌는 것은 다소 이상한 행태라고 말했다.",
-    "분위기가 \"긍정적인 면을 보자\"에서 \"잠깐, 모든 게 완벽하지는 않다\"로 바뀌었고 지금이 바로 그 지점인데, 이를 매우 높은 밸류에이션 상태에서 겪고 있다고 말했다.",
-    "AI라는 성배를 향한 경쟁에서 낙오자와 패자가 나올 것이고 반드시 그렇게 될 것이며, 이것이 위험자산의 다음 번 매우 큰 하락으로 이어질 것이라고 말했다.",
-    "전부 팔지는 않고 어떤 것도 공매도하지 않았지만, 가장 큰 타격을 입을 영역에서 점점 더 멀어지고 싶다고 말했다.",
-    "내년 중 인플레이션 충격이든 공급 충격이든 어떤 형태로든 충격이 오지 않는다면 놀랄 것이라고 말했다.",
-    "이제 주식에는 30%를 배분하되, 시가총액 가중이 아니라 균등가중 Fortune 500 지수만 권한다고 밝혔다. 이렇게 하면 포트폴리오에서 AI 비중이 거의 없어지며, 자신이 권하는 모든 것은 AI 노출과 완전히 분리되어 있다고 설명했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
