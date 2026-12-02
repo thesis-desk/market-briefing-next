@@ -1,7 +1,95 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T03:04:24+09:00",
+ "generated_kst": "2026-12-03T05:38:00+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-intc",
+   "type": "interview",
+   "title": "인텔 CFO 데이브 진스너 (UBS Global Technology and AI Conference 2026) : 공급이 결정하는 2027년 데이터센터, CAPEX 급증과 자금 조달",
+   "companies": [
+    {
+     "name": "인텔",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-03T05:38:00+09:00",
+   "revised_kst": "2026-12-03T05:38:00+09:00",
+   "revision": 1,
+   "summary": "인텔은 2027년 데이터센터 매출을 수요가 아니라 공급이 결정하는 하반기 집중의 해로 규정했다. 급증하는 CAPEX와 현금 소진은 추가 자금 조달 없이 감당할 수 있다고 밝혔고, 주식 발행은 파운드리 고객의 전략적 지분 투자에만 열어 뒀다. 1분기는 DCAI 재고 고갈, PC 재고 조정, 이스라엘 사고 영향이 겹치는 저점이 될 가능성이 높다. 하반기 회복은 Intel 3 증설과 기판 공급이라는 실행 변수에 달려 있다.",
+   "path": "reports/ubs-tech-2026-intc.json"
+  },
+  {
+   "slug": "ubs-tech-2026-cdns",
+   "type": "interview",
+   "title": "아니루드 데브간 케이던스 CEO (UBS Global Technology and AI Conference 2026) : R&D 연동 수요, 반복 매출 가속, 에이전틱 AI 가격 모델",
+   "companies": [
+    {
+     "name": "케이던스",
+     "ticker": "CDNS"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-03T05:33:24+09:00",
+   "revised_kst": "2026-12-03T05:33:24+09:00",
+   "revision": 1,
+   "summary": "데브간 CEO는 케이던스의 수요가 칩 판매가 아니라 고객의 칩 설계 R&D에 묶여 있어 데이터센터 투자가 조정돼도 견딘다고 주장했다. 근거로 반복 매출 성장률이 11%에서 18%로 오른 점과 내년 영업이익률 상승 전망을 내놓았다. 주장의 방향은 수치와 맞지만, 에이전트 가격 모델의 규모와 하이퍼스케일러 투자 조정 시의 민감도는 숫자로 답하지 않았다.",
+   "path": "reports/ubs-tech-2026-cdns.json"
+  },
+  {
+   "slug": "nvidia-dev-run-low-latency-quantum-workloads-on-nvidia-groq",
+   "type": "article",
+   "title": "NVIDIA Technical Blog : 실행 일정을 컴파일 때 고정하는 Groq 3 LPU로 양자 오류정정을 마이크로초 단위에 디코딩한다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T05:24:16+09:00",
+   "revised_kst": "2026-12-03T05:24:16+09:00",
+   "revision": 1,
+   "summary": "NVIDIA가 저지연 AI 추론용으로 설계한 Groq 3 LPX를 양자 오류정정(QEC) 실시간 디코딩에 적용한 글이다. 시뮬레이션 노이즈 모델 기준으로 정확도는 기존 디코더와 같거나 낫고 지연은 크게 줄었다는 첫 실험 결과를 냈다. 다만 QPU와 주고받는 전체 지연, 실제 장비 데이터, 고객·매출 연결은 아직 보이지 않는다. NVIDIA에는 약한 호재로 보지만 실적 영향을 따질 근거는 없다.",
+   "path": "reports/nvidia-dev-run-low-latency-quantum-workloads-on-nvidia-groq.json"
+  },
+  {
+   "slug": "openai-the-demand-for-frontier-intelligence",
+   "type": "article",
+   "title": "OpenAI : 기업 사용자는 7개월 새 대형 추론 모델을 3배 넘게 더 자주 쓰고, 성능이 더 오른 부서일수록 더 빨리 옮겨 갔다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T05:20:29+09:00",
+   "revised_kst": "2026-12-03T05:20:29+09:00",
+   "revision": 1,
+   "summary": "OpenAI가 자사 기업 사용자 로그로 '능력이 오를수록 프런티어 모델 수요가 늘어난다'는 그림을 제시했다. 사용 비중이 커졌다는 사실은 뚜렷하다. 반면 성능 향상이 수요를 이끈다는 고리는 19개 부서, 상관계수 0.34로 통계적 근거가 약하다. 매출·토큰·컴퓨트 수치가 없어 실적이나 종목 판단으로 바로 옮길 수는 없다.",
+   "path": "reports/openai-the-demand-for-frontier-intelligence.json"
+  },
+  {
+   "slug": "dwarkesh-no-internal-external-gap",
+   "type": "interview",
+   "title": "Dwarkesh Patel 단독 발언 : 내부 모델 공개 의무화와 RSI 대기 기간 수정안",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T05:17:53+09:00",
+   "revised_kst": "2026-12-03T05:17:53+09:00",
+   "revision": 1,
+   "summary": "Dwarkesh Patel은 Dario Amodei가 제안한 RSI 대기 기간에 조건 하나를 더하자고 주장한다. 대기 기간 동안 그 모델을 대중에게 공개 배포해야 한다는 조건이다. 투자 관점에서 쓸 만한 것은 그 근거로 든 두 가지다. 하나는 랩 내부 사용 비중이 급증했다는 2차 인용 수치이고, 다른 하나는 'AI 랩이 유틸리티가 되느냐, 모든 업종을 먹는 단일 회사가 되느냐'라는 갈림길이다. 둘 다 응용 계층의 가치 전제를 가르는 변수다.",
+   "path": "reports/dwarkesh-no-internal-external-gap.json"
+  },
   {
    "slug": "nvidia-dev-reduce-decision-model-latency-for-agent-security",
    "type": "article",
