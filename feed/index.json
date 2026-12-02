@@ -1,7 +1,25 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T20:16:33+09:00",
+ "generated_kst": "2026-12-02T23:15:20+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-d-ceo-ubs",
+   "type": "article",
+   "title": "식스시그마 : 마이크론은 5년 계약과 EUV 장벽 덕에 중국 D램 점유율 확대에도 이익이 버틴다",
+   "companies": [
+    {
+     "name": "마이크론",
+     "ticker": null
+    }
+   ],
+   "event": "UBS 30th Annual Global Technology and AI Conference",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T23:14:45+09:00",
+   "revised_kst": "2026-12-02T23:14:45+09:00",
+   "revision": 1,
+   "summary": "마이크론 경영진은 5년 장기 계약(최저가 마진이 과거 최고 마진 이상)과 1감마부터 필수가 된 EUV를 근거로 중국 위협을 낮게 본다. 다만 계약의 가격 조항 상세와 중국의 EUV 우회 가능성은 대담에서 검증되지 않았고, 해설 채널의 결론은 경영진 발언보다 한 걸음 더 나아간다.",
+   "path": "reports/sixsigma-d-ceo-ubs.json"
+  },
   {
    "slug": "ubs-tech-2026-wdc",
    "type": "interview",
@@ -5545,6 +5563,24 @@
    "path": "reports/semianalysis-spacex-ai-cloud.json"
   },
   {
+   "slug": "krafton-3q26-earnings",
+   "type": "earnings",
+   "title": "KRAFTON 3Q26 실적발표 : 영업이익률 23%로 후퇴, 자사주 7천억 원을 첫해에 채운다",
+   "companies": [
+    {
+     "name": "KRAFTON",
+     "ticker": "259960.KS"
+    }
+   ],
+   "event": "3Q26 실적 발표",
+   "event_date": "2026-11-10",
+   "published_kst": "2026-11-10T21:00:00+09:00",
+   "revised_kst": "2026-12-02T23:15:20+09:00",
+   "revision": 1,
+   "summary": "3Q26 매출 9,714억 원(+11.6%)은 ADK 편입분이 받쳤습니다. ADK를 뺀 매출은 줄었고 영업이익률은 23.2%까지 내려갔으며, 외화 손실로 2분기 연속 순손실을 냈습니다. 대신 4분기 자사주 3,000억 원 매입을 결정해 3개년 정책의 최소치 7,000억 원을 첫해에 채웠습니다. 2027년 신작과 10주년 콘텐츠가 나오기 전까지 이익 하락을 주주환원이 받치는 구도입니다.",
+   "path": "reports/krafton-3q26-earnings.json"
+  },
+  {
    "slug": "softbank-2q27-earnings",
    "type": "earnings",
    "title": "SoftBank Group 2Q27 실적발표 : 발전설비 손실 ¥0.6T, 브리지 대출 조기 졸업",
@@ -7597,6 +7633,24 @@
    "path": "reports/cognizant-2q26-earnings.json"
   },
   {
+   "slug": "krafton-2q26-earnings",
+   "type": "earnings",
+   "title": "KRAFTON 2Q26 실적발표 : 서브노티카 2로 PC 매출 2.5배, 영업외 손실로 분기 순손실",
+   "companies": [
+    {
+     "name": "KRAFTON",
+     "ticker": "259960.KS"
+    }
+   ],
+   "event": "2Q26 실적 발표",
+   "event_date": "2026-07-29",
+   "published_kst": "2026-07-29T21:00:00+09:00",
+   "revised_kst": "2026-12-02T23:02:57+09:00",
+   "revision": 1,
+   "summary": "2Q26에는 서브노티카 2 얼리 액세스(22일 만에 500만 장)로 PC 매출이 분기 최초로 5천억 원을 넘었고, 상반기 PUBG 프랜차이즈도 +25% 성장했다. 반면 영업이익률은 약 32%로 1분기(41.0%)보다 9%p 낮아졌고, 언노운 월즈 관련 영업외 손실 3,167억 원 때문에 분기 순손실 299억 원을 냈다. 성장축은 둘로 늘었지만 이익의 질은 흐려진 분기다.",
+   "path": "reports/krafton-2q26-earnings.json"
+  },
+  {
    "slug": "lam-research-4q26-earnings",
    "type": "earnings",
    "title": "Lam Research 4Q26 실적발표 : NAND 매출 두 배, 장기 마진 목표 상향",
@@ -8819,6 +8873,24 @@
    "revision": 1,
    "summary": "1분기 고정환율 성장 11.0%는 직전 분기에 회사가 낸 1분기 전망 상단(9.5%)을 넘었고, 인수 효과를 뺀 유기 성장도 4분기 약 4%에서 약 4.5%로 높아졌다. 그런데도 연간 목표를 유지해 하반기 유기 성장이 1%대로 떨어지는 그림이 남았다. 핵심 사업인 Applications & Technology의 둔화와 마진 개선의 하반기 쏠림이 다음 확인 대상이다.",
    "path": "reports/capgemini-1q26-earnings.json"
+  },
+  {
+   "slug": "krafton-1q26-earnings",
+   "type": "earnings",
+   "title": "KRAFTON 1Q26 실적발표 : PUBG 분기 1조 돌파, ADK 편입으로 외형은 커지고 마진은 낮아짐",
+   "companies": [
+    {
+     "name": "KRAFTON",
+     "ticker": "259960.KS"
+    }
+   ],
+   "event": "1Q26 실적 발표",
+   "event_date": "2026-04-30",
+   "published_kst": "2026-04-30T21:00:00+09:00",
+   "revised_kst": "2026-12-02T22:45:39+09:00",
+   "revision": 1,
+   "summary": "PUBG IP 매출만으로 분기 1조 원을 넘어 매출과 영업이익이 모두 사상 최대였다. 다만 ADK 연결과 일회성 퇴직 비용 때문에 영업이익률은 1년 전 약 52%에서 41%로 내려왔다. 2분기는 정량 가이던스 없이 4월 트래픽과 콜라보 지표만으로 자신감을 보였으므로, 이번 분기가 구조적 성장인지는 2분기 PUBG 매출로 확인해야 한다.",
+   "path": "reports/krafton-1q26-earnings.json"
   },
   {
    "slug": "naver-1q26-earnings",
@@ -10171,6 +10243,24 @@
    "path": "reports/upstart-4q25-earnings.json"
   },
   {
+   "slug": "krafton-4q25-earnings",
+   "type": "earnings",
+   "title": "크래프톤 4Q25 실적발표 : 일회성에 묻힌 분기 이익, 3년 1조 환원",
+   "companies": [
+    {
+     "name": "KRAFTON",
+     "ticker": "259960.KS"
+    }
+   ],
+   "event": "4Q25 실적 발표",
+   "event_date": "2026-02-09",
+   "published_kst": "2026-02-09T21:00:00+09:00",
+   "revised_kst": "2026-12-02T22:54:24+09:00",
+   "revision": 1,
+   "summary": "ADK 편입으로 4Q 매출은 전년 동기 대비 49% 늘었지만, ADK·일회성을 뺀 본업에서도 비용이 매출보다 빨리 늘었고 일회성 비용과 투자자산 손상이 겹쳐 분기 순손실로 돌아섰다. 이익의 질은 약해졌고, 상장 후 첫 배당을 포함한 3년 1조 원 이상 환원이 이번 발표의 주주 메시지다.",
+   "path": "reports/krafton-4q25-earnings.json"
+  },
+  {
    "slug": "naver-4q25-earnings",
    "type": "earnings",
    "title": "NAVER 4Q25 실적발표 : 커머스가 성장을 끌고, 2026년은 배송·AI 투자로 비용이 는다",
@@ -10932,7 +11022,7 @@
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-02T14:19:53+09:00",
+  "updated_kst": "2026-12-02T22:28:59+09:00",
   "path": "calendar.json"
  },
  "watch": {
