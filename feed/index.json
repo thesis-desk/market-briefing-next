@@ -1,7 +1,115 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T15:40:15+09:00",
+ "generated_kst": "2026-12-02T16:17:36+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-nvda",
+   "type": "interview",
+   "title": "콜렛 크레스 (UBS Global Technology and AI Conference 2026) : 경영 공백 뒤의 75% 성장 가이던스와 수출통제·마진·자본환원",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:17:36+09:00",
+   "revised_kst": "2026-12-02T16:17:36+09:00",
+   "revision": 1,
+   "summary": "임시 CEO를 겸했던 CFO 콜렛 크레스는 수요, FY2028 매출 75% 성장 가이던스, 로드맵, 마진 구조가 모두 그대로라고 거듭 말했다. 그러나 수출통제 이후의 수요 규모, SEC 조사 범위, 10-Q에 들어갈 중국 관련 위험 요인과 조사 기간, 네오클라우드 금융을 줄일지에는 답하지 않았다. 수요 쪽 근거는 확인됐고, 거버넌스와 규제 쪽 불확실성은 그대로 남았다.",
+   "path": "reports/ubs-tech-2026-nvda.json"
+  },
+  {
+   "slug": "ubs-tech-2026-mu",
+   "type": "interview",
+   "title": "마이크론 산제이 메로트라·마크 머피 (UBS Global Technology and AI Conference 2026) : 5년 전략 고객 계약과 자사주 매입, 2028년까지 묶인 비트 공급",
+   "companies": [
+    {
+     "name": "마이크론",
+     "ticker": "MU"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:12:13+09:00",
+   "revised_kst": "2026-12-02T16:12:13+09:00",
+   "revision": 1,
+   "summary": "마이크론 경영진은 이번 사이클의 하방이 과거와 다르다고 주장했다. 근거는 하한 가격의 마진이 과거 고점 마진보다 높은 5년 전략 고객 계약(SCA), 그리고 CAPEX를 늘려도 2027·2028년 20% 초반에 묶이는 공급 증가다. 12월 9일부터 350억 달러 승인 아래 자사주를 사들일 수 있다. 다만 SCA가 덮는 물량 비중, 매입 속도, AI 심리 악화에 대한 고객 반응은 구체적으로 답하지 않아 주장의 무게를 재기에는 아직 숫자가 모자란다.",
+   "path": "reports/ubs-tech-2026-mu.json"
+  },
+  {
+   "slug": "ubs-tech-2026-msft",
+   "type": "interview",
+   "title": "저드슨 알토프 (UBS Global Technology and AI Conference 2026) : 자체 MAI 모델과 보안 자산, M365 장애의 SLA 비용",
+   "companies": [
+    {
+     "name": "마이크로소프트",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:05:43+09:00",
+   "revised_kst": "2026-12-02T16:05:43+09:00",
+   "revision": 1,
+   "summary": "알토프는 Copilot 사용량과 보안 자산(Agent 365·Perception)을 수요의 근거로 들었다. 지출은 모델이 아니라 여러 모델을 묶는 오케스트레이션 계층에 남는다는 것이 대담 전체의 논리다. 실적에 바로 걸리는 새 숫자는 하나다. M365 장애에 따른 SLA 보상으로 이번 분기 M365 상업용 클라우드 KPI가 1~2pt 깎인다는 경고로, 일시적 비용으로 본다.",
+   "path": "reports/ubs-tech-2026-msft.json"
+  },
+  {
+   "slug": "ubs-tech-2026-crwv",
+   "type": "interview",
+   "title": "코어위브 CFO (UBS Global Technology and AI Conference 2026) : 2027년 조달 공백과 재계약 단가 상승",
+   "companies": [
+    {
+     "name": "코어위브",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:00:07+09:00",
+   "revised_kst": "2026-12-02T16:00:07+09:00",
+   "revision": 1,
+   "summary": "코어위브 CFO는 신규 계약이 없어도 2027년 백로그 조달에 필요한 모회사 차원 추가 자본은 50억 달러 미만이라며 신용 우려에 정면으로 답했다. 재계약 단가 30~50% 상승과 신규 계약 마진 5~10%p 개선도 근거로 들었다. 다만 신용 시장이 조여지고 있음을 인정했다. 신규 DDTL은 7~7.5% 범위 한가운데(SOFR+325bp)에서 마케팅 중이고, 현재 금리에서는 2027년까지 하이일드를 추가 발행하지 않겠다고 밝혔다. 조달 여건이 녹록지 않다는 뜻으로 읽힌다. 이번 신규 DDTL 마감과 90억 달러 선급금 수령이 이 주장을 확인하는 첫 시험대다(확신 중간).",
+   "path": "reports/ubs-tech-2026-crwv.json"
+  },
+  {
+   "slug": "ubs-tech-2026-anet",
+   "type": "interview",
+   "title": "아리스타 (UBS Global Technology and AI Conference 2026) : 2027 가이던스 재확인과 이더넷 스케일업 일정, CPO가 늦춰지는 이유",
+   "companies": [
+    {
+     "name": "아리스타",
+     "ticker": "ANET"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T15:54:50+09:00",
+   "revised_kst": "2026-12-02T15:54:50+09:00",
+   "revision": 1,
+   "summary": "CFO가 2027 가이던스(매출 185억 달러, 매출총이익률 62~64%, 영업이익률 약 49%)를 그대로 재확인했다. 근거로는 110억 달러 구매 약정과 이미 인허가를 받은 데이터센터 물량을 들었다. 따라서 2027의 관건은 수요보다 이연 매출이 인수되는 속도와 고객 믹스에 따른 마진이다. 스케일업은 2H27 칩 준비, 2028 이후 이연 경로를 거치는 옵션으로 정리됐고, 2027 숫자와는 분리해 봐야 한다.",
+   "path": "reports/ubs-tech-2026-anet.json"
+  },
+  {
+   "slug": "ubs-tech-2026-amd",
+   "type": "interview",
+   "title": "AMD 마크 페이퍼마스터·진 후 (UBS Global Technology and AI Conference 2026) : 에이전틱 AI가 키운 서버 CPU 수요, GPU 마진과 점유율 전략",
+   "companies": [
+    {
+     "name": "AMD",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T15:49:07+09:00",
+   "revised_kst": "2026-12-02T15:49:07+09:00",
+   "revision": 1,
+   "summary": "AMD는 2027년 매출 80% 이상 성장 전망을 유지했고, 그 근거로 서버 CPU 매출 두 배와 그보다 빠른 데이터센터 GPU 성장, 그리고 이미 확보한 공급을 들었다. 중국·동남아 우려는 청구지 기준 집계 방식의 문제로 정리했다. 다만 GPU 점유율 목표, 2028년 물량, 2027년 총이익률 수준은 숫자로 답하지 않았다. 따라서 이번 대담은 2027년 전망을 다시 확인한 자리이지 2028년 이후의 전망을 새로 내놓은 자리는 아니라고 본다.",
+   "path": "reports/ubs-tech-2026-amd.json"
+  },
   {
    "slug": "ubs-tech-2026-software",
    "type": "event",
