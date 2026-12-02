@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-02T23:24:22+09:00",
+ "updated_kst": "2026-12-03T03:04:24+09:00",
  "trend": {
   "updated_kst": "2026-12-02T17:33:07+09:00",
   "rule": {
@@ -29470,7 +29470,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-02T23:24:22+09:00",
+  "updated_kst": "2026-12-03T03:04:24+09:00",
   "as_of": "2026-12-02",
   "sectors": [
    {
@@ -31801,7 +31801,7 @@
     },
     "next_earnings": {
      "date": "2027-02-05",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "naver-3q26-earnings",
@@ -32484,7 +32484,7 @@
     },
     "next_earnings": {
      "date": "2027-03-25",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "pdd-3q26-earnings",
@@ -33213,7 +33213,7 @@
     },
     "next_earnings": {
      "date": "2027-01-27",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "samsung-electronics-3q26-earnings",
@@ -34033,7 +34033,7 @@
     },
     "next_earnings": {
      "date": "2027-02-11",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "smic-3q26-earnings",
@@ -34153,7 +34153,7 @@
     },
     "next_earnings": {
      "date": "2027-02-11",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "hua-hong-3q26-earnings",
@@ -35011,9 +35011,9 @@
      "upside": 82.99
     },
     "next_earnings": {
-     "date": "2026-12-02",
-     "confirmed": true,
-     "period": "3Q27"
+     "date": "2027-03-05",
+     "confirmed": false,
+     "period": null
     },
     "report": "marvell-3q27-earnings",
     "weekly": [
@@ -35529,7 +35529,7 @@
      "upside": 81.67
     },
     "next_earnings": {
-     "date": "2027-02-24",
+     "date": "2027-02-23",
      "confirmed": true,
      "period": null
     },
@@ -38821,7 +38821,7 @@
     },
     "next_earnings": {
      "date": "2027-03-16",
-     "confirmed": true,
+     "confirmed": false,
      "period": null
     },
     "report": "oklo-3q26-earnings",
@@ -41516,7 +41516,7 @@
      "upside": 26.28
     },
     "next_earnings": {
-     "date": "2027-02-17",
+     "date": "2027-02-16",
      "confirmed": true,
      "period": null
     },

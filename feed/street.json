@@ -5,10 +5,10 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 5,
+   "value": 6,
    "label": "엇갈림",
-   "orgs": 41,
-   "items": 144
+   "orgs": 40,
+   "items": 142
   },
   "market": {
    "value": -10,
@@ -54,8 +54,8 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -39,
-    "ai_tech_orgs": 10,
+    "ai_tech": -37,
+    "ai_tech_orgs": 9,
     "market": -36,
     "market_orgs": 7
    },
@@ -142,7 +142,7 @@
     },
     {
      "tag": "수요·채택",
-     "n": 9
+     "n": 8
     },
     {
      "tag": "정책·지정학",
@@ -176,7 +176,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 17
+     "n": 16
     },
     {
      "tag": "자금 조달·신용",
@@ -184,7 +184,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 12
+     "n": 11
     },
     {
      "tag": "전력·공급 제약",
@@ -11767,72 +11767,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-morgan-stanley-issues-a-fresh-warning-about-ai-s",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "Morgan Stanley, AI 주식에 대해 새로운 경고를 내놓다",
-   "title_orig": "Morgan Stanley issues a fresh warning about AI stocks",
-   "url": "https://www.aol.com/articles/morgan-stanley-issues-fresh-warning-013300000.html",
-   "outlet": "AOL",
-   "published_kst": "2026-11-03T02:33:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "투자 회수",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "Morgan Stanley의 Mike Wilson은 반도체 주가가 11월 중순 바닥을 찍기 전에 10~15% 더 하락할 것으로 보며, 필라델피아 반도체지수가 9,500까지 내려갈 수 있다고 전망했다. 긴축적 금융 여건과 소수 대형 기술기업의 지출에 기대는 구조적 의존을 위험으로 짚었다. 하이퍼스케일러 AI 지출은 2027년까지 1조 5,800억 달러에 이를 것으로 예상했다.",
-   "points": [
-    "Morgan Stanley의 미국 주식 수석 전략가 Mike Wilson은 반도체 주식이 11월 중순 무렵 바닥을 찾기 전에 10~15% 더 하락할 것으로 예상하며, 필라델피아 반도체지수가 9,500포인트까지 떨어질 수 있다고 전망한다.",
-    "Morgan Stanley는 이 하락을 금융 여건의 긴축, 그리고 위험한 구조적 의존과 직접 연결해 본다.",
-    "반도체 기업의 실적은 소수의 대형 기술기업이 약속한 지출에 의존한다. 이 기업들이 자체 현금흐름을 지키려고 하드웨어 주문을 줄이면 여러 제조사가 동시에 타격을 받는다.",
-    "Wilson은 이번 기저의 조정이 이미 수개월째 이어져 왔다고도 짚었다.",
-    "Morgan Stanley는 하이퍼스케일러의 AI 지출이 2027년까지 1조 5,800억 달러에 이를 것으로 예상한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "a16z-how-ai-applications-earn-their-premium",
-   "group": "벤처캐피털",
-   "org": "Andreessen Horowitz (a16z)",
-   "person": null,
-   "kind": "publication",
-   "title": "AI 애플리케이션은 어떻게 프리미엄을 얻는가",
-   "title_orig": "How AI Applications Earn Their Premium",
-   "url": "https://www.a16z.news/p/how-ai-applications-earn-their-premium",
-   "outlet": "a16z",
-   "published_kst": "2026-11-03T00:03:05+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "경쟁·해자",
-    "수요·채택"
-   ],
-   "summary": "a16z는 모델이 좋아지고 개발 도구가 쉬워질수록 AI 애플리케이션의 프리미엄이 위협받는다고 본다. 워크플로 운영 역량, 문맥 데이터, 가치 입증 후의 가격 책정이 프리미엄을 지키는 조건이라고 주장한다. 기업의 LLM 지출은 늘 것으로 전망한다.",
-   "points": [
-    "범용 모델로 핵심 산출물을 쉽게 재현할 수 있는 애플리케이션은 대체 위험에 노출된다.",
-    "기업 LLM 의사결정자 설문에서 대다수가 향후 LLM 지출 증가를 예상한다.",
-    "문맥 데이터는 한 번 구축해 여러 고객에 분담시키면 고객이 직접 만드는 것보다 싸게 빌릴 수 있어 프리미엄의 근거가 된다.",
-    "모델 발전이 고객의 대안을 계속 개선하므로 애플리케이션의 우위는 그보다 빠르게 넓어져야 한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "웹 페이지 본문 기준. 그림 5개 속 글자는 확인하지 못함"
   }
  ]
 }

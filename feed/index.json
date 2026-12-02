@@ -1,7 +1,62 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T23:24:22+09:00",
+ "generated_kst": "2026-12-03T03:04:24+09:00",
  "reports": [
+  {
+   "slug": "nvidia-dev-reduce-decision-model-latency-for-agent-security",
+   "type": "article",
+   "title": "NVIDIA 기술 블로그 : 에이전트 보안용 판단 모델은 Groq 3 LPX에서 기존 GPU 구성보다 수십 배 빠르게 돈다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "event": "NVIDIA GTC Washington, D.C.",
+   "published_kst": "2026-12-03T02:22:55+09:00",
+   "revised_kst": "2026-12-03T02:22:55+09:00",
+   "revision": 1,
+   "summary": "에이전트 보안 검사를 '판단 모델' 추론이라는 새 워크로드로 정의하고, Vera Rubin 플랫폼의 Groq 3 LPX를 그 지연 문제의 해법으로 내세운 제품 글이다. 지연 배수는 크지만 비교 대상이 보안업체가 쓰는 RTX PRO 6000 두 장 구성이고, 비용·처리량이 빠져 있으며, 본문 수치끼리도 어긋난다. 그래서 수요의 근거라기보다 NVIDIA가 LPX를 prefill까지 맡는 저지연 추론 장비로 자리매김한다는 신호로 읽는 것이 맞다.",
+   "path": "reports/nvidia-dev-reduce-decision-model-latency-for-agent-security.json"
+  },
+  {
+   "slug": "mistral-glm-5-4",
+   "type": "article",
+   "title": "Mistral AI : Z.ai의 GLM-5.4를 출시 당일 유럽 인프라에서 같은 가격으로 서빙한다",
+   "companies": [
+    {
+     "name": "Mistral AI",
+     "ticker": null
+    },
+    {
+     "name": "Z.ai",
+     "ticker": null
+    }
+   ],
+   "event": "GLM-5.4 Mistral Cloud 출시(day zero)",
+   "event_date": "2026-12-02",
+   "published_kst": "2026-12-03T02:19:09+09:00",
+   "revised_kst": "2026-12-03T02:19:09+09:00",
+   "revision": 1,
+   "summary": "Mistral이 Z.ai의 새 플래그십 코딩·에이전트 모델 GLM-5.4를 출시 당일(day zero) Mistral Cloud에 올렸다는 공지다. 모델은 직전 GLM-5.3과 같은 가격에, 유럽 엔드포인트와 데이터 무보존 조건으로 제공된다. 성능 근거(벤치마크)는 없고, 사양 표에는 출력 한도 칸에 활성 파라미터 수가 적힌 오기로 보이는 곳도 있다. 투자 판단보다는 Mistral이 자체 모델만 파는 회사에서 '유럽 주권형 추론 클라우드'로 무게를 옮기고 있다는 신호로 읽는 편이 맞다고 본다.",
+   "path": "reports/mistral-glm-5-4.json"
+  },
+  {
+   "slug": "openai-bringing-dots-to-more-people-in-chatgpt",
+   "type": "article",
+   "title": "OpenAI : 선제적 개인 비서 dots를 Plus 전 세계와 유럽으로 넓히고 로그인·결제까지 맡긴다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T02:16:19+09:00",
+   "revised_kst": "2026-12-03T02:16:19+09:00",
+   "revision": 1,
+   "summary": "OpenAI가 9월에 내놓은 에이전트형 비서 dots를 소비자 유료 등급(Plus) 전 세계로 넓혔다. 신용카드 네트워크와 만든 결제(ChatGPT Wallet)와 1만 개가 넘는 플러그인을 붙여 '알아서 일하는 비서'를 생활·업무의 기본 창구로 만들려는 발표다. 다만 사용량·유지율·가격·수익 지표는 하나도 없다. 투자 판단에 쓸 수 있는 신호는 결제·커머스 파트너 구도와 2027년 1월 Enterprise 과금 개시 시점 정도다.",
+   "path": "reports/openai-bringing-dots-to-more-people-in-chatgpt.json"
+  },
   {
    "slug": "goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac",
    "type": "article",
@@ -393,7 +448,7 @@
   {
    "slug": "ubs-tech-2026-software",
    "type": "event",
-   "title": "UBS 테크·AI 컨퍼런스 2026 (소프트웨어·IT서비스) : 연말 소비는 꺾이지 않았고, AI는 소프트웨어 예산을 잠식하지 않았지만 AI 제품 매출은 아직 작다",
+   "title": "UBS Global Technology and AI Conference 2026 (소프트웨어·IT서비스) : 데이터독의 평탄한 가이던스는 수요가 아니라 방법론 탓, 에이전틱 AI는 세 회사 모두 아직 매출 숫자가 없다",
    "companies": [
     {
      "name": "쇼피파이",
@@ -411,15 +466,15 @@
    "event": "UBS Global Technology and AI Conference 2026 (소프트웨어·IT서비스)",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-02T15:40:15+09:00",
-   "revised_kst": "2026-12-02T15:40:15+09:00",
-   "revision": 1,
-   "summary": "쇼피파이·클라르나·데이터독 세 세션에서 소비 수요가 꺾인다는 신호도, AI가 소프트웨어 예산을 잠식한다는 신호도 나오지 않았다. 가장 투자 판단에 가까운 새 정보는 데이터독이 최대 고객의 매출을 최소 약정으로 잡는 방식을 2027년에도 유지한다는 점이고, 이는 가이던스 대비 상향 여지를 키운다(확신 중간).",
+   "revised_kst": "2026-12-03T03:04:07+09:00",
+   "revision": 2,
+   "summary": "데이터독은 성장이 가속했는데도 가이던스를 평탄하게 냈다. 그 차이는 최대 고객을 최소 약정으로 잡은 방법과 일회성 조기 갱신에서 나왔고, 새로 알게 되는 게 없으면 이 방법은 2027년에도 이어진다. 쇼피파이·클라르나·데이터독은 모두 AI·에이전트가 자사 데이터 위에서 돈이 된다고 말했지만 그 매출을 숫자로 내놓은 곳은 없었다. 클라르나의 이익 경로는 새 CFO가 오기 전까지 확인할 수 없다.",
    "path": "reports/ubs-tech-2026-software.json"
   },
   {
    "slug": "ubs-tech-2026-infra",
    "type": "event",
-   "title": "UBS Global Technology and AI Conference 2026 (클라우드·서버·전력) : 2027년의 상한은 수요가 아니라 공급, 조달 부담은 고객 선급금으로 넘어갔다",
+   "title": "UBS Global Technology and AI Conference 2026 (클라우드·서버·전력) : 2027년 연산은 이미 팔렸고, 자금 위험은 고객 선급금으로 넘어간다",
    "companies": [
     {
      "name": "마이크로소프트",
@@ -449,15 +504,15 @@
    "event": "UBS Global Technology and AI Conference 2026 (클라우드·서버·전력)",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-02T15:32:56+09:00",
-   "revised_kst": "2026-12-02T15:32:56+09:00",
-   "revision": 1,
-   "summary": "2027년 클라우드·서버 인프라를 묶는 것은 수요가 아니라 공급이다. 그 희소성은 GPU 재계약 단가, 서버 ASP, 광 네트워크 증설로 공급자에게 돌아가고 있다. 대신 네오클라우드 조달은 하이일드에서 고객 선급금과 담보대출로 옮겨 갔다. 수요가 식으면 이 고리는 거꾸로 돈다.",
+   "revised_kst": "2026-12-03T02:58:10+09:00",
+   "revision": 2,
+   "summary": "AI 인프라의 제약은 수요가 아니라 공급, 자금, 입지다. 이 제약 때문에 가격 결정권은 연산을 가진 쪽으로, 자금 조달 위험은 고객의 선급금과 공급사의 거래 선별로 옮겨 가고 있다. 2027년 증설분은 인허가를 마친 부지에서 나오므로, 입지 위험이 실제 값으로 드러나는 시점은 2028년 이후다.",
    "path": "reports/ubs-tech-2026-infra.json"
   },
   {
    "slug": "ubs-tech-2026-semis",
    "type": "event",
-   "title": "UBS Global Technology and AI Conference 2026 (반도체·부품) : 2027년은 수요가 아니라 공급이 정한다, 메모리 원가는 위로 전가되고 아래에 쌓인다",
+   "title": "UBS Global Technology and AI Conference 2026 (반도체·부품) : 수요 정점 위험은 2031년까지의 계약으로 구매자에게 넘어갔고, 2027년의 상한은 메모리 원가와 공장 건물이 정한다",
    "companies": [
     {
      "name": "테라다인",
@@ -495,9 +550,9 @@
    "event": "UBS Global Technology and AI Conference 2026 (반도체·부품)",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-02T15:23:00+09:00",
-   "revised_kst": "2026-12-02T15:23:00+09:00",
-   "revision": 1,
-   "summary": "반도체·부품 8개 기업 모두 고객 수요에 변화가 없다고 했다. 그래서 이번 행사에서 새로 읽을 것은 수요가 아니라 공급 쪽 자료다. 메모리·HDD 공급 증가율은 2028년까지 20%대에 묶이고, 메모리 원가는 엔비디아와 HDD 업체가 값으로 넘기는 반면 KLA(장비)와 PC가 떠안는다. 엔비디아의 위험은 수요에서 수출 인증과 공시 절차로 옮겨 갔다.",
+   "revised_kst": "2026-12-03T02:49:46+09:00",
+   "revision": 2,
+   "summary": "반도체·부품 여덟 곳은 모두 수요 변화를 부인했다. 그 말을 받치는 것은 현금 예치와 인수 의무가 붙은 다년 계약이다. 그래서 AI 투자가 꺾일 때 먼저 손해를 보는 쪽은 메모리·HDD 공급사가 아니라 약정을 떠안은 구매자, 그 가운데 엔비디아다. 2027년 성장의 상한은 수요보다 메모리 원가 전가 능력과 그린필드 공장 건설 일정이 정한다.",
    "path": "reports/ubs-tech-2026-semis.json"
   },
   {
@@ -11040,15 +11095,15 @@
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-02T22:28:59+09:00",
+  "updated_kst": "2026-12-03T02:23:13+09:00",
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-02T23:24:22+09:00",
+  "updated_kst": "2026-12-03T03:04:24+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-02T23:24:22+09:00",
+  "updated_kst": "2026-12-03T03:04:24+09:00",
   "path": "market.json"
  },
  "prices": {
