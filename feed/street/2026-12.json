@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-02T08:27:09+09:00",
+ "updated_kst": "2026-12-02T11:23:06+09:00",
  "items": [
   {
    "id": "morgan-stanley-can-robots-make-america-build-again",
@@ -40,6 +40,42 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "carlyle-carlyle-warns-concentrated-ai-credit-bets-could",
+   "group": "PE·대체투자",
+   "org": "Carlyle",
+   "person": null,
+   "kind": "report",
+   "title": "Carlyle, 집중된 AI 신용 베팅은 투자자에게 '참담한' 결과를 안길 수 있다고 경고",
+   "title_orig": "Carlyle warns concentrated AI credit bets could leave investors ‘devastated’",
+   "url": "https://finance.yahoo.com/technology/ai/articles/carlyle-warns-concentrated-ai-credit-003142477.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-02T01:00:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "쏠림",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "Carlyle의 마크 젠킨스는 AI 인프라 구축에 신용 투자가 지나치게 쏠리면 큰 손실을 볼 수 있다고 경고했다. AI를 한 세대에서 가장 '심오한' 기술로 인정하면서도, 소수 하이퍼스케일러에 연동된 자금 쏠림과 아직 불확실한 장기 수익성을 우려해 신용 시장에서는 집중 투자를 하지 않겠다는 입장이다.",
+   "points": [
+    "AI 인프라 구축에 신용 투자가 지나치게 쏠리면 막대한 손실 위험이 있다고 Carlyle의 고위 임원이 Semafor의 The Ledger에서 밝혔다.",
+    "주식에서는 집중 투자로 큰 성과를 낼 수 있지만, 신용에서 집중 투자를 하면 완전히 참담한 결과를 맞게 된다.",
+    "8조 달러 규모의 투자적격 회사채 시장 중 최대 2조 달러가 AI 인프라 자금 조달에 배정될 것으로 예상되며, 이것이 Carlyle가 뒤처질까 걱정하지 않는 이유라고 설명했다.",
+    "Carlyle는 2026년 초 사모신용의 소프트웨어 기업 과다 집중을 우려해 시장이 반전했던 'SaaSpocalypse'에서 교훈을 얻어, AI·데이터센터 부채 거래를 동종 업체들만큼 열성적으로 쫓지 않고 있다.",
+    "AI 산업의 성장 계획에 배정되는 자본은 Meta, Amazon 같은 5~6개 하이퍼스케일러와 연동돼 있어, Carlyle는 '우리가 같은 일을 또 반복하고 있는 것은 아닌가?'라고 자문했다.",
+    "Carlyle는 AI의 중대한 잠재력을 부정하지 않으며 AI를 한 세대에서 가장 '심오한' 기술이라 부르지만, 장기 경제성이 불분명한 산업에 대한 과도한 집중을 우려한다.",
+    "AI 기업의 모델과 투자자 기반은 정해져 있을지 몰라도 수익 모델과 수익성은 아직 미정('TBD')이므로, 신용 시장에서 그곳에 집중 투자하지는 않겠다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ubs-house-view-daily-a-stronger-case-for-fixed-incom",

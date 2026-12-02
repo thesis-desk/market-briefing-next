@@ -1,7 +1,46 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T09:13:37+09:00",
+ "generated_kst": "2026-12-02T11:31:14+09:00",
  "reports": [
+  {
+   "slug": "reinvent-2026-amzn",
+   "type": "interview",
+   "title": "Matt Garman (AWS re:Invent 2026) : 에이전트용으로 다시 짠 AWS 스택과 자체 오픈웨이트 모델 Ergo",
+   "companies": [
+    {
+     "name": "아마존",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-02T11:31:14+09:00",
+   "revised_kst": "2026-12-02T11:31:14+09:00",
+   "revision": 1,
+   "summary": "AWS는 에이전트를 인프라의 '새 수퍼유저'로 규정하고 칩·데이터·추론·신뢰·보안 계층의 신제품을 한꺼번에 내놨다. 자체 실리콘(Trainium·Graviton) 수직화와 저가 오픈웨이트 모델 Ergo가 가장 큰 신호다. 다만 매출·CAPEX·용량 숫자는 하나도 나오지 않아 수익성 효과는 아직 추정의 영역이다.",
+   "path": "reports/reinvent-2026-amzn.json"
+  },
+  {
+   "slug": "nvidia-dev-nvidia-space-computing-platform-expands-computing",
+   "type": "article",
+   "title": "NVIDIA Technical Blog : Vera Rubin NVL72를 궤도에 올리고 지리공간 에이전트로 위성 데이터를 바로 인사이트로 바꾼다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Planet Labs",
+     "ticker": null
+    }
+   ],
+   "event": "NVIDIA GTC Washington, D.C.",
+   "published_kst": "2026-12-02T11:19:33+09:00",
+   "revised_kst": "2026-12-02T11:19:33+09:00",
+   "revision": 1,
+   "summary": "NVIDIA는 궤도 데이터센터용 하드웨어(Kyber Galaxy)와 지리공간 에이전트 툴킷(GeoNeMo)을 하나의 'Space Computing' 스택으로 묶었다. 다만 Kyber Galaxy는 출시 시점·소비전력·가격·고객사 이름이 없는 설계 목표 단계라 실적 추정에 넣을 근거는 아직 없다. 당장 확인되는 실체는 Planet Labs의 Jetson 탑재와 GeoNeMo 채택이다.",
+   "path": "reports/nvidia-dev-nvidia-space-computing-platform-expands-computing.json"
+  },
   {
    "slug": "anthropic-ipo-close",
    "type": "article",
@@ -10350,11 +10389,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-02T08:27:09+09:00",
+  "updated_kst": "2026-12-02T11:23:06+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-02T02:42:30+09:00",
+  "updated_kst": "2026-12-02T11:19:47+09:00",
   "path": "calendar.json"
  },
  "watch": {

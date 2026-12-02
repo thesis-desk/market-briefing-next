@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-02T08:27:09+09:00",
+ "updated_kst": "2026-12-02T11:23:06+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,10 +8,10 @@
    "value": 5,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 145
+   "items": 143
   },
   "market": {
-   "value": -8,
+   "value": -9,
    "label": "엇갈림",
    "orgs": 28,
    "items": 99
@@ -26,9 +26,9 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 19,
+    "ai_tech": 28,
     "ai_tech_orgs": 3,
-    "market": 11,
+    "market": 3,
     "market_orgs": 3
    },
    {
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 16,
+    "ai_tech": 15,
     "ai_tech_orgs": 7,
     "market": 17,
     "market_orgs": 7
@@ -112,21 +112,21 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -8,
-    "ai_tech_orgs": 19,
-    "market": -4,
-    "market_orgs": 14
+    "ai_tech": -10,
+    "ai_tech_orgs": 20,
+    "market": -7,
+    "market_orgs": 15
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 27
     },
     {
      "tag": "자금 조달·신용",
-     "n": 24
+     "n": 25
     },
     {
      "tag": "밸류에이션",
@@ -134,7 +134,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 22
+     "n": 23
     },
     {
      "tag": "금리·거시",
@@ -160,11 +160,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 48
+     "n": 47
     },
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 27
     },
     {
      "tag": "밸류에이션",
@@ -172,7 +172,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 19
+     "n": 18
     },
     {
      "tag": "금리·거시",
@@ -236,6 +236,42 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "carlyle-carlyle-warns-concentrated-ai-credit-bets-could",
+   "group": "PE·대체투자",
+   "org": "Carlyle",
+   "person": null,
+   "kind": "report",
+   "title": "Carlyle, 집중된 AI 신용 베팅은 투자자에게 '참담한' 결과를 안길 수 있다고 경고",
+   "title_orig": "Carlyle warns concentrated AI credit bets could leave investors ‘devastated’",
+   "url": "https://finance.yahoo.com/technology/ai/articles/carlyle-warns-concentrated-ai-credit-003142477.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-02T01:00:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "쏠림",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "Carlyle의 마크 젠킨스는 AI 인프라 구축에 신용 투자가 지나치게 쏠리면 큰 손실을 볼 수 있다고 경고했다. AI를 한 세대에서 가장 '심오한' 기술로 인정하면서도, 소수 하이퍼스케일러에 연동된 자금 쏠림과 아직 불확실한 장기 수익성을 우려해 신용 시장에서는 집중 투자를 하지 않겠다는 입장이다.",
+   "points": [
+    "AI 인프라 구축에 신용 투자가 지나치게 쏠리면 막대한 손실 위험이 있다고 Carlyle의 고위 임원이 Semafor의 The Ledger에서 밝혔다.",
+    "주식에서는 집중 투자로 큰 성과를 낼 수 있지만, 신용에서 집중 투자를 하면 완전히 참담한 결과를 맞게 된다.",
+    "8조 달러 규모의 투자적격 회사채 시장 중 최대 2조 달러가 AI 인프라 자금 조달에 배정될 것으로 예상되며, 이것이 Carlyle가 뒤처질까 걱정하지 않는 이유라고 설명했다.",
+    "Carlyle는 2026년 초 사모신용의 소프트웨어 기업 과다 집중을 우려해 시장이 반전했던 'SaaSpocalypse'에서 교훈을 얻어, AI·데이터센터 부채 거래를 동종 업체들만큼 열성적으로 쫓지 않고 있다.",
+    "AI 산업의 성장 계획에 배정되는 자본은 Meta, Amazon 같은 5~6개 하이퍼스케일러와 연동돼 있어, Carlyle는 '우리가 같은 일을 또 반복하고 있는 것은 아닌가?'라고 자문했다.",
+    "Carlyle는 AI의 중대한 잠재력을 부정하지 않으며 AI를 한 세대에서 가장 '심오한' 기술이라 부르지만, 장기 경제성이 불분명한 산업에 대한 과도한 집중을 우려한다.",
+    "AI 기업의 모델과 투자자 기반은 정해져 있을지 몰라도 수익 모델과 수익성은 아직 미정('TBD')이므로, 신용 시장에서 그곳에 집중 투자하지는 않겠다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ubs-house-view-daily-a-stronger-case-for-fixed-incom",
@@ -11822,42 +11858,6 @@
     "전부 팔지는 않고 어떤 것도 공매도하지 않았지만, 가장 큰 타격을 입을 영역에서 점점 더 멀어지고 싶다고 말했다.",
     "내년 중 인플레이션 충격이든 공급 충격이든 어떤 형태로든 충격이 오지 않는다면 놀랄 것이라고 말했다.",
     "이제 주식에는 30%를 배분하되, 시가총액 가중이 아니라 균등가중 Fortune 500 지수만 권한다고 밝혔다. 이렇게 하면 포트폴리오에서 AI 비중이 거의 없어지며, 자신이 권하는 모든 것은 AI 노출과 완전히 분리되어 있다고 설명했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-morgan-stanley-says-pullback-could-come-but-it-s",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "Morgan Stanley, 조정이 올 수 있지만 '엄청난 기회'라고 말해",
-   "title_orig": "Morgan Stanley Says Pullback Could Come, But It's a 'Massive Opportunity'",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008825721",
-   "outlet": "SBS News",
-   "published_kst": "2026-11-02T10:25:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "자금 조달·신용",
-    "정책·지정학",
-    "금리·거시"
-   ],
-   "summary": "마이크 윌슨은 중간선거, AI 지출 우려, 유동성 제약으로 S&P 500이 약 9% 하락한 7,100선까지 일시 조정받을 수 있지만 이는 '엄청난 기회'라고 말했다. 조정이 끝나면 S&P 500이 8,000선까지 오르는 강세장이 펼쳐질 것으로 봤다. AI 기업의 자금 조달은 시장이 충분히 소화할 수 있다고 진단했다.",
-   "points": [
-    "미국 증시를 일시적으로 끌어내리는 조정이 올 수 있지만, 그것은 시장에 뛰어들 '엄청난 기회'가 될 것이라고 말했다.",
-    "미국 중간선거, AI 지출 우려, 유동성 제약 등의 요인으로 S&P 500이 직전 고점에서 약 9% 하락한 7,100선까지 일시적으로 떨어질 수 있다고 전망했다.",
-    "이란 전쟁이 증시에 부담을 주고 있지만, 단기 조정이 끝나면 S&P 500이 8,000선까지 오르는 강세장이 펼쳐질 것으로 전망했다.",
-    "중간선거는 늘 증시의 걸림돌이었지만, 과거 자료상 중간선거 6~12개월 뒤에는 시장이 100% 확률로 올랐다고 강조했다.",
-    "올해 선거에서는 트럼프 대통령이 선거 후 '뭔가 큰 일'을 하겠다고 시사한 탓에 불확실성이 투자자들을 압박하고 있다고 분석했다.",
-    "민주당이 아슬아슬한 차이로 하원을 가져가고 상원도 이길 것이라는 기대는 이미 시장에 상당 부분 반영돼 있다고 말했다. 다만 민주당이 큰 차이로 이기면 규제 강화나 데이터센터 확장 제동으로 이어질 수 있다고 덧붙였다.",
-    "닷컴 버블 때의 무분별한 주식 발행과 비슷하게 보느냐는 질문에, 현재 시장은 AI 기업의 자금 조달을 충분히 소화할 수 있고 약한 기업에는 더 높은 위험 스프레드를 요구하고 있다고 답했다. 기업들이 주식과 채권 발행 사이에서 균형을 잡고 있으며, 금리가 높아도 대형 우량 기업에는 성장 여력이 충분하다고 덧붙였다."
    ],
    "judged": {
     "basis": "full_text",
