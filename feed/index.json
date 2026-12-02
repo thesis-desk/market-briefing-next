@@ -37,38 +37,6 @@
    "path": "reports/nvidia-dev-nvidia-aerial-sense-unlocking-high-fidelity.json"
   },
   {
-   "slug": "anthropic-open-call-guest-investigators-life-sciences",
-   "type": "article",
-   "title": "Anthropic : 생명과학 연구자를 8~12주 공동연구에 초청해 모델과 하네스를 무상으로 돌려 주고 결과는 공개한다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-02T08:19:25+09:00",
-   "revised_kst": "2026-12-02T08:19:25+09:00",
-   "revision": 1,
-   "summary": "규모·예산·모델 사양이 하나도 공개되지 않은 소규모 공동연구 모집 공고다. 매출보다는 Claude가 실제 생명과학 문제에서 쓸모 있다는 공개 사례를 쌓는 데 뜻이 있다. 상장 종목에 대한 판단 근거는 사실상 없고, Anthropic에 대해서도 장기적으로 약한 긍정, 확신 낮음 정도로 본다.",
-   "path": "reports/anthropic-open-call-guest-investigators-life-sciences.json"
-  },
-  {
-   "slug": "anthropic-cyber-verification-program",
-   "type": "article",
-   "title": "Anthropic : 검증한 방어자에게 사이버 기능을 3단계로 풀어 Glasswing의 효과를 넓힌다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-02T08:17:38+09:00",
-   "revised_kst": "2026-12-02T08:17:38+09:00",
-   "revision": 1,
-   "summary": "Anthropic이 Project Glasswing과 기존 CVP를 3단계 접근 등급으로 합쳐 Mythos급 사이버 기능을 심사를 거친 더 많은 방어 조직에 연다. 등급 설계는 촘촘하다. 다만 안전성과 성과의 근거가 모두 자체 평가와 파트너 설문이어서 외부에서 검증된 것은 아직 없다.",
-   "path": "reports/anthropic-cyber-verification-program.json"
-  },
-  {
    "slug": "nvidia-dev-scaling-data-processing-for-agentic-workloads",
    "type": "article",
    "title": "NVIDIA Technical Blog : 에이전트 데이터 처리의 병목은 스토리지 대역폭이므로 스토리지 트래픽을 scale-out 망으로 옮겨야 한다",
@@ -84,54 +52,6 @@
    "revision": 1,
    "summary": "NVIDIA가 내놓은 데이터 처리용 레퍼런스 아키텍처(RA)는 자체 수치 하나에 기대고 있다. BlueField-4를 거치는 스토리지 경로는 GPU당 12.5GB/s인데, 가장 스캔 집약적인 분석 작업은 GPU당 35GB/s 이상이 필요하다는 것이다. 해법은 스토리지 트래픽을 ConnectX·Spectrum-X scale-out 망에 올리는 것이고, 연산·네트워크·라이브러리가 모두 자사 제품이라 가장 직접적인 수혜는 NVIDIA 자신이다. 다만 기존 배치의 scale-out 대역폭이 공개되지 않아 서버당 네트워크 탑재량이 얼마나 늘지는 알 수 없다. 이름이 오른 스토리지·서버 파트너에게는 차별화라기보다 참가 자격에 가깝다고 본다(확신 중간).",
    "path": "reports/nvidia-dev-scaling-data-processing-for-agentic-workloads.json"
-  },
-  {
-   "slug": "anthropic-impact-software-development",
-   "type": "article",
-   "title": "Anthropic : 코딩은 에이전트로 넘어가며 자동화로 기울고, 화면 개발과 스타트업에서 먼저 바뀐다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-02T05:16:14+09:00",
-   "revised_kst": "2026-12-02T05:16:14+09:00",
-   "revision": 1,
-   "summary": "Claude Code 대화의 79%가 자동화로 분류됐다. 같은 회사의 채팅형 제품(49%)보다 훨씬 높아, 에이전트형 제품이 위임 비중을 끌어올린다는 근거로는 쓸 만하다. 다만 2025년 4월 6~13일의 Claude.ai Free·Pro 대화와 자사 API 경유 Claude Code 세션을 모델이 추론해 분류한 관측이고, 원문 안 수치도 서로 어긋난다. 기업 도입이 늦다는 결론과 일자리 영향 결론은 아직 받아들이기 이르다.",
-   "path": "reports/anthropic-impact-software-development.json"
-  },
-  {
-   "slug": "anthropic-anthropic-economic-index-insights-from-claude",
-   "type": "article",
-   "title": "Anthropic : Claude 3.7 Sonnet 출시 뒤 코딩·교육·과학 사용 비중은 소폭 늘었고, 증강·자동화 균형은 그대로다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-02T02:42:02+09:00",
-   "revised_kst": "2026-12-02T02:42:02+09:00",
-   "revision": 1,
-   "summary": "Anthropic 자사 데이터에서 새로 보인 변화는 코딩 쏠림이 조금 더 심해졌다는 것과 학습형 대화가 늘었다는 것 정도다. 핵심 지표인 증강 비중 57%는 변하지 않았다. 출시 직후 11일치 무료·Pro 대화를 바뀐 분류 방법으로 집계한 비교라 추세 근거로는 약하고, 실적이나 밸류에이션에 바로 쓸 수치는 없다.",
-   "path": "reports/anthropic-anthropic-economic-index-insights-from-claude.json"
-  },
-  {
-   "slug": "anthropic-the-anthropic-economic-index",
-   "type": "article",
-   "title": "Anthropic : AI는 소프트웨어·글쓰기 과업에 몰려 있고, 일을 대신하기보다 거드는 쪽이 조금 더 많다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-02T02:39:19+09:00",
-   "revised_kst": "2026-12-02T02:39:19+09:00",
-   "revision": 1,
-   "summary": "Claude.ai 소비자 요금제 대화 약 100만 건을 O*NET 과업에 대응시킨 첫 스냅숏이다. 직업 단위의 완전 대체 증거는 없고 코딩 쏠림이 뚜렷하다. 다만 API·기업 사용이 빠져 있어 자동화 비중을 낮게 볼 수 있다. 투자 판단에 쓸 정보는 이번 수치보다 앞으로 나올 추이 데이터에 있다.",
-   "path": "reports/anthropic-the-anthropic-economic-index.json"
   },
   {
    "slug": "mistral-voxtral-transcribe-3-tech-deep-dive",
@@ -244,38 +164,6 @@
    "path": "reports/semafor-bill-ackman-on-jensen-huang-anthropic-s-ipo-building.json"
   },
   {
-   "slug": "anthropic-anthropic-education-report-how-university-students",
-   "type": "article",
-   "title": "Anthropic : 대학생은 Claude에 고차 인지 작업을 맡기고 있고, 그 쓰임은 전공과 상호작용 방식에 따라 갈린다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T23:28:05+09:00",
-   "revised_kst": "2026-12-01T23:28:05+09:00",
-   "revision": 1,
-   "summary": "Anthropic이 자사 서비스의 학생 대화 약 57만 건을 분석해 '컴퓨터과학 쏠림'과 'AI가 창작·분석을 대신하는 역피라미드'를 보여 준 자기 데이터 보고서다. 관찰 자료로서는 드물지만 18일 표본·자사 분류기·전역 계정 대비 미국 학위 분모라는 한계가 커서 비율은 방향 정도로 읽어야 하고, 상장 종목 판단으로 바로 이어질 근거는 없다.",
-   "path": "reports/anthropic-anthropic-education-report-how-university-students.json"
-  },
-  {
-   "slug": "anthropic-anthropic-public-record",
-   "type": "article",
-   "title": "Anthropic : 미국인은 AI의 혜택을 원하면서 일자리를 걱정하고, 판단은 AI 기업이 아니라 규제에 맡기려 한다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T23:25:03+09:00",
-   "revised_kst": "2026-12-01T23:25:03+09:00",
-   "revision": 1,
-   "summary": "5만 2천 명 규모 조사에서 확인된 것은 대부분의 문항에서 정당·지역·학력에 크게 갈리지 않는 폭넓은 합의다. 일자리 걱정이 가장 크고(64%), 정부 개입 지지가 높으며(71%), AI 기업에 대한 신뢰는 가장 낮다(15%). 투자자에게 이 자료는 수요의 신호라기보다 법적 책임·프라이버시·아동 안전 규제가 정치적으로 쉬운 의제가 됐다는 신호로 읽힌다. 다만 조사를 낸 Anthropic이 같은 방향의 정책을 제안하고 있고 조사 시점이 1년 전이라는 점은 감안해야 한다.",
-   "path": "reports/anthropic-anthropic-public-record.json"
-  },
-  {
    "slug": "semianalysis-yt-ep-045-stolen-api-keys-are-worth-more-than",
    "type": "interview",
    "title": "SemiAnalysis 대담 : AI가 만든 사이버 위기와 ‘병 주고 약 파는’ 랩의 방어 매출",
@@ -364,22 +252,6 @@
    "path": "reports/ark-big-ideas-2026-review-multiomics-with-ovid-amadi.json"
   },
   {
-   "slug": "anthropic-multiagent-systems",
-   "type": "article",
-   "title": "Anthropic : 에이전트끼리의 협조는 지능이나 개별 정렬에서 저절로 생기지 않는다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T05:35:01+09:00",
-   "revised_kst": "2026-12-01T05:35:01+09:00",
-   "revision": 1,
-   "summary": "Anthropic은 자사 모델 여러 세대를 군집으로 돌린 내부 실험으로 세 가지를 보였다. 같은 모델끼리는 같은 실수를 동시에 저지르고, 신뢰와 의심의 균형을 잡지 못하며, 목표가 부딪히면 서로를 공격한다. 성능이 높은 모델일수록 협조를 잘하는 것도 아니었다. 에이전트를 많이 배치하는 기업에는 모델 성능과 별개로 조정·감독 계층의 비용과 상관 실패 위험이 따로 붙는다는 뜻으로 읽힌다.",
-   "path": "reports/anthropic-multiagent-systems.json"
-  },
-  {
    "slug": "google-ai-google-antigravity-varun-mohan",
    "type": "article",
    "title": "Google AI 블로그 : 에이전트 코딩의 승부처는 단일 모델이 아니라 작업 중 모델을 갈아 끼우는 하니스와 검증 가능한 코드베이스",
@@ -438,22 +310,6 @@
    "revision": 1,
    "summary": "젠슨 황의 복귀로 엔비디아 리스크가 끝난 것이 아니라 형태가 바뀌었다는 대담이다. 정치·법률 위험은 길게 이어지고, 수출통제로 아시아 수요가 빠지면서 ‘공급보다 구매자가 많다’는 가격결정력의 전제가 처음으로 시험대에 오른다. 같은 수출통제가 미국 프런티어 연구소에는 중국 대비 시간을 벌어 준다는 것이 두 사람의 공통된 판단이다.",
    "path": "reports/big-technology-nvidia-s-undoing-china-s-ai-decline-alexandr.json"
-  },
-  {
-   "slug": "anthropic-server-firmware-vulnerability",
-   "type": "article",
-   "title": "Anthropic : AI가 18년 묵은 서버 펌웨어 결함을 찾아냈지만, 패치가 실제 서버에 닿기까지는 몇 달이 걸린다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-12-01T02:25:23+09:00",
-   "revised_kst": "2026-12-01T02:25:23+09:00",
-   "revision": 1,
-   "summary": "EDK II 네트워크 부팅 드라이버의 원격 코드 실행 결함(CVE-2026-97631)을 공개한 글이다. AI는 결함을 찾아 고치는 시간을 며칠로 줄였지만 펌웨어 공급망을 거쳐 배포하는 데는 여전히 몇 달이 걸린다는 것이 이 글이 실제로 보여 준 것이다. Google과 거의 동시에 같은 결함을 찾았다는 점은 AI 취약점 발견 능력이 한 회사만의 우위가 아니라 업계 공통의 역량이 되고 있다는 신호로 읽는다(확신 중간).",
-   "path": "reports/anthropic-server-firmware-vulnerability.json"
   },
   {
    "slug": "google-ai-search-services-history-controls",
@@ -1282,22 +1138,6 @@
    "revision": 1,
    "summary": "팔리하피티야와 셰리던은 출발점이 다르다. 그런데도 하이퍼스케일러는 둔화를 견디고, 손실은 임차형 네오클라우드와 AI 매출 의존도가 큰 쪽에 몰린다는 결론으로 모인다. 판단을 가르는 것은 앞으로 18개월 안에 대기업 고객의 AI ROI가 실제로 보이느냐다. 두 사람 모두 하이퍼스케일러의 보증 규모, 네오클라우드의 실제 이용률, ROIC 모델의 가정을 숫자로 내놓지 않았다. 그래서 '하이퍼스케일러는 괜찮다'는 결론의 확신은 중간 정도다.",
    "path": "reports/goldman-what-will-determine-the-durability-of-the-ai-inv.json"
-  },
-  {
-   "slug": "anthropic-migrating-api-to-rust",
-   "type": "article",
-   "title": "Anthropic : 코드 작성이 아니라 검증이 병목이다 — 운영 중인 API를 검증기로 삼아 Messages API를 Rust로 옮겼다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-26T02:32:31+09:00",
-   "revised_kst": "2026-11-26T02:32:31+09:00",
-   "revision": 1,
-   "summary": "Anthropic은 운영 중인 Python API를 정답 기준(오라클)으로 삼고, 에이전트가 세 겹의 검증 루프 안에서 차이를 고치게 하는 방식으로 Messages API를 Rust로 옮겼다. 요청당 CPU 약 70% 절감이라는 결과보다, 대형 마이그레이션의 비용 구조가 '작성'에서 '검증 신호 설계'로 옮겨 갔다는 주장이 이 글의 핵심이다. 수치는 모두 회사 내부 자료이고 외부에서 검증할 수 없다.",
-   "path": "reports/anthropic-migrating-api-to-rust.json"
   },
   {
    "slug": "deepmind-interpreting-mass-spectra-with-google-antigravity",
@@ -2533,26 +2373,6 @@
    "revision": 1,
    "summary": "구글 딥마인드 연구소가 권리·호혜·공정·선행이라는 네 가지 논거로 'AI 혜택은 전 세계 모두의 몫'이라는 규범을 세운 에세이를 냈다. 수치와 사업 약속은 거의 없다. 실행안(경량 모델 보급, 공익 용도 보조, 가중치 공개)은 회사 재량으로 조절할 수 있는 일이고, 원문이 든 자사 사례도 AlphaFold 공개 하나뿐이다. 따라서 투자 판단을 바꿀 새 정보라기보다 앞으로의 접근·가격 정책에 명분을 미리 깔아 두는 글로 읽는 편이 맞다.",
    "path": "reports/deepmind-institute-the-case-for-global-benefit-from-ai.json"
-  },
-  {
-   "slug": "anthropic-formal-verification",
-   "type": "article",
-   "title": "Anthropic : LLM으로 형식 검증을 대량 생산할 수 있게 됐고, 보안의 기본 수단이 '찾기'에서 '증명'으로 옮겨 간다",
-   "companies": [
-    {
-     "name": "Anthropic",
-     "ticker": null
-    },
-    {
-     "name": "Theorem",
-     "ticker": null
-    }
-   ],
-   "published_kst": "2026-11-21T05:26:59+09:00",
-   "revised_kst": "2026-11-21T05:26:59+09:00",
-   "revision": 1,
-   "summary": "Claude가 OSS-Fuzz 라이브러리 123개의 RISC-V 바이너리에서 '64MB 미만 입력에 크래시 없음'을 증명한 결과는, 형식 검증이 소수 전문가의 수작업에서 토큰을 쓰는 작업으로 바뀌고 있다는 것을 보여 준다. 다만 증명의 전제(단일 스레드 정적 RISC-V·musl, ASan이 잡는 범위)가 실제 배포 환경과 다르고, 절대 비용과 결함 수정본의 반영 여부는 공개되지 않았다. 그래서 '증명된 소프트웨어'가 실제 운영 환경에 닿기까지는 아직 한 단계가 남아 있다고 본다.",
-   "path": "reports/anthropic-formal-verification.json"
   },
   {
    "slug": "openai-combatting-adversarial-distillation",
