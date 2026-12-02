@@ -1,7 +1,251 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T16:17:36+09:00",
+ "generated_kst": "2026-12-02T17:17:38+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-wdc",
+   "type": "interview",
+   "title": "웨스턴디지털 어빙 탄 CEO (UBS Global Technology and AI Conference 2026) : 2031년까지의 수요 견인, 가격 인상 지속과 HAMR 전환",
+   "companies": [
+    {
+     "name": "웨스턴디지털",
+     "ticker": "WDC"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T17:17:38+09:00",
+   "revised_kst": "2026-12-02T17:17:38+09:00",
+   "revision": 1,
+   "summary": "어빙 탄 CEO는 고객이 2031년까지의 계약을 먼저 요구한다는 점과 향후 3~4개 분기 가격 인상이 이어진다는 점을 들어, 점유율보다 수익성을 앞세우는 기조를 재확인했다. 2027년 하반기부터는 가격 상승폭이 줄고 원가 절감률이 연 10%로 돌아오는 시점이 겹친다. 그 이후 마진은 HAMR 전환과 메모리 재인증이 계획대로 진행되는지에 달려 있다. 마진 상한은 없다고 답했지만, 엑사바이트 성장 목표와 프런티어 랩 수요를 얼마나 상쇄했는지는 숫자로 답하지 않았다.",
+   "path": "reports/ubs-tech-2026-wdc.json"
+  },
+  {
+   "slug": "sixsigma-16-gtc",
+   "type": "article",
+   "title": "식스시그마 : GTC 워싱턴에서 엔비디아가 하루에 낸 16개 발표는 GPU 판매처를 우주·전력망·로봇·보안까지 넓히지만, 직접 매출은 발표마다 다르다",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": "NVDA"
+    },
+    {
+     "name": "스페이스X",
+     "ticker": null
+    },
+    {
+     "name": "세레브라스",
+     "ticker": null
+    },
+    {
+     "name": "마이크론",
+     "ticker": null
+    },
+    {
+     "name": "TSMC",
+     "ticker": null
+    },
+    {
+     "name": "폭스콘",
+     "ticker": null
+    },
+    {
+     "name": "앤트로픽",
+     "ticker": null
+    },
+    {
+     "name": "크라우드스트라이크",
+     "ticker": null
+    }
+   ],
+   "event": "GTC 워싱턴",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T17:16:11+09:00",
+   "revised_kst": "2026-12-02T17:16:11+09:00",
+   "revision": 1,
+   "summary": "16개 발표는 엔비디아 랙·GPU의 수요처를 우주, 컨테이너형 데이터센터, 에이전트 보안, 로봇으로 넓히는 한편 소프트웨어(오픈셸·네모트론)는 무료로 풀어 GPU 판매를 뒷받침하는 구조다. 다만 대부분이 회사 제시 수치와 2027년 일정이어서 매출 기여는 아직 확인되지 않았다. 확신은 중간이다.",
+   "path": "reports/sixsigma-16-gtc.json"
+  },
+  {
+   "slug": "ubs-tech-2026-shop",
+   "type": "interview",
+   "title": "제프 호프마이스터 쇼피파이 CFO (UBS Global Technology and AI Conference 2026) : 성장의 일관성, 4Q 투자와 마진 레버리지, 에이전틱 커머스",
+   "companies": [
+    {
+     "name": "쇼피파이",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T17:11:43+09:00",
+   "revised_kst": "2026-12-02T17:11:43+09:00",
+   "revision": 1,
+   "summary": "쇼피파이 CFO는 BFCM 고정환율 25% 성장과 미국 이커머스 증분 지출의 절반 점유를 근거로 성장의 일관성을 다시 확인했다. 4Q 인프라·마케팅 지출 가운데 일부는 일시적이며 FCF 마진에 대한 관점은 그대로라고 했지만, 일시분의 크기는 밝히지 않았다. 에이전틱 커머스는 엔터프라이즈 영업의 무기로 제시됐지만 이를 받치는 수치는 나오지 않았다.",
+   "path": "reports/ubs-tech-2026-shop.json"
+  },
+  {
+   "slug": "ubs-tech-2026-lrcx",
+   "type": "interview",
+   "title": "램리서치 팀 아처·더그 베팅거 (UBS Global Technology and AI Conference 2026) : AI 심리 악화 속 SAM 확장 논리와 2027년 정상화 신호",
+   "companies": [
+    {
+     "name": "램리서치",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T17:05:21+09:00",
+   "revised_kst": "2026-12-02T17:05:21+09:00",
+   "revision": 1,
+   "summary": "램리서치 경영진은 AI 투자 정점 우려에도 고객과의 대화는 바뀌지 않았다고 말했다. 성장의 근거로는 AI 투자 총량 대신 3D 전환에 따른 SAM 확장과 점유율을 내세웠다. 동시에 2027년 WFE 숫자에 올해 같은 상향은 없을 것이라고 했다. CSBG 성장률은 올해 약 35%(애널리스트 제시)에서 내년 15% 초과로 낮아진다는 전망을 재확인했다. 상대 성과 논리는 강해졌지만 절대 성장의 상향 여지는 줄었다는 것이 이 대담의 요지다.",
+   "path": "reports/ubs-tech-2026-lrcx.json"
+  },
+  {
+   "slug": "ubs-tech-2026-klar",
+   "type": "interview",
+   "title": "클라르나 데이비드 사익스 (UBS Global Technology and AI Conference 2026) : 파이낸싱·카드로의 믹스 전환과 PSP 기본 탑재 유통",
+   "companies": [
+    {
+     "name": "클라르나",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:58:32+09:00",
+   "revised_kst": "2026-12-02T16:58:32+09:00",
+   "revision": 1,
+   "summary": "사익스 사장은 클라르나의 다음 성장을 네트워크 확대가 아니라 기존 1억 2,200만 소비자와 100만 가맹점을 파이낸싱·카드·0% 상인부담 대출 같은 고수익 상품으로 옮기는 데서 찾았다. 미국에서 이미 보인 믹스 전환을 유럽에서 되풀이할 수 있다는 근거(영국·이탈리아 초기 수치)는 나왔다. 그러나 PSP 경유 GMV 비중에는 수치로 답하지 않았다. 처리·서비싱 비용 상승은 '런레이트가 아니다'라고만 했고 가이던스는 주지 않았다. 2027년 TMD 테이크레이트는 새 CFO 합류 이후로 미뤘다.",
+   "path": "reports/ubs-tech-2026-klar.json"
+  },
+  {
+   "slug": "ubs-tech-2026-klac",
+   "type": "interview",
+   "title": "KLA Bren Higgins (UBS Global Technology and AI Conference 2026) : 2027년 WFE 2,000억 달러와 공급 제약, 메모리 원가에 묶인 마진",
+   "companies": [
+    {
+     "name": "KLA",
+     "ticker": "KLAC"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:53:31+09:00",
+   "revised_kst": "2026-12-02T16:53:31+09:00",
+   "revision": 1,
+   "summary": "KLA는 AI 심리 악화와 달리 고객 대화가 '가속' 쪽이라고 말했다. 2027년 WFE 2,000억 달러 이상, 메모리 비중 40% 속에서도 시장을 웃도는 성장을 자신했다. 다만 성장을 막는 쪽은 수요가 아니라 부품 공급과 팹 건설 일정이다. 메모리 원가 탓에 매출총이익률은 62.5~63%에서 정체해 2027년 이익은 마진보다 물량이 끌고 갈 공산이 크다.",
+   "path": "reports/ubs-tech-2026-klac.json"
+  },
+  {
+   "slug": "ubs-tech-2026-docn",
+   "type": "interview",
+   "title": "디지털오션 (UBS Global Technology and AI Conference 2026) : 네오클라우드와 다르다는 주장, 2027년 150MW 증설과 조달 구조",
+   "companies": [
+    {
+     "name": "디지털오션",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:48:25+09:00",
+   "revised_kst": "2026-12-02T16:48:25+09:00",
+   "revision": 1,
+   "summary": "디지털오션은 네오클라우드와 함께 거래되는 주가 구조를 벗어나려고 에이전트용 소프트웨어 플랫폼, 제품 결합률, 낮은 레버리지를 내세웠다. 2027년 용량 계획과 조달 수단은 구체적으로 확인됐다. 반면 MW당 매출과 MW당 CapEx 상승을 감당할 수익률은 수치로 답하지 않았고, 이것이 남은 핵심 쟁점이다.",
+   "path": "reports/ubs-tech-2026-docn.json"
+  },
+  {
+   "slug": "ubs-tech-2026-dell",
+   "type": "interview",
+   "title": "델 제프 클라크 (UBS Global Technology and AI Conference 2026) : 에이전트 추론이 만든 서버 수요와 공급 부족, 스토리지",
+   "companies": [
+    {
+     "name": "델",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:43:25+09:00",
+   "revised_kst": "2026-12-02T16:43:25+09:00",
+   "revision": 1,
+   "summary": "클라크는 AI 주문이 2분기 연속 600억 달러를 기록했고 선구매가 아니라 실수요라고 강조했다. 공급 부족은 2027년에 오히려 커지고, 에이전트 추론이 새 서버 수요(ASP 약 2배)와 스토리지 수요를 따로 만든다는 주장이다. 수요 강도는 수치로 뒷받침됐다. 반면 마진, 대수 감소의 바닥, 공급 확보의 지속성은 수치로 답하지 않았다.",
+   "path": "reports/ubs-tech-2026-dell.json"
+  },
+  {
+   "slug": "ubs-tech-2026-ddog",
+   "type": "interview",
+   "title": "데이터독 CFO (UBS Global Technology and AI Conference 2026) : 코어 성장 가속과 최대 고객을 최소 약정으로 잡은 보수적 가이던스",
+   "companies": [
+    {
+     "name": "데이터독",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:38:11+09:00",
+   "revised_kst": "2026-12-02T16:38:11+09:00",
+   "revision": 1,
+   "summary": "CFO는 AI 네이티브를 뺀 코어 사업의 가속이 R&D·영업 투자, 클라우드 이전 수요, 관측성 도구 통합에서 나온다고 설명했다. 이번 분기 초과분을 가이던스에 덜 반영한 이유는 일회성 조기 갱신 효과(분기 매출 1~2%)와 최대 고객을 최소 약정으로 잡는 보수적 방식 두 가지다. 해석하면 단기 가이던스에는 상방 여지가 있지만, 최대 고객 집중과 AI 네이티브 변동성은 그대로 남은 위험이다.",
+   "path": "reports/ubs-tech-2026-ddog.json"
+  },
+  {
+   "slug": "ubs-tech-2026-csco",
+   "type": "interview",
+   "title": "시스코 빌 가트너 (UBS Global Technology and AI Conference 2026) : 스케일 어크로스 코히어런트 광학과 하이퍼스케일러 마진 계산법의 전환",
+   "companies": [
+    {
+     "name": "시스코",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:33:59+09:00",
+   "revised_kst": "2026-12-02T16:33:59+09:00",
+   "revision": 1,
+   "summary": "시스코 광학 담당 임원은 코히어런트 플러거블 성장이 지금 일어나는 일이라고 했고, 하이퍼스케일러 매출은 매출총이익률은 희석해도 영업이익률은 끌어올린다는 계산법을 내놓았다. 전자는 성장률 수치 없이 정성적으로만 확인됐다. 후자는 하이퍼스케일러 비중이 커질 때 마진 추정의 전제를 바꿀 수 있지만 정량 근거는 아직 없다.",
+   "path": "reports/ubs-tech-2026-csco.json"
+  },
+  {
+   "slug": "ubs-tech-2026-ter",
+   "type": "interview",
+   "title": "미셸 터너 테라다인 CFO (UBS Global Technology and AI Conference 2026) : 2027년 하반기 쏠림과 SOC 점유율 회복 경로",
+   "companies": [
+    {
+     "name": "테라다인",
+     "ticker": "TER"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:29:11+09:00",
+   "revised_kst": "2026-12-02T16:29:11+09:00",
+   "revision": 1,
+   "summary": "CFO는 AI 수요 둔화 신호가 없다고 단언했다. 그러나 2027년 성장은 하이퍼스케일러 두 곳의 신규 칩 출시에 기대고, SOC 점유율은 아직 TAM 성장을 따라가지 못하는 단계다. 수요 확신은 강하지만 숫자는 2월 목표 모델 갱신 때까지 미뤘다. 테라다인에는 중간 강도의 호재로 읽는다.",
+   "path": "reports/ubs-tech-2026-ter.json"
+  },
+  {
+   "slug": "ubs-tech-2026-stx",
+   "type": "interview",
+   "title": "씨게이트 CFO (UBS Global Technology and AI Conference 2026) : 수요 변화 신호 없음, 마진 상한론 부정과 자사주 확대",
+   "companies": [
+    {
+     "name": "씨게이트",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-02T16:23:26+09:00",
+   "revised_kst": "2026-12-02T16:23:26+09:00",
+   "revision": 1,
+   "summary": "씨게이트 CFO는 주식시장이 걱정하는 고객 행동 변화를 전혀 보지 못했다고 답했다. 공급을 수요보다 조금 아래에 두고 매 분기 가격을 올리는 전략도 그대로 가져가겠다고 했다. 새로 나온 것은 부채 감축을 마치고 3월 분기부터 자사주 매입을 크게 늘린다는 계획이다. 다만 지난 분기 가격 인상 폭이 평소보다 조금 컸던 것은 부품 원가 전가 때문이다. CFO는 원가가 내려가면 그 부분이 조정될 것이라는 유보를 남겼다.",
+   "path": "reports/ubs-tech-2026-stx.json"
+  },
   {
    "slug": "ubs-tech-2026-nvda",
    "type": "interview",
