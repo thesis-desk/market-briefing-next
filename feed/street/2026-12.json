@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-02T14:34:02+09:00",
+ "updated_kst": "2026-12-02T20:16:33+09:00",
  "items": [
   {
    "id": "doubleline-robert-cohen-a-renaissance-of-security-selection",
@@ -36,6 +36,41 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "vanguard-vanguard-s-top-economist-warns-that-markets-aren",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": null,
+   "kind": "report",
+   "title": "Vanguard의 수석 이코노미스트, 시장이 가장 큰 AI 위험에 대비하지 못하고 있다고 경고",
+   "title_orig": "Vanguard's top economist warns that markets aren’t prepared for the biggest AI risk",
+   "url": "https://www.businessinsider.com/vanguard-economist-warns-top-ai-trade-risk-tech-stocks-bonds-2026-12",
+   "outlet": "Insider",
+   "published_kst": "2026-12-02T11:45:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "쏠림",
+    "수요·채택"
+   ],
+   "summary": "Joe Davis는 시장이 AI 인프라 투자에서 기업의 폭넓은 AI 활용으로 넘어가는 '핸드오프' 위험을 충분히 반영하지 못하고 있다고 본다. 시장을 떠나기보다 AI 관련주 노출은 유지하되 신규 자금은 미국 내 AI 외 적정 가치 주식, 해외 선진국 주식, 우량 단기·중기 국채로 분산하라고 권고한다. 승자는 AI를 지속 가능한 경쟁 우위로 바꾸는 기업이며 기업 간 격차가 커질 것으로 본다.",
+   "points": [
+    "Vanguard의 글로벌 수석 이코노미스트 Joe Davis는 투자자들이 간과하는 주요 위험으로, 칩과 AI 인프라에 자본을 쏟아붓는 단계에서 기업들이 막대한 지출을 정당화할 만큼 AI를 폭넓게 활용하는 단계로 넘어가는 '핸드오프'를 꼽았다.",
+    "과거 기술 사이클을 보면 광범위한 채택과 생산성 향상이 본격화되기 전에 투자가 일시적으로 정체될 수 있으며, Vanguard의 관점에서 주식시장은 이런 위험을 완전히 반영하지 못하고 있다.",
+    "투자자는 미국 내 AI 복합체(AI 인프라를 구축·공급하는 기업들, 오늘날 시장 주도주 다수 포함)에 대한 노출을 유지하면서, 신규 자금은 미국 내 AI 외 영역의 적정 가치 주식으로 돌릴 수 있다.",
+    "AI가 결국 경제를 바꾸더라도, 이익 둔화나 현재 기대에 대한 재평가는 AI 복합체에 가장 큰 타격을 줄 수 있다. 특히 유럽 등 미국 외 선진국 주식은 AI와 무관한 경제 요인에 힘입어 매력적인 수익 잠재력을 제공한다.",
+    "승자는 AI를 지속 가능한 경쟁 우위로 전환하는 기업이며, 이를 단호하게 활용할 수 있는 경영진에 더 큰 프리미엄이 붙는다. 일부 기업이 다른 기업보다 훨씬 잘 적응하면서 격차가 벌어지고, 숙련된 액티브 투자자에게 더 큰 기회가 생길 것이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "morgan-stanley-can-robots-make-america-build-again",

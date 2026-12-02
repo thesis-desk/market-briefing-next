@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-02T14:34:02+09:00",
+ "updated_kst": "2026-12-02T20:16:33+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -11,7 +11,7 @@
    "items": 143
   },
   "market": {
-   "value": -9,
+   "value": -10,
    "label": "엇갈림",
    "orgs": 28,
    "items": 100
@@ -28,14 +28,14 @@
     "group": "PE·대체투자",
     "ai_tech": 25,
     "ai_tech_orgs": 3,
-    "market": 3,
+    "market": -6,
     "market_orgs": 3
    },
    {
     "group": "자산운용",
-    "ai_tech": 8,
+    "ai_tech": 6,
     "ai_tech_orgs": 5,
-    "market": 3,
+    "market": 5,
     "market_orgs": 6
    },
    {
@@ -112,9 +112,9 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -8,
+    "ai_tech": -10,
     "ai_tech_orgs": 21,
-    "market": -11,
+    "market": -10,
     "market_orgs": 16
    }
   ],
@@ -125,12 +125,12 @@
      "n": 27
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 26
+     "tag": "밸류에이션",
+     "n": 25
     },
     {
-     "tag": "밸류에이션",
-     "n": 24
+     "tag": "자금 조달·신용",
+     "n": 25
     },
     {
      "tag": "쏠림",
@@ -142,11 +142,11 @@
     },
     {
      "tag": "수요·채택",
-     "n": 8
+     "n": 9
     },
     {
      "tag": "정책·지정학",
-     "n": 7
+     "n": 6
     },
     {
      "tag": "전력·공급 제약",
@@ -232,6 +232,41 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "vanguard-vanguard-s-top-economist-warns-that-markets-aren",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": null,
+   "kind": "report",
+   "title": "Vanguard의 수석 이코노미스트, 시장이 가장 큰 AI 위험에 대비하지 못하고 있다고 경고",
+   "title_orig": "Vanguard's top economist warns that markets aren’t prepared for the biggest AI risk",
+   "url": "https://www.businessinsider.com/vanguard-economist-warns-top-ai-trade-risk-tech-stocks-bonds-2026-12",
+   "outlet": "Insider",
+   "published_kst": "2026-12-02T11:45:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "쏠림",
+    "수요·채택"
+   ],
+   "summary": "Joe Davis는 시장이 AI 인프라 투자에서 기업의 폭넓은 AI 활용으로 넘어가는 '핸드오프' 위험을 충분히 반영하지 못하고 있다고 본다. 시장을 떠나기보다 AI 관련주 노출은 유지하되 신규 자금은 미국 내 AI 외 적정 가치 주식, 해외 선진국 주식, 우량 단기·중기 국채로 분산하라고 권고한다. 승자는 AI를 지속 가능한 경쟁 우위로 바꾸는 기업이며 기업 간 격차가 커질 것으로 본다.",
+   "points": [
+    "Vanguard의 글로벌 수석 이코노미스트 Joe Davis는 투자자들이 간과하는 주요 위험으로, 칩과 AI 인프라에 자본을 쏟아붓는 단계에서 기업들이 막대한 지출을 정당화할 만큼 AI를 폭넓게 활용하는 단계로 넘어가는 '핸드오프'를 꼽았다.",
+    "과거 기술 사이클을 보면 광범위한 채택과 생산성 향상이 본격화되기 전에 투자가 일시적으로 정체될 수 있으며, Vanguard의 관점에서 주식시장은 이런 위험을 완전히 반영하지 못하고 있다.",
+    "투자자는 미국 내 AI 복합체(AI 인프라를 구축·공급하는 기업들, 오늘날 시장 주도주 다수 포함)에 대한 노출을 유지하면서, 신규 자금은 미국 내 AI 외 영역의 적정 가치 주식으로 돌릴 수 있다.",
+    "AI가 결국 경제를 바꾸더라도, 이익 둔화나 현재 기대에 대한 재평가는 AI 복합체에 가장 큰 타격을 줄 수 있다. 특히 유럽 등 미국 외 선진국 주식은 AI와 무관한 경제 요인에 힘입어 매력적인 수익 잠재력을 제공한다.",
+    "승자는 AI를 지속 가능한 경쟁 우위로 전환하는 기업이며, 이를 단호하게 활용할 수 있는 경영진에 더 큰 프리미엄이 붙는다. 일부 기업이 다른 기업보다 훨씬 잘 적응하면서 격차가 벌어지고, 숙련된 액티브 투자자에게 더 큰 기회가 생길 것이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "morgan-stanley-can-robots-make-america-build-again",
@@ -11795,81 +11830,6 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "howard-marks-howard-marks-flags-a-credit-trap-inside-the-ai-b",
-   "group": "투자 거장",
-   "org": "Oaktree Capital",
-   "person": "Howard Marks",
-   "kind": "report",
-   "title": "Howard Marks, AI 붐 속 신용의 함정을 경고: 대출자가 과도한 위험에 비해 너무 적은 보상을 받을 수 있다",
-   "title_orig": "Howard Marks Flags a Credit Trap Inside the AI Boom: Lenders May Be Paid Too Little for Too Much Risk",
-   "url": "https://finance.biggo.com/news/2d642fb9-edbd-4519-9c52-fc5e7ef5d2b1",
-   "outlet": "finance.biggo",
-   "published_kst": "2026-11-02T20:06:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용",
-    "수요·채택"
-   ],
-   "summary": "Marks는 AI 붐에 자금을 대는 대출자가 위험에 비해 충분한 보상을 받는지 의문을 제기했다. 주식 투자자는 상방이 열려 있지만 대출자는 고정 수익만 받고, 기술이나 사업모델이 실망스러우면 선순위여도 손실을 볼 수 있다고 짚었다. AI에 투자하려면 아마 주식을 사야 한다고 했지만, AI 채권·대출을 아예 피하라는 것은 아니고 위험과 보상이 맞는지 확인하라는 취지였다.",
-   "points": [
-    "AI 붐에 자금을 대는 신용시장에는 비대칭이 있다고 짚었다. 승자가 되는 AI 기업의 주주는 상방이 열려 있지만, 대출자는 기업이 얼마나 커지든 고정 쿠폰과 원금만 돌려받는다.",
-    "기술이나 사업모델이 기대에 못 미치면 채권자는 자본 구조에서 더 높은 순위에 있어도 여전히 돈을 잃을 수 있다고 보았다.",
-    "AI에 투자하고 싶다면 아마 주식을 사야 할 것이다.",
-    "핵심은 보상이다. AI 기업들은 수요, 처리 비용, 몇 년 안에 전혀 달라 보일 수 있는 기술에 수십 년짜리 베팅을 하고 있는데, 고정 수익이 그 불확실성을 충분히 보상하는지 알고 싶어 한다.",
-    "2월에 Marks는 AI 발전 속도 때문에 몇 년 뒤의 이 산업 모습조차 예측하기가 극히 어렵다고 썼다.",
-    "AI 채권과 대출을 아예 피하라고 권한 것은 아니며, 투자자가 위험과 보상이 맞는지 확인해야 한다고 제안했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "damodaran-fiis-are-sheep-aswath-damodaran-says-now-is-a-go",
-   "group": "투자 거장",
-   "org": "NYU Stern",
-   "person": "Aswath Damodaran",
-   "kind": "report",
-   "title": "'FII는 양떼': Aswath Damodaran, 지금이 인도 주식에 투자하기 좋은 때라고 말하다",
-   "title_orig": "'FIIs are sheep': Aswath Damodaran says now is a good time to invest in Indian stocks",
-   "url": "https://www.businesstoday.in/latest/economy/story/fiis-are-sheep-aswath-damodaran-says-now-is-a-good-time-to-invest-in-indian-stocks-565270-2026-11-02",
-   "outlet": "Business Today",
-   "published_kst": "2026-11-02T18:40:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 1
-   },
-   "args": [
-    "밸류에이션",
-    "금리·거시",
-    "수요·채택"
-   ],
-   "summary": "Damodaran은 2025년 초에는 모든 것이 비싸 인도 투자를 망설였지만, 조정을 거친 지금은 인도의 장기 성장 이야기가 유효하므로 진입하기 좋은 시점이라고 본다. 외국인 기관투자자의 이탈은 오히려 좋은 신호일 수 있다고 보며, 인도 성장 서사에 대한 비관도 과잉 반응이라고 말한다. 다만 두 자릿수 성장 같은 비현실적 목표는 경계하고, 건전한 성장에 집중해야 한다고 주장한다.",
-   "points": [
-    "2025년 초에는 모든 것이 너무 비싸 보여서 바로 그 이유로 인도에 투자하기를 망설였다. 하지만 지금은 조정이 있었고 인도 이야기가 장기적으로 여전히 힘이 있다고 보기 때문에 진입하기 좋은 시점이라고 생각한다.",
-    "외국인 기관투자자들이 떠나고 있다는 사실은 그들이 양떼이기 때문에 내게는 좋은 신호다. 이들이 떠난다는 것은 지금이 진입할 때라는 좋은 신호일 수 있는데, 이들은 흔히 반응적으로 움직이며 그 순간의 분위기를 반영하기 때문이다. 그래서 1년 반 전보다 지금 인도 주가 수준에 대해 더 낙관적으로 느낀다.",
-    "인도 이야기는 여러 면에서 현실 점검을 맞았다. 이는 예견된 일이었지만 사람들은 오지 않기를 바랐다. 민주주의 국가가 1에서 5로 가는 과정에서 후퇴 없이 나아갈 수는 없고, 지난 한 해 동안 인도 이야기에서 여러 실망스러운 대목이 있었다.",
-    "지금은 인도 이야기가 없다거나 결코 도약하지 못할 것이라고 말하는 사람들이 있는데, 그것 역시 지나친 과잉 반응이라고 생각한다.",
-    "성장에 대해 현실적인 편이 낫고, 두 자릿수로 성장하겠다는 식의 숫자를 내세워서는 안 된다. 그런 일은 일어나지 않을 것이다. 인도는 더 이상 작은 경제가 아니다.",
-    "PER 20배를 정당화하는 데 실질 성장률 10%는 필요하지 않다. 7%, 심지어 5%의 실질 성장도 그것이 건전한 성장이라면 필요하지 않을 수 있다. 그러니 성장률 자체보다 건전한 성장, 즉 인도에 가치가 창출되고 약점이 아닌 강점을 살리는 성장에 집중하겠다."
-   ],
-   "evidence": [
-    {
-     "ko": "외국인 기관투자자들이 떠나고 있다는 사실은 그들이 양떼이기 때문에 내게는 좋은 신호다. 이들이 떠난다는 것은 지금이 진입할 때라는 좋은 신호일 수 있는데, 이들은 흔히 반응적으로 움직이며 그 순간의 분위기를 반영하기 때문이다. 그래서 1년 반 전보다 지금 인도 주가 수준에 대해 더 낙관적으로 느낀다.",
-     "orig": "\"The fact that foreign institutional investors are leaving to me is a good sign because they're sheep. The fact that they're leaving might be a good sign that this is the time to enter because they often are reactive. They reflect what the mood of the moment is,\""
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
