@@ -1,8 +1,79 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-02T20:16:33+09:00",
+ "updated_kst": "2026-12-02T23:18:50+09:00",
  "items": [
+  {
+   "id": "goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "George Lee",
+   "kind": "publication",
+   "title": "AI는 Goldman Sachs의 일터를 어떻게 바꾸고 있는가",
+   "title_orig": "How AI Is Reshaping the Workplace at Goldman Sachs",
+   "url": "https://www.youtube.com/watch?v=LiqhJ7C5m3Y",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-12-02T22:00:39+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택"
+   ],
+   "summary": "Goldman Sachs의 George Lee, CIO Marco Argenti, 인적자본 책임자 Jack Arthur는 AI 도입이 아직 매우 초기 단계이며 변화 속도 자체가 도입의 걸림돌이 될 수 있다고 본다. 한편 AI가 시간을 압축해 반복 주기를 빠르게 하고 단순 업무를 덜어 주므로, 향후 5년간 인력 시장에는 혼란보다 기회가 크다고 말한다.",
+   "points": [
+    "AI 도입은 역사적 기술 플랫폼 전환에 견주어 아직 매우 초기 단계다.",
+    "기술 변화 속도가 너무 빨라 오히려 기업의 도입을 어렵게 하는 장애물이 될 수 있다.",
+    "AI의 핵심 효용은 업무 시간을 압축해 반복과 혁신 주기를 빠르게 만드는 것이다.",
+    "향후 5년간 AI는 인력 시장에 혼란보다 기회를 더 크게 가져올 것이라고 본다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI의 핵심 효용은 업무 시간을 압축해 반복과 혁신 주기를 빠르게 만드는 것이다.",
+     "orig": "AI is the ultimate compression algorithm of time. It's finally we have a GZIP for time."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-blackrock-stock-investment-institute-upgrades-u",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock 주식: Investment Institute, 미국 주식 전망 상향",
+   "title_orig": "BlackRock stock: Investment Institute upgrades U.S. equities outlook",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/blackrock-stock-investment-institute-upgrades-u-s-equities-outlook/70579267",
+   "outlet": "Ad Hoc News",
+   "published_kst": "2026-12-02T14:04:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "BlackRock Investment Institute는 2027 전망에서 미국 주식 투자의견을 비중확대로 상향했다. AI 인프라 지출보다 AI를 활용해 매출·생산성·이익을 높일 기업에 무게를 두며, 미국 기업의 유연성과 규제 환경을 강점으로 봤다. 반면 정치·재정 압박을 이유로 유로존 국채는 비중축소로 낮췄다.",
+   "points": [
+    "BlackRock Investment Institute는 2027 전망에서 미국 주식에 대한 시각을 비중확대(overweight)로 상향했다. 이는 몇 주 전 중립으로 낮춘 결정을 되돌린 것으로, 기술주 매도세가 연구소가 보기에 더 매력적인 기회를 만들었기 때문이다.",
+    "연구소는 AI 인프라 지출에 주로 초점을 맞추기보다, 인공지능을 활용해 매출·생산성·이익을 끌어올릴 수 있는 기업에 더 큰 비중을 두고 있다.",
+    "BlackRock 글로벌 최고투자전략가 Wei Li는 최근의 디레버리징과 시장 재평가가 다시 비중확대 입장을 취할 기회를 열어주었다고 말했다.",
+    "BlackRock은 AI 도입에서 미국이 우위를 가질 수 있다고 본다. Li는 유연하고 위험을 감수하는 미국 기업들과, 여전히 어느 정도 우호적인 규제 환경을 근거로 들었다.",
+    "BlackRock Investment Institute는 유로존 정부채를 중립에서 비중축소(underweight)로 하향했으며, 그 이유로 유럽의 정치적·재정적 압박을 들었다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "doubleline-robert-cohen-a-renaissance-of-security-selection",
    "group": "자산운용",

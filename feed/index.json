@@ -1,7 +1,25 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-02T23:15:20+09:00",
+ "generated_kst": "2026-12-02T23:24:22+09:00",
  "reports": [
+  {
+   "slug": "goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac",
+   "type": "article",
+   "title": "Goldman Sachs : AI는 일을 없애기보다 시간을 압축해 판단 기회를 늘린다",
+   "companies": [
+    {
+     "name": "Goldman Sachs",
+     "ticker": null
+    }
+   ],
+   "event": "Goldman Sachs Exchanges 팟캐스트 — AI와 일터",
+   "event_date": "2026-10-28",
+   "published_kst": "2026-12-02T23:23:36+09:00",
+   "revised_kst": "2026-12-02T23:23:36+09:00",
+   "revision": 1,
+   "summary": "Goldman Sachs CIO와 인사 총괄이 사내 AI 도입 경험을 낙관적으로 정리한 자사 홍보성 대담이다. 도입 일정과 운영 방식은 구체적이다. 반면 생산성·비용·인력 수치가 전혀 없어 Goldman Sachs 실적 추정이나 다른 종목 판단을 바꿀 근거는 되지 않는다.",
+   "path": "reports/goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac.json"
+  },
   {
    "slug": "sixsigma-d-ceo-ubs",
    "type": "article",
@@ -11018,7 +11036,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-02T20:16:33+09:00",
+  "updated_kst": "2026-12-02T23:18:50+09:00",
   "path": "street.json"
  },
  "calendar": {
@@ -11026,11 +11044,11 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-02T17:34:29+09:00",
+  "updated_kst": "2026-12-02T23:24:22+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-02T17:34:29+09:00",
+  "updated_kst": "2026-12-02T23:24:22+09:00",
   "path": "market.json"
  },
  "prices": {
