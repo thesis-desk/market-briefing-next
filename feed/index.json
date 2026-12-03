@@ -1,7 +1,79 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T05:38:00+09:00",
+ "generated_kst": "2026-12-03T08:55:17+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-qcom",
+   "type": "interview",
+   "title": "퀄컴 크리스티아노 아몬 (UBS Global Technology and AI Conference 2026) : 데이터센터 FY27 50억 달러 유지와 HBC, 에이전트가 바꿀 단말",
+   "companies": [
+    {
+     "name": "퀄컴",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-03T08:40:10+09:00",
+   "revised_kst": "2026-12-03T08:40:10+09:00",
+   "revision": 1,
+   "summary": "아몬 CEO는 중국 규제 우려에도 데이터센터 FY27 50억 달러 전망을 바꾸지 않았고, 수요가 아니라 공급이 제약이라고 못 박았다. 다만 중국 고객 물량이 규제 기준 아래인지는 직접 답하지 않았다. FY29 150억 달러는 대부분 아마존·Meta·중국 하이퍼스케일러 세 곳의 기존 계약에 기대고 있고, HBC 실측치(0.33pJ/bit, 초기 수율 52% 이상)가 그 뒤의 선택지를 받친다. 퀄컴에는 약~중 강도의 호재로 보지만, 고객 집중과 공급 제약이라는 위험은 그대로 남는다.",
+   "path": "reports/ubs-tech-2026-qcom.json"
+  },
+  {
+   "slug": "ubs-tech-2026-p",
+   "type": "interview",
+   "title": "롭 리 에버퓨어 CTO·성장책임자 (UBS Global Technology and AI Conference 2026) : 가격 급등기의 코어 전략과 하이퍼스케일러 사업 모델",
+   "companies": [
+    {
+     "name": "에버퓨어(옛 퓨어스토리지)",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-03T08:34:53+09:00",
+   "revised_kst": "2026-12-03T08:34:53+09:00",
+   "revision": 1,
+   "summary": "에버퓨어는 부품 가격이 급등한 지금을 코어 마진을 내주고 점유율을 사는 시기로 쓰고 있다. 하이퍼스케일러 사업은 계약 기준 가시성과 75~85% 장기 총마진 목표를 받쳐 주는 축이 됐다. 다만 하이퍼스케일러 매출 규모, 세 번째 고객의 시점, 디스크 대체 시장이 열리는 시점은 이번 대담에서도 숫자로 나오지 않았다.",
+   "path": "reports/ubs-tech-2026-p.json"
+  },
+  {
+   "slug": "openai-expanding-our-salesforce-partnership",
+   "type": "article",
+   "title": "OpenAI : Salesforce 업무 흐름을 ChatGPT와 dots로 끌어오고, Salesforce는 사내와 제품 양쪽에서 OpenAI를 더 쓴다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Salesforce",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T08:23:51+09:00",
+   "revised_kst": "2026-12-03T08:23:51+09:00",
+   "revision": 1,
+   "summary": "영업·마케팅·견적 작업의 입구를 ChatGPT와 dots 쪽으로 옮기되, 데이터와 권한·승인은 Salesforce에 두는 역할 분담을 공식화한 발표다. 계약 규모, 좌석 수, 매출 기여는 하나도 공개되지 않았다. 따라서 실적 추정을 바꿀 재료라기보다 '누가 업무 화면을 쥐는가'를 지켜볼 신호로 읽어야 한다.",
+   "path": "reports/openai-expanding-our-salesforce-partnership.json"
+  },
+  {
+   "slug": "yc-he-helped-build-grok-now-he-s-betting-against-the-labs",
+   "type": "interview",
+   "title": "Igor Babuschkin(River AI) 인터뷰 : 모델을 빌리지 않고 소유하는 AI, 파인튜닝의 부활과 오픈웨이트",
+   "companies": [
+    {
+     "name": "River AI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T08:20:48+09:00",
+   "revised_kst": "2026-12-03T08:20:48+09:00",
+   "revision": 1,
+   "summary": "xAI 공동창업자 출신인 Babuschkin은 좁은 영역에서는 파인튜닝한 오픈웨이트 모델이 프런티어 API를 품질에서 따라잡고 비용에서 압도한다는 쪽에 베팅했다. 회사는 조달 10억 달러 이상, ARR 1억 달러 이상이며 지금은 GPU가 성장을 묶고 있다고 말한다. 다만 근거는 대표 본인의 주장과 단일 시연이고, 실제 업무 성능의 마지막 몇 %는 여전히 어렵다는 유보가 남는다.",
+   "path": "reports/yc-he-helped-build-grok-now-he-s-betting-against-the-labs.json"
+  },
   {
    "slug": "ubs-tech-2026-intc",
    "type": "interview",
@@ -11179,7 +11251,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-02T23:18:50+09:00",
+  "updated_kst": "2026-12-03T08:27:41+09:00",
   "path": "street.json"
  },
  "calendar": {
@@ -11187,15 +11259,15 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-03T03:04:24+09:00",
+  "updated_kst": "2026-12-03T08:55:17+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-03T03:04:24+09:00",
+  "updated_kst": "2026-12-03T08:55:17+09:00",
   "path": "market.json"
  },
  "prices": {
-  "updated_kst": "2026-12-02T17:33:23+09:00",
+  "updated_kst": "2026-12-03T08:52:24+09:00",
   "path": "prices.json"
  },
  "datasets": [

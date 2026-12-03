@@ -1,49 +1,49 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-02T23:18:50+09:00",
+ "updated_kst": "2026-12-03T08:27:41+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 6,
+   "value": 2,
    "label": "엇갈림",
-   "orgs": 39,
-   "items": 138
+   "orgs": 37,
+   "items": 132
   },
   "market": {
-   "value": -10,
+   "value": -12,
    "label": "엇갈림",
-   "orgs": 28,
-   "items": 99
+   "orgs": 27,
+   "items": 95
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 40,
+    "ai_tech": 35,
     "ai_tech_orgs": 11,
     "market": -17,
     "market_orgs": 3
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 25,
-    "ai_tech_orgs": 3,
-    "market": -6,
+    "ai_tech": 0,
+    "ai_tech_orgs": 2,
+    "market": -17,
     "market_orgs": 3
    },
    {
     "group": "자산운용",
     "ai_tech": 6,
     "ai_tech_orgs": 5,
-    "market": 6,
+    "market": 4,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 13,
-    "ai_tech_orgs": 7,
-    "market": 16,
-    "market_orgs": 7
+    "ai_tech": 6,
+    "ai_tech_orgs": 6,
+    "market": 17,
+    "market_orgs": 6
    },
    {
     "group": "컨설팅",
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -37,
+    "ai_tech": -38,
     "ai_tech_orgs": 9,
     "market": -36,
     "market_orgs": 7
@@ -114,7 +114,7 @@
     "week": "2026-11-30",
     "ai_tech": -6,
     "ai_tech_orgs": 22,
-    "market": -10,
+    "market": -11,
     "market_orgs": 16
    }
   ],
@@ -122,19 +122,19 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 27
-    },
-    {
-     "tag": "자금 조달·신용",
-     "n": 25
+     "n": 26
     },
     {
      "tag": "밸류에이션",
      "n": 24
     },
     {
+     "tag": "자금 조달·신용",
+     "n": 24
+    },
+    {
      "tag": "쏠림",
-     "n": 22
+     "n": 21
     },
     {
      "tag": "금리·거시",
@@ -146,7 +146,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 6
+     "n": 5
     },
     {
      "tag": "전력·공급 제약",
@@ -160,31 +160,31 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 41
     },
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 26
     },
     {
      "tag": "밸류에이션",
-     "n": 21
+     "n": 19
     },
     {
      "tag": "경쟁·해자",
-     "n": 17
+     "n": 18
     },
     {
      "tag": "금리·거시",
-     "n": 15
+     "n": 12
     },
     {
      "tag": "자금 조달·신용",
-     "n": 13
+     "n": 11
     },
     {
      "tag": "정책·지정학",
-     "n": 11
+     "n": 8
     },
     {
      "tag": "전력·공급 제약",
@@ -192,13 +192,76 @@
     },
     {
      "tag": "쏠림",
-     "n": 5
+     "n": 3
     }
    ]
   },
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "blackrock-portfolio-construction-rethinking-diversificatio",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "publication",
+   "title": "포트폴리오 구성: 주식과 채권을 넘어 분산투자 다시 생각하기",
+   "title_orig": "Portfolio Construction: Rethinking Diversification Beyond Stocks and Bonds",
+   "url": "https://www.youtube.com/watch?v=hb7bO52SUkg",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-03T07:05:33+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "쏠림"
+   ],
+   "summary": "시장이 더 변동성 높고 쏠림이 커지면서 투자자들이 분산과 새로운 수익원을 찾고 있다고 본다. 종목 간 격차(디스퍼전)가 큰 지금 환경은 롱·숏을 병행하는 주식 시장중립 전략에 유리하다고 주장한다. 시장 방향에 대한 전망은 내놓지 않는다.",
+   "points": [
+    "시장의 변동성과 쏠림이 커지면서 투자자들이 더 큰 분산과 다른 수익원을 찾고 있다.",
+    "롱·숏 균형을 맞춘 주식 시장중립 전략은 시장이 오르든 내리든 플러스 수익을 낼 수 있다고 본다.",
+    "종목 간 격차가 커진 현재 환경이 양방향에서 수익을 노리는 전략에 유리하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ark-the-new-biggest-risk-for-cryptography-may-be-the",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": "Brett, Nick (ARK Invest)",
+   "kind": "publication",
+   "title": "암호학의 새로운 최대 위험은… | The Brainstorm 160",
+   "title_orig": "The New Biggest Risk For Cryptography May Be… | The Brainstorm 160",
+   "url": "https://www.youtube.com/watch?v=aNiB3Lm4OWc",
+   "outlet": "ARK Invest (유튜브)",
+   "published_kst": "2026-12-03T06:30:14+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "경쟁·해자"
+   ],
+   "summary": "화자들은 Anthropic의 모델 개발 속도 조절 선언을 시장 지위 공고화 전략이자 기업 도입 속도에 맞춘 비용 하락 조절로 해석한다. AI 역량은 4년간 2,000배 향상됐고, 상위 지출 기업과 해외 미침투 시장을 감안하면 ARR 성장 둔화를 뒷받침할 근거가 없으며 선두권이 3~4개 사라면 경제적 가치가 충분하다고 본다.",
+   "points": [
+    "ChatGPT 출시 4년 만에 모델 성능이 약 2,000배(11번의 두 배 증가) 향상되어 무어의 법칙보다 훨씬 빠르게 개선됐다.",
+    "최악의 추세를 외삽해도 Anthropic의 ARR 성장 기대치를 넘어서므로 급격한 둔화의 근거는 없다고 본다.",
+    "미국 외 지역은 AI 침투가 매우 낮아 성장 여력이 크다.",
+    "선두 업체가 3~4개로 유지된다면 마진을 감안해도 매우 가치 있는 기업이 된다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac",
    "group": "투자은행",
