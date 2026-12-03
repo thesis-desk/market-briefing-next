@@ -8,13 +8,13 @@
    "value": 0,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 131
+   "items": 128
   },
   "market": {
    "value": -12,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 95
+   "items": 94
   },
   "by_group": [
    {
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 6,
     "ai_tech_orgs": 6,
-    "market": 17,
+    "market": 18,
     "market_orgs": 6
    },
    {
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 41
+     "n": 40
     },
     {
      "tag": "투자 회수",
@@ -11836,38 +11836,6 @@
     "basis": "headline_only",
     "tier": "light"
    }
-  },
-  {
-   "id": "goldman-ai-industrial-demand-faces-doubts-from-goldman-a",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": null,
-   "kind": "report",
-   "title": "AI 산업 수요, Goldman과 Apollo로부터 의문 제기돼",
-   "title_orig": "AI Industrial Demand Faces Doubts From Goldman and Apollo",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ai-industrial-demand-faces-doubts-165000023.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-03T17:51:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "금리·거시",
-    "투자 회수"
-   ],
-   "summary": "Goldman Sachs의 얀 해치우스는 AI 투자가 GDP 성장에 기여하는 몫이 1년 안에 둔화하고, AI 부양 효과가 올해 말~내년 초에 정점을 찍을 것으로 본다. 연료 가격, 장기금리 상승, 재정적자 등 거시 부담도 짚었다. 다만 AI가 결국 생산성 향상으로 보상할 것이라는 기대는 유지했다.",
-   "points": [
-    "해치우스는 GDP 성장에서 AI 투자가 차지하는 몫이 1년 안에 둔화할 것으로 예상한다.",
-    "그는 지난해 세법에 따른 감가상각 공제 혜택의 부양 효과가 줄어들고 있다는 점도 근거로 들었다.",
-    "그는 높은 연료 가격, 올해 초 이후 약 100bp 오른 장기금리, 큰 재정적자도 지적했다. 이 요인들을 합치면 GDP를 0.6%포인트 깎을 수 있다고 말했다.",
-    "그는 그럼에도 AI가 결국에는 생산성 측면에서 성과를 낼 것으로 기대한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
