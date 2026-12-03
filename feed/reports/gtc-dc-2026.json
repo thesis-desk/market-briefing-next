@@ -2,8 +2,8 @@
  "schema": 1,
  "slug": "gtc-dc-2026",
  "type": "event",
- "title": "NVIDIA GTC 워싱턴 D.C. 2026 : 디코드 경쟁자까지 부품으로 끌어안은 추론 스택, 병목은 칩에서 설치·전력으로",
- "summary": "엔비디아는 이번 행사에서 GPU 외에 CPU 랙, Groq 3 LPX, RTX PRO 서버, 세레브라스와의 분리 추론까지 자기 판매 묶음으로 넓혔고, 설치 기간과 전력 유연성을 제품으로 내놓았다. 다만 매출·수주·가격 숫자는 하나도 없었고, 젠슨 황 부재와 의회 조사라는 정책 리스크는 행사가 풀지 못했다.",
+ "title": "GTC Washington, D.C. 2026 : Vera Rubin 출하가 빨라지자 엔비디아가 공들이는 제약은 설치 시간·전력으로 옮겨 갔다, 에이전트가 판매 단위를 랙 네 종류로 넓힌다",
+ "summary": "이번 행사에서 엔비디아가 보여 준 것은 출하 속도와 그다음 제약이다. Vera Rubin은 월 1,000랙 넘게 출하되며 늘고 있다. Buck은 폭스콘 휴스턴 공장이 월 100MW(기준 불명) 규모의 DSX POD를 공장에서 완성할 수 있다고 했고, 첫 POD는 2027년 초에 나온다. 엔비디아가 이번에 공들인 것은 칩보다 설치 시간과 전력이다. 다만 칩 공급 부족이 풀렸다는 직접 근거는 없다. 엔비디아는 에이전트 수요를 근거로 CPU·저지연 추론·보안 추론까지 판매 범위를 넓히고, Cerebras 같은 남의 칩도 자기 소프트웨어 아래로 끌어들이고 있다. 매출로 확인할 수치는 없고, 대부분 회사 발언이다.",
  "companies": [
   {
    "name": "엔비디아",
@@ -14,8 +14,8 @@
  "event_date": "2026-11-30",
  "prev_slug": null,
  "published_kst": "2026-12-02T09:12:02+09:00",
- "revised_kst": "2026-12-02T09:12:02+09:00",
- "revision": 1,
+ "revised_kst": "2026-12-04T02:36:31+09:00",
+ "revision": 2,
  "sources": [
   {
    "n": 1,
@@ -162,6 +162,15 @@
   },
   {
    "n": 17,
+   "title": "NVIDIA Newsroom — NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 18,
    "title": "NVIDIA Newsroom — NVIDIA Advances Wireless Networks as Platforms for Physical AI",
    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
    "date": "2026-12-01",
@@ -170,7 +179,7 @@
    "read": "전문"
   },
   {
-   "n": 18,
+   "n": 19,
    "title": "NVIDIA Newsroom — NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
    "date": "2026-12-01",
@@ -179,7 +188,26 @@
    "read": "전문"
   },
   {
-   "n": 19,
+   "n": 20,
+   "title": "엔비디아: GTC Washington 2026 Spotlight Sessions (전사본)",
+   "url": "https://stockanalysis.com/stocks/nvda/transcripts/777549-gtc-washington-2026-spotlight-sessions/",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "transcript_third_party",
+   "read": "일부",
+   "note": "회사 공식 전사가 아닌 제3자(Stock Analysis) 전사본이다. 길어서 앞 90,000자만 읽었다. Buck·Boitano 세션은 전부, Briski 세션은 앞부분만 들어 있고 Lebaredian 세션은 없다. 시각 표시가 없다."
+  },
+  {
+   "n": 21,
+   "title": "The Next Platform — Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 22,
    "title": "ServeTheHome — Cerebras and NVIDIA Collaborate on Disaggregated Inference Systems for Low-Latency AI",
    "url": "https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai",
    "date": "2026-12-01",
@@ -188,17 +216,36 @@
    "read": "전문"
   },
   {
-   "n": 20,
+   "n": 23,
+   "title": "Tom's Hardware — Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 24,
+   "title": "Tom's Hardware — Nvidia VP who had affair with Jensen Huang on leave, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "행사와 무관한 인사 보도여서 근거로 쓰지 않았다"
+  },
+  {
+   "n": 25,
    "title": "gamesbeat — Nvidia touts data center contributions to the economy on the eve of GTC DC event",
    "url": "https://gamesbeat.com/nvidia-touts-data-center-contributions-to-the-economy-on-the-eve-of-gtc-dc-event",
    "date": "2026-12-01",
    "access": "public",
    "kind": "news",
    "read": "전문",
-   "note": "언론 보도"
+   "note": "언론 보도. 행사 전 기자 브리핑 발언을 옮긴 것으로 고유명사 오기가 있다(OpenShot, Grok 등)"
   },
   {
-   "n": 21,
+   "n": 26,
    "title": "Tech Times — Nvidia GTC Washington Keynote Slot Goes to Ian Buck as Jensen Huang Faces House Interview",
    "url": "https://www.techtimes.com/articles/331871/20261201/nvidia-gtc-washington-keynote-slot-goes-ian-buck-jensen-huang-faces-house-interview.htm",
    "date": "2026-12-01",
@@ -208,237 +255,17 @@
    "note": "언론 보도"
   },
   {
-   "n": 22,
-   "title": "SiliconANGLE — At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
-   "url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 23,
+   "n": 27,
    "title": "creativestrategies — Nvidia at GTC Washington: Nemotron 4, Orbital Compute, and New Uses for Groq LPX",
    "url": "https://creativestrategies.com/research/nvidia-gtc-washington-nemotron-4-orbital-compute-groq-lpx",
    "date": "2026-12-01",
    "access": "public",
    "kind": "news",
    "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 24,
-   "title": "markets.chroniclejournal — ASUS Unveils NVIDIA Vera RTX PRO Server with New XA P8N-E2X for Agentic AI at NVIDIA GTC Washington, D.C. 2026",
-   "url": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-12-1-asus-unveils-nvidia-vera-rtx-pro-server-with-new-xa-p8n-e2x-for-agentic-ai-at-nvidia-gtc-washington-dc-2026",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 25,
-   "title": "Unite.AI — NVIDIA Expands US AI Manufacturing and Data-Center Job Training",
-   "url": "https://www.unite.ai/nvidia-expands-us-ai-manufacturing-and-data-center-job-training",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 26,
-   "title": "Yahoo Finance — CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington",
-   "url": "https://finance.yahoo.com/technology/ai/articles/cbrs-stock-jumps-nvidia-deal-122949510.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 27,
-   "title": "Wccftech — NVIDIA Unveils Nemotron 4 Super Open Model With 5x Faster Token Generation; Company VP Says These Are “Essential To American Lead",
-   "url": "https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
+   "note": "언론 보도. 리서치사의 자체 모델 추정이 섞여 있다"
   },
   {
    "n": 28,
-   "title": "Unite.AI — Overture Maps Foundation to Ground NVIDIA GeoNeMo Agents in Map Data",
-   "url": "https://www.unite.ai/overture-maps-foundation-to-ground-nvidia-geonemo-agents-in-map-data",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 29,
-   "title": "finance.biggo — Nvidia's Groq 3 LPX Chips Cut Quantum Qubit Needs by Over 20%",
-   "url": "https://finance.biggo.com/news/58805447-b165-4832-a745-004ab017830a",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 30,
-   "title": "YAHOO! — Nvidia Expands AI Platform Deployments Across Energy, Robotics, Healthcare and Quantum Computing",
-   "url": "https://tech.yahoo.com/ai/articles/nvidia-expands-ai-platform-deployments-114548121.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 31,
-   "title": "YAHOO! — HPE Expands AI Factory Portfolio with NVIDIA to Support Enterprise AI Agents and Reduce Inference Costs",
-   "url": "https://tech.yahoo.com/ai/articles/hpe-expands-ai-factory-portfolio-114204413.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 32,
-   "title": "Yahoo Finance — Nvidia holds GTC developer conference amid Huang Capitol Hill testimony",
-   "url": "https://finance.yahoo.com/video/nvidia-holds-gtc-developer-conference-190408414.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 33,
-   "title": "Insider — Nvidia takes Trump's AI rebrand to the stage in Washington as Jensen Huang faces Congress",
-   "url": "https://www.businessinsider.com/nvidia-ian-buck-trump-ai-rebrand-superintelligence-2026-12",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도. 유료 구독 안내가 붙어 있어 공개된 앞부분만 확인"
-  },
-  {
-   "n": 34,
-   "title": "briefs — Nvidia Maps Out Space-bound AI, Safety Tools and Houston Manufacturing at Washington GTC",
-   "url": "https://www.briefs.co/news/nvidia-maps-out-space-bound-ai-safety-tools-and-houston-manu",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 35,
-   "title": "YAHOO! — Nvidia Unveils Vera RTX PRO Server and Expands Open-Source Software for Enterprise AI Agent Governance",
-   "url": "https://tech.yahoo.com/ai/articles/nvidia-unveils-vera-rtx-pro-113951059.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 36,
-   "title": "Crypto Briefing — Dell unveils AI Data Platform upgrades at Nvidia’s GTC DC conference",
-   "url": "https://cryptobriefing.com/dell-ai-data-platform-nvidia-gtc",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 37,
-   "title": "Yahoo Finance — Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 38,
-   "title": "Blockchain News — NVIDIA Unveils Secure Infrastructure for AI Agents at GTC Washington",
-   "url": "https://blockchain.news/news/nvidia-secure-infrastructure-ai-agents",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 39,
-   "title": "Yahoo Finance — Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
-   "date": "2026-11-30",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 40,
-   "title": "Yahoo Finance UK — Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga",
-   "url": "https://uk.finance.yahoo.com/news/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 41,
-   "title": "Hindustan Times on MSN — Jensen Huang could skip Nvidia's GTC DC events partially coinciding with his congressional hearing",
-   "url": "https://www.msn.com/en-in/technology/tech-companies/jensen-huang-could-skip-nvidia-s-gtc-dc-events-partially-coinciding-with-his-congressional-hearing/ar-AA2iyL7u",
-   "date": "2026-11-30",
-   "access": "public",
-   "kind": "news",
-   "read": "전문",
-   "note": "언론 보도"
-  },
-  {
-   "n": 42,
-   "title": "텔레그램 메리츠 Tech 김선우, 양승수, 김동관 — Meritz Overnight Tech 2026. 11. 30 (월)",
-   "url": "https://t.me/merITz_tech/19706",
-   "date": "2026-11-30",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 43,
-   "title": "텔레그램 미국 주식 인사이더 🇺🇸 (US Stocks Insider) — 🇺🇸 미국 증시 프리마켓 브리핑",
-   "url": "https://t.me/insidertracking/70539",
-   "date": "2026-11-30",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 44,
-   "title": "텔레그램 미래 임희석 인터넷/게임 아카이브 — 인터넷/게임 Daily News(26.11.30)",
-   "url": "https://t.me/mirae_internet/4331",
-   "date": "2026-11-30",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 45,
    "title": "텔레그램 대신증권 리서치 — 12월 증시 전망 및 투자전략 조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향,",
    "url": "https://t.me/dsrsc/10734",
    "date": "2026-11-30",
@@ -448,67 +275,7 @@
    "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
   },
   {
-   "n": 46,
-   "title": "텔레그램 Fund Easy — 워싱턴의 AI 파티가 끝났다... 엔비디아 GTC 워싱턴 행사, 규제 칼날 앞에 선다",
-   "url": "https://t.me/fundeasy_choi/8871",
-   "date": "2026-11-30",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 47,
-   "title": "텔레그램 🗽엄브렐라(Umbrella Research) 리서치+ 유튭 옆집부자형 since 2020 — 엔비디아 프리마켓 +5%대",
-   "url": "https://t.me/umbrellaresearch/43762",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 48,
-   "title": "텔레그램 루팡 — 다음주 일정",
-   "url": "https://t.me/bornlupin/21322",
-   "date": "2026-11-28",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 49,
-   "title": "텔레그램 미국 주식 인사이더 🇺🇸 (US Stocks Insider) — 엔비디아가 현지시간 11월 30일부터 12월 3일까지 워싱턴에서 GTC 개발자 대회를 개최하는 가운데, 젠슨 황 CEO가 미 의회 출석 일정 탓에 12월 1일 기",
-   "url": "https://t.me/insidertracking/70477",
-   "date": "2026-11-29",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 50,
-   "title": "텔레그램 요약하는 고잉 — ■ 이번주 다음주 주요일정",
-   "url": "https://t.me/one_going/4617",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 51,
-   "title": "텔레그램 미국 주식 인사이더 🇺🇸 (US Stocks Insider) — 네비우스가 글로벌 파트너 생태계를 통해 기업용 AI 클라우드 접근성을 확대하고, 엔비디아 GTC에서 신규 고객 계약을 발표.",
-   "url": "https://t.me/insidertracking/70657",
-   "date": "2026-12-01",
-   "access": "public",
-   "kind": "telegram",
-   "read": "전문",
-   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
-  },
-  {
-   "n": 52,
+   "n": 29,
    "title": "데스크 투자 가설 (이 사이트의 가설 탭)",
    "url": "https://thesis-desk.github.io/market-briefing-next/theses/",
    "access": "public",
@@ -525,345 +292,382 @@
    "blocks": [
     {
      "kind": "view",
-     "text": "이 리포트는 행사 진행 중 1판이다(2026-12-02 00:04 UTC까지 나온 자료만 다루며, 12월 2~3일 세션과 상원 청문회는 반영하지 못했다).\n\n**판단이 바뀌는 곳은 '엔비디아가 무엇을 파는가'다.** 엔비디아는 GPU 한 종류가 아니라 CPU 랙·LPX·RTX PRO 서버·경쟁사 디코드 칩과의 결합까지 추론 스택 전체를 자기 판매 묶음으로 넓혔고, 설치 기간과 전력 유연성을 제품으로 내놓았다. 다만 매출·수주·가격 숫자는 없었고 정책 리스크는 행사 밖에 그대로 남았다."
+     "text": "이 행사로 바꿔야 할 판단은 엔비디아가 보는 제약 조건이다. Vera Rubin 출하는 월 1,000랙을 넘어 늘고 있고, 엔비디아가 이번에 공들인 것은 칩이 아니라 설치 시간과 전력이다. 칩 공급 부족이 풀렸다는 직접 근거는 없다. 다만 출하된 랙을 언제 돌릴 수 있느냐가 다음 제약으로 떠올랐다. 엔비디아는 같은 고객에게 GPU 랙 말고도 CPU·저지연 추론·보안 추론 랙을 팔고, 남의 칩까지 자기 소프트웨어 아래로 묶는 쪽으로 움직였다. 근거 대부분이 회사 발언이고 매출·가격 수치는 없다."
     },
     {
      "kind": "view",
      "items": [
-      "엔비디아는 디코드 특화 칩을 경쟁자가 아니라 자기 스택의 부품으로 만들고 있다 — 세레브라스까지 GB300 옆에 섰다(확신 중간)",
-      "공급 제약의 무게가 칩에서 설치 시간과 전력으로 옮겨 갔다 — 엔비디아는 '14일'과 '전력망 자산'을 판다(확신 중간)",
-      "에이전트 통제는 모델 밖 인프라가 됐다 — 런타임은 무료로 풀고 보안 판단을 연산 수요로 바꾼다(확신 중간)",
-      "엔비디아는 오픈·결정 모델로 프론티어 모델 호출을 줄이는 쪽에 섰지만, 근거는 아직 자사 수치와 2027년 일정뿐이다(확신 낮음)",
-      "미국 제조·일자리 숫자는 새 약속이 아니라 재확인·조건부 추정이다 — 행사가 풀지 못한 것은 워싱턴 정책 리스크다(확신 중간)"
+      "Vera Rubin은 월 1,000랙을 넘겨 출하 중이고 폭스콘 한 곳이 그 절반 규모의 POD 생산 능력을 갖춘다 — 엔비디아가 공들이는 제약은 칩에서 설치 시간·전력으로 옮겨 갔다.",
+      "엔비디아가 전력을 ‘더 받는 법’이 아니라 ‘덜 쓰고 돌려주는 법’을 팔기 시작했다. 전력이 상한이라는 고백이고, 우주는 그 연장선일 뿐 2027년의 돈은 아니다.",
+      "에이전트가 엔비디아의 판매 단위를 GPU 랙 하나에서 랙 네 종류로 넓혔다. x86 서버와 보안 추론 예산이 새 시장이다.",
+      "분리형 추론에서 엔비디아가 ‘남의 칩을 품는 쪽’이 됐다. Cerebras는 AMD 하나에 걸지 않기로 했다.",
+      "오픈 모델은 엔비디아의 정책 논리이고, 제품으로는 아직 일정만 나왔다. 프론티어 랩은 자체 호스팅으로 규제 산업을 지키려 한다."
      ]
     }
    ]
   },
   {
    "id": "s2",
-   "h": "엔비디아는 디코드 특화 칩을 경쟁자가 아니라 자기 스택의 부품으로 만들고 있다 — 세레브라스까지 GB300 옆에 섰다",
+   "h": "Vera Rubin은 월 1,000랙을 넘겨 출하 중이고 폭스콘 한 곳이 그 절반 규모의 POD 생산 능력을 갖춘다 — 엔비디아가 공들이는 제약은 칩에서 설치 시간·전력으로 옮겨 갔다",
    "layer": "common",
    "blocks": [
     {
      "kind": "fact",
      "items": [
-      "세레브라스는 먼저 GB300 NVL72 랙과 CS-3 시스템을 묶은 분리 추론(프리필은 GPU, 디코드는 WSE)을 자사 클라우드와 고객 데이터센터에 배치하고, 2027년에는 Vera Rubin NVL72와 CS-4/CS-5를 묶는 레퍼런스 설계를 마무리한다. 2027년 설계로 실제 배치를 할지는 발표에서 확인되지 않았다.",
-      "작업 분배는 엔비디아 Dynamo가 맡고 KV 캐시 전송은 세레브라스 KVPortal이 엔비디아 하드웨어 위에서 처리한다. MGX 랙 채택과 NVLink Fusion 채택은 검토 단계다.",
-      "세레브라스의 GPU 쪽 주 파트너는 지금까지 AMD였다(2026년 7월 MI455X와 결합 발표). 매체는 이번 협력을 세레브라스가 주도한 것으로 평가하고, 단일 GPU 공급사에 묶이지 않으려는 위험 분산으로 해석한다.",
-      "매체는 분리 추론의 짝짓기를 엔비디아–Groq(어콰이어하이어), AMD–세레브라스, 인텔–SambaNova로 정리했다."
-     ],
-     "src": 19,
-     "loc": "Cerebras + NVIDIA = Fast Disaggregated Inference"
-    },
-    {
-     "kind": "fact",
-     "text": "계약의 금전 조건은 공개되지 않았다. 세레브라스(CBRS) 주가는 발표 당일 프리마켓에서 18% 넘게 올랐다고 보도됐다.",
-     "src": 26,
-     "loc": "Nvidia, Cerebras Team Up To Accelerate AI Inference"
-    },
-    {
-     "kind": "fact",
-     "items": [
-      "Vera Rubin은 툴 호출용 Vera CPU 랙, 초저지연 추론용 Groq 3 LPX와 함께 쓰이는 구성으로 제시됐다.",
-      "Vera Rubin은 첫 양산 랙에서 고객 인도까지 한 달이 걸렸고, 모든 하이퍼스케일러와 주요 네오클라우드에 들어갔으며, 월 1,000랙 넘게 출하되고, Grace Blackwell보다 MW당 토큰을 10배 생성한다(회사 주장)."
+      "Vera Rubin은 엔비디아 역사상 가장 빠른 양산 증가다. 첫 양산 랙에서 고객 인도까지 한 달이 걸렸다.",
+      "현재 모든 하이퍼스케일러와 주요 네오클라우드에 들어가 있다.",
+      "월 1,000랙 넘게 출하하고 있다.",
+      "메가와트당 토큰 생성량은 Grace Blackwell의 10배다."
      ],
      "src": 11,
-     "loc": "본문"
+     "loc": "Ian Buck 세션 요약"
     },
     {
      "kind": "fact",
      "items": [
-      "Groq 3 LPX 시스템은 이미 전면 양산 중이다. LPX 랙은 LPU 256개와 온칩 SRAM 128GB로 구성된다.",
-      "Vera RTX PRO Server(Vera CPU에 RTX PRO 6000 Blackwell을 2개 또는 8개 단 공랭 2U·4U 구성)는 시스코·델·HPE·레노버를 통해 2027년 상반기부터 나온다. CUDA-X 가속 툴에서 x86 CPU 전용 서버보다 최대 200배 빠르다는 것이 회사 주장이다."
+      "월 1,000랙이라는 출하 속도는 계속 늘고 있다.",
+      "이날 아마존과 구글 클라우드가 Vera Rubin을 양산 가동했다고 밝혔다.",
+      "50개 넘는 파트너가 랙을 만든다.",
+      "사용자당 생성 속도는 직전 세대의 5배다."
      ],
-     "src": 3,
-     "loc": "Availability"
+     "src": 20,
+     "loc": "Ian Buck 세션(Vera Rubin 부분)"
     },
     {
      "kind": "fact",
-     "text": "추론용으로 설계된 Groq 3 LPX를 양자 오류정정 디코딩에 쓴 결과 정확도 최대 5배, 속도 약 14배를 얻었고 필요한 물리 큐비트를 20% 넘게 줄였다(엔비디아 연구 결과).",
-     "src": 18,
-     "loc": "본문"
+     "items": [
+      "AWS의 EC2 P7-VeraRubin UltraServer와 P7-Rubin 인스턴스가 정식 출시됐다.",
+      "GPU 연산량은 P6e-GB300 대비 2.3배, P6-B300 대비 2.6배다.",
+      "AWS 인프라에 2027~2028년 엔비디아 GPU 200만 개를 추가 배치하는 계획은 올해 초에 이미 발표된 것이다."
+     ],
+     "src": 5
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "DSX POD는 공장에서 배선·검증을 마친 Vera Rubin NVL72 랙 7개를 컨테이너에 담아 트럭으로 운반한다.",
+      "현장 가동까지 걸리는 시간은 기존 약 6개월에서 14일로 줄어든다.",
+      "폭스콘 휴스턴 공장은 월 70개 이상의 POD를 생산할 수 있다. 랙 500개, 월 100MW 규모다(기준 불명).",
+      "Vera Rubin 랙 하나의 발열은 약 200kW다."
+     ],
+     "src": 20,
+     "loc": "Ian Buck 세션(DSX POD 부분)"
+    },
+    {
+     "kind": "fact",
+     "text": "폭스콘이 DSX POD 컨테이너를 처음 생산하며, 2027년 초에 나올 예정이다.",
+     "src": 7
+    },
+    {
+     "kind": "fact",
+     "text": "행사 전 브리핑에서 Buck은 폭스콘이 Vera Rubin을 월 500랙 가까이 만든다고 말했다고 보도됐다. 1GW AI 팩토리(기준 불명)가 한 분기 먼저 가동되면 100억 달러 넘는 매출이 생긴다는 발언도 함께 보도됐다.",
+     "src": 25
+    },
+    {
+     "kind": "fact",
+     "text": "궤도 연산의 첫 고객이 누구냐는 질문에 Buck은 연산 인프라 수요가 공급을 계속 앞지른다는 일반론으로 답했다고 매체가 전했다. 위성의 과학 센서 가까이에 연산을 두는 용도도 함께 들었다고 한다. 매체는 자체 모델로, 2030년 기본 시나리오에서 가용 전력이 모델링한 가속기 수요의 약 72%까지만 받쳐 준다고 추정했다. 이미 출하됐지만 전력을 기다리는 가속기가 많다는 점도 짚었다.",
+     "src": 27
     },
     {
      "kind": "view",
-     "text": "**왜 그런가.** 분리 추론이 표준이 되면 디코드 전용 칩은 GPU의 대체재가 아니라 보완재가 된다. 엔비디아는 Groq 기술로 자체 디코드 칩(LPX)을 양산하면서, 동시에 Dynamo를 오케스트레이션 층으로 깔아 남의 디코드 칩도 자기 프리필 GPU 옆에 붙게 했다. 세레브라스 쪽에서 보면 프리필을 혼자 못 하는 구조라(매체 평가) GPU 파트너가 필수인데, 그 자리를 AMD 한 곳에서 엔비디아까지 넓힌 것이다.\n\n**무엇이 달라지나.** 'GPU 밖 가속기가 추론에서 엔비디아 몫을 깎는다'는 그림은 적어도 디코드 영역에선 '엔비디아 GPU를 함께 팔게 하는 짝'으로 일부 바뀐다. 양자 디코딩·보안 판단(t3)처럼 LPX의 새 용도가 생기는 것도 같은 흐름이다. 크기는 가늠할 수 없다: 세레브라스 계약 조건, LPX 출하량·매출이 모두 비공개다. 시점은 GB300 기반 배치가 지금, Vera Rubin 기반은 2027년이다."
+     "text": "**왜 그런가.** 양산 랙이 한 달 만에 고객에게 가고, 출하는 월 1,000랙을 넘어 늘고 있다(랙당 약 200kW로 치면 월 200MW 남짓, 연 2.4GW 이상). 이를 칩·랙 조립이 더는 출하를 묶지 않는다는 뜻으로 읽는 것은 작성자의 해석이다. 회사가 공급 제약이 풀렸다고 말한 것은 아니다. 같은 행사에서 엔비디아가 가장 공들인 제품은 칩이 아니라 설치 시간을 6개월에서 14일로 줄이는 컨테이너(DSX POD)와 전력 관리 소프트웨어였다(t2). 출하된 랙이 토큰을 만들기까지의 시간, 즉 부지 준비와 전력이 매출 인식 속도를 정하는 변수로 커지고 있다고 읽는다.\n\n**무엇이 달라지나.** 엔비디아의 성장 속도에서 웨이퍼·패키징 공급과 함께, 고객이 전력을 붙인 부지를 얼마나 빨리 내놓느냐가 중요해진다. DSX POD가 2027년 초부터 계획대로 나오면 현장 설비가 준비된 부지에서는 설치 공정이 몇 달에서 며칠로 준다. 그만큼 엔비디아 출하와 고객 가동 사이의 시차가 줄어든다. 규모는 월 100MW 단위로, 지금 랙 출하의 절반쯤이 공장 완성형으로 나갈 수 있다는 뜻이다. 출하가 계속 늘면 이 비중은 낮아진다. 확신: 중간(수치가 모두 회사 발언이다)."
     },
     {
      "kind": "view",
-     "text": "**누구에게 무엇인가.** 세레브라스는 시장이 훨씬 큰 엔비디아 고객층으로 판로가 열린다(호재). AMD는 세레브라스와의 결합이 더는 독점이 아니게 되고, 분리 추론 수요 일부가 엔비디아 GPU로 갈 수 있다(약한 악재). 엔비디아는 CPU·LPX·RTX PRO 서버까지 랙 단위로 팔 품목이 늘고, Dynamo로 남의 칩이 섞인 클러스터의 제어권도 쥔다."
+     "text": "**누구에게 무엇인가.** 엔비디아는 출하가 빠르게 늘고 있음을 보였고, 매출 시점을 앞당길 도구를 하나 더 얻었다. 폭스콘은 랙 조립에서 데이터센터 일부(배선·냉각·검증)까지 맡아 부가가치가 커진다. 반대로 데이터센터 현장 시공·통합을 맡던 쪽의 몫은 줄어들 수 있다. 다만 원문은 그런 회사를 특정하지 않는다. AWS는 P7 인스턴스로 Vera Rubin을 자사 고객에게 바로 내놓는 쪽에 섰다."
     },
     {
      "kind": "view",
-     "text": "**이 주장이 틀리는 경우.** 세레브라스가 2027년 레퍼런스 설계를 실제 배치로 잇지 않거나 AMD 쪽 물량을 더 키우면 '엔비디아로 흡수'는 과장이다. Vera RTX PRO 서버의 200배, LPX의 보안 모델 20배·양자 디코딩 약 14배 같은 수치는 모두 엔비디아가 고른 기준선이다. 양자 디코딩의 14배는 무엇 대비인지 밝히지 않았다는 지적도 있다(creativestrategies). 매출 숫자가 없어 이 품목들이 엔비디아 실적에서 의미 있는 크기가 되는지는 확인되지 않았다."
+     "text": "**이 주장이 틀리는 경우.** 칩 공급 부족이 풀렸다는 직접 근거는 없다. Buck은 궤도 연산 고객을 묻는 질문에 연산 수요가 공급을 앞지른다고 답했다(s27, 언론 보도). 그 '공급'이 칩을 포함한다면 병목은 칩과 전력 양쪽에 남아 있다. 월 1,000랙, 월 70 POD, 14일은 모두 엔비디아 발언이다. 70 POD는 생산 능력이지 주문량이 아니다. 고객·가격·수주 잔고는 하나도 공개되지 않았다. 전사본(s20)은 제3자 전사여서 수치를 잘못 받아 적었을 수 있다. 예를 들어 CUDA 다운로드가 블로그(s11)에는 9억 회, 전사본에는 ‘nine million’으로 적혀 있다. 100억 달러 매출 환산은 언론이 전한 브리핑 발언이고 계산 근거가 없다."
     }
    ]
   },
   {
    "id": "s3",
-   "h": "공급 제약의 무게가 칩에서 설치 시간과 전력으로 옮겨 갔다 — 엔비디아는 '14일'과 '전력망 자산'을 판다",
+   "h": "엔비디아가 전력을 ‘더 받는 법’이 아니라 ‘덜 쓰고 돌려주는 법’을 팔기 시작했다 — 전력이 상한이라는 고백이고, 우주는 그 연장선일 뿐 2027년의 돈은 아니다",
    "layer": "common",
    "blocks": [
     {
      "kind": "fact",
      "items": [
-      "DSX POD는 수랭 Vera Rubin 랙 7개를 배선·공장 시험까지 마친 컨테이너로, 인도에서 가동까지 최단 14일이 걸린다(통상 공사 약 6개월). 첫 생산은 폭스콘 휴스턴 공장이 맡는다.",
-      "DSX MaxLPS 소프트웨어는 전력을 필요한 랙으로 돌려 같은 출력을 약 30% 적은 전력으로 내고, 전력망이 빠듯하면 사용량을 줄여 돌려줄 수 있다. 물을 쓰지 않는 건식 냉각기로도 돌아간다."
+      "DSX AI Factory Platform은 에너지 관리 시스템과 워크로드 제어를 연결한다. 전력망 신호가 오면 미룰 수 있는 작업을 늦추거나 멈춘다.",
+      "Constellation Energy, ENGIE, Silicon Valley Power가 협력한다.",
+      "Baker Hughes, Eaton, GE Vernova, Hitachi Energy, Johnson Controls, SLB, TotalEnergies 등이 전력 설비·제어 쪽으로 참여한다.",
+      "GE Vernova는 자사 에너지 시스템과 DSX가 신호를 주고받는 모의 시험을 마쳤다.",
+      "Nebius, Nscale, Verrus가 DSX로 연산 수요를 가용 전력에 맞춘다. Nscale은 초기 시험에서 전력망 신호를 받고 GPU 전력을 25% 줄였다."
      ],
-     "src": 11,
-     "loc": "본문"
-    },
-    {
-     "kind": "quote",
-     "speaker": "Ian Buck",
-     "role": "엔비디아 하이퍼스케일·HPC 부사장",
-     "text": "데이터센터는 전력망에 부담이 아니라 전력망의 자산이 돼야 한다.",
-     "src": 11,
-     "loc": "본문"
+     "src": 4
     },
     {
      "kind": "fact",
      "items": [
-      "DSX AI Factory Platform은 전력망 신호에 맞춰 미룰 수 있는 작업을 늦추거나 멈춘다. Constellation Energy·ENGIE·Silicon Valley Power가 협력하고, GE Vernova는 자사 전력 시스템과 DSX의 신호 교환을 모의 시험으로 확인했다.",
-      "Nscale은 초기 시험에서 전력망 신호 뒤 GPU 전력 소비를 25% 줄였다. Nebius·Nscale·Verrus가 DSX로 연산 수요와 가용 전력을 맞추는 작업을 한다.",
-      "전력 파트너로 Baker Hughes, Eaton, GE Vernova, Hitachi Energy, Johnson Controls, SLB 등이 이름을 올렸다."
+      "Vera Rubin은 45°C 온수 냉각으로 동작한다. 미국 대부분 지역에서 물 증발 없는 건식 냉각이 가능하다. Buck이 함께 일하는 대형 AI 랩용 데이터센터 다수는 100% 건식 냉각기를 쓴다.",
+      "MaxLPS가 랙 사이에 전력을 동적으로 재배분하면 에너지를 최대 40% 아끼거나 같은 전력으로 토큰을 40% 더 만든다(Buck 발언).",
+      "같은 세션에 상영된 영상은 MaxLPS가 같은 출력에 전력을 30% 덜 쓴다고 했다. 랙에는 800V 직류로 전력을 공급한다.",
+      "4GW 규모(기준 불명)에서 DSX는 하루 2,800만 갤런 넘는 물을 아낀다(영상)."
      ],
-     "src": 4,
-     "loc": "Strengthening the Grid and Exploring Energy Abundance"
-    },
-    {
-     "kind": "fact",
-     "text": "폭스콘 휴스턴의 DSX POD 컨테이너는 Vera Rubin 기반 인프라를 통합·시험한 채 고객에게 가며, 2027년 초 출시 예정이다.",
-     "src": 7,
-     "loc": "Supporting American Manufacturing Jobs Across the Supply Chain"
-    },
-    {
-     "kind": "fact",
-     "text": "보도에 따르면 Buck은 브리핑에서 폭스콘 휴스턴이 Vera Rubin을 월 500랙 가까이 만들 것이며, 1GW AI 팩토리가 한 분기 일찍 가동되면 매출로 100억 달러가 넘는다고 말했다(현재 전체 출하가 월 1,000랙 이상이므로 그 절반 가까운 규모).",
      "src": 20,
-     "loc": "본문"
+     "loc": "Ian Buck 세션(DSX 부분)"
     },
     {
      "kind": "fact",
-     "text": "14일은 준비된 부지 기준이며, 고객은 부지와 전력·설비 용수·냉각·네트워크 연결을 따로 갖춰야 한다. 초기 대상은 대형 신규 수랭 AI 인프라다.",
-     "src": 25,
-     "loc": "Factory-Built AI Infrastructure"
-    },
-    {
-     "kind": "fact",
-     "items": [
-      "궤도용 Kyber Galaxy는 NVL72 Vera Rubin을 지상 크기의 1/3로 줄이고 무게를 약 1.5톤에서 0.5톤으로 낮췄으며, 스페이스X와 함께 2027년 첫 발사를 계획한다.",
-      "초기 고객을 묻자 Buck은 연산 수요가 공급을 계속 앞선다는 일반론과 위성 센서 가까이에서의 처리 용도를 답했다.",
-      "글쓴이(Creative Strategies)는 자체 모델에서 2030년 기본 시나리오의 가용 전력이 가속기 수요의 약 72%까지만 받친다고 추정한다."
-     ],
-     "src": 23,
-     "loc": "Nvidia and SpaceX take Vera Rubin to new heights"
+     "text": "블로그 요약은 MaxLPS의 효과를 같은 출력에 전력 약 30% 절감으로 적었다. 전력망이 빠듯하면 데이터센터가 출력을 낮춰 전력을 되돌릴 수 있다고 했다.",
+     "src": 11
     },
     {
      "kind": "quote",
      "speaker": "Ian Buck",
      "role": "엔비디아 하이퍼스케일·HPC 부사장",
-     "text": "할 일이 많다. 아직 열린 질문들이 있다.",
-     "src": 22,
-     "loc": "Power is sending Nvidia to the grid and to orbit"
+     "text": "데이터센터가 전력망의 부담이 아니라 전력망의 자산이 되어야 한다.",
+     "orig": "We need data centers not to be a strain on the grid, but actually be a grid asset.",
+     "src": 11
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Kyber Galaxy는 SpaceX와 함께 궤도 연산용으로 다시 설계한 Vera Rubin NVL72 전체 시스템이다. 2027년에 발사한다.",
+      "케이블 카트리지 대신 PCB 미드플레인을 쓰고 우주 인증 소재를 썼다. 성능은 줄이지 않았다고 했다.",
+      "다른 우주 기업도 쓸 수 있는 참조 설계로 공개한다.",
+      "Vera Rubin 랙 하나에 테니스 코트 약 3개 넓이의 태양광 패널과 1개가 안 되는 넓이의 방열판이 필요하다."
+     ],
+     "src": 20,
+     "loc": "Ian Buck 세션(우주 부분)"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Kyber Galaxy는 지상 시스템의 약 3분의 1 크기다. 기사는 Rubin GPU 72개와 Vera CPU 32개로 적었다(같은 행사 전시장에서 Dion Harris는 Vera CPU 36개라고 말했다, s20).",
+      "SpaceX는 이 시스템을 2027년 발사 예정인 Starmind 위성에 실을 계획이다.",
+      "BCG 분석가들은 우주 데이터센터가 5~10년 안에 대규모로 기술적으로 가능하다고 봤다. 다만 비용 할증이 최대 3배에서 10년 동안 1.5배로 낮아질 뿐 계속 남는다고 봤다."
+     ],
+     "src": 21
+    },
+    {
+     "kind": "fact",
+     "text": "매체는 무게가 약 1.5톤에서 0.5톤으로 줄었다고 전했다. 우주 연산의 경제성이나 기술적 장점을 지상 건설의 어려움 말고는 뚜렷하게 듣지 못했다고 적었다.",
+     "src": 27
     },
     {
      "kind": "view",
-     "text": "**왜 그런가.** 행사에서 칩 사양 대신 반복된 것은 '가동까지의 시간'과 '전력'이다. Vera Rubin이 이미 월 1,000랙 넘게 나간다면 고객의 제약은 칩 배정이 아니라 랙을 꽂아 토큰을 내기까지의 공사·전력이다. 엔비디아는 이를 공장 사전 조립(DSX POD), 전력 유연화(DSX·MaxLPS), 장기적으로 궤도(Kyber Galaxy)라는 세 단계로 상품화했다. Buck이 든 '한 분기 앞당기면 100억 달러'는 고객이 칩값 외에 시간에도 값을 매기게 하려는 논리다.\n\n**무엇이 달라지나.** 엔비디아 판매 단위가 랙에서 '시험을 끝낸 7랙 컨테이너'로 커지고, 조립 부가가치가 데이터센터 현장에서 ODM 공장으로 옮겨 간다. 크기: 폭스콘 휴스턴 월 500랙(보도)이면 2027년 Vera Rubin 출하의 상당 부분이 POD 경로를 탈 수 있다. 시점: POD 2027년 초, Kyber Galaxy 2027년 발사. 궤도 컴퓨팅은 수익 모델이 제시되지 않아 실적 추정에 넣을 단계가 아니다."
+     "text": "**왜 그런가.** 엔비디아가 이번에 내놓은 전력 관련 발표는 모두 ‘같은 전력으로 더 많이’ 또는 ‘필요할 때 덜 쓰기’다. 건식 냉각, MaxLPS, 전력망 신호에 반응하는 워크로드 제어가 그렇다. 전력을 더 끌어오는 방법은 없었다. Nscale의 25% 감축 시험이 실제 운영 사례로는 유일한 수치다. 엔비디아가 판매 성장의 상한을 전력으로 보고 있다는 뜻으로 읽는다. 궤도 데이터센터도 같은 논리(태양광과 공간에 제한이 없다)로 소개됐다. 그러나 2027년 발사분은 참조 설계 시연이고, 고객과 단가는 나오지 않았다.\n\n**무엇이 달라지나.** 전력망 유연성이 실제로 계약 조건이 되면, 데이터센터는 피크 전력 확보량보다 많은 GPU를 들일 수 있다. 같은 수전 용량에 더 많은 랙을 놓을 수 있다는 뜻이다. 시점은 2027년 이후이고, 크기는 회사가 말한 30~40% 효율 개선이 상한이다. 확신: 중간."
     },
     {
      "kind": "view",
-     "text": "**누구에게 무엇인가.** 폭스콘은 DSX POD 첫 제조사로 랙 조립에서 컨테이너 통합까지 부가가치가 커진다(호재). 전력 유연화는 유틸리티 승인을 빨리 받아야 하는 네오클라우드(Nscale·Nebius)에 유리하다. 전력기기 업체(GE Vernova·Eaton)는 파트너로 이름을 올렸지만, 같은 출력을 30% 적은 전력으로 낸다는 MaxLPS와 수요 조절은 전력 설비 수요를 늘리는 쪽과 줄이는 쪽이 섞여 있어 판정이 엇갈린다. 스페이스X는 공동 설계자지만 경제성은 아직 없다."
+     "text": "**누구에게 무엇인가.** 엔비디아에는 전력 제약 아래에서도 랙을 더 팔 논리다. GE Vernova·Eaton·Hitachi Energy 같은 전력 설비사는 DSX 참조 설계에 들어가 설계 단계부터 자리를 잡는다. 반면 유연성이 피크 수요를 깎으면 신규 전력망 설비 수요의 증가 속도는 조금 느려질 수 있어 양면적이다. Nebius·Nscale 같은 네오클라우드는 전력 대응 운영 능력을 계약 조건으로 내세울 수 있다. 궤도 연산은 SpaceX(비상장)와 엔비디아의 홍보 효과 말고는 2027~2028년 실적에 잡힐 돈이 보이지 않는다."
     },
     {
      "kind": "view",
-     "text": "**이 주장이 틀리는 경우.** 14일은 부지·인허가·계통 연결이 끝난 뒤의 시계이고, 실제 지연은 그 앞에서 생긴다(SiliconANGLE 칼럼, Unite.AI). 계통 연결이 병목이면 POD는 공사 기간 일부만 줄인다. 월 500랙과 100억 달러는 언론 보도로만 확인되고 산출 근거가 없다. Nscale 25%는 초기 시험 한 건이고, 실시간 에이전트 서비스처럼 미룰 수 없는 작업에는 수요 조절이 맞지 않는다는 지적도 있다(SiliconANGLE)."
+     "text": "**이 주장이 틀리는 경우.** MaxLPS 효과가 출처마다 30%와 40%로 다르다. 회사 영상과 블로그는 30%, Buck의 현장 발언은 ‘최대 40%’다. 30%를 기준으로 잡는다. 전력망 유연성은 GE Vernova 모의 시험과 Nscale 초기 시험뿐이고, 전력회사가 그 대가로 계통 연결을 앞당겨 준다는 근거는 원문에 없다. 우주 쪽은 사양부터 출처마다 어긋난다. Vera CPU 수(32·36), 무게(전사본의 4,000파운드 ≈ 1.6톤 환산 자체가 맞지 않고, 매체는 1.5톤이라 했다)가 그렇다."
     }
    ]
   },
   {
    "id": "s4",
-   "h": "에이전트 통제는 모델 밖 인프라가 됐다 — 런타임은 무료로 풀고 보안 판단을 연산 수요로 바꾼다",
+   "h": "에이전트가 엔비디아의 판매 단위를 GPU 랙 하나에서 랙 네 종류로 넓혔다 — x86 서버와 보안 추론 예산이 새 시장이다",
    "layer": "common",
    "blocks": [
     {
      "kind": "fact",
      "items": [
-      "OpenShell은 CNCF가 호스팅하는 오픈소스 에이전트 런타임으로, 에이전트 실행 환경 바깥에서 행동을 통제한다. 수백 개 조직이 쓰거나 기여한다.",
-      "앤트로픽은 자체 호스팅 Claude Managed Agents를 OpenShell과 통합해 규제 산업 도입을 겨냥한다. CrowdStrike·Databricks·EY·IBM·Palantir·Perplexity·Rockwell·ServiceNow 등이 채택했고, 오라클은 AI Agent Memory 연동을 협력한다.",
-      "CrowdStrike Falcon Guardian 결정 모델을 LPX에서 돌린 결과 입력 처리가 최대 20배 빨랐다(엔비디아 시험). CrowdStrike·시스코·Cloudflare·Fortinet·팔로알토·TrendAI가 LPX로 보안 모델을 가속한다."
+      "에이전트에 맞춘 랙은 네 종류다. 도구·하네스 실행용 Vera CPU 랙(랙당 CPU 256개), 보안·샌드박스용 Groq 3 LPX, 모델 추론용 Vera Rubin NVL72, 데이터·지식 처리용 새 랙이다.",
+      "질문 하나가 하위 에이전트 수십 개와 추론 호출 수천 건으로 늘어난다. 채팅의 토큰이 수천 개라면 에이전트는 수천만 개다.",
+      "Vera RTX PRO 서버(Vera CPU 2개, Blackwell RTX GPU 8개) 한 대가 CPU 서버 50대를 대체하고, 같은 도구를 CPU로 돌릴 때 에너지의 약 10%만 쓴다.",
+      "데이터 처리 참조 설계는 기존 CPU 인프라와 같은 전력에서 10배 성능을 낸다."
      ],
-     "src": 3,
-     "loc": "Open Source Software Secures Agents for Enterprises and End Users"
+     "src": 20,
+     "loc": "Ian Buck 세션(에이전트 인프라 부분)"
     },
     {
      "kind": "fact",
      "items": [
-      "보도에 따르면 Boitano는 에이전트와 외부 사이의 감시 소프트웨어가 BlueField-4 DPU에서 돌며 모든 행동을 허용·차단·사람 검토로 가르고, 판단이 필요하면 Groq 3 LPX의 결정 모델에 묻는다고 설명했다.",
-      "검증 스킬을 쓴 에이전트는 400개 넘는 스킬 벤치마크에서 92% 정답을 냈고, 스킬 없이 54%였다는 것이 Boitano의 설명이다."
+      "에이전트는 기존 워크플로보다 질의를 최대 100배 더 실행한다.",
+      "Vera RTX PRO 서버는 CUDA-X 가속 도구에서 x86 CPU 전용 서버보다 최대 200배 빠르다.",
+      "Cisco, Dell, HPE, Lenovo가 2027년 상반기부터 공급한다. 공랭식 2U·4U에 GPU 2개 또는 8개를 넣는다.",
+      "LPX 랙은 LPU 256개와 온칩 SRAM 128GB로 구성된다.",
+      "CrowdStrike, Cisco, Cloudflare, Fortinet, Palo Alto Networks, TrendAI가 LPX에서 보안 모델 성능을 기존 시스템 대비 최대 20배 높였다.",
+      "CrowdStrike Falcon Guardian 결정 모델의 20배 입력 처리 가속은 엔비디아 시험 결과다.",
+      "Groq 3 LPX 시스템은 이미 양산 중이다."
      ],
-     "src": 20,
-     "loc": "본문"
+     "src": 3
     },
     {
      "kind": "fact",
-     "text": "Buck은 Groq 3 LPX가 에이전트 보안 판단을 1초에서 50ms로 줄인다고 말했다.",
-     "src": 11,
-     "loc": "본문"
+     "text": "CrowdStrike는 SafeMind 보안 모델 추론 가속을 위해 Groq 3 LPX를 평가하고 있다고 발표했다. 보도자료(s3)의 ‘성능 향상을 확인했다’와 표현 강도가 다르다.",
+     "src": 16
     },
     {
      "kind": "quote",
-     "speaker": "Justin Boitano",
-     "role": "엔비디아 엔터프라이즈 부사장",
-     "text": "OpenShell은 에이전트의 3점식 안전벨트다. 볼보처럼 우리도 이것을 업계에 무료로 라이선스하는 것이 가장 중요하다고 봤다.",
-     "orig": "OpenShell is the three-point seatbelt for agents, and much like Volvo, we thought it was most important to freely license this to the industry.",
-     "src": 16,
-     "loc": "본문"
+     "speaker": "Ian Buck",
+     "role": "엔비디아 하이퍼스케일·HPC 부사장",
+     "text": "사이버보안에서 1초는 영겁이다.",
+     "src": 11
+    },
+    {
+     "kind": "qa",
+     "topic": "보안 판단의 지연 시간과 LPX",
+     "turns": [
+      {
+       "q": true,
+       "speaker": "Justin Boitano",
+       "role": "엔비디아 엔터프라이즈 컴퓨팅 부사장",
+       "text": "보안에서는 속도가 중요하고, 침투 후 확산 시간이 얼마나 짧은지 누구보다 잘 알 것이다. 감당해야 하는 지연 시간 범위와, LPX 같은 진전이 왜 더 많은 실시간 판단을 가능하게 하는지 말해 달라."
+      },
+      {
+       "q": false,
+       "speaker": "George Kurtz",
+       "role": "CrowdStrike 창업자·CEO",
+       "text": "AI 사용을 허용하려면 사용자를 가로막지 않아야 하고, 지연이 길면 안 된다. 프롬프트가 들어오거나 에이전트가 지시를 받으면 아주 빨리 평가해야 하니 지연이 매우 낮은 무언가가 필요하다. 그 프롬프트가 악의적인 일을 하려는지 판단해야 한다. 동시에 요청은 모델로 가는데, 오픈웨이트 모델이면 사고 과정을 볼 수 있지만 프론티어 모델이면 못 볼 수도 있다. 그다음 행동이 나오면, 그 행동을 처음 프롬프트와 비교해야 하고 이것을 성능 좋게 해내야 한다."
+      }
+     ],
+     "src": 20,
+     "loc": "Justin Boitano 세션, George Kurtz 대담"
     },
     {
      "kind": "fact",
-     "text": "엔비디아와 AWS는 AWS가 만든 정책 언어 Cedar를 OpenShell에 통합하는 작업을 한다.",
-     "src": 5,
-     "loc": "Making AI Infrastructure More Productive"
-    },
-    {
-     "kind": "fact",
-     "text": "Boitano는 보안 팀이 요구하는 지연 예산이 수십 ms이며, 툴 호출 하나를 평가하는 결정 모델은 300토큰 정도만 처리하면 된다고 말했다. 글쓴이는 모델이 커지면 LPX의 제한된 SRAM에 부딪히는 문제를 더 확인하겠다고 적었다.",
-     "src": 23,
-     "loc": "Groq LPX for cybersecurity models"
+     "text": "Boitano는 보안 팀에 필요한 지연 시간이 수십 밀리초라고 말했다. 도구 호출 하나를 평가하는 데 300토큰 정도만 처리하면 돼서 LPX 한 대에서 많은 판단을 병렬로 돌릴 수 있다고도 했다. 매체는 결정 모델이 커지면 LPX의 제한된 SRAM 용량에 부딪힐 수 있다고 지적했다.",
+     "src": 27
     },
     {
      "kind": "view",
-     "text": "**왜 그런가.** 에이전트 안전을 모델의 행동에 맡기지 않고 바깥 런타임·DPU에서 강제하면, 행동마다 수십 ms 안에 판단을 돌려줘야 한다. 그 순간 보안은 '정책'이 아니라 '저지연 추론 연산'이 된다. 엔비디아는 통제 소프트웨어(OpenShell)를 CNCF에 넘겨 표준 자리를 잡고, 그 위에서 도는 판단 연산(LPX)·감시 장치(BlueField-4)를 판다. 앤트로픽과 AWS(Cedar)까지 끌어들인 것은 이 런타임이 특정 진영의 것이 아니라는 신호다.\n\n**무엇이 달라지나.** 에이전트 수가 늘수록 보안 판단 호출도 비례해 는다는 구조가 새로 생겼다. 크기는 가늠할 수 없다: 보안 모델당 연산량, LPX 주문량이 모두 비공개다. 시점: OpenShell은 지금 사용 가능, LPX는 양산 중이고 CrowdStrike는 SafeMind용으로 '평가' 단계다."
+     "text": "**왜 그런가.** 지금까지 엔비디아 매출의 중심은 모델을 돌리는 GPU 랙이었다. 이번에는 에이전트 한 건이 지나가는 경로를 하네스(CPU), 보안 판단(LPU·DPU), 추론(GPU), 도구·데이터(RTX PRO 서버)로 쪼갰고, 마디마다 자사 랙을 붙였다. Vera RTX PRO는 x86 서버에서 돌던 시뮬레이션·렌더링·분석 도구를, LPX는 보안 회사의 추론 예산을 겨냥한다. 둘 다 기존 GPU 클러스터와는 다른 구매자·예산 항목이다.\n\n**무엇이 달라지나.** 에이전트 수요가 늘수록 엔비디아의 고객당 판매액이 GPU 대수보다 빠르게 늘 수 있다는 논리다. 출시 시점은 LPX가 지금, Vera RTX PRO가 2027년 상반기다. 크기는 가격·대수가 공개되지 않아 가늠할 수 없다. 확신: 중간(방향은 분명하나 규모 근거가 없다)."
     },
     {
      "kind": "view",
-     "text": "**누구에게 무엇인가.** 사이버보안 업체들은 에이전트 통제라는 새 예산 항목을 얻지만, 그 판단 연산은 엔비디아 하드웨어에서 돈다. 보안 업체 매출엔 기회, 마진에는 하드웨어 원가가 붙는다. 앤트로픽은 규제 산업 판로가 열린다. 엔비디아는 무료 소프트웨어로 표준을 쥐고 하드웨어로 수익을 내는 CUDA식 구조를 에이전트 보안에 옮긴다."
+     "text": "**누구에게 무엇인가.** 엔비디아에는 GPU 밖으로 판매 범위가 넓어진다는 점에서 긍정적이다. Dell·HPE·Lenovo·Cisco는 Vera RTX PRO를 팔 시스템 파트너로 이름이 올랐다. 반대로 ‘x86 CPU 서버 50대를 대체’라는 주장은 x86 서버 CPU 공급사의 도구 실행 수요를 겨냥한다. 원문은 회사 이름을 들지 않았다. 보안 회사들(CrowdStrike, Palo Alto Networks, Fortinet, Cloudflare)은 더 큰 판단 모델을 실시간으로 돌릴 수단을 얻는다. 하지만 그 비용을 누가 내고 매출로 어떻게 이어지는지는 원문에 없다."
     },
     {
      "kind": "view",
-     "text": "**이 주장이 틀리는 경우.** 20배는 엔비디아가 CrowdStrike 모델로 직접 시험한 값이라 독립 검증이 필요하다는 지적이 있다(SiliconANGLE). OpenShell은 엔비디아 하드웨어 없이도 돈다(briefs). 보안 판단이 300토큰 수준의 작은 모델로 충분하면 범용 CPU·GPU로도 지연 예산을 맞출 수 있어 LPX 수요로 이어지지 않는다. CrowdStrike가 평가에서 도입으로 넘어가는지가 첫 시험대다."
+     "text": "**이 주장이 틀리는 경우.** 200배·20배·50대 대체는 모두 엔비디아 측정이다. 비교 기준(어떤 x86 서버, 어떤 ‘기존 시스템’)이 공개되지 않았다. CrowdStrike 스스로는 ‘평가 중’이라고 했다. 검증된 스킬 효과도 보도자료는 ‘정확도 60% 향상’, 브리핑 보도(s25)는 400개 넘는 스킬에서 정답률 54%→92%(약 70% 향상)로 서로 다르다. 에이전트 도구가 GPU 서버로 옮겨 갈지는 소프트웨어 회사(Ansys·Blender 등)의 GPU 최적화 범위에 달려 있고, 이는 이번 원문으로 확인되지 않는다."
     }
    ]
   },
   {
    "id": "s5",
-   "h": "엔비디아는 오픈·결정 모델로 프론티어 모델 호출을 줄이는 쪽에 섰지만, 근거는 아직 자사 수치와 2027년 일정뿐이다",
+   "h": "분리형 추론에서 엔비디아가 ‘남의 칩을 품는 쪽’이 됐다 — Cerebras는 AMD 하나에 걸지 않기로 했다",
    "layer": "common",
    "blocks": [
     {
      "kind": "fact",
      "items": [
-      "Nemotron 4 Super는 2027년 초 출시되며 코딩·수학·다국어 벤치마크에서 처리량이 최대 5배다. Ultra와 Lightning이 뒤따른다. 파라미터 수는 밝히지 않았다.",
-      "CrowdStrike·마이크로소프트·Rockwell·Salesforce는 Nemotron 모델을 자사 데이터로 사후 학습해 정확도 최대 60%, 추론 속도 최대 3배를 얻었다고 밝혔다.",
-      "Nemotron 3.5 Decision은 80억 파라미터 결정 모델로 분류·툴 선택·상위 모델로의 이관을 판단하며 12월 중순 공개된다."
+      "Cerebras와 엔비디아는 분리형 추론에서 협력한다. 프리필은 엔비디아 GPU가, 디코드는 Cerebras 웨이퍼 스케일 칩이 맡는다.",
+      "지금은 GB300 NVL72와 CS-3를 조합한 참조 설계로 Cerebras Cloud와 고객 데이터센터에 설치한다.",
+      "2027년에는 Vera Rubin NVL72와 CS-4·CS-5를 조합한 참조 설계를 마무리한다. 이 설계로 실제 배치할지는 확인되지 않았다.",
+      "작업 조율은 엔비디아 Dynamo가 맡고, Cerebras의 KVPortal이 엔비디아 하드웨어 위에서 KV 캐시 전송을 한다.",
+      "Cerebras는 MGX 랙 구조와 NVLink Fusion 채택을 검토하고 있다. 아직 약속이 아니라 탐색 단계다.",
+      "Cerebras는 올해 7월 AMD와 협력(Instinct MI455X 조합)을 발표했었다. 이번 협력은 Cerebras가 주도했다.",
+      "업계에서는 엔비디아의 Groq 인력·기술 인수, AMD-Cerebras, 인텔-SambaNova처럼 GPU 진영마다 디코드 특화 칩과 짝을 지어 왔다."
      ],
-     "src": 2,
-     "loc": "Advancing the Enterprise Open Model Frontier With Nemotron 4 Super"
+     "src": 22
     },
     {
      "kind": "fact",
-     "text": "Briski는 사후 학습한 모델이 프론티어 정확도를 넘어선 사례 10여 건을 보였고, 그중 CodeRabbit은 Nemotron 모델 미세조정에 100달러만 썼다. Decision 모델 공개일은 12월 15일로 제시됐다.",
-     "src": 12,
-     "loc": "Open Models Enable Custom Super Intelligence"
+     "text": "엔비디아는 NVLink Fusion으로 제3자 XPU를 지원한다. 아마존·d-Matrix·후지쯔의 칩을 NVLink와 MGX 생태계에 들이는 발표를 했다. 이날 아마존이 차세대 Trainium을 소개했고, Buck은 그와 함께하는 NVLink Fusion을 언급했다.",
+     "src": 20,
+     "loc": "Ian Buck 세션(NVLink Fusion 부분)"
+    },
+    {
+     "kind": "qa",
+     "topic": "Cerebras 협력의 의미",
+     "turns": [
+      {
+       "q": true,
+       "speaker": "Brian Wesolowski",
+       "role": "엔비디아 정책 마케팅 디렉터",
+       "text": "무대에서 Cerebras와의 큰 발표도 있었다. 왜 그렇게 중요한가?"
+      },
+      {
+       "q": false,
+       "speaker": "Dion Harris",
+       "role": "엔비디아 HPC·AI 하이퍼스케일 인프라 솔루션 시니어 디렉터",
+       "text": "엔비디아는 다른 모든 AI 회사와 함께 일하는 유일한 AI 회사다. 뒤에 있는 랙 단위 솔루션처럼 수직 통합된 제품을 만들지만, 그것을 다시 쪼개 생태계 전체가 그 위에 쌓을 수 있게 내놓는다. Cerebras 협력이 그 예다. 그들과 함께 분리형 서빙 모델을 만들고, 그들은 이를 파트너와 고객에게 제공할 수 있다. 다른 이들이 우리가 제공하는 것 위에 쌓을 수 있는 열린 플랫폼을 만들고 있다."
+      }
+     ],
+     "src": 20,
+     "loc": "Ian Buck 세션 뒤 전시장 대담"
     },
     {
      "kind": "fact",
-     "text": "보도에 따르면 엔비디아 내부 벤치마크에서 NeMo Switchyard 라우팅은 프론티어 수준 정확도를 유지하면서 작업 완료 비용을 Opus 4.8 단독 사용의 약 1/3로 낮췄다. HPE는 이 라우팅을 2027년 1분기 Private Cloud AI에 넣는다.",
-     "src": 31,
-     "loc": "Hybrid Model Routing Targets AI Workload Costs and Governance"
-    },
-    {
-     "kind": "fact",
-     "text": "The Information은 8월에 엔비디아가 1조 파라미터 모델로 중국 최상위 오픈 모델에 맞서려 한다고 보도했다. 글쓴이는 근접 프론티어급 오픈 모델에서 미국의 전략이 사실상 엔비디아와 그 생태계에 달렸다고 평가한다.",
-     "src": 23,
-     "loc": "Will Nemotron 4 challenge China in open source models?"
-    },
-    {
-     "kind": "fact",
-     "text": "Yahoo Finance UK는 협력사의 60% 정확도 향상을 Nemotron 4 Super의 성과로 적었으나, 회사 자료(s2)상 이 수치는 기존 Nemotron 모델을 사후 학습한 결과다.",
-     "src": 40,
-     "loc": "본문"
+     "text": "AWS의 새 오픈웨이트 모델 Ergo는 엔비디아의 초기 벤치마크에서 Vera Rubin이 GB300보다 고상호작용 구간에서 10배 성능을 냈다. Amazon SageMaker HyperPod Inference는 지난달 Dynamo 지원을 추가했다.",
+     "src": 5
     },
     {
      "kind": "view",
-     "text": "**왜 그런가.** 결정 모델과 라우팅은 쉬운 일을 작은 모델이 처리하고 어려운 일만 큰 모델로 넘기게 하는 장치다. 엔비디아가 이것을 'Opus 4.8 대비 1/3 비용'처럼 특정 프론티어 모델과 견줘 내세운 것은 기업 모델 지출에서 프론티어 API 호출량을 줄이는 쪽에 섰다는 뜻이다. 엔비디아 입장에선 기업이 자기 인프라에서 모델을 돌릴수록 하드웨어 수요가 분산되어 커진다.\n\n**무엇이 달라지나.** 프론티어 랩의 지출 몫이 '값'으로 깎일지 '양'으로 깎일지에서, 엔비디아는 양(호출 수)을 깎는 도구를 내놓았다. 다만 크기는 가늠할 수 없다: 핵심 모델 Nemotron 4 Super는 2027년 초에야 나오고 파라미터·비교 벤치마크가 없다. 1조 파라미터설도 보도뿐이다. 같은 행사에서 앤트로픽과는 OpenShell로 손을 잡아(t3), 프론티어 랩과 정면 대립하는 그림도 아니다."
+     "text": "**왜 그런가.** 디코드에 특화한 칩이 GPU 옆에 붙는 흐름 자체는 엔비디아 밖 실리콘의 비중이 커진다는 근거다. 그러나 이번 행사에서 그 칩들이 붙는 접점은 엔비디아의 Dynamo(소프트웨어), NVLink Fusion(연결), MGX(랙)였다. 엔비디아 자신도 LPX라는 디코드 특화 칩을 갖고 있으면서 Cerebras까지 품었다. 비엔비디아 칩이 늘어도 시스템의 조율 계층은 엔비디아에 남는 구조다.\n\n**무엇이 달라지나.** Cerebras는 이제 AMD와 엔비디아 양쪽에 걸쳐 있다. 그만큼 AMD의 ‘디코드 특화 파트너’ 우위가 옅어진다. Cerebras Cloud가 GB300을 사들이므로 엔비디아에는 GPU 판매처가 하나 더 생긴다. 크기는 원문에 없다. 시점은 지금(GB300 조합)과 2027년(Rubin 조합)이다. 확신: 중간."
     },
     {
      "kind": "view",
-     "text": "**누구에게 무엇인가.** 사내 배치를 파는 서버·사설 클라우드 업체(HPE·델)는 라우팅·사후 학습 수요의 받침이 된다. 프론티어 랩(앤트로픽·OpenAI)에는 장기적으로 쉬운 호출을 빼앗길 압력이지만, 이번 행사만으로는 매출에 닿는 증거가 없다."
+     "text": "**누구에게 무엇인가.** 엔비디아는 경쟁 칩을 고객으로 바꾼다. AMD는 Cerebras의 GPU 쪽 주 파트너 자리를 엔비디아와 나누게 됐다는 점에서 약한 악재다. 다만 AMD-Cerebras 협력이 끝났다는 내용은 원문에 없다. 아마존은 Trainium을 NVLink 생태계에 연결해 두 진영을 섞어 쓸 선택지를 넓힌다."
     },
     {
      "kind": "view",
-     "text": "**이 주장이 틀리는 경우.** 1/3 비용·60% 정확도·프론티어 추월 사례는 모두 엔비디아나 협력사가 고른 과제다. 실제 기업 지출 몫(Menlo·Ramp·OpenRouter 같은 외부 집계)이 움직이지 않으면 이 시사점은 마케팅에 그친다. Nemotron 4가 2027년 초 일정을 지키지 못하면 오픈 진영의 대항마 역할도 약해진다. 확신은 낮다."
+     "text": "**이 주장이 틀리는 경우.** 매체(ServeTheHome) 스스로 발표 내용이 얇고, 2027년 설계의 실제 배치는 확인되지 않았다고 썼다. MGX·NVLink Fusion은 검토 단계다. Cerebras가 양쪽에 걸친 것은 엔비디아로 옮겨 간 것이 아니라 위험을 나눈 것일 수 있다. 그렇다면 AMD에 대한 영향은 거의 없다."
     }
    ]
   },
   {
    "id": "s6",
-   "h": "미국 제조·일자리 숫자는 새 약속이 아니라 재확인·조건부 추정이다 — 행사가 풀지 못한 것은 워싱턴 정책 리스크다",
+   "h": "오픈 모델은 엔비디아의 정책 논리이고, 제품으로는 아직 일정만 나왔다 — 프론티어 랩은 자체 호스팅으로 규제 산업을 지키려 한다",
    "layer": "common",
    "blocks": [
     {
      "kind": "fact",
-     "text": "2026년 예상 미국 데이터센터 투자가 제조업 일자리 30만 개 이상을 받칠 수 있고, 엔비디아와 협력사는 미국에서 최대 5,000억 달러어치 첨단 컴퓨팅 인프라를 생산할 계획이다. 마이크론 2,500억 달러, TI 600억 달러 등 협력사의 투자·고용 계획이 함께 제시됐다.",
-     "src": 7,
-     "loc": "Supporting American Manufacturing Jobs Across the Supply Chain"
+     "items": [
+      "Nemotron 4 Super는 2027년 초에 나온다. Ultra·Lightning이 뒤따른다.",
+      "코딩·수학·다국어 벤치마크에서 처리량이 최대 5배다.",
+      "CrowdStrike·Microsoft·Rockwell Automation·Salesforce는 Nemotron을 자사 데이터로 사후 학습해 정확도를 최대 60% 높이고 추론을 최대 3배 빠르게 했다.",
+      "Nemotron Coalition에 Mistral, NAVER, Perplexity 등이 참여하고 Reversing Labs·Veracode 등이 새로 합류했다.",
+      "8B 규모의 결정 모델 Nemotron 3.5 Decision은 12월 중순에 공개된다(Briski는 12월 15일이라고 말했다, s12)."
+     ],
+     "src": 2
+    },
+    {
+     "kind": "fact",
+     "text": "The Information은 8월에 엔비디아가 1조 파라미터 모델로 중국 최상위 오픈 모델에 맞서려 한다고 보도했었다. 이번에 엔비디아는 파라미터 수 없이 ‘최대 5배 빠르고 프론티어급 정확도’라고만 밝혔다. Nemotron 4 계열은 아직 벤치마크 비교가 없다(s23).",
+     "src": 27
     },
     {
      "kind": "fact",
      "items": [
-      "5,000억 달러는 엔비디아와 협력사의 계획 생산액이며 새 자금 조달이나 엔비디아 단독 자본 약속이 아니다.",
-      "30만 개는 스탠퍼드 SIEPR의 경제 전체 공급망 추정(약 30만 4,000개)이고, 데이터센터 건설 속도가 기준보다 50% 낮으면 약 15만 개로 줄어든다."
+      "Vercel에서 배포된 모델 가운데 오픈 모델 비중이 올해 초 7%에서 70% 가까이로 늘었다.",
+      "최근 30일 Hugging Face 다운로드 상위 2,000개 모델의 배포자는 연구자·개인·스타트업·최적화 업체·기업으로 넓게 퍼져 있다.",
+      "엔비디아는 Hugging Face에 오픈 모델과 데이터셋을 가장 많이 내는 곳이다."
      ],
-     "src": 25,
-     "loc": "Manufacturing Jobs and Workforce Training"
+     "src": 20,
+     "loc": "Kari Briski 세션(앞부분)"
     },
     {
      "kind": "fact",
-     "text": "Buck은 30만 개가 업계 전체 추정이며 시간에 걸쳐 실행될 마이크론·TI 등의 투자 계획에 기댄다고 덧붙였다.",
-     "src": 22,
-     "loc": "Nvidia is building its own labor pool"
+     "text": "Briski는 사후 학습한 모델이 프론티어 정확도를 넘어선 사례를 열 건 가까이 소개했다. 그 가운데 CodeRabbit은 Nemotron 모델을 100달러로 파인튜닝했다.",
+     "src": 12
+    },
+    {
+     "kind": "quote",
+     "speaker": "Jensen Huang",
+     "role": "엔비디아 CEO(의회 제출 서면 진술)",
+     "text": "AI로 무언가를 만들 자유는 소수의 회사가 아니라 모든 미국인이 폭넓게 누려야 한다. 오픈 모델이 그것을 가능하게 한다.",
+     "src": 23
     },
     {
      "kind": "fact",
-     "text": "보도는 5,000억 달러 목표를 '재확인'으로 적었다.",
-     "src": 26,
-     "loc": "Nvidia Reiterates $500B US AI Infrastructure Push"
+     "text": "같은 진술에서 Huang은 오픈·클로즈드 모델 모두 엄격한 평가와 적절한 안전장치가 따라야 한다고 했다. 매체는 Anthropic 등 프론티어 랩이 중국 오픈웨이트 모델의 위험을 강조하는 것과 대비된다고 썼다.",
+     "src": 23
     },
     {
      "kind": "fact",
-     "items": [
-      "젠슨 황은 12월 1일 하원 위원회 비공개 면담, 12월 3일 상원 은행위원회 수출통제 공개 청문회에 나선다. 법률고문은 12월 2일 하원에 출석한다(보도). 하원 면담의 위원회 구성은 보도마다 다르다. Tech Times는 3개 위원회로 적었고, Yahoo Finance(s39)는 최신 안내에서 정보위원회가 빠졌다고 적었다.",
-      "블룸버그 보도로는 의원들이 AI Overwatch Act·Chip Security Act·MATCH Act를 12월 국방 법안에 붙이려 한다.",
-      "원래 황의 키노트 자리였던 12월 1일 오후 2시 세션은 Buck에게 넘어갔고, 엔비디아는 변경 이유를 밝히지 않았다."
-     ],
-     "src": 21,
-     "loc": "Huang's Tuesday House Interview Is Closed-Door and Transcribed"
-    },
-    {
-     "kind": "fact",
-     "text": "엔비디아는 11월 30일(행사 첫날, 12월 1일 스포트라이트 세션 하루 전) 칩에 추적 기능을 넣고, 황에게 직접 보고하는 수출 보안 고위직 셋(최고컴플라이언스책임자·최고보안책임자·글로벌 정보/국가안보 부사장)을 신설한다고 발표했다(보도).",
-     "src": 41,
-     "loc": "Nvidia beefs up export security ahead of Huang's hearing"
-    },
-    {
-     "kind": "fact",
-     "text": "보도는 민주당이 상·하원을 모두 가져간 중간선거가 데이터센터 개발에 대한 거부로 해석되고 있다고 적었다.",
-     "src": 37,
-     "loc": "본문"
+     "text": "Anthropic은 자체 호스팅 Claude Managed Agents를 OpenShell과 연동해, 규제 산업이 에이전트의 접근 범위를 통제하며 Claude를 쓸 수 있게 한다고 밝혔다.",
+     "src": 3
     },
     {
      "kind": "view",
-     "text": "**왜 그런가.** 이번 행사의 숫자 가운데 새로 나온 것은 공장 조립·교육 프로그램 규모 정도다. 5,000억 달러는 기존 목표의 재확인으로 보도됐다. 30만 개는 엔비디아의 약속이 아니라 외부 연구(스탠퍼드 SIEPR)의 경제 전체 추정이며, 데이터센터 건설 속도에 따라 절반으로 줄어드는 조건부 값이다. 일자리·전력망 자산·미국 제조를 앞세운 메시지는 데이터센터 반발과 수출통제 입법이 걸린 의회를 향한 것으로 읽힌다.\n\n**무엇이 달라지나.** 실적 추정을 바꿀 숫자(매출·수주·가격)는 하나도 나오지 않았고, 대신 정책 리스크의 일정이 행사와 겹쳤다. 크기는 가늠할 수 없다. 청문회 결과와 국방 법안 반영 여부가 아직 나오지 않았다. 시점은 12월 3일 상원 청문회와 12월 국방 법안 처리다."
+     "text": "**왜 그런가.** 엔비디아가 워싱턴에서 오픈 모델을 앞세운 것은, 같은 날 의회에 낸 Huang의 진술과 짝을 이룬다. 소수 프론티어 랩 중심의 규제 논리에 맞서는 정책 메시지다. 제품으로는 Nemotron 4 Super가 2027년 초로 일정만 나왔고, 크기도 비교 벤치마크도 없다. 8월 보도의 1조 파라미터 목표에 대한 확인도 없었다. 한편 Anthropic은 같은 행사에서 엔비디아의 보안 런타임과 손잡고 자체 호스팅으로 규제 산업에 들어가겠다고 했다. 프론티어 랩이 ‘데이터가 밖으로 나가는 것이 싫다’는 오픈 모델의 가장 강한 논거를 직접 메우는 셈이다.\n\n**무엇이 달라지나.** 기업 모델 지출의 몫이 오픈 모델로 넘어간다는 근거는 Vercel 한 곳의 배포 비중과 회사가 고른 사례뿐이다. 지출 비중 자료는 없다. 엔비디아에게 오픈 모델의 돈은 모델 자체가 아니라, 기업이 자기 GPU에서 사후 학습·운영할 때의 하드웨어 수요다. 시점은 2027년 이후다. 확신: 낮음."
     },
     {
      "kind": "view",
-     "text": "**누구에게 무엇인가.** 미국 내 공장을 짓는 협력사(마이크론·TI·TSMC 애리조나·코닝·Lumentum·위스트론·폭스콘)는 엔비디아의 정치적 방패 역할을 맡지만, 이들의 투자 계획 자체는 이번에 바뀐 것이 없다. 엔비디아에는 수출통제가 입법으로 굳어질 경우의 위험이 남는다."
+     "text": "**누구에게 무엇인가.** 엔비디아는 오픈 모델을 키울수록 온프레미스·로컬 연산(DGX Spark·Station, RTX PRO) 수요를 키울 수 있다. 앤트로픽·OpenAI 같은 프론티어 랩에는 이번 자료로 판단을 바꿀 만한 지출 수치가 없어 중립이다. 앤트로픽은 오히려 엔비디아와 협력하는 쪽에 섰다."
     },
     {
      "kind": "view",
-     "text": "**이 주장이 틀리는 경우.** 청문회가 큰 문제 없이 끝나고 수출통제 법안이 국방 법안에서 빠지면 정책 리스크는 빠르게 줄어든다. 반대로 정책 쪽 근거는 대부분 언론·텔레그램이라 실제 법안 문구와 위원회 기록으로 확인해야 한다."
+     "text": "**이 주장이 틀리는 경우.** Vercel 수치(7%→약 70%)는 엔비디아가 고른 한 플랫폼의 배포 건수 비중이다. 지출 비중이 아니고, 전사본은 ‘250배’라는 다른 수치도 함께 받아 적어 정확성이 떨어진다. Nemotron 4가 2027년 초 실제 벤치마크에서 프론티어 모델에 근접하면 이 시사점의 무게가 커진다. 정책 논쟁의 결과는 12월 3일 상원 청문회 등 행사 밖에서 정해진다."
     }
    ]
   },
@@ -884,32 +688,32 @@
       [
        "엔비디아 외 가속기 비중 확대 지속",
        "엇갈림",
-       "t1",
-       "세레브라스라는 비엔비디아 칩은 커지지만 엔비디아 GPU와 함께 팔리는 구조로 바뀌었고, AMD의 결합 독점이 깨졌다. 가설의 본체인 프론티어 랩의 TPU·AMD·브로드컴 계약은 이번 행사가 건드리지 않았다(확신 낮음)."
+       "t4, t3",
+       "디코드 특화 칩(Cerebras)이 GPU 옆에 붙는 흐름은 가설을 받친다. 그러나 그 칩이 엔비디아 Dynamo·NVLink Fusion 아래로 들어왔고, Cerebras가 AMD 단독 파트너에서 엔비디아까지 걸쳤다. 엔비디아 자체 LPX도 디코드 몫을 가져간다. 프론티어 랩 계약 점유율 자료는 없다. 확신: 낮음."
       ],
       [
        "FCF 마이너스에도 하이퍼스케일러 2027년 CAPEX 증가",
-       "약한 강화",
-       "t2",
-       "Vera Rubin이 모든 하이퍼스케일러에 들어갔고 AWS P7이 정식 출시됐다. 다만 AWS의 2027~2028년 GPU 200만 개 추가는 올해 앞서 나온 계획이라 새 증거는 아니다(확신 낮음)."
+       "약하게 강화",
+       "t1",
+       "Vera Rubin이 모든 하이퍼스케일러에 들어갔고 AWS·구글 클라우드가 양산 가동했다. 출하는 월 1,000랙을 넘어 늘고 있다. 다만 AWS의 GPU 200만 개 계획은 이미 알려진 것이고 새 CAPEX 수치는 없다. 확신: 낮음."
       ],
       [
        "GPU 임대 단가 상승, 2027년까지 유지",
        "엇갈림",
-       "t2",
-       "Buck은 수요가 공급을 앞선다고 했지만, 월 1,000랙 넘는 출하와 MW당 토큰 10배, 14일 가동은 실효 공급을 빠르게 늘리는 방향이다(확신 낮음)."
+       "t1, t2",
+       "Buck은 수요가 공급을 앞지른다고 했고 전력 제약도 확인됐다. 반면 메가와트당 토큰이 10배인 새 세대가 빠르게 풀리면 이전 세대 GPU의 임대 단가에는 하방 압력이 될 수 있다. 가격 자료는 없다. 확신: 낮음."
       ],
       [
        "특화 모델이 늘어도 프론티어 랩의 지출 몫은 유지",
-       "약화 압력(미확인)",
-       "t4",
-       "엔비디아가 결정 모델·라우팅으로 프론티어 호출을 1/3 비용으로 대체한다고 내세웠다. 근거가 자사 벤치마크뿐이고 핵심 모델은 2027년 초라 가설의 '깨지면 보일 것'에는 아직 닿지 않는다(확신 낮음)."
+       "엇갈림",
+       "t5",
+       "Vercel 배포 비중과 사후 학습 사례는 가설에 불리한 신호다. 그러나 지출 자료가 아니고, Anthropic이 자체 호스팅으로 규제 산업을 공략하는 대응도 같은 행사에서 나왔다. 확신: 낮음."
       ],
       [
        "북미 전력망 수주, AI 투자 논쟁과 별개로 견조",
        "엇갈림",
        "t2",
-       "GE Vernova·Eaton이 DSX 전력 파트너로 들어갔지만, 수요 조절과 30% 전력 절감은 계통 증설 압력을 줄이는 쪽으로도 작용한다(확신 낮음)."
+       "GE Vernova·Eaton 등이 DSX 참조 설계에 들어갔고 전력 제약이 재확인됐다. 하지만 전력망 유연성과 30% 효율 개선은 같은 연산에 필요한 신규 전력 설비를 줄이는 방향이다. 수주 자료는 없다. 확신: 낮음."
       ]
      ]
     }
@@ -923,7 +727,7 @@
     {
      "kind": "view_table",
      "head": [
-      "종목(또는 묶음)",
+      "종목(묶음)",
       "판정",
       "강도",
       "근거가 된 시사점",
@@ -933,81 +737,71 @@
       [
        "엔비디아",
        "호재",
-       "약(확신 중간)",
-       "t1, t2, t3",
-       "CPU·LPX·RTX PRO 서버·POD로 판매 묶음이 넓어졌으나 매출 숫자 부재. 상원 청문회나 국방 법안에서 수출통제가 강화되면 중립으로"
+       "중",
+       "t1, t3, t4",
+       "다음 실적에서 Rubin 출하나 매출 인식이 고객의 전력·부지 지연으로 미뤄지면 약화. Vera RTX PRO·LPX의 초기 매출이 공개되면 강화. 확신: 중간"
       ],
       [
-       "세레브라스",
+       "폭스콘",
        "호재",
-       "중(확신 중간)",
+       "약~중",
        "t1",
-       "2027년 Vera Rubin 기반 설계의 실제 배치가 확인되면 강화, 계약 조건이 작거나 AMD 쪽으로 다시 기울면 약화"
+       "2027년 초 DSX POD 생산이 월 70개 수준에 가까이 가는지. 첫 고객이 공개되면 강화. 확신: 중간"
+      ],
+      [
+       "델·HPE·레노버·시스코",
+       "호재",
+       "약",
+       "t3",
+       "2027년 상반기 Vera RTX PRO 출하 일정과 초기 주문이 공개되는지. 확신: 낮음"
+      ],
+      [
+       "아마존",
+       "호재",
+       "약",
+       "t1, t4",
+       "P7 인스턴스 수요와 Trainium의 NVLink Fusion 연결이 실제 제품으로 나오는지. 확신: 낮음"
       ],
       [
        "AMD",
        "악재",
-       "약(확신 낮음)",
-       "t1",
-       "세레브라스와의 MI455X 결합 물량이 유지·확대된다고 밝혀지면 중립"
+       "약",
+       "t4",
+       "Cerebras-AMD 협력이 확대되거나, Cerebras의 2027년 Rubin 조합 배치가 무산되면 중립으로. 확신: 낮음"
       ],
       [
-       "폭스콘(홍하이)",
-       "호재",
-       "중(확신 중간)",
-       "t2",
-       "DSX POD 2027년 초 출시가 지연되거나 월 500랙(보도)이 회사 자료로 확인되지 않으면 약화"
-      ],
-      [
-       "델·HPE·시스코·레노버(서버)",
-       "호재",
-       "약(확신 중간)",
-       "t1, t4",
-       "Vera RTX PRO 2027년 상반기 출하와 HPE Vera CPU 서버 4Q26 출하가 일정대로 가는지. 가격·주문량 미공개"
-      ],
-      [
-       "사이버보안 묶음(CrowdStrike·팔로알토·Fortinet·Cloudflare·시스코)",
+       "CrowdStrike·Palo Alto Networks·Fortinet·Cloudflare",
        "중립",
-       "—(확신 낮음)",
+       "—",
        "t3",
-       "에이전트 통제 예산이 실제 매출로 잡히면 호재, 판단 연산 원가가 마진을 누르면 악재"
+       "LPX 기반 보안 제품이 정식 출시되고 가격·매출 기여가 공개되면 재판정. CrowdStrike는 아직 ‘평가 중’이다"
       ],
       [
-       "앤트로픽·프론티어 랩",
+       "GE 버노바·이튼",
        "중립",
-       "—(확신 낮음)",
-       "t3, t4",
-       "OpenShell로 규제 산업 판로는 열렸지만 라우팅·결정 모델이 호출량을 깎는 근거가 외부 지출 집계에서 확인되면 악재"
-      ],
-      [
-       "GE Vernova·이튼(전력기기)",
-       "중립",
-       "—(확신 낮음)",
+       "—",
        "t2",
-       "DSX 연동이 계통 연결 승인 단축과 신규 수주로 이어진다는 발표가 나오면 호재"
+       "DSX 전력망 유연성이 계통 연결 조건으로 쓰여 전력 설비 주문 구조가 바뀌는지"
       ],
       [
-       "스페이스X",
+       "앤트로픽",
        "중립",
-       "—(확신 낮음)",
-       "t2",
-       "2027년 발사 후 궤도 연산의 고객·가격이 나오기 전엔 판정 불가"
+       "—",
+       "t5",
+       "Nemotron 4 Super의 2027년 초 벤치마크가 프론티어에 근접하고, 기업 지출 자료에서 오픈 모델 몫이 오르면 악재로"
       ]
-     ]
-    },
-    {
-     "kind": "view",
-     "text": "이미 반영된 정도: 발표 당일 엔비디아는 프리마켓에서 4~5% 올랐고(11월 30일 종가 152.55달러 → 프리마켓 158.75달러, 보도) 연초 대비로는 약 20% 하락 상태라고 보도됐다. 세레브라스는 프리마켓 18% 넘게, 델 3% 넘게, HPE 약 2%, 시스코 약 1% 올랐다. 사이버보안주는 같은 날 1~3% 내렸으나 보도는 이를 행사와 별개인 암호 해독·AI 공격 우려 탓으로 설명했다. 메모리·기판·NAND 관련 종목은 이번 행사에 판정할 근거가 없다."
+     ],
+     "note": "원문에 주가·배수 자료가 없어 이미 반영된 정도는 판단하지 않았다. 메모리·기판 공급사는 이번 원문에 근거가 없어 판정하지 않았다."
     },
     {
      "kind": "view",
      "items": [
-      "12월 3일 상원 은행위원회 공개 청문회와 12월 국방 법안: 수출통제 3개 법안이 붙으면 엔비디아 판정을 중립으로 낮춘다.",
-      "12월 15일 Nemotron 3.5 Decision 공개 뒤 외부 벤치마크: 엔비디아가 밝힌 '최고 오픈 결정 모델 대비 2배'가 재현되지 않으면 t4는 버린다.",
-      "CrowdStrike·팔로알토 등의 다음 실적: LPX 기반 에이전트 보안 제품의 매출·출시 일정이 나오면 사이버보안 판정을 다시 본다.",
-      "세레브라스 다음 공시: 엔비디아 결합 시스템의 배치 규모와 AMD 쪽 물량 비교.",
-      "2027년 초 DSX POD 출시와 Nemotron 4 Super 출시: 일정과 폭스콘 생산량이 회사 자료로 확인되는지.",
-      "엔비디아 다음 실적 발표: LPX·Vera CPU·RTX PRO 서버가 매출 항목으로 언급되는지."
+      "12월 3일 상원 은행위원회 청문회(Huang 단독 증인, 수출 통제): 수출 규제가 강화되는 방향이면 엔비디아 판정의 위험 요인이 커진다.",
+      "12월 15일 Nemotron 3.5 Decision 공개, 2027년 초 Nemotron 4 Super의 파라미터 수와 외부 벤치마크: 프론티어 모델에 근접하면 t5의 무게가 커진다.",
+      "엔비디아 다음 실적: Rubin 출하가 월 1,000랙을 넘어 늘고 있다는 발언이 매출로 확인되는지, 전력 대기 재고 언급이 있는지.",
+      "2027년 초 폭스콘 휴스턴 DSX POD 첫 출하와 월 생산량: 월 70 POD에 크게 못 미치면 t1의 ‘시차 단축’ 논리가 약해진다.",
+      "Cerebras의 Rubin+CS-4/CS-5 실제 배치 발표와 AMD-Cerebras 협력의 후속: 판정이 AMD 악재에서 중립으로 바뀔 수 있다.",
+      "LPX 양자 오류 정정 기술 논문 공개 시 비교 기준: 5배·14배가 무엇 대비인지."
      ]
     }
    ]
@@ -1023,231 +817,181 @@
       "기업",
       "발표",
       "핵심 사양·수치",
-      "시점",
-      "출처"
+      "시점"
      ],
      "rows": [
       [
        "엔비디아",
-       "Vera Rubin 출하 현황",
-       "첫 랙→고객 1개월, 월 1,000랙 이상, MW당 토큰 Grace Blackwell 대비 10배(회사 주장)",
-       "양산 중",
-       "s11"
+       "Vera Rubin 양산 현황(s11, s20)",
+       "월 1,000랙 이상 출하, 첫 양산 랙→고객 1개월, 메가와트당 토큰 Grace Blackwell의 10배",
+       "현재"
       ],
       [
        "엔비디아·AWS",
-       "EC2 P7-VeraRubin·P7-Rubin 정식 출시",
+       "EC2 P7-VeraRubin·P7-Rubin 정식 출시(s5)",
        "GPU 연산 P6e-GB300 대비 2.3배, P6-B300 대비 2.6배",
-       "출시",
-       "s5"
-      ],
-      [
-       "엔비디아·세레브라스",
-       "분리 추론 협력",
-       "GB300 NVL72+CS-3, 이후 Vera Rubin NVL72+CS-4/CS-5, Dynamo 오케스트레이션",
-       "현재/2027년",
-       "s19"
-      ],
-      [
-       "엔비디아",
-       "Groq 3 LPX(에이전트 보안)",
-       "LPU 256개·SRAM 128GB, 보안 모델 최대 20배",
-       "전면 양산",
-       "s3"
-      ],
-      [
-       "엔비디아",
-       "Vera RTX PRO Server",
-       "RTX PRO 6000 2개 또는 8개 구성, x86 대비 최대 200배",
-       "2027년 상반기",
-       "s3"
-      ],
-      [
-       "엔비디아",
-       "검증 에이전트 스킬",
-       "정확도 60% 향상",
-       "출시",
-       "s3"
-      ],
-      [
-       "엔비디아",
-       "OpenShell 확대",
-       "CNCF 호스팅, 앤트로픽·CrowdStrike·IBM·오라클 등 통합",
-       "사용 가능",
-       "s3"
+       "현재"
       ],
       [
        "엔비디아·폭스콘",
-       "DSX POD 컨테이너",
-       "Vera Rubin 랙 7개, 최단 14일 가동",
-       "2027년 초",
-       "s7"
+       "DSX POD 첫 생산(s7, s20)",
+       "POD당 VR NVL72 7랙, 설치 14일, 휴스턴에서 월 70 POD 이상(500랙, 100MW)",
+       "2027년 초"
       ],
       [
        "엔비디아",
-       "DSX 전력망 유연화",
-       "Nscale GPU 전력 25% 감소(초기 시험)",
-       "시험 중",
-       "s4"
+       "DSX 전력망 유연성·MaxLPS(s4, s20)",
+       "Nscale 시험에서 GPU 전력 25% 감축, MaxLPS 30% 절감(Buck 발언은 최대 40%), 45°C 건식 냉각",
+       "—"
       ],
       [
-       "엔비디아·스페이스X",
-       "Kyber Galaxy·Space Computing Platform",
-       "NVL72를 1/3 크기로, 약 1.5톤→0.5톤",
-       "2027년 발사",
-       "s23"
-      ],
-      [
-       "엔비디아",
-       "Nemotron 4 Super",
-       "처리량 최대 5배, Ultra·Lightning 후속",
-       "2027년 초",
-       "s2"
+       "엔비디아·SpaceX",
+       "Kyber Galaxy, Space Computing Platform(s11, s21)",
+       "궤도용 VR NVL72, 지상 대비 약 1/3 크기, GeoNeMo·cuGeo·cuRF",
+       "2027년 발사"
       ],
       [
        "엔비디아",
-       "Nemotron 3.5 Decision",
-       "80억 파라미터 결정 모델",
-       "12월 15일",
-       "s12"
+       "Vera RTX PRO Server(s3)",
+       "Vera CPU 2·RTX PRO 6000 Blackwell 최대 8, x86 대비 최대 200배(CUDA-X 도구), Cisco·Dell·HPE·Lenovo",
+       "2027년 상반기"
       ],
       [
        "엔비디아",
-       "Model Risk Bench",
-       "65개 이상 평가, 5개 위험 영역",
-       "출시",
-       "s12"
+       "Groq 3 LPX 보안·양자 오류 정정(s3, s19)",
+       "LPU 256개·SRAM 128GB, 보안 모델 최대 20배, 양자 디코딩 정확도 5배·속도 약 14배, 큐비트 20%+ 절감",
+       "양산 중"
+      ],
+      [
+       "엔비디아·Cerebras",
+       "분리형 추론 협력(s22)",
+       "GB300 NVL72+CS-3, 2027년 VR NVL72+CS-4/CS-5, Dynamo 조율",
+       "현재·2027년"
       ],
       [
        "엔비디아",
-       "CodonFM 5B·Kumo Transaction·GR00T 2·Alpamayo 2 Edge",
-       "CodonFM 이전 대비 5배 규모, GR00T 2 조립 성공률 97% 이상",
-       "즉시~조기 접근",
-       "s2"
+       "OpenShell 확장(s3, s16)",
+       "CNCF 호스팅, Anthropic 자체 호스팅 Claude 연동, CrowdStrike·IBM·Oracle·ServiceNow 등",
+       "현재"
       ],
       [
        "엔비디아",
-       "Groq 3 LPX 양자 오류정정 디코딩",
-       "정확도 최대 5배, 약 14배, 큐비트 20% 이상 절감",
-       "연구 결과",
-       "s18"
+       "Nemotron 4 Super·Nemotron 3.5 Decision(s2)",
+       "처리량 최대 5배 / 8B 결정 모델",
+       "2027년 초 / 12월 중순"
       ],
       [
        "엔비디아",
-       "cuPlasma(핵융합)",
-       "2D 단일 GPU 최대 60배, 3D 4개월→4일 남짓",
-       "개발 중",
-       "s10"
+       "Model Risk Bench(s13)",
+       "Microsoft와 만든 위험 분류 체계, 65건 이상 평가 기여(s12)",
+       "현재"
       ],
       [
        "엔비디아",
-       "GeoNeMo",
-       "위성 데이터 에이전트 툴킷, AWS 배치 검토",
-       "발표",
-       "s14"
+       "CodonFM 5B, Kumo Transaction, GR00T 2, Alpamayo 2 Edge(s2)",
+       "CodonFM 1B→5B, GR00T 2 추론 에이전트로 조립 성공률 71~84%→97% 이상, Alpamayo 2 Edge 2B",
+       "현재~곧"
       ],
       [
        "엔비디아",
-       "Aerial Sense",
-       "5G/6G 신호로 탐지, 정확도 최대 1.4배(회사 추정)",
-       "공개",
-       "s17"
+       "cuPlasma(s10)",
+       "3D 플라스마 시뮬레이션 4개월→4일 남짓(Rubin GPU 60개), 2D 최대 60배",
+       "개발 중"
       ],
       [
        "엔비디아",
-       "IGX Thor IEC 61508 인증",
-       "TÜV Rheinland 인증",
-       "인증 완료",
-       "s9"
-      ],
-      [
-       "엔비디아·협력사",
-       "미국 제조·교육",
-       "최대 5,000억 달러 생산 계획, 일자리 30만 개, IBEW 전기공 약 6,000명·견습생 약 2,400명",
-       "계획",
-       "s7"
-      ],
-      [
-       "엔비디아·노스이스턴대",
-       "Colosseum 2.0 6G 테스트베드",
-       "3년간 최대 3,000명 연구자",
-       "계획",
-       "s17"
+       "IGX Thor IEC 61508 인증, 로봇 파트너 사례(s9, s17)",
+       "TÜV Rheinland 인증, Agile ONE SN 연구용 휴머노이드",
+       "현재 / 2027년 초"
       ],
       [
        "엔비디아",
-       "로컬 AI",
-       "DGX Spark 8대 클러스터, RTX Spark Linux 실험 배포",
-       "공개",
-       "s6"
+       "Aerial Sense, Colosseum 2.0(s18, s7)",
+       "5G·6G 신호 센싱 최대 1.4배 탐지 정확도, 연구자 최대 3,000명",
+       "현재 / 계획"
       ],
       [
-       "HPE",
-       "AI Factory 확대",
-       "Vera CPU DL394 4Q26 출하, Switchyard 라우팅 1Q27",
-       "4Q26~2Q27",
-       "s31"
+       "엔비디아·제조 파트너",
+       "미국 제조·인력 프로그램(s7, s15)",
+       "미국 내 최대 5,000억 달러 컴퓨팅 인프라 생산 계획, 데이터센터 자격증 2종, IBEW Local 26 전기공 약 6,000명",
+       "—"
       ],
       [
-       "델",
-       "AI Data Platform cuDF 통합",
-       "Spark 최대 4배(자사 측정)",
-       "2026년 12월~2027년 상반기",
-       "s36"
+       "엔비디아",
+       "로컬 AI(s6)",
+       "DGX Spark 8대 클러스터, RTX Spark 리눅스 실험판",
+       "현재"
       ],
       [
-       "ASUS",
-       "XA P8N-E2X Vera RTX PRO 서버",
-       "Vera CPU 2개, RTX PRO 6000 최대 8개",
-       "발표",
-       "s24"
-      ],
-      [
-       "Infleqtion·IonQ",
-       "NVAQC에 양자컴퓨터 설치",
-       "GB200 NVL72와 NVQLink 연결",
-       "발표",
-       "s18"
-      ],
-      [
-       "네비우스",
-       "신규 고객 계약·유통 확대",
-       "HGX B300 다년 계약(채널이 전한 내용)",
-       "발표",
-       "s51"
+       "엔비디아",
+       "ARPA-H·Verily·의료 연구(s4, s8)",
+       "Isaac for Healthcare 제공, Medra PCR 성공률 34%→78%",
+       "현재"
       ]
      ],
-     "note": "행마다 출처 열의 id를 근거로 삼는다. 언론·텔레그램만 출처인 행은 보도로 읽는다.",
-     "src": 1
+     "src": 2
     },
     {
      "kind": "view",
-     "text": "이 리포트가 읽지 못한 것: 원천이 막아 본문을 받지 못한 글이 7건 있다. Business Insider(s33)는 유료 구독 안내가 붙어 공개된 앞부분만 읽었다. 키노트를 대신한 네 세션(Buck·Boitano·Briski·Lebaredian)의 전사본·영상이 없어 회사 블로그 요약과 언론 인용으로만 발언을 확인했고, Rev Lebaredian의 피지컬 AI 세션은 내용을 담은 자료가 없다. 12월 2~3일 세션, 하원 비공개 면담 기록, 12월 3일 상원 청문회는 수집 시각 이후라 다루지 못했다. 회사 세션 카탈로그(약 112개 세션)도 스크립트로 열려 읽지 못했다(Tech Times 보도)."
+     "text": "이 리포트가 읽지 못한 것이 있다. 수집 한도에 걸려 언론 보도 30건과 텔레그램 11건을 원문에서 뺐다. 원천이 막아 본문을 받지 못한 글이 11건 있다. 스포트라이트 세션 전사본(s20)은 제3자 전사이고 앞 90,000자만 읽었다. Briski 세션은 중간에서 끊겼다. Rev Lebaredian 세션은 전사본 근거가 없어 블로그 요약(s17)만 썼다. Buck의 ‘Inside the NVIDIA AI Platform and Ecosystem’ 등 약 100개 일반 세션과 에너지부 차관과의 대담은 전사본이 없다. 젠슨 황은 화요일 스포트라이트 세션에 나오지 않았다(s20·s26). 나머지 일정에 참석했는지는 원문으로 확인되지 않는다. 의회 비공개 인터뷰와 12월 3일 상원 청문회는 행사 밖이라 다루지 않았다. 행사와 무관한 인사 보도(s24)와 증시 전망 텔레그램(s28)은 근거로 쓰지 않았다."
     }
    ]
   }
  ],
  "capacity": [
   {
-   "label": "Buck이 DSX POD 효과 설명에 예로 든 AI 팩토리 규모",
+   "label": "폭스콘 휴스턴 DSX POD 월 생산 능력(VR NVL72 500랙)",
+   "value": 100,
+   "unit": "MW",
+   "basis": "unknown",
+   "asof": "2026-12-01",
+   "src": 20,
+   "note": "Buck 발언, 기준 불명"
+  },
+  {
+   "label": "Vera Rubin NVL72 랙 1개 발열",
+   "value": 200,
+   "unit": "kW",
+   "basis": "it",
+   "asof": "2026-12-01",
+   "src": 20,
+   "note": "랙 단위 부하(우주용 냉각 설명에서 나온 값)"
+  },
+  {
+   "label": "DSX 물 절감 예시의 AI 팩토리 규모",
+   "value": 4,
+   "unit": "GW",
+   "basis": "unknown",
+   "asof": "2026-12-01",
+   "src": 20,
+   "note": "회사 영상의 예시, 기준 불명"
+  },
+  {
+   "label": "DSX POD 매출 조기화 예시의 AI 팩토리 규모",
    "value": 1,
    "unit": "GW",
    "basis": "unknown",
-   "src": 20,
-   "note": "특정 시설이 아닌 가정 예시. 기준 불명"
+   "asof": "2026-12-01",
+   "src": 25,
+   "note": "브리핑 발언 보도, 기준 불명"
   }
  ],
  "review": {
   "draft": {
    "model": "claude-opus-5-5",
-   "at_kst": "2026-12-02T09:09:42+09:00"
+   "at_kst": "2026-12-04T02:32:57+09:00"
   },
   "review": {
    "model": "claude-opus-5-5",
-   "at_kst": "2026-12-02T09:12:02+09:00",
+   "at_kst": "2026-12-04T02:36:31+09:00",
    "result": "통과"
   },
-  "summary": "앞선 검토는 세 가지를 바로잡았다. 200배를 LPX가 아닌 Vera RTX PRO 서버의 수치로 고쳤고, 수출 보안 조치 발표일을 행사 첫날로 고쳤으며, 5,000억 달러(재확인 보도)와 30만 개(스탠퍼드 SIEPR의 조건부 추정)를 구분했다. 이번 확인에서 고친 곳이 원문(s3·s18·s23·s41·s21·s25·s26·s39)과 맞고, 핵심 요약과 t5 제목의 같은 주장과도 어긋나지 않음을 확인했다.",
-  "history": []
+  "summary": "앞선 검토는 summary에서 폭스콘의 월 100MW(기준 불명) 생산 능력을 폭스콘이 밝힌 것처럼 적은 문장을 Buck의 발언으로 바로잡았고, 첫 POD 출시 시점(2027년 초, s7)을 생산 능력 발언과 구분해 적었다. 이번 확인에서 고친 문장의 수치·화자가 s20·s7과 맞고, 결론과 t1의 같은 주장과도 어긋나지 않음을 확인했다.",
+  "history": [
+   {
+    "at_kst": "2026-12-04T02:36:31+09:00",
+    "text": "행사가 끝난 뒤 모인 자료를 더해 다시 씀"
+   }
+  ]
  }
 }

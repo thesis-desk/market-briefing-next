@@ -1,7 +1,59 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T23:29:20+09:00",
+ "generated_kst": "2026-12-04T02:36:31+09:00",
  "reports": [
+  {
+   "slug": "google-research-introducing-medgemma-2-our-most-capable-open",
+   "type": "article",
+   "title": "Google Research : MedGemma 2는 의료 질의응답 모델에서 임상 에이전트의 추론·도구 호출 엔진으로 넘어간다",
+   "companies": [
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "event": "MedGemma 2 일반 출시(GA)",
+   "event_date": "2026-12-03",
+   "published_kst": "2026-12-04T02:17:55+09:00",
+   "revised_kst": "2026-12-04T02:17:55+09:00",
+   "revision": 1,
+   "summary": "MedGemma 2는 의료 특화 개방형 모델의 용도를 단순 질의응답에서 EHR 조회·계산·근거 인용 같은 도구 호출 워크플로로 넓히고, 병원 서버부터 휴대폰까지 환자 데이터가 있는 곳에서 돌게 한 제품 발표다. 다만 성능 근거가 자사 범용 모델 Gemma 4 대비 상대 개선치뿐이라 '가장 유능한 개방형 모델'이라는 주장은 이 글만으로는 검증되지 않고, Alphabet 실적에 미치는 영향도 이 글에서는 보이지 않는다.",
+   "path": "reports/google-research-introducing-medgemma-2-our-most-capable-open.json"
+  },
+  {
+   "slug": "sixsigma-gpu-200-3-aws-2026",
+   "type": "article",
+   "title": "식스시그마 : 아마존은 에이전트 비용 장벽을 자체 칩 트레이니엄3과 새 모델 에르고로 풀려 한다",
+   "companies": [
+    {
+     "name": "Amazon",
+     "ticker": "AMZN"
+    },
+    {
+     "name": "AWS",
+     "ticker": "NVDA"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026 기조연설",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-04T02:15:03+09:00",
+   "revised_kst": "2026-12-04T02:15:03+09:00",
+   "revision": 1,
+   "summary": "AWS는 기업 에이전트 도입의 최대 걸림돌을 비용으로 보고, 자체 칩 위에서 도는 저가 모델 에르고로 답했다. 다만 핵심 수치(10분의 1 비용, 3.5배 속도)는 아마존 내부 평가라 독립 검증 전에는 조건부로 받아들여야 한다.",
+   "path": "reports/sixsigma-gpu-200-3-aws-2026.json"
+  },
   {
    "slug": "mistral-mistral-crash-dynamics",
    "type": "article",
@@ -961,7 +1013,7 @@
   {
    "slug": "gtc-dc-2026",
    "type": "event",
-   "title": "NVIDIA GTC 워싱턴 D.C. 2026 : 디코드 경쟁자까지 부품으로 끌어안은 추론 스택, 병목은 칩에서 설치·전력으로",
+   "title": "GTC Washington, D.C. 2026 : Vera Rubin 출하가 빨라지자 엔비디아가 공들이는 제약은 설치 시간·전력으로 옮겨 갔다, 에이전트가 판매 단위를 랙 네 종류로 넓힌다",
    "companies": [
     {
      "name": "엔비디아",
@@ -971,9 +1023,9 @@
    "event": "NVIDIA GTC Washington, D.C. 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-02T09:12:02+09:00",
-   "revised_kst": "2026-12-02T09:12:02+09:00",
-   "revision": 1,
-   "summary": "엔비디아는 이번 행사에서 GPU 외에 CPU 랙, Groq 3 LPX, RTX PRO 서버, 세레브라스와의 분리 추론까지 자기 판매 묶음으로 넓혔고, 설치 기간과 전력 유연성을 제품으로 내놓았다. 다만 매출·수주·가격 숫자는 하나도 없었고, 젠슨 황 부재와 의회 조사라는 정책 리스크는 행사가 풀지 못했다.",
+   "revised_kst": "2026-12-04T02:36:31+09:00",
+   "revision": 2,
+   "summary": "이번 행사에서 엔비디아가 보여 준 것은 출하 속도와 그다음 제약이다. Vera Rubin은 월 1,000랙 넘게 출하되며 늘고 있다. Buck은 폭스콘 휴스턴 공장이 월 100MW(기준 불명) 규모의 DSX POD를 공장에서 완성할 수 있다고 했고, 첫 POD는 2027년 초에 나온다. 엔비디아가 이번에 공들인 것은 칩보다 설치 시간과 전력이다. 다만 칩 공급 부족이 풀렸다는 직접 근거는 없다. 엔비디아는 에이전트 수요를 근거로 CPU·저지연 추론·보안 추론까지 판매 범위를 넓히고, Cerebras 같은 남의 칩도 자기 소프트웨어 아래로 끌어들이고 있다. 매출로 확인할 수치는 없고, 대부분 회사 발언이다.",
    "path": "reports/gtc-dc-2026.json"
   },
   {
@@ -11364,7 +11416,7 @@
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-03T02:23:13+09:00",
+  "updated_kst": "2026-12-04T02:18:50+09:00",
   "path": "calendar.json"
  },
  "watch": {

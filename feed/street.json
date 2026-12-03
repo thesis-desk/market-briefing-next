@@ -5,10 +5,10 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 0,
+   "value": -1,
    "label": "엇갈림",
-   "orgs": 37,
-   "items": 130
+   "orgs": 36,
+   "items": 129
   },
   "market": {
    "value": -12,
@@ -19,8 +19,8 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 35,
-    "ai_tech_orgs": 11,
+    "ai_tech": 34,
+    "ai_tech_orgs": 10,
     "market": -17,
     "market_orgs": 3
    },
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 42
+     "n": 41
     },
     {
      "tag": "투자 회수",
@@ -168,7 +168,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 21
+     "n": 20
     },
     {
      "tag": "밸류에이션",
@@ -11841,73 +11841,6 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "pimco-pimco-ceo-warns-ai-spending-spree-could-end-in-a",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": null,
-   "kind": "report",
-   "title": "PIMCO CEO, AI 지출 열풍이 하락장으로 끝날 수 있다고 경고",
-   "title_orig": "PIMCO CEO warns AI spending spree could end in a downturn",
-   "url": "https://cryptobriefing.com/pimco-ceo-warns-ai-spending-downturn",
-   "outlet": "Crypto Briefing",
-   "published_kst": "2026-11-04T00:41:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시",
-    "정책·지정학"
-   ],
-   "summary": "PIMCO의 Emmanuel Roman CEO는 AI가 향후 5년간 연 약 2조 달러, 총 약 10조 달러의 자금 조달이 필요할 수 있다고 봤다. 이런 지출 속도는 지속되기 어려울 수 있으며, 그 경우 시장이 크게 하락할 수 있다고 경고했다. 미국 금리 상승, 중동 분쟁, 유로존 불안을 촉매로 꼽았다.",
-   "points": [
-    "Roman은 홍콩 청중에게 인공지능이 향후 5년간 매년 약 2조 달러의 자금 조달을 필요로 할 수 있다고 말했다. 합산하면 약 10조 달러 규모이며, 이런 속도가 유지되지 않을 수 있다고 경고했다.",
-    "Roman은 가속하는 지출 속도가 지속 불가능할 수 있다고 주의를 환기했다. 그럴 경우 결과는 상당한 시장 하락이 될 수 있다고 시사했다.",
-    "Roman은 비싼 호황을 고통스러운 불황으로 바꿀 수 있는 여러 잠재적 촉매를 짚었다.",
-    "Roman은 촉매 가운데 하나로 미국 금리 상승을 꼽았다.",
-    "Roman은 중동 지역의 분쟁을 또 다른 잠재적 불씨로 열거했다.",
-    "Roman은 유로존의 지속되는 불안정과 그곳에서 위기가 벌어질 위험도 지적했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackstone-ramp-co-founder-and-co-ceo-eric-glyman-on-ai-ado",
-   "group": "PE·대체투자",
-   "org": "Blackstone",
-   "person": "Eric Glyman",
-   "kind": "publication",
-   "title": "Ramp 공동창업자·공동CEO 에릭 글라이먼이 말하는 AI 도입, 일자리, 토큰 지출",
-   "title_orig": "Ramp Co-Founder and Co-CEO Eric Glyman on AI Adoption, Jobs, and Token Spend",
-   "url": "https://www.blackstone.com/insights/article/ramp-co-founder-and-co-ceo-eric-glyman-on-ai-adoption-jobs-and-token-spend",
-   "outlet": "Blackstone Insights",
-   "published_kst": "2026-11-03T23:32:57+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수",
-    "금리·거시"
-   ],
-   "summary": "Blackstone의 Winfield Sickles는 나스닥100이 10월 고점 대비 10% 가까이 하락했어도 AI 수요와 기업 펀더멘털이 견조하며 AI 투자 사이클이 계속 가속 중이라고 본다. Ramp의 Eric Glyman은 자사 지출 데이터로 AI 도입이 빠르게 확산되고 AI를 많이 쓰는 기업이 더 빨리 성장하고 더 많이 채용한다고 주장한다. 다만 토큰 지출 관리의 어려움과 CFO의 ROI 점검도 함께 언급한다.",
-   "points": [
-    "주가 변동성에도 AI 수요 추세와 기업 펀더멘털은 견조하며 AI 투자 사이클은 계속 가속 중이라는 주장이다.",
-    "Blackstone 포트폴리오 기업의 LLM 지출이 전년 대비 약 20배 늘었다.",
-    "AI 지출이 가장 많은 상위 사분위 기업은 3년간 매출이 약 두 배가 된 반면 미도입 기업은 거의 정체였다.",
-    "AI를 집중적으로 쓰는 기업이 오히려 인력을 더 채용해, AI가 일자리를 줄인다는 통념과 배치된다고 말한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }

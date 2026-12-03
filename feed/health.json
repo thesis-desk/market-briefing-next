@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-03T23:29:20+09:00",
+ "updated_kst": "2026-12-04T02:36:31+09:00",
  "collectors": [
   {
    "name": "reports",
-   "items": 562,
-   "last_kst": "2026-12-03T23:25:49+09:00"
+   "items": 564,
+   "last_kst": "2026-12-04T02:36:31+09:00"
   },
   {
    "name": "street",
@@ -14,8 +14,8 @@
   },
   {
    "name": "calendar",
-   "items": 162,
-   "last_kst": "2026-12-03T02:23:13+09:00"
+   "items": 157,
+   "last_kst": "2026-12-04T02:18:50+09:00"
   }
  ],
  "missed": []
