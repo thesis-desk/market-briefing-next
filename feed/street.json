@@ -5,22 +5,22 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -1,
+   "value": -3,
    "label": "엇갈림",
-   "orgs": 37,
-   "items": 128
+   "orgs": 36,
+   "items": 123
   },
   "market": {
    "value": -8,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 94
+   "items": 93
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 34,
-    "ai_tech_orgs": 10,
+    "ai_tech": 32,
+    "ai_tech_orgs": 9,
     "market": -17,
     "market_orgs": 3
    },
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -52,
+    "ai_tech": -54,
     "ai_tech_orgs": 8,
     "market": -38,
     "market_orgs": 7
@@ -160,15 +160,15 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 41
+     "n": 39
     },
     {
      "tag": "투자 회수",
-     "n": 27
+     "n": 24
     },
     {
      "tag": "경쟁·해자",
-     "n": 20
+     "n": 18
     },
     {
      "tag": "밸류에이션",
@@ -176,10 +176,6 @@
     },
     {
      "tag": "금리·거시",
-     "n": 12
-    },
-    {
-     "tag": "자금 조달·신용",
      "n": 11
     },
     {
@@ -187,8 +183,12 @@
      "n": 10
     },
     {
-     "tag": "정책·지정학",
+     "tag": "자금 조달·신용",
      "n": 9
+    },
+    {
+     "tag": "정책·지정학",
+     "n": 8
     },
     {
      "tag": "쏠림",
@@ -11791,71 +11791,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "howard-marks-howard-marks-cnbc-the-exchange-2026",
-   "group": "투자 거장",
-   "org": "Oaktree Capital",
-   "person": "Howard Marks",
-   "kind": "publication",
-   "title": "Howard Marks: CNBC 'The Exchange' (2026)",
-   "title_orig": "Howard Marks: CNBC The Exchange (2026)",
-   "url": "https://www.youtube.com/watch?v=iw5c1t7KyoQ",
-   "outlet": "Oaktree (유튜브)",
-   "published_kst": "2026-11-04T07:51:23+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "전력·공급 제약",
-    "수요·채택"
-   ],
-   "summary": "마크스는 AI를 자신이 본 중 가장 예측하기 어려운 대상으로 보고, 거품 여부와 투자 수익률은 알 수 없다고 말한다. AI에 투자하려면 상방이 있는 주식이 낫고, 신용은 전력 같은 안전한 방식으로만 접근한다고 한다. 사이클은 초입(3회)이며, 이번 같은 시장 흔들림은 과열을 막는 데 건강하다고 본다.",
-   "points": [
-    "AI는 제품 사용처, 판매량, 이익률, 승자와 패자를 가늠할 수 없어 자신의 경력에서 가장 예측하기 어려운 대상이라고 말한다.",
-    "채권에는 상방이 없으므로 불확실한 AI 국면에서는 대출 대신 주식을 사야 한다고 주장한다.",
-    "AI 인프라가 수 배로 늘어날 때 전력이 실질적인 병목이 될 것으로 보고, 그 분야에서 안전한 방식으로 투자한다.",
-    "미래 수요가 계속 도래하고 컴퓨트 수요가 강해 AI 사이클은 아직 초기 단계라고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "morgan-stanley-solving-ai-s-power-bottleneck",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": "David Arcaro",
-   "kind": "publication",
-   "title": "AI의 전력 병목 해결하기",
-   "title_orig": "Solving AI’s Power Bottleneck",
-   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
-   "outlet": "Morgan Stanley Thoughts on the Market",
-   "published_kst": "2026-11-04T07:30:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "전력·공급 제약",
-    "수요·채택"
-   ],
-   "summary": "모건스탠리 애널리스트들은 데이터센터 전력 부족 추정치가 계속 커져 2029년까지 80GW 이상에 이를 것으로 본다. 송배전망 확충이 수요를 따라가지 못해 현장 자체 발전(온사이트 전력)이 일시적 대안이 아닌 장기 해법이 되고 있다고 주장한다. 데이터센터용 배터리 저장 수요도 2030년에 전력망용 수요를 넘어설 것으로 전망한다.",
-   "points": [
-    "전력 부족 추정치가 커져 2029년까지 80GW 이상의 부족이 예상된다.",
-    "병목은 발전뿐 아니라 전력회사의 송전망에서 두드러지며, 전력회사들이 수요를 따라가지 못할 것으로 본다.",
-    "온사이트 전력이 임시 해법이 아니라 15~20년 장기 계약 대상이 되고 있다.",
-    "2030년 데이터센터의 배터리 저장 수요가 전력망 수요를 넘어설 것으로 예상한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
