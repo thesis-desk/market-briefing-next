@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-03T21:56:49+09:00",
+ "updated_kst": "2026-12-03T22:48:05+09:00",
  "question": "국내에서 100MW 이상 데이터센터 캠퍼스를 둘 수 있는 곳은 어디이고, 지금 어디에 지어지고 있는가",
  "bundles": [
   {
@@ -8,9 +8,9 @@
    "file": "areas.json",
    "title": "후보 권역 — 154kV 여유가 있는 변전소와 그 둘레의 열린 평지",
    "status": "draft",
-   "records": 86,
+   "records": 269,
    "verified_share": 1,
-   "updated_kst": "2026-12-03T21:56:49+09:00"
+   "updated_kst": "2026-12-03T22:48:05+09:00"
   },
   {
    "id": "L2",
