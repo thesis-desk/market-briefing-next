@@ -1,7 +1,42 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T09:09:36+09:00",
+ "generated_kst": "2026-12-03T11:36:49+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-crwd",
+   "type": "interview",
+   "title": "조지 커츠 크라우드스트라이크 CEO (UBS Global Technology and AI Conference 2026) : Zscaler 인수의 논리와 AI 보안·SafeMind",
+   "companies": [
+    {
+     "name": "크라우드스트라이크",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-03T11:36:49+09:00",
+   "revised_kst": "2026-12-03T11:36:49+09:00",
+   "revision": 1,
+   "summary": "커츠는 Zscaler 인수를 '빠진 SASE 범주를 규모 있게 채우면서 주당 FCF가 늘어나는 거래'로 설명하고, 성장 축을 AI 에이전트 보안(Falcon Guardian)과 자체 보안 모델(SafeMind)로 제시했다. 서사는 일관되지만 시너지 10억 달러의 경로, SafeMind 수익화 방식, 2027년 예산 전망은 정성적 설명에 머물렀다. 인수의 성패는 단일 에이전트 통합 일정과 교차판매 실적으로 확인해야 한다.",
+   "path": "reports/ubs-tech-2026-crwd.json"
+  },
+  {
+   "slug": "big-technology-jensen-huang-goes-to-washington-with-josh",
+   "type": "interview",
+   "title": "조시 로긴 인터뷰 : 젠슨 황 의회 증언 이후, 엔비디아 수출 규제와 워싱턴 정치 리스크",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "event": "젠슨 황 미 의회 증언과 후속 청문회",
+   "published_kst": "2026-12-03T11:24:17+09:00",
+   "revised_kst": "2026-12-03T11:24:17+09:00",
+   "revision": 1,
+   "summary": "로긴은 젠슨 황의 의회 증언을 긴 조사의 시작으로 본다. 그 근거로 NDAA의 추가 수출 제한, 걸프·카타르·이스라엘 등 개별 칩 거래의 재검토, 2029년 다음 정부가 현행 체계를 폐기할 위험을 든다. 매출을 직접 깎는 장치는 약하지만, 엔비디아 해외 매출에 정책 불확실성 할인이 오래 붙을 가능성을 시사한다.",
+   "path": "reports/big-technology-jensen-huang-goes-to-washington-with-josh.json"
+  },
   {
    "slug": "reinvent-2026",
    "type": "event",
