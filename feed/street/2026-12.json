@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-03T08:27:41+09:00",
+ "updated_kst": "2026-12-03T14:19:25+09:00",
  "items": [
   {
    "id": "blackrock-portfolio-construction-rethinking-diversificatio",
@@ -65,6 +65,44 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "damodaran-dean-of-valuation-aswath-damodaran-says-anthropi",
+   "group": "투자 거장",
+   "org": "NYU Stern",
+   "person": "Aswath Damodaran",
+   "kind": "report",
+   "title": "\"밸류에이션의 학장\" Aswath Damodaran, Anthropic의 밸류에이션은 터무니없다고 말해… 그의 말이 맞을까?",
+   "title_orig": "\"Dean of Valuation\" Aswath Damodaran Says Anthropic's Valuation Is Absurd. Is He Right?",
+   "url": "https://www.fool.com/investing/2026/12/03/dean-of-valuation-aswath-damodaran-says-anthropic-s-valuation-is-absurd-is-he-right",
+   "outlet": "The Motley Fool",
+   "published_kst": "2026-12-03T06:00:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수"
+   ],
+   "summary": "Damodaran은 매출 770억 달러 대비 시가총액 1.5조 달러인 Anthropic의 주가가 앞서 나갔다며 '터무니없다'고 평가했다. 자신의 모델로는 10년 내 매출 1조 달러를 가정해야 공정가치 1.4조 달러에 도달하며, 이마저도 'soaring story'라고 본다. 업계 전반이 2027년에 심판의 시기를 맞을 것이라고 주장했다.",
+   "points": [
+    "Anthropic의 주가가 스스로 앞서 나갔다고 보며, 매출 770억 달러 대비 시가총액 1.5조 달러는 '터무니없다(absurd)'고 말했다.",
+    "Anthropic의 공시 자료를 '유치원생의 성적표'에 비유했다.",
+    "자신의 모델에서는 Anthropic이 10년 내 매출 1조 달러에 도달한다고 가정해야 공정가치 1.4조 달러에 이르며, 그는 이것을 여전히 'soaring story'라고 부른다.",
+    "시장이 대략적인 성장 추정치를 현재 가치의 증거로 받아들이기를 멈추면, 업계 전체가 2027년에 심판의 시기를 맞을 것이라고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Anthropic의 공시 자료를 '유치원생의 성적표'에 비유했다.",
+     "orig": "He compared Anthropic's public filings to \"a kindergartner's report card.\""
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac",

@@ -1,7 +1,29 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T11:36:49+09:00",
+ "generated_kst": "2026-12-03T14:19:25+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-ceo-3-2",
+   "type": "article",
+   "title": "식스시그마 : 마벨은 빅테크 투자 둔화를 이미 계획에 넣었고, 새 XPU와 스케일업 광 부문이 2028년 성장을 끈다",
+   "companies": [
+    {
+     "name": "Marvell Technology",
+     "ticker": "MRVL"
+    },
+    {
+     "name": "Lumentum",
+     "ticker": "LITE"
+    }
+   ],
+   "event": "마벨 2027 회계연도 3분기 실적 컨퍼런스콜",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-03T14:16:01+09:00",
+   "revised_kst": "2026-12-03T14:16:01+09:00",
+   "revision": 1,
+   "summary": "마벨 CEO의 답은 '둔화는 가정에 들어 있고, 성장은 투자 증가율과 무관한 자체 제품 사이클이 만든다'는 것이다. 다만 근거 대부분이 아직 매출이 없는 신제품이어서 이 논리는 양산 일정과 고객 수요 지속에 달려 있고, 2029 회계연도 이후 검증은 남아 있다.",
+   "path": "reports/sixsigma-ceo-3-2.json"
+  },
   {
    "slug": "ubs-tech-2026-crwd",
    "type": "interview",
@@ -11304,7 +11326,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-03T08:27:41+09:00",
+  "updated_kst": "2026-12-03T14:19:25+09:00",
   "path": "street.json"
  },
  "calendar": {
