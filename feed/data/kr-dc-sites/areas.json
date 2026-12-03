@@ -1,0 +1,9216 @@
+{
+ "schema": 1,
+ "bundle": "L1",
+ "title": "후보 권역 — 154kV 여유가 있는 변전소와 그 둘레의 열린 평지",
+ "updated_kst": "2026-12-03T21:56:49+09:00",
+ "measure": null,
+ "notes": [
+  "권역 하나가 변전소 하나다. 값(value)은 한전ON '전력공급 여유용량 조회'가 밝힌 154kV 여유의 2026~2032년 가운데 가장 작은 해의 값이고, 연도별 값은 headroom 에 있다. 여유는 한전이 화면에 낸 값이며 접속을 보장하지 않는다(전력계통영향평가와 송전선 건설은 따로다).",
+  "한전 표의 '-' 는 0 으로 셌다(뜻을 확인하지 못했다). 이름에 '(건설중)'이 붙은 변전소는 아직 없는 설비의 계획 값이다.",
+  "땅(land)은 변전소에서 rule.radius_km 안의 500m 칸을 센 계산값이다. 열린 평지 = 경사 5% 이하(Copernicus GLO-30 표고를 3×3 으로 고른 뒤의 기울기)이면서 토지피복(ESA WorldCover 2021)이 농경지·초지·나지·관목인 땅. A 유형은 그 땅이 칸의 80% 이상인 칸, B 유형(ind_flat_ha)은 산업용지(OpenStreetMap)에 걸친 칸 가운데 열린 평지가 10ha 이상인 칸이다. 칸은 가장 가까운 변전소 한 곳에만 센다.",
+  "열린 평지의 대부분은 농경지다(crop_share). 농업진흥지역·용도지역·소유·침수 위험은 보지 않았다 — 필지 단계의 확인이 남아 있다. 군사시설·보호구역·공항(OpenStreetMap 에 그려진 것)만 뺐다.",
+  "덩어리(clusters)는 맞닿은 후보 칸의 묶음이고 좌표는 그 묶음 한가운데에 가장 가까운 칸의 중심이다(변전소 좌표가 아니다). km 는 변전소에서 가장 가까운 칸까지의 거리다.",
+  "변전소 위치는 OpenStreetMap 의 같은 이름 변전소(loc = osm)이거나, 이름이 같은 읍면동의 중심으로 둔 추정(loc = estimate)이다. 추정 권역의 땅 값은 변전소가 그 읍면동 한가운데 있다고 본 값이라 몇 km 어긋날 수 있다.",
+  "summary.by_sido 는 한전 표 전체(변전소 858곳)를 시도별로 더한 값이다. 한 변전소가 두 시도의 표에 함께 나오면 두 시도에 모두 센다."
+ ],
+ "inputs": [
+  {
+   "name": "한전ON — 전력공급 여유용량 조회",
+   "url": "https://online.kepco.co.kr/EWM104D04",
+   "note": "로그인 없이 공개. 내려받기·API 가 없어 화면의 표를 읽었다"
+  },
+  {
+   "name": "Copernicus DEM GLO-30",
+   "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "note": "30m 표고(지표면 높이 — 건물·숲이 들어 있다)"
+  },
+  {
+   "name": "ESA WorldCover 2021 v200",
+   "url": "https://esa-worldcover.org/en",
+   "note": "10m 토지피복, CC BY 4.0"
+  },
+  {
+   "name": "OpenStreetMap 한국 추출본(Geofabrik)",
+   "url": "https://download.geofabrik.de/asia/south-korea.html",
+   "note": "변전소 위치·산업용지·배제 구역·행정경계, ODbL"
+  }
+ ],
+ "asof": "2026-12-03",
+ "years": [
+  2026,
+  2027,
+  2028,
+  2029,
+  2030,
+  2031,
+  2032
+ ],
+ "rule": {
+  "radius_km": 5,
+  "wide_km": 10,
+  "min_headroom_mw": 100,
+  "open_share": 0.8,
+  "ind_min_ha": 10,
+  "low_elev_m": 3,
+  "clusters_per_area": 5
+ },
+ "summary": {
+  "totals": {
+   "substations": 858,
+   "substations_big": 86,
+   "substations_located": 86,
+   "cells_open_flat": 13478,
+   "cells_near": 1199,
+   "cells_wide": 3775,
+   "cells_industrial": 1718,
+   "cells_industrial_near": 187,
+   "sum_now_mw": 43157,
+   "sum_last_mw": 105290
+  },
+  "by_sido": [
+   {
+    "sido": "서울특별시",
+    "substations": 108,
+    "with_headroom_now": 26,
+    "sum_now_mw": 3470,
+    "sum_last_mw": 5030,
+    "big": 3
+   },
+   {
+    "sido": "전남광주통합특별시",
+    "substations": 66,
+    "with_headroom_now": 20,
+    "sum_now_mw": 5235,
+    "sum_last_mw": 10360,
+    "big": 15
+   },
+   {
+    "sido": "부산광역시",
+    "substations": 49,
+    "with_headroom_now": 0,
+    "sum_now_mw": 0,
+    "sum_last_mw": 560,
+    "big": 0
+   },
+   {
+    "sido": "대구광역시",
+    "substations": 39,
+    "with_headroom_now": 18,
+    "sum_now_mw": 5450,
+    "sum_last_mw": 6360,
+    "big": 8
+   },
+   {
+    "sido": "인천광역시",
+    "substations": 51,
+    "with_headroom_now": 0,
+    "sum_now_mw": 0,
+    "sum_last_mw": 335,
+    "big": 0
+   },
+   {
+    "sido": "대전광역시",
+    "substations": 21,
+    "with_headroom_now": 4,
+    "sum_now_mw": 685,
+    "sum_last_mw": 0,
+    "big": 0
+   },
+   {
+    "sido": "울산광역시",
+    "substations": 21,
+    "with_headroom_now": 8,
+    "sum_now_mw": 1178,
+    "sum_last_mw": 3250,
+    "big": 2
+   },
+   {
+    "sido": "세종특별자치시",
+    "substations": 8,
+    "with_headroom_now": 5,
+    "sum_now_mw": 1000,
+    "sum_last_mw": 0,
+    "big": 0
+   },
+   {
+    "sido": "경기도",
+    "substations": 221,
+    "with_headroom_now": 15,
+    "sum_now_mw": 3253,
+    "sum_last_mw": 19395,
+    "big": 9
+   },
+   {
+    "sido": "충청북도",
+    "substations": 41,
+    "with_headroom_now": 8,
+    "sum_now_mw": 2700,
+    "sum_last_mw": 6200,
+    "big": 5
+   },
+   {
+    "sido": "충청남도",
+    "substations": 58,
+    "with_headroom_now": 12,
+    "sum_now_mw": 4363,
+    "sum_last_mw": 12095,
+    "big": 9
+   },
+   {
+    "sido": "경상북도",
+    "substations": 70,
+    "with_headroom_now": 34,
+    "sum_now_mw": 9546,
+    "sum_last_mw": 20830,
+    "big": 21
+   },
+   {
+    "sido": "경상남도",
+    "substations": 51,
+    "with_headroom_now": 13,
+    "sum_now_mw": 1767,
+    "sum_last_mw": 3560,
+    "big": 5
+   },
+   {
+    "sido": "제주특별자치도",
+    "substations": 0,
+    "with_headroom_now": 0,
+    "sum_now_mw": 0,
+    "sum_last_mw": 0,
+    "big": 0
+   },
+   {
+    "sido": "강원특별자치도",
+    "substations": 48,
+    "with_headroom_now": 17,
+    "sum_now_mw": 3215,
+    "sum_last_mw": 8765,
+    "big": 5
+   },
+   {
+    "sido": "전북특별자치도",
+    "substations": 48,
+    "with_headroom_now": 8,
+    "sum_now_mw": 4020,
+    "sum_last_mw": 13270,
+    "big": 8
+   }
+  ]
+ },
+ "records": [
+  {
+   "id": "ss-5cdafe98",
+   "name": "서산",
+   "country": "KR",
+   "city": "서산시",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 690,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     690,
+     690,
+     805,
+     740,
+     775,
+     775,
+     745
+    ],
+    "kv23": [
+     10,
+     6,
+     1,
+     16,
+     13,
+     10,
+     7
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 서산시"
+   ],
+   "land": {
+    "cells": 19,
+    "open_flat_ha": 433,
+    "open_flat_ha_wide": 1699,
+    "ind_flat_ha": 13,
+    "slope_mean_pct": 1.36,
+    "flat3_share": 0.9,
+    "low_share": 0,
+    "crop_share": 0.87
+   },
+   "sgg": [
+    "서산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.7629,
+     "lon": 126.472,
+     "cells": 17,
+     "ha": 390,
+     "sgg": "서산시",
+     "slope_mean_pct": 1.22,
+     "elev_mean_m": 8.8,
+     "crop_share": 0.86,
+     "industrial": false,
+     "km": 2.4
+    },
+    {
+     "lat": 36.8036,
+     "lon": 126.4883,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "서산시",
+     "slope_mean_pct": 2.43,
+     "elev_mean_m": 25.6,
+     "crop_share": 0.85,
+     "industrial": false,
+     "km": 2.2
+    },
+    {
+     "lat": 36.79,
+     "lon": 126.4773,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "서산시",
+     "slope_mean_pct": 2.87,
+     "elev_mean_m": 19.7,
+     "crop_share": 0.96,
+     "industrial": false,
+     "km": 1.3
+    },
+    {
+     "lat": 36.8348,
+     "lon": 126.4486,
+     "cells": 1,
+     "ha": 13,
+     "sgg": "서산시",
+     "slope_mean_pct": 9.81,
+     "elev_mean_m": 19.7,
+     "crop_share": 0.62,
+     "industrial": true,
+     "km": 4.5
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "서산시. 5km 안 열린 평지 433ha, 산업용지에 걸친 빈 평지 13ha."
+  },
+  {
+   "id": "ss-50ba87f4",
+   "name": "청통",
+   "country": "KR",
+   "city": "영천시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 665,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     735,
+     700,
+     720,
+     710,
+     695,
+     695,
+     665
+    ],
+    "kv23": [
+     57,
+     53,
+     48,
+     44,
+     36,
+     28,
+     21
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 영천시"
+   ],
+   "land": {
+    "cells": 12,
+    "open_flat_ha": 261,
+    "open_flat_ha_wide": 396,
+    "ind_flat_ha": 25,
+    "slope_mean_pct": 1.36,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.73
+   },
+   "sgg": [
+    "영천시",
+    "경산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9347,
+     "lon": 128.8608,
+     "cells": 7,
+     "ha": 158,
+     "sgg": "영천시",
+     "slope_mean_pct": 1.04,
+     "elev_mean_m": 57.9,
+     "crop_share": 0.73,
+     "industrial": false,
+     "km": 1.2
+    },
+    {
+     "lat": 35.9167,
+     "lon": 128.8605,
+     "cells": 3,
+     "ha": 62,
+     "sgg": "영천시",
+     "slope_mean_pct": 1.89,
+     "elev_mean_m": 54.6,
+     "crop_share": 0.73,
+     "industrial": false,
+     "km": 3.2
+    },
+    {
+     "lat": 35.9208,
+     "lon": 128.8938,
+     "cells": 3,
+     "ha": 46,
+     "sgg": "영천시",
+     "slope_mean_pct": 4.19,
+     "elev_mean_m": 61.7,
+     "crop_share": 0.57,
+     "industrial": true,
+     "km": 4
+    },
+    {
+     "lat": 35.93,
+     "lon": 128.8829,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "영천시",
+     "slope_mean_pct": 2.58,
+     "elev_mean_m": 56.4,
+     "crop_share": 0.75,
+     "industrial": false,
+     "km": 2.9
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "영천시·경산시. 5km 안 열린 평지 261ha, 산업용지에 걸친 빈 평지 25ha."
+  },
+  {
+   "id": "ss-f2ff7d50",
+   "name": "와촌E/C",
+   "country": "KR",
+   "city": "경산시",
+   "sido": [
+    "대구광역시",
+    "경상북도"
+   ],
+   "value": 655,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     680,
+     690,
+     710,
+     700,
+     685,
+     685,
+     655
+    ],
+    "kv23": [
+     108,
+     99,
+     89,
+     73,
+     55,
+     37,
+     20
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 경산시",
+    "경상북도 영천시",
+    "대구광역시 동구"
+   ],
+   "land": {
+    "cells": 14,
+    "open_flat_ha": 308,
+    "open_flat_ha_wide": 377,
+    "ind_flat_ha": 15,
+    "slope_mean_pct": 1.21,
+    "flat3_share": 0.94,
+    "low_share": 0,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "경산시"
+   ],
+   "industrial": [
+    "경산지식산업지구"
+   ],
+   "clusters": [
+    {
+     "lat": 35.9305,
+     "lon": 128.8386,
+     "cells": 13,
+     "ha": 281,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.67,
+     "elev_mean_m": 55.4,
+     "crop_share": 0.81,
+     "industrial": true,
+     "km": 1
+    },
+    {
+     "lat": 35.9123,
+     "lon": 128.8549,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.42,
+     "elev_mean_m": 53.4,
+     "crop_share": 0.74,
+     "industrial": false,
+     "km": 4.2
+    },
+    {
+     "lat": 35.953,
+     "lon": 128.8389,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.81,
+     "elev_mean_m": 62.4,
+     "crop_share": 0.74,
+     "industrial": false,
+     "km": 1.8
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경산시. 5km 안 열린 평지 308ha, 산업용지에 걸친 빈 평지 15ha."
+  },
+  {
+   "id": "ss-092386a9",
+   "name": "유가",
+   "country": "KR",
+   "city": "달성군",
+   "sido": [
+    "대구광역시",
+    "경상남도"
+   ],
+   "value": 605,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     645,
+     605,
+     900,
+     845,
+     825,
+     650,
+     700
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상남도 창녕군",
+    "대구광역시 달성군"
+   ],
+   "land": {
+    "cells": 15,
+    "open_flat_ha": 326,
+    "open_flat_ha_wide": 840,
+    "ind_flat_ha": 133,
+    "slope_mean_pct": 1.89,
+    "flat3_share": 0.87,
+    "low_share": 0,
+    "crop_share": 0.88
+   },
+   "sgg": [
+    "달성군",
+    "창녕군"
+   ],
+   "industrial": [
+    "테크노폴리스 산업단지",
+    "대구국가산업단지",
+    "대합일반산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.6638,
+     "lon": 128.4419,
+     "cells": 15,
+     "ha": 295,
+     "sgg": "달성군",
+     "slope_mean_pct": 2.18,
+     "elev_mean_m": 25.7,
+     "crop_share": 0.82,
+     "industrial": true,
+     "km": 0.7
+    },
+    {
+     "lat": 35.6365,
+     "lon": 128.4637,
+     "cells": 4,
+     "ha": 83,
+     "sgg": "창녕군",
+     "slope_mean_pct": 2.01,
+     "elev_mean_m": 47.2,
+     "crop_share": 0.86,
+     "industrial": false,
+     "km": 1.8
+    },
+    {
+     "lat": 35.646,
+     "lon": 128.4085,
+     "cells": 3,
+     "ha": 36,
+     "sgg": "달성군",
+     "slope_mean_pct": 3.1,
+     "elev_mean_m": 16.3,
+     "crop_share": 0.26,
+     "industrial": true,
+     "km": 3.8
+    },
+    {
+     "lat": 35.6907,
+     "lon": 128.4588,
+     "cells": 1,
+     "ha": 13,
+     "sgg": "달성군",
+     "slope_mean_pct": 2.58,
+     "elev_mean_m": 49.7,
+     "crop_share": 0.12,
+     "industrial": true,
+     "km": 3.7
+    },
+    {
+     "lat": 35.6142,
+     "lon": 128.4413,
+     "cells": 1,
+     "ha": 11,
+     "sgg": "창녕군",
+     "slope_mean_pct": 2.92,
+     "elev_mean_m": 25.6,
+     "crop_share": 0.22,
+     "industrial": true,
+     "km": 5
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "달성군·창녕군. 5km 안 열린 평지 326ha, 산업용지에 걸친 빈 평지 133ha."
+  },
+  {
+   "id": "ss-4012797a",
+   "name": "성포",
+   "country": "KR",
+   "city": "안산시",
+   "sido": [
+    "경기도"
+   ],
+   "value": 510,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     745,
+     710,
+     510,
+     705,
+     690,
+     685,
+     680
+    ],
+    "kv23": [
+     12,
+     6,
+     5,
+     4,
+     4,
+     3,
+     3
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 안산시 단원구",
+    "경기도 안산시 상록구"
+   ],
+   "land": {
+    "cells": 7,
+    "open_flat_ha": 157,
+    "open_flat_ha_wide": 201,
+    "ind_flat_ha": 66,
+    "slope_mean_pct": 1.42,
+    "flat3_share": 0.9,
+    "low_share": 0,
+    "crop_share": 0.88
+   },
+   "sgg": [
+    "안산시",
+    "화성시"
+   ],
+   "industrial": [
+    "안산반월도금단지"
+   ],
+   "clusters": [
+    {
+     "lat": 37.284,
+     "lon": 126.8711,
+     "cells": 10,
+     "ha": 201,
+     "sgg": "안산시",
+     "slope_mean_pct": 1.58,
+     "elev_mean_m": 5.8,
+     "crop_share": 0.79,
+     "industrial": true,
+     "km": 4.1
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "안산시·화성시. 5km 안 열린 평지 157ha, 산업용지에 걸친 빈 평지 66ha."
+  },
+  {
+   "id": "ss-9fde6e4f",
+   "name": "남악",
+   "country": "KR",
+   "city": "무안군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 500,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     500,
+     500,
+     500,
+     500,
+     500,
+     500,
+     500
+    ],
+    "kv23": [
+     88,
+     86,
+     85,
+     83,
+     82,
+     81,
+     80
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "무안군 삼향읍의 중심(추정). 한전ON 의 무안군 조회에 이 변전소가 나온다",
+   "serves": [
+    "전남광주통합특별시 무안군",
+    "전남광주통합특별시 영암군"
+   ],
+   "land": {
+    "cells": 15,
+    "open_flat_ha": 346,
+    "open_flat_ha_wide": 1613,
+    "ind_flat_ha": 25,
+    "slope_mean_pct": 0.64,
+    "flat3_share": 0.96,
+    "low_share": 1,
+    "crop_share": 0.76
+   },
+   "sgg": [
+    "무안군",
+    "영암군"
+   ],
+   "industrial": [
+    "대불국가산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 34.8337,
+     "lon": 126.4856,
+     "cells": 9,
+     "ha": 209,
+     "sgg": "무안군",
+     "slope_mean_pct": 0.76,
+     "elev_mean_m": 1.1,
+     "crop_share": 0.91,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 34.7975,
+     "lon": 126.4806,
+     "cells": 4,
+     "ha": 92,
+     "sgg": "무안군",
+     "slope_mean_pct": 0.31,
+     "elev_mean_m": -0.2,
+     "crop_share": 0.41,
+     "industrial": false,
+     "km": 4.2
+    },
+    {
+     "lat": 34.8111,
+     "lon": 126.4859,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "무안군",
+     "slope_mean_pct": 0.73,
+     "elev_mean_m": 0.6,
+     "crop_share": 0.8,
+     "industrial": false,
+     "km": 4.3
+    },
+    {
+     "lat": 34.7792,
+     "lon": 126.4426,
+     "cells": 2,
+     "ha": 25,
+     "sgg": "영암군",
+     "slope_mean_pct": 2.04,
+     "elev_mean_m": 3.7,
+     "crop_share": 0.02,
+     "industrial": true,
+     "km": 4.8
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "무안군·영암군. 5km 안 열린 평지 346ha, 산업용지에 걸친 빈 평지 25ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-27f5a39c",
+   "name": "목포",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 495,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     560,
+     565,
+     565,
+     575,
+     500,
+     500,
+     495
+    ],
+    "kv23": [
+     32,
+     30,
+     28,
+     25,
+     23,
+     21,
+     19
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 목포시",
+    "전남광주통합특별시 무안군"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 178,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전남광주통합특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-5dde0847",
+   "name": "영일",
+   "country": "KR",
+   "city": "포항시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 480,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     650,
+     480,
+     635,
+     670,
+     685,
+     725,
+     745
+    ],
+    "kv23": [
+     50,
+     48,
+     46,
+     44,
+     42,
+     40,
+     38
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 포항시 남구"
+   ],
+   "land": {
+    "cells": 6,
+    "open_flat_ha": 139,
+    "open_flat_ha_wide": 335,
+    "ind_flat_ha": 13,
+    "slope_mean_pct": 0.89,
+    "flat3_share": 0.96,
+    "low_share": 0.33,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "포항시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9869,
+     "lon": 129.3442,
+     "cells": 6,
+     "ha": 139,
+     "sgg": "포항시",
+     "slope_mean_pct": 0.89,
+     "elev_mean_m": 3.4,
+     "crop_share": 0.81,
+     "industrial": false,
+     "km": 3.3
+    },
+    {
+     "lat": 35.9775,
+     "lon": 129.3662,
+     "cells": 1,
+     "ha": 13,
+     "sgg": "포항시",
+     "slope_mean_pct": 5.47,
+     "elev_mean_m": 8.6,
+     "crop_share": 0.51,
+     "industrial": true,
+     "km": 2.1
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "포항시. 5km 안 열린 평지 139ha, 산업용지에 걸친 빈 평지 13ha."
+  },
+  {
+   "id": "ss-c3f08ec2",
+   "name": "동송(건설중)",
+   "country": "KR",
+   "city": "철원군",
+   "sido": [
+    "강원특별자치도"
+   ],
+   "value": 460,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     475,
+     545,
+     460,
+     570,
+     835,
+     845,
+     835
+    ],
+    "kv23": [
+     166,
+     166,
+     166,
+     166,
+     166,
+     166,
+     166
+    ]
+   },
+   "planned": true,
+   "loc": "estimate",
+   "loc_note": "철원군 동송읍의 중심(추정). 한전ON 의 철원군 조회에 이 변전소가 나온다",
+   "serves": [
+    "강원특별자치도 철원군"
+   ],
+   "land": {
+    "cells": 101,
+    "open_flat_ha": 2360,
+    "open_flat_ha_wide": 4598,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.54,
+    "flat3_share": 0.91,
+    "low_share": 0,
+    "crop_share": 0.93
+   },
+   "sgg": [
+    "철원군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 38.2498,
+     "lon": 127.2514,
+     "cells": 95,
+     "ha": 2229,
+     "sgg": "철원군",
+     "slope_mean_pct": 1.53,
+     "elev_mean_m": 202.3,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 0.2
+    },
+    {
+     "lat": 38.2182,
+     "lon": 127.2173,
+     "cells": 3,
+     "ha": 67,
+     "sgg": "철원군",
+     "slope_mean_pct": 1.14,
+     "elev_mean_m": 183.1,
+     "crop_share": 0.75,
+     "industrial": false,
+     "km": 3.7
+    },
+    {
+     "lat": 38.2408,
+     "lon": 127.2286,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "철원군",
+     "slope_mean_pct": 1.47,
+     "elev_mean_m": 188.9,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 2
+    },
+    {
+     "lat": 38.2543,
+     "lon": 127.2114,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "철원군",
+     "slope_mean_pct": 3.15,
+     "elev_mean_m": 196.8,
+     "crop_share": 0.98,
+     "industrial": false,
+     "km": 3.7
+    },
+    {
+     "lat": 38.2454,
+     "lon": 127.2972,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "철원군",
+     "slope_mean_pct": 2.79,
+     "elev_mean_m": 200.8,
+     "crop_share": 0.84,
+     "industrial": false,
+     "km": 4
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "철원군. 5km 안 열린 평지 2360ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-627d45e6",
+   "name": "대천",
+   "country": "KR",
+   "city": "보령시",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 455,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     695,
+     685,
+     470,
+     510,
+     455,
+     510,
+     455
+    ],
+    "kv23": [
+     78,
+     76,
+     73,
+     67,
+     64,
+     60,
+     57
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 보령시"
+   ],
+   "land": {
+    "cells": 23,
+    "open_flat_ha": 542,
+    "open_flat_ha_wide": 1962,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.19,
+    "flat3_share": 0.94,
+    "low_share": 0.59,
+    "crop_share": 0.93
+   },
+   "sgg": [
+    "보령시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.2994,
+     "lon": 126.5672,
+     "cells": 21,
+     "ha": 501,
+     "sgg": "보령시",
+     "slope_mean_pct": 1.01,
+     "elev_mean_m": 3.6,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 1.8
+    },
+    {
+     "lat": 36.3446,
+     "lon": 126.5778,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "보령시",
+     "slope_mean_pct": 3.12,
+     "elev_mean_m": 3.7,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 4.4
+    },
+    {
+     "lat": 36.3313,
+     "lon": 126.6059,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "보령시",
+     "slope_mean_pct": 3.65,
+     "elev_mean_m": 28.3,
+     "crop_share": 0.82,
+     "industrial": false,
+     "km": 2.5
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "보령시. 5km 안 열린 평지 542ha."
+  },
+  {
+   "id": "ss-2a9f7d5a",
+   "name": "순창",
+   "country": "KR",
+   "city": "순창군",
+   "sido": [
+    "전남광주통합특별시",
+    "전북특별자치도"
+   ],
+   "value": 450,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     610,
+     690,
+     715,
+     550,
+     565,
+     460,
+     450
+    ],
+    "kv23": [
+     120,
+     0,
+     120,
+     120,
+     120,
+     120,
+     119
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "순창군 순창읍의 중심(추정). 한전ON 의 순창군 조회에 이 변전소가 나온다",
+   "serves": [
+    "전남광주통합특별시 곡성군",
+    "전북특별자치도 순창군"
+   ],
+   "land": {
+    "cells": 13,
+    "open_flat_ha": 291,
+    "open_flat_ha_wide": 835,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 2.01,
+    "flat3_share": 0.86,
+    "low_share": 0,
+    "crop_share": 0.93
+   },
+   "sgg": [
+    "순창군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.3515,
+     "lon": 127.1836,
+     "cells": 6,
+     "ha": 136,
+     "sgg": "순창군",
+     "slope_mean_pct": 1.89,
+     "elev_mean_m": 74.7,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 3.8
+    },
+    {
+     "lat": 35.3604,
+     "lon": 127.1615,
+     "cells": 3,
+     "ha": 67,
+     "sgg": "순창군",
+     "slope_mean_pct": 1.69,
+     "elev_mean_m": 79.4,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 2
+    },
+    {
+     "lat": 35.3828,
+     "lon": 127.1009,
+     "cells": 2,
+     "ha": 44,
+     "sgg": "순창군",
+     "slope_mean_pct": 3.22,
+     "elev_mean_m": 108.5,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.6
+    },
+    {
+     "lat": 35.3829,
+     "lon": 127.1449,
+     "cells": 2,
+     "ha": 44,
+     "sgg": "순창군",
+     "slope_mean_pct": 1.69,
+     "elev_mean_m": 88.2,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 1.5
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "순창군. 5km 안 열린 평지 291ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-6b9324cd",
+   "name": "옥산",
+   "country": "KR",
+   "city": "부여군",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 445,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     445,
+     485,
+     605,
+     450,
+     450,
+     720,
+     615
+    ],
+    "kv23": [
+     103,
+     102,
+     100,
+     99,
+     97,
+     96,
+     94
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 부여군"
+   ],
+   "land": {
+    "cells": 23,
+    "open_flat_ha": 522,
+    "open_flat_ha_wide": 1683,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.3,
+    "flat3_share": 0.89,
+    "low_share": 0,
+    "crop_share": 0.88
+   },
+   "sgg": [
+    "부여군",
+    "서천군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.2108,
+     "lon": 126.7908,
+     "cells": 22,
+     "ha": 502,
+     "sgg": "부여군",
+     "slope_mean_pct": 1.25,
+     "elev_mean_m": 9.2,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 2
+    },
+    {
+     "lat": 36.1521,
+     "lon": 126.7635,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "서천군",
+     "slope_mean_pct": 2.52,
+     "elev_mean_m": 26.1,
+     "crop_share": 0.86,
+     "industrial": false,
+     "km": 4.3
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "부여군·서천군. 5km 안 열린 평지 522ha."
+  },
+  {
+   "id": "ss-e5c7ba74",
+   "name": "동비응",
+   "country": "KR",
+   "city": "군산시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 440,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     650,
+     580,
+     600,
+     510,
+     440,
+     515,
+     550
+    ],
+    "kv23": [
+     102,
+     102,
+     102,
+     92,
+     83,
+     73,
+     68
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "군산시 비응도동의 중심(추정). 한전ON 의 군산시 조회에 이 변전소가 나온다",
+   "serves": [
+    "전북특별자치도 군산시"
+   ],
+   "land": {
+    "cells": 2,
+    "open_flat_ha": 41,
+    "open_flat_ha_wide": 41,
+    "ind_flat_ha": 159,
+    "slope_mean_pct": 0.9,
+    "flat3_share": 0.91,
+    "low_share": 1,
+    "crop_share": 0.09
+   },
+   "sgg": [
+    "군산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9656,
+     "lon": 126.5324,
+     "cells": 7,
+     "ha": 94,
+     "sgg": "군산시",
+     "slope_mean_pct": 2.6,
+     "elev_mean_m": 4.8,
+     "crop_share": 0.09,
+     "industrial": true,
+     "km": 2.4
+    },
+    {
+     "lat": 35.9386,
+     "lon": 126.5382,
+     "cells": 3,
+     "ha": 52,
+     "sgg": "군산시",
+     "slope_mean_pct": 1.06,
+     "elev_mean_m": 1.9,
+     "crop_share": 0.1,
+     "industrial": true,
+     "km": 0.6
+    },
+    {
+     "lat": 35.9521,
+     "lon": 126.5325,
+     "cells": 1,
+     "ha": 13,
+     "sgg": "군산시",
+     "slope_mean_pct": 0.95,
+     "elev_mean_m": 2.7,
+     "crop_share": 0.11,
+     "industrial": true,
+     "km": 1.3
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "군산시. 5km 안 열린 평지 41ha, 산업용지에 걸친 빈 평지 159ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-3ef5e408",
+   "name": "보성",
+   "country": "KR",
+   "city": "보성군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 430,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     435,
+     430,
+     435,
+     435,
+     910,
+     925,
+     930
+    ],
+    "kv23": [
+     122,
+     121,
+     120,
+     119,
+     119,
+     118,
+     117
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 보성군",
+    "전남광주통합특별시 장흥군"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 588,
+    "ind_flat_ha": 42,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [
+    "보성군"
+   ],
+   "industrial": [
+    "미력농공단지"
+   ],
+   "clusters": [
+    {
+     "lat": 34.7966,
+     "lon": 127.0928,
+     "cells": 2,
+     "ha": 29,
+     "sgg": "보성군",
+     "slope_mean_pct": 5.29,
+     "elev_mean_m": 132.8,
+     "crop_share": 0.61,
+     "industrial": true,
+     "km": 1.5
+    },
+    {
+     "lat": 34.7469,
+     "lon": 127.0712,
+     "cells": 1,
+     "ha": 14,
+     "sgg": "보성군",
+     "slope_mean_pct": 3.35,
+     "elev_mean_m": 155.5,
+     "crop_share": 0.66,
+     "industrial": true,
+     "km": 4.1
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "보성군. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다, 산업용지에 걸친 빈 평지 42ha."
+  },
+  {
+   "id": "ss-5c6f94f1",
+   "name": "154kV 신안",
+   "country": "KR",
+   "city": "신안군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 415,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     415,
+     895,
+     920,
+     1105,
+     1075,
+     1085,
+     1070
+    ],
+    "kv23": [
+     0,
+     0,
+     166,
+     166,
+     166,
+     166,
+     166
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "신안군 압해읍의 중심(추정). 한전ON 의 신안군 조회에 이 변전소가 나온다",
+   "serves": [
+    "전남광주통합특별시 신안군"
+   ],
+   "land": {
+    "cells": 8,
+    "open_flat_ha": 183,
+    "open_flat_ha_wide": 636,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.15,
+    "flat3_share": 0.9,
+    "low_share": 1,
+    "crop_share": 0.91
+   },
+   "sgg": [
+    "신안군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 34.8591,
+     "lon": 126.3048,
+     "cells": 2,
+     "ha": 48,
+     "sgg": "신안군",
+     "slope_mean_pct": 0.64,
+     "elev_mean_m": 1.3,
+     "crop_share": 0.96,
+     "industrial": false,
+     "km": 1.7
+    },
+    {
+     "lat": 34.8725,
+     "lon": 126.2937,
+     "cells": 2,
+     "ha": 47,
+     "sgg": "신안군",
+     "slope_mean_pct": 1.23,
+     "elev_mean_m": 0.8,
+     "crop_share": 0.97,
+     "industrial": false,
+     "km": 1.2
+    },
+    {
+     "lat": 34.855,
+     "lon": 126.3487,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "신안군",
+     "slope_mean_pct": 0.85,
+     "elev_mean_m": 1.2,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 4.4
+    },
+    {
+     "lat": 34.8588,
+     "lon": 126.2775,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "신안군",
+     "slope_mean_pct": 0.74,
+     "elev_mean_m": 2.8,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.2
+    },
+    {
+     "lat": 34.8592,
+     "lon": 126.3212,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "신안군",
+     "slope_mean_pct": 1.39,
+     "elev_mean_m": 1.6,
+     "crop_share": 0.77,
+     "industrial": false,
+     "km": 2.2
+    }
+   ],
+   "cluster_count": 6,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "신안군. 5km 안 열린 평지 183ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-fe60d44b",
+   "name": "서종",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "경기도"
+   ],
+   "value": 410,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     410,
+     410,
+     410,
+     410,
+     410,
+     410,
+     410
+    ],
+    "kv23": [
+     72,
+     72,
+     72,
+     72,
+     72,
+     72,
+     72
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 가평군",
+    "경기도 양평군"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경기도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-973cbc2c",
+   "name": "안면",
+   "country": "KR",
+   "city": "태안군",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 405,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     405,
+     405,
+     575,
+     545,
+     595,
+     755,
+     760
+    ],
+    "kv23": [
+     82,
+     80,
+     78,
+     76,
+     75,
+     73,
+     71
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 태안군"
+   ],
+   "land": {
+    "cells": 4,
+    "open_flat_ha": 88,
+    "open_flat_ha_wide": 1589,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.83,
+    "flat3_share": 0.87,
+    "low_share": 1,
+    "crop_share": 0.95
+   },
+   "sgg": [
+    "태안군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.5815,
+     "lon": 126.3515,
+     "cells": 4,
+     "ha": 88,
+     "sgg": "태안군",
+     "slope_mean_pct": 1.83,
+     "elev_mean_m": 2.4,
+     "crop_share": 0.95,
+     "industrial": false,
+     "km": 1.2
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "태안군. 5km 안 열린 평지 88ha."
+  },
+  {
+   "id": "ss-b2196a54",
+   "name": "안심",
+   "country": "KR",
+   "city": "동구",
+   "sido": [
+    "대구광역시"
+   ],
+   "value": 405,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     410,
+     455,
+     455,
+     430,
+     420,
+     410,
+     405
+    ],
+    "kv23": [
+     65,
+     60,
+     59,
+     54,
+     53,
+     52,
+     51
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "대구광역시 동구",
+    "대구광역시 수성구"
+   ],
+   "land": {
+    "cells": 2,
+    "open_flat_ha": 44,
+    "open_flat_ha_wide": 44,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 0.79,
+    "flat3_share": 1,
+    "low_share": 0,
+    "crop_share": 0.86
+   },
+   "sgg": [
+    "동구"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8825,
+     "lon": 128.6827,
+     "cells": 2,
+     "ha": 44,
+     "sgg": "동구",
+     "slope_mean_pct": 0.79,
+     "elev_mean_m": 34.8,
+     "crop_share": 0.86,
+     "industrial": false,
+     "km": 1.1
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "동구. 5km 안 열린 평지 44ha."
+  },
+  {
+   "id": "ss-67dbcf15",
+   "name": "해미",
+   "country": "KR",
+   "city": "서산시",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 405,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     405,
+     820,
+     820,
+     905,
+     875,
+     650,
+     655
+    ],
+    "kv23": [
+     114,
+     112,
+     111,
+     110,
+     109,
+     108,
+     106
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 서산시"
+   ],
+   "land": {
+    "cells": 46,
+    "open_flat_ha": 1059,
+    "open_flat_ha_wide": 3348,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.61,
+    "flat3_share": 0.9,
+    "low_share": 0,
+    "crop_share": 0.89
+   },
+   "sgg": [
+    "서산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.7137,
+     "lon": 126.5175,
+     "cells": 27,
+     "ha": 624,
+     "sgg": "서산시",
+     "slope_mean_pct": 1.4,
+     "elev_mean_m": 14.8,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 2.6
+    },
+    {
+     "lat": 36.7499,
+     "lon": 126.5338,
+     "cells": 19,
+     "ha": 435,
+     "sgg": "서산시",
+     "slope_mean_pct": 1.91,
+     "elev_mean_m": 18.3,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 2.6
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "서산시. 5km 안 열린 평지 1059ha."
+  },
+  {
+   "id": "ss-ee30d944",
+   "name": "동군산",
+   "country": "KR",
+   "city": "군산시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 400,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     400,
+     400,
+     400,
+     400,
+     400,
+     400,
+     400
+    ],
+    "kv23": [
+     26,
+     21,
+     20,
+     18,
+     16,
+     18,
+     16
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전북특별자치도 군산시"
+   ],
+   "land": {
+    "cells": 41,
+    "open_flat_ha": 958,
+    "open_flat_ha_wide": 5353,
+    "ind_flat_ha": 262,
+    "slope_mean_pct": 0.65,
+    "flat3_share": 0.96,
+    "low_share": 0,
+    "crop_share": 0.92
+   },
+   "sgg": [
+    "군산시",
+    "서천군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9536,
+     "lon": 126.7487,
+     "cells": 41,
+     "ha": 904,
+     "sgg": "군산시",
+     "slope_mean_pct": 0.92,
+     "elev_mean_m": 4.3,
+     "crop_share": 0.88,
+     "industrial": true,
+     "km": 2.7
+    },
+    {
+     "lat": 35.9897,
+     "lon": 126.7595,
+     "cells": 7,
+     "ha": 121,
+     "sgg": "군산시",
+     "slope_mean_pct": 2.36,
+     "elev_mean_m": 5,
+     "crop_share": 0.7,
+     "industrial": true,
+     "km": 1.3
+    },
+    {
+     "lat": 36.0121,
+     "lon": 126.726,
+     "cells": 5,
+     "ha": 110,
+     "sgg": "서천군",
+     "slope_mean_pct": 1.26,
+     "elev_mean_m": 3.9,
+     "crop_share": 0.89,
+     "industrial": true,
+     "km": 2.8
+    },
+    {
+     "lat": 36.0257,
+     "lon": 126.737,
+     "cells": 1,
+     "ha": 25,
+     "sgg": "서천군",
+     "slope_mean_pct": 0.32,
+     "elev_mean_m": 3.7,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 4.7
+    },
+    {
+     "lat": 35.9899,
+     "lon": 126.7761,
+     "cells": 1,
+     "ha": 16,
+     "sgg": "군산시",
+     "slope_mean_pct": 3.27,
+     "elev_mean_m": 5.8,
+     "crop_share": 0.71,
+     "industrial": true,
+     "km": 3.7
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "군산시·서천군. 5km 안 열린 평지 958ha, 산업용지에 걸친 빈 평지 262ha."
+  },
+  {
+   "id": "ss-c5a74a62",
+   "name": "비응",
+   "country": "KR",
+   "city": "군산시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 400,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     400,
+     400,
+     400,
+     400,
+     400,
+     400,
+     400
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전북특별자치도 군산시"
+   ],
+   "land": {
+    "cells": 59,
+    "open_flat_ha": 1372,
+    "open_flat_ha_wide": 2230,
+    "ind_flat_ha": 392,
+    "slope_mean_pct": 0.45,
+    "flat3_share": 0.98,
+    "low_share": 0.94,
+    "crop_share": 0.15
+   },
+   "sgg": [
+    "군산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9345,
+     "lon": 126.5882,
+     "cells": 66,
+     "ha": 1473,
+     "sgg": "군산시",
+     "slope_mean_pct": 0.55,
+     "elev_mean_m": 1.1,
+     "crop_share": 0.16,
+     "industrial": true,
+     "km": 0.2
+    },
+    {
+     "lat": 35.9705,
+     "lon": 126.5822,
+     "cells": 5,
+     "ha": 94,
+     "sgg": "군산시",
+     "slope_mean_pct": 1.85,
+     "elev_mean_m": 6.1,
+     "crop_share": 0.15,
+     "industrial": true,
+     "km": 3.3
+    },
+    {
+     "lat": 35.9704,
+     "lon": 126.5656,
+     "cells": 1,
+     "ha": 16,
+     "sgg": "군산시",
+     "slope_mean_pct": 1.34,
+     "elev_mean_m": 5.3,
+     "crop_share": 0.4,
+     "industrial": true,
+     "km": 3.6
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "군산시. 5km 안 열린 평지 1372ha, 산업용지에 걸친 빈 평지 392ha."
+  },
+  {
+   "id": "ss-2b5c4d5e",
+   "name": "옥계(건설중)",
+   "country": "KR",
+   "city": "강릉시",
+   "sido": [
+    "강원특별자치도"
+   ],
+   "value": 400,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     400,
+     400,
+     400,
+     400,
+     400,
+     400,
+     400
+    ],
+    "kv23": [
+     166,
+     166,
+     166,
+     166,
+     166,
+     166,
+     166
+    ]
+   },
+   "planned": true,
+   "loc": "estimate",
+   "loc_note": "강릉시 옥계면의 중심(추정). 한전ON 의 강릉시 조회에 이 변전소가 나온다",
+   "serves": [
+    "강원특별자치도 강릉시"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 29,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [
+    "강릉시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 37.6137,
+     "lon": 129.0381,
+     "cells": 2,
+     "ha": 29,
+     "sgg": "강릉시",
+     "slope_mean_pct": 1.84,
+     "elev_mean_m": 6.6,
+     "crop_share": 0.47,
+     "industrial": true,
+     "km": 0.3
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "강릉시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다, 산업용지에 걸친 빈 평지 29ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-9ab26a47",
+   "name": "신서E/C",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "대구광역시"
+   ],
+   "value": 380,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     380,
+     635,
+     640,
+     620,
+     605,
+     575,
+     615
+    ],
+    "kv23": [
+     134,
+     118,
+     115,
+     107,
+     101,
+     101,
+     101
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "대구광역시 동구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "대구광역시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-8fb9e424",
+   "name": "인동",
+   "country": "KR",
+   "city": "구미시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 380,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     400,
+     395,
+     410,
+     400,
+     390,
+     395,
+     380
+    ],
+    "kv23": [
+     21,
+     18,
+     15,
+     12,
+     10,
+     7,
+     4
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 구미시"
+   ],
+   "land": {
+    "cells": 3,
+    "open_flat_ha": 68,
+    "open_flat_ha_wide": 1057,
+    "ind_flat_ha": 45,
+    "slope_mean_pct": 1.72,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "구미시"
+   ],
+   "industrial": [
+    "구미국가4산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 36.137,
+     "lon": 128.4586,
+     "cells": 4,
+     "ha": 78,
+     "sgg": "구미시",
+     "slope_mean_pct": 1.92,
+     "elev_mean_m": 38.1,
+     "crop_share": 0.73,
+     "industrial": true,
+     "km": 4
+    },
+    {
+     "lat": 36.1555,
+     "lon": 128.3921,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "구미시",
+     "slope_mean_pct": 2.22,
+     "elev_mean_m": 32.1,
+     "crop_share": 0.78,
+     "industrial": false,
+     "km": 4.9
+    },
+    {
+     "lat": 36.1328,
+     "lon": 128.4086,
+     "cells": 1,
+     "ha": 12,
+     "sgg": "구미시",
+     "slope_mean_pct": 9.51,
+     "elev_mean_m": 37.2,
+     "crop_share": 0.53,
+     "industrial": true,
+     "km": 2
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "구미시. 5km 안 열린 평지 68ha, 산업용지에 걸친 빈 평지 45ha."
+  },
+  {
+   "id": "ss-56706b5a",
+   "name": "농소",
+   "country": "KR",
+   "city": "김천시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 375,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     430,
+     420,
+     395,
+     375,
+     375,
+     505,
+     445
+    ],
+    "kv23": [
+     100,
+     86,
+     84,
+     72,
+     59,
+     46,
+     33
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 김천시"
+   ],
+   "land": {
+    "cells": 18,
+    "open_flat_ha": 405,
+    "open_flat_ha_wide": 1538,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.68,
+    "flat3_share": 0.84,
+    "low_share": 0,
+    "crop_share": 0.8
+   },
+   "sgg": [
+    "김천시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.1612,
+     "lon": 128.2088,
+     "cells": 10,
+     "ha": 230,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.65,
+     "elev_mean_m": 53,
+     "crop_share": 0.85,
+     "industrial": false,
+     "km": 3.8
+    },
+    {
+     "lat": 36.139,
+     "lon": 128.153,
+     "cells": 3,
+     "ha": 62,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.45,
+     "elev_mean_m": 57.2,
+     "crop_share": 0.51,
+     "industrial": false,
+     "km": 2.7
+    },
+    {
+     "lat": 36.1614,
+     "lon": 128.1865,
+     "cells": 1,
+     "ha": 26,
+     "sgg": "김천시",
+     "slope_mean_pct": 0.94,
+     "elev_mean_m": 52.3,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 3.3
+    },
+    {
+     "lat": 36.1389,
+     "lon": 128.1697,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.39,
+     "elev_mean_m": 56.5,
+     "crop_share": 0.85,
+     "industrial": false,
+     "km": 1.4
+    },
+    {
+     "lat": 36.1073,
+     "lon": 128.1805,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.84,
+     "elev_mean_m": 69.2,
+     "crop_share": 0.73,
+     "industrial": false,
+     "km": 2.7
+    }
+   ],
+   "cluster_count": 7,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "김천시. 5km 안 열린 평지 405ha."
+  },
+  {
+   "id": "ss-a45e2fb8",
+   "name": "영암",
+   "country": "KR",
+   "city": "영암군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 370,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     415,
+     415,
+     370,
+     585,
+     1165,
+     1150,
+     980
+    ],
+    "kv23": [
+     106,
+     105,
+     104,
+     103,
+     102,
+     101,
+     100
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 영암군"
+   ],
+   "land": {
+    "cells": 43,
+    "open_flat_ha": 981,
+    "open_flat_ha_wide": 3224,
+    "ind_flat_ha": 13,
+    "slope_mean_pct": 1.4,
+    "flat3_share": 0.9,
+    "low_share": 0.55,
+    "crop_share": 0.92
+   },
+   "sgg": [
+    "영암군"
+   ],
+   "industrial": [
+    "영암식품특화농공단지"
+   ],
+   "clusters": [
+    {
+     "lat": 34.817,
+     "lon": 126.6608,
+     "cells": 28,
+     "ha": 654,
+     "sgg": "영암군",
+     "slope_mean_pct": 1.07,
+     "elev_mean_m": 2.8,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 1.7
+    },
+    {
+     "lat": 34.8083,
+     "lon": 126.7101,
+     "cells": 10,
+     "ha": 212,
+     "sgg": "영암군",
+     "slope_mean_pct": 1.87,
+     "elev_mean_m": 8.3,
+     "crop_share": 0.89,
+     "industrial": true,
+     "km": 2.7
+    },
+    {
+     "lat": 34.8219,
+     "lon": 126.7318,
+     "cells": 2,
+     "ha": 43,
+     "sgg": "영암군",
+     "slope_mean_pct": 3.18,
+     "elev_mean_m": 22.6,
+     "crop_share": 0.98,
+     "industrial": false,
+     "km": 4.2
+    },
+    {
+     "lat": 34.8349,
+     "lon": 126.6497,
+     "cells": 2,
+     "ha": 42,
+     "sgg": "영암군",
+     "slope_mean_pct": 2.23,
+     "elev_mean_m": 3,
+     "crop_share": 0.95,
+     "industrial": false,
+     "km": 2.6
+    },
+    {
+     "lat": 34.8263,
+     "lon": 126.7154,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "영암군",
+     "slope_mean_pct": 2.25,
+     "elev_mean_m": 11.9,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.1
+    }
+   ],
+   "cluster_count": 6,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "영암군. 5km 안 열린 평지 981ha, 산업용지에 걸친 빈 평지 13ha."
+  },
+  {
+   "id": "ss-5946842f",
+   "name": "철원",
+   "country": "KR",
+   "city": "포천시",
+   "sido": [
+    "강원특별자치도"
+   ],
+   "value": 370,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     370,
+     375,
+     370,
+     385,
+     830,
+     830,
+     820
+    ],
+    "kv23": [
+     26,
+     24,
+     22,
+     20,
+     22,
+     20,
+     13
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "강원특별자치도 철원군"
+   ],
+   "land": {
+    "cells": 9,
+    "open_flat_ha": 215,
+    "open_flat_ha_wide": 852,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.43,
+    "flat3_share": 0.95,
+    "low_share": 0,
+    "crop_share": 0.9
+   },
+   "sgg": [
+    "포천시",
+    "철원군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 38.1733,
+     "lon": 127.2802,
+     "cells": 5,
+     "ha": 125,
+     "sgg": "포천시",
+     "slope_mean_pct": 1.16,
+     "elev_mean_m": 162.9,
+     "crop_share": 0.99,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 38.1733,
+     "lon": 127.3145,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "철원군",
+     "slope_mean_pct": 2.11,
+     "elev_mean_m": 150.8,
+     "crop_share": 0.68,
+     "industrial": false,
+     "km": 1.7
+    },
+    {
+     "lat": 38.1508,
+     "lon": 127.3145,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "철원군",
+     "slope_mean_pct": 1.99,
+     "elev_mean_m": 156.7,
+     "crop_share": 0.8,
+     "industrial": false,
+     "km": 3.6
+    },
+    {
+     "lat": 38.1868,
+     "lon": 127.2802,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "철원군",
+     "slope_mean_pct": 1.09,
+     "elev_mean_m": 168.6,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 4.6
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "포천시·철원군. 5km 안 열린 평지 215ha."
+  },
+  {
+   "id": "ss-532f29d2",
+   "name": "당진",
+   "country": "KR",
+   "city": "당진시",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 360,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     390,
+     390,
+     425,
+     360,
+     455,
+     430,
+     430
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 당진시"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 108,
+    "open_flat_ha_wide": 1971,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 2.34,
+    "flat3_share": 0.79,
+    "low_share": 0,
+    "crop_share": 0.94
+   },
+   "sgg": [
+    "당진시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.8957,
+     "lon": 126.7564,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "당진시",
+     "slope_mean_pct": 1.32,
+     "elev_mean_m": 5.5,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 36.8864,
+     "lon": 126.706,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "당진시",
+     "slope_mean_pct": 2.98,
+     "elev_mean_m": 19.4,
+     "crop_share": 0.95,
+     "industrial": false,
+     "km": 1.7
+    },
+    {
+     "lat": 36.8731,
+     "lon": 126.7342,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "당진시",
+     "slope_mean_pct": 2.82,
+     "elev_mean_m": 13.2,
+     "crop_share": 0.96,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 36.8775,
+     "lon": 126.723,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "당진시",
+     "slope_mean_pct": 3.38,
+     "elev_mean_m": 14.7,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.1
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "당진시. 5km 안 열린 평지 108ha."
+  },
+  {
+   "id": "ss-760bb4c9",
+   "name": "효목",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "대구광역시"
+   ],
+   "value": 355,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     460,
+     355,
+     450,
+     425,
+     415,
+     425,
+     415
+    ],
+    "kv23": [
+     37,
+     36,
+     34,
+     33,
+     32,
+     30,
+     29
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "대구광역시 동구",
+    "대구광역시 수성구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 44,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "대구광역시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-3a7afd54",
+   "name": "소성",
+   "country": "KR",
+   "city": "정읍시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 350,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     580,
+     520,
+     570,
+     530,
+     350,
+     360,
+     360
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     132,
+     131,
+     130,
+     130
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "정읍시 소성면의 중심(추정). 한전ON 의 정읍시 조회에 이 변전소가 나온다",
+   "serves": [
+    "전북특별자치도 정읍시"
+   ],
+   "land": {
+    "cells": 22,
+    "open_flat_ha": 496,
+    "open_flat_ha_wide": 2616,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.46,
+    "flat3_share": 0.87,
+    "low_share": 0,
+    "crop_share": 0.89
+   },
+   "sgg": [
+    "정읍시",
+    "고창군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.557,
+     "lon": 126.769,
+     "cells": 7,
+     "ha": 159,
+     "sgg": "정읍시",
+     "slope_mean_pct": 1.3,
+     "elev_mean_m": 11.8,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 0.4
+    },
+    {
+     "lat": 35.5658,
+     "lon": 126.7248,
+     "cells": 3,
+     "ha": 74,
+     "sgg": "고창군",
+     "slope_mean_pct": 0.8,
+     "elev_mean_m": 6.1,
+     "crop_share": 0.96,
+     "industrial": false,
+     "km": 4.9
+    },
+    {
+     "lat": 35.5254,
+     "lon": 126.7527,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "고창군",
+     "slope_mean_pct": 1.66,
+     "elev_mean_m": 24.1,
+     "crop_share": 0.87,
+     "industrial": false,
+     "km": 3.8
+    },
+    {
+     "lat": 35.5303,
+     "lon": 126.8189,
+     "cells": 2,
+     "ha": 44,
+     "sgg": "정읍시",
+     "slope_mean_pct": 1.52,
+     "elev_mean_m": 34.4,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 4.4
+    },
+    {
+     "lat": 35.5433,
+     "lon": 126.736,
+     "cells": 1,
+     "ha": 25,
+     "sgg": "고창군",
+     "slope_mean_pct": 0.55,
+     "elev_mean_m": 13.2,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 4.2
+    }
+   ],
+   "cluster_count": 12,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "정읍시·고창군. 5km 안 열린 평지 496ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-0245ccb0",
+   "name": "논산",
+   "country": "KR",
+   "city": "논산시",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 345,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     625,
+     605,
+     525,
+     345,
+     355,
+     535,
+     510
+    ],
+    "kv23": [
+     44,
+     22,
+     19,
+     16,
+     14,
+     11,
+     8
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 논산시"
+   ],
+   "land": {
+    "cells": 82,
+    "open_flat_ha": 1841,
+    "open_flat_ha_wide": 4288,
+    "ind_flat_ha": 22,
+    "slope_mean_pct": 1.18,
+    "flat3_share": 0.89,
+    "low_share": 0,
+    "crop_share": 0.86
+   },
+   "sgg": [
+    "논산시",
+    "부여군"
+   ],
+   "industrial": [
+    "논산제2일반산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 36.2481,
+     "lon": 127.0464,
+     "cells": 29,
+     "ha": 667,
+     "sgg": "논산시",
+     "slope_mean_pct": 1.37,
+     "elev_mean_m": 7.5,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 1.9
+    },
+    {
+     "lat": 36.1895,
+     "lon": 127.0468,
+     "cells": 28,
+     "ha": 614,
+     "sgg": "논산시",
+     "slope_mean_pct": 0.94,
+     "elev_mean_m": 4.7,
+     "crop_share": 0.78,
+     "industrial": false,
+     "km": 2.6
+    },
+    {
+     "lat": 36.2257,
+     "lon": 127.0744,
+     "cells": 14,
+     "ha": 316,
+     "sgg": "논산시",
+     "slope_mean_pct": 0.74,
+     "elev_mean_m": 5.6,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 1.6
+    },
+    {
+     "lat": 36.2213,
+     "lon": 127.1022,
+     "cells": 5,
+     "ha": 110,
+     "sgg": "논산시",
+     "slope_mean_pct": 1.42,
+     "elev_mean_m": 6.6,
+     "crop_share": 0.83,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 36.2209,
+     "lon": 126.9965,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "부여군",
+     "slope_mean_pct": 2.52,
+     "elev_mean_m": 6.2,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 4.9
+    }
+   ],
+   "cluster_count": 9,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "논산시·부여군. 5km 안 열린 평지 1841ha, 산업용지에 걸친 빈 평지 22ha."
+  },
+  {
+   "id": "ss-104f1def",
+   "name": "어모",
+   "country": "KR",
+   "city": "김천시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 345,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     380,
+     375,
+     370,
+     365,
+     365,
+     360,
+     345
+    ],
+    "kv23": [
+     68,
+     63,
+     56,
+     49,
+     40,
+     31,
+     18
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 김천시"
+   ],
+   "land": {
+    "cells": 10,
+    "open_flat_ha": 229,
+    "open_flat_ha_wide": 251,
+    "ind_flat_ha": 14,
+    "slope_mean_pct": 1.76,
+    "flat3_share": 0.9,
+    "low_share": 0,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "김천시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.1841,
+     "lon": 128.1478,
+     "cells": 8,
+     "ha": 186,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.78,
+     "elev_mean_m": 66.5,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 2.2
+    },
+    {
+     "lat": 36.166,
+     "lon": 128.1643,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.86,
+     "elev_mean_m": 58,
+     "crop_share": 0.42,
+     "industrial": false,
+     "km": 3.5
+    },
+    {
+     "lat": 36.1303,
+     "lon": 128.0862,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "김천시",
+     "slope_mean_pct": 1.5,
+     "elev_mean_m": 68.9,
+     "crop_share": 0.67,
+     "industrial": false,
+     "km": 4.8
+    },
+    {
+     "lat": 36.139,
+     "lon": 128.1474,
+     "cells": 1,
+     "ha": 14,
+     "sgg": "김천시",
+     "slope_mean_pct": 6.52,
+     "elev_mean_m": 63.7,
+     "crop_share": 0.44,
+     "industrial": true,
+     "km": 3
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "김천시. 5km 안 열린 평지 229ha, 산업용지에 걸친 빈 평지 14ha."
+  },
+  {
+   "id": "ss-44ecfbcb",
+   "name": "태안",
+   "country": "KR",
+   "city": "태안군",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 345,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     345,
+     345,
+     495,
+     470,
+     515,
+     1115,
+     1050
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청남도 당진시",
+    "충청남도 서산시",
+    "충청남도 예산군",
+    "충청남도 태안군",
+    "충청남도 홍성군"
+   ],
+   "land": {
+    "cells": 30,
+    "open_flat_ha": 681,
+    "open_flat_ha_wide": 3021,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.29,
+    "flat3_share": 0.9,
+    "low_share": 0.65,
+    "crop_share": 0.77
+   },
+   "sgg": [
+    "태안군",
+    "서산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.7301,
+     "lon": 126.3325,
+     "cells": 20,
+     "ha": 453,
+     "sgg": "태안군",
+     "slope_mean_pct": 1.17,
+     "elev_mean_m": 2.5,
+     "crop_share": 0.7,
+     "industrial": false,
+     "km": 3
+    },
+    {
+     "lat": 36.7384,
+     "lon": 126.2595,
+     "cells": 5,
+     "ha": 118,
+     "sgg": "태안군",
+     "slope_mean_pct": 1.16,
+     "elev_mean_m": 3.2,
+     "crop_share": 0.95,
+     "industrial": false,
+     "km": 1.8
+    },
+    {
+     "lat": 36.7117,
+     "lon": 126.2936,
+     "cells": 2,
+     "ha": 47,
+     "sgg": "태안군",
+     "slope_mean_pct": 1.25,
+     "elev_mean_m": 2.2,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.4
+    },
+    {
+     "lat": 36.757,
+     "lon": 126.3209,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "태안군",
+     "slope_mean_pct": 2.79,
+     "elev_mean_m": 21.7,
+     "crop_share": 0.83,
+     "industrial": false,
+     "km": 3.4
+    },
+    {
+     "lat": 36.7616,
+     "lon": 126.332,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "태안군",
+     "slope_mean_pct": 2.09,
+     "elev_mean_m": 12.8,
+     "crop_share": 0.77,
+     "industrial": false,
+     "km": 4.5
+    }
+   ],
+   "cluster_count": 6,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "태안군·서산시. 5km 안 열린 평지 681ha."
+  },
+  {
+   "id": "ss-3301f552",
+   "name": "북성주(건설중)",
+   "country": "KR",
+   "city": "성주군",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 340,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     355,
+     350,
+     340,
+     345,
+     355,
+     365,
+     350
+    ],
+    "kv23": [
+     0,
+     55,
+     55,
+     55,
+     55,
+     55,
+     55
+    ]
+   },
+   "planned": true,
+   "loc": "estimate",
+   "loc_note": "성주군 초전면의 중심(추정). 한전ON 의 성주군 조회에 이 변전소가 나온다",
+   "serves": [
+    "경상북도 성주군"
+   ],
+   "land": {
+    "cells": 10,
+    "open_flat_ha": 217,
+    "open_flat_ha_wide": 261,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.69,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.21
+   },
+   "sgg": [
+    "성주군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9896,
+     "lon": 128.2627,
+     "cells": 7,
+     "ha": 152,
+     "sgg": "성주군",
+     "slope_mean_pct": 1.88,
+     "elev_mean_m": 62,
+     "crop_share": 0.17,
+     "industrial": false,
+     "km": 0.5
+    },
+    {
+     "lat": 35.967,
+     "lon": 128.2791,
+     "cells": 3,
+     "ha": 66,
+     "sgg": "성주군",
+     "slope_mean_pct": 1.26,
+     "elev_mean_m": 42.7,
+     "crop_share": 0.31,
+     "industrial": false,
+     "km": 3.3
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "성주군. 5km 안 열린 평지 217ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-f71032fd",
+   "name": "아화",
+   "country": "KR",
+   "city": "경주시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 340,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     420,
+     340,
+     410,
+     435,
+     455,
+     435,
+     455
+    ],
+    "kv23": [
+     87,
+     86,
+     85,
+     84,
+     84,
+     83,
+     82
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 경주시",
+    "경상북도 성주군",
+    "경상북도 영주시",
+    "경상북도 영천시"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 107,
+    "open_flat_ha_wide": 107,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 2.65,
+    "flat3_share": 0.79,
+    "low_share": 0,
+    "crop_share": 0.85
+   },
+   "sgg": [
+    "경주시",
+    "영천시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8826,
+     "lon": 129.0704,
+     "cells": 3,
+     "ha": 66,
+     "sgg": "경주시",
+     "slope_mean_pct": 1.5,
+     "elev_mean_m": 85,
+     "crop_share": 0.85,
+     "industrial": false,
+     "km": 3.4
+    },
+    {
+     "lat": 35.8878,
+     "lon": 129.0151,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "영천시",
+     "slope_mean_pct": 2.53,
+     "elev_mean_m": 106.9,
+     "crop_share": 0.76,
+     "industrial": false,
+     "km": 2.4
+    },
+    {
+     "lat": 35.8695,
+     "lon": 129.0369,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "경주시",
+     "slope_mean_pct": 6.47,
+     "elev_mean_m": 142.5,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 3.8
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경주시·영천시. 5km 안 열린 평지 107ha."
+  },
+  {
+   "id": "ss-b88af370",
+   "name": "건천",
+   "country": "KR",
+   "city": "경주시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 335,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     335,
+     340,
+     340,
+     340,
+     350,
+     355,
+     345
+    ],
+    "kv23": [
+     91,
+     88,
+     87,
+     83,
+     82,
+     81,
+     80
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 경주시"
+   ],
+   "land": {
+    "cells": 13,
+    "open_flat_ha": 289,
+    "open_flat_ha_wide": 878,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 2.23,
+    "flat3_share": 0.83,
+    "low_share": 0,
+    "crop_share": 0.9
+   },
+   "sgg": [
+    "경주시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8233,
+     "lon": 129.119,
+     "cells": 4,
+     "ha": 92,
+     "sgg": "경주시",
+     "slope_mean_pct": 2.49,
+     "elev_mean_m": 81.3,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 0.6
+    },
+    {
+     "lat": 35.8414,
+     "lon": 129.1194,
+     "cells": 4,
+     "ha": 87,
+     "sgg": "경주시",
+     "slope_mean_pct": 1.6,
+     "elev_mean_m": 65.8,
+     "crop_share": 0.87,
+     "industrial": false,
+     "km": 1.5
+    },
+    {
+     "lat": 35.8553,
+     "lon": 129.092,
+     "cells": 3,
+     "ha": 67,
+     "sgg": "경주시",
+     "slope_mean_pct": 2.42,
+     "elev_mean_m": 85.4,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 3.6
+    },
+    {
+     "lat": 35.8371,
+     "lon": 129.1027,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "경주시",
+     "slope_mean_pct": 2.39,
+     "elev_mean_m": 84,
+     "crop_share": 0.84,
+     "industrial": false,
+     "km": 2.4
+    },
+    {
+     "lat": 35.8182,
+     "lon": 129.1687,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "경주시",
+     "slope_mean_pct": 2.98,
+     "elev_mean_m": 43.2,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 4
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경주시. 5km 안 열린 평지 289ha."
+  },
+  {
+   "id": "ss-8f8bbc90",
+   "name": "성주",
+   "country": "KR",
+   "city": "성주군",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 335,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     350,
+     345,
+     335,
+     345,
+     335,
+     360,
+     340
+    ],
+    "kv23": [
+     23,
+     18,
+     15,
+     12,
+     9,
+     7,
+     4
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "성주군 성주읍의 중심(추정). 한전ON 의 성주군 조회에 이 변전소가 나온다",
+   "serves": [
+    "경상북도 성주군"
+   ],
+   "land": {
+    "cells": 21,
+    "open_flat_ha": 469,
+    "open_flat_ha_wide": 577,
+    "ind_flat_ha": 18,
+    "slope_mean_pct": 1.37,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.25
+   },
+   "sgg": [
+    "성주군"
+   ],
+   "industrial": [
+    "성주 일반산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.9265,
+     "lon": 128.2621,
+     "cells": 8,
+     "ha": 180,
+     "sgg": "성주군",
+     "slope_mean_pct": 1.07,
+     "elev_mean_m": 39.3,
+     "crop_share": 0.16,
+     "industrial": false,
+     "km": 0.7
+    },
+    {
+     "lat": 35.9533,
+     "lon": 128.3012,
+     "cells": 8,
+     "ha": 175,
+     "sgg": "성주군",
+     "slope_mean_pct": 1.64,
+     "elev_mean_m": 36,
+     "crop_share": 0.29,
+     "industrial": false,
+     "km": 3.2
+    },
+    {
+     "lat": 35.9357,
+     "lon": 128.2345,
+     "cells": 4,
+     "ha": 91,
+     "sgg": "성주군",
+     "slope_mean_pct": 1.3,
+     "elev_mean_m": 47.4,
+     "crop_share": 0.17,
+     "industrial": false,
+     "km": 3.7
+    },
+    {
+     "lat": 35.9306,
+     "lon": 128.3176,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "성주군",
+     "slope_mean_pct": 1.91,
+     "elev_mean_m": 30.4,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 3.4
+    },
+    {
+     "lat": 35.9309,
+     "lon": 128.2843,
+     "cells": 1,
+     "ha": 18,
+     "sgg": "성주군",
+     "slope_mean_pct": 2.25,
+     "elev_mean_m": 38.1,
+     "crop_share": 0.23,
+     "industrial": true,
+     "km": 0.7
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "성주군. 5km 안 열린 평지 469ha, 산업용지에 걸친 빈 평지 18ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-f016624c",
+   "name": "왕곡",
+   "country": "KR",
+   "city": "나주시",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 335,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     335,
+     335,
+     335,
+     335,
+     335,
+     335,
+     335
+    ],
+    "kv23": [
+     0,
+     0,
+     100,
+     99,
+     98,
+     98,
+     97
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "나주시 왕곡면의 중심(추정). 한전ON 의 나주시 조회에 이 변전소가 나온다",
+   "serves": [
+    "전남광주통합특별시 나주시"
+   ],
+   "land": {
+    "cells": 40,
+    "open_flat_ha": 926,
+    "open_flat_ha_wide": 2844,
+    "ind_flat_ha": 22,
+    "slope_mean_pct": 1.15,
+    "flat3_share": 0.9,
+    "low_share": 0.02,
+    "crop_share": 0.93
+   },
+   "sgg": [
+    "나주시",
+    "영암군"
+   ],
+   "industrial": [
+    "나주혁신산업단지",
+    "나주오량농공단지"
+   ],
+   "clusters": [
+    {
+     "lat": 34.9882,
+     "lon": 126.6426,
+     "cells": 12,
+     "ha": 288,
+     "sgg": "나주시",
+     "slope_mean_pct": 1,
+     "elev_mean_m": 4.8,
+     "crop_share": 0.95,
+     "industrial": false,
+     "km": 3.6
+    },
+    {
+     "lat": 34.9252,
+     "lon": 126.6652,
+     "cells": 11,
+     "ha": 259,
+     "sgg": "나주시",
+     "slope_mean_pct": 1.17,
+     "elev_mean_m": 6.7,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 3.5
+    },
+    {
+     "lat": 34.9746,
+     "lon": 126.6428,
+     "cells": 8,
+     "ha": 186,
+     "sgg": "나주시",
+     "slope_mean_pct": 1.04,
+     "elev_mean_m": 4,
+     "crop_share": 0.91,
+     "industrial": false,
+     "km": 2.4
+    },
+    {
+     "lat": 34.9481,
+     "lon": 126.7197,
+     "cells": 5,
+     "ha": 110,
+     "sgg": "나주시",
+     "slope_mean_pct": 1.19,
+     "elev_mean_m": 12.6,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 3.9
+    },
+    {
+     "lat": 34.9796,
+     "lon": 126.7084,
+     "cells": 2,
+     "ha": 43,
+     "sgg": "나주시",
+     "slope_mean_pct": 1.44,
+     "elev_mean_m": 6.7,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.7
+    }
+   ],
+   "cluster_count": 8,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "나주시·영암군. 5km 안 열린 평지 926ha, 산업용지에 걸친 빈 평지 22ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-07f86881",
+   "name": "북안산",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "경기도"
+   ],
+   "value": 330,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     390,
+     360,
+     330,
+     350,
+     340,
+     345,
+     340
+    ],
+    "kv23": [
+     111,
+     109,
+     109,
+     109,
+     109,
+     109,
+     108
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 시흥시",
+    "경기도 안산시 단원구",
+    "경기도 안산시 상록구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 250,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경기도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-8fbeb8d2",
+   "name": "금호",
+   "country": "KR",
+   "city": "영천시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 325,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     360,
+     325,
+     365,
+     370,
+     370,
+     370,
+     365
+    ],
+    "kv23": [
+     128,
+     128,
+     127,
+     126,
+     126,
+     125,
+     125
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 영천시"
+   ],
+   "land": {
+    "cells": 7,
+    "open_flat_ha": 148,
+    "open_flat_ha_wide": 297,
+    "ind_flat_ha": 76,
+    "slope_mean_pct": 1.44,
+    "flat3_share": 0.9,
+    "low_share": 0,
+    "crop_share": 0.74
+   },
+   "sgg": [
+    "영천시"
+   ],
+   "industrial": [
+    "영천도남농공단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.9206,
+     "lon": 128.916,
+     "cells": 4,
+     "ha": 85,
+     "sgg": "영천시",
+     "slope_mean_pct": 1.14,
+     "elev_mean_m": 61.7,
+     "crop_share": 0.7,
+     "industrial": false,
+     "km": 2.7
+    },
+    {
+     "lat": 35.9294,
+     "lon": 128.9328,
+     "cells": 5,
+     "ha": 76,
+     "sgg": "영천시",
+     "slope_mean_pct": 2.33,
+     "elev_mean_m": 69.2,
+     "crop_share": 0.61,
+     "industrial": true,
+     "km": 2.3
+    },
+    {
+     "lat": 35.9475,
+     "lon": 128.9275,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "영천시",
+     "slope_mean_pct": 1.3,
+     "elev_mean_m": 68.8,
+     "crop_share": 0.8,
+     "industrial": false,
+     "km": 4.8
+    },
+    {
+     "lat": 35.9381,
+     "lon": 128.9551,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "영천시",
+     "slope_mean_pct": 2.35,
+     "elev_mean_m": 72.8,
+     "crop_share": 0.82,
+     "industrial": false,
+     "km": 3.6
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "영천시. 5km 안 열린 평지 148ha, 산업용지에 걸친 빈 평지 76ha."
+  },
+  {
+   "id": "ss-8ef143f9",
+   "name": "풍동",
+   "country": "KR",
+   "city": "충주시",
+   "sido": [
+    "충청북도"
+   ],
+   "value": 315,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     585,
+     520,
+     535,
+     315,
+     550,
+     545,
+     535
+    ],
+    "kv23": [
+     63,
+     60,
+     58,
+     55,
+     52,
+     50,
+     47
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청북도 충주시"
+   ],
+   "land": {
+    "cells": 6,
+    "open_flat_ha": 136,
+    "open_flat_ha_wide": 464,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.03,
+    "flat3_share": 0.97,
+    "low_share": 0,
+    "crop_share": 0.84
+   },
+   "sgg": [
+    "충주시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.956,
+     "lon": 127.9072,
+     "cells": 6,
+     "ha": 136,
+     "sgg": "충주시",
+     "slope_mean_pct": 1.03,
+     "elev_mean_m": 73.1,
+     "crop_share": 0.84,
+     "industrial": false,
+     "km": 2.1
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "충주시. 5km 안 열린 평지 136ha."
+  },
+  {
+   "id": "ss-46d48166",
+   "name": "덕림",
+   "country": "KR",
+   "city": "함평군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 290,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     290,
+     400,
+     400,
+     400,
+     400,
+     400,
+     400
+    ],
+    "kv23": [
+     71,
+     59,
+     49,
+     25,
+     1,
+     5,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 광산구",
+    "전남광주통합특별시 장성군",
+    "전남광주통합특별시 함평군"
+   ],
+   "land": {
+    "cells": 27,
+    "open_flat_ha": 601,
+    "open_flat_ha_wide": 1490,
+    "ind_flat_ha": 86,
+    "slope_mean_pct": 1.65,
+    "flat3_share": 0.87,
+    "low_share": 0,
+    "crop_share": 0.74
+   },
+   "sgg": [
+    "함평군",
+    "광산구",
+    "장성군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.209,
+     "lon": 126.6348,
+     "cells": 9,
+     "ha": 199,
+     "sgg": "함평군",
+     "slope_mean_pct": 1.64,
+     "elev_mean_m": 33.3,
+     "crop_share": 0.63,
+     "industrial": false,
+     "km": 4
+    },
+    {
+     "lat": 35.169,
+     "lon": 126.7121,
+     "cells": 6,
+     "ha": 138,
+     "sgg": "광산구",
+     "slope_mean_pct": 1.54,
+     "elev_mean_m": 23.7,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 3.5
+    },
+    {
+     "lat": 35.1864,
+     "lon": 126.6186,
+     "cells": 5,
+     "ha": 110,
+     "sgg": "함평군",
+     "slope_mean_pct": 1.57,
+     "elev_mean_m": 28.8,
+     "crop_share": 0.71,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 35.1868,
+     "lon": 126.679,
+     "cells": 6,
+     "ha": 103,
+     "sgg": "광산구",
+     "slope_mean_pct": 5.26,
+     "elev_mean_m": 33.3,
+     "crop_share": 0.52,
+     "industrial": true,
+     "km": 0.5
+    },
+    {
+     "lat": 35.1683,
+     "lon": 126.6188,
+     "cells": 2,
+     "ha": 47,
+     "sgg": "함평군",
+     "slope_mean_pct": 1.39,
+     "elev_mean_m": 24.7,
+     "crop_share": 0.91,
+     "industrial": false,
+     "km": 4.8
+    }
+   ],
+   "cluster_count": 8,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "함평군·광산구·장성군. 5km 안 열린 평지 601ha, 산업용지에 걸친 빈 평지 86ha."
+  },
+  {
+   "id": "ss-381e5f3c",
+   "name": "고경(건설중)",
+   "country": "KR",
+   "city": "영천시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 280,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     315,
+     295,
+     310,
+     310,
+     310,
+     305,
+     280
+    ],
+    "kv23": [
+     0,
+     69,
+     65,
+     60,
+     51,
+     42,
+     34
+    ]
+   },
+   "planned": true,
+   "loc": "estimate",
+   "loc_note": "영천시 고경면의 중심(추정). 한전ON 의 영천시 조회에 이 변전소가 나온다",
+   "serves": [
+    "경상북도 영천시"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 111,
+    "open_flat_ha_wide": 681,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 2.14,
+    "flat3_share": 0.78,
+    "low_share": 0,
+    "crop_share": 0.86
+   },
+   "sgg": [
+    "영천시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.0003,
+     "lon": 129.0283,
+     "cells": 3,
+     "ha": 67,
+     "sgg": "영천시",
+     "slope_mean_pct": 2,
+     "elev_mean_m": 97.6,
+     "crop_share": 0.87,
+     "industrial": false,
+     "km": 3
+    },
+    {
+     "lat": 35.9915,
+     "lon": 129.0115,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "영천시",
+     "slope_mean_pct": 2.11,
+     "elev_mean_m": 90.7,
+     "crop_share": 0.87,
+     "industrial": false,
+     "km": 4.4
+    },
+    {
+     "lat": 35.9955,
+     "lon": 129.0504,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "영천시",
+     "slope_mean_pct": 2.61,
+     "elev_mean_m": 106.1,
+     "crop_share": 0.82,
+     "industrial": false,
+     "km": 1.5
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "영천시. 5km 안 열린 평지 111ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-09330457",
+   "name": "쌍림",
+   "country": "KR",
+   "city": "고령군",
+   "sido": [
+    "경상북도",
+    "경상남도"
+   ],
+   "value": 270,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     270,
+     290,
+     305,
+     325,
+     320,
+     325,
+     410
+    ],
+    "kv23": [
+     109,
+     0,
+     109,
+     107,
+     106,
+     106,
+     105
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상남도 합천군",
+    "경상북도 고령군",
+    "경상북도 영주시"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 109,
+    "open_flat_ha_wide": 423,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.74,
+    "flat3_share": 0.91,
+    "low_share": 0,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "고령군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.6744,
+     "lon": 128.21,
+     "cells": 2,
+     "ha": 47,
+     "sgg": "고령군",
+     "slope_mean_pct": 1.53,
+     "elev_mean_m": 57.5,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 3.9
+    },
+    {
+     "lat": 35.6788,
+     "lon": 128.2321,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "고령군",
+     "slope_mean_pct": 1.54,
+     "elev_mean_m": 45.9,
+     "crop_share": 0.78,
+     "industrial": false,
+     "km": 2.3
+    },
+    {
+     "lat": 35.6876,
+     "lon": 128.2598,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "고령군",
+     "slope_mean_pct": 2.78,
+     "elev_mean_m": 35.9,
+     "crop_share": 0.69,
+     "industrial": false,
+     "km": 2.6
+    },
+    {
+     "lat": 35.6788,
+     "lon": 128.2211,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "고령군",
+     "slope_mean_pct": 1.41,
+     "elev_mean_m": 50.8,
+     "crop_share": 0.79,
+     "industrial": false,
+     "km": 3.1
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "고령군. 5km 안 열린 평지 109ha."
+  },
+  {
+   "id": "ss-5f47375d",
+   "name": "시지(SA)",
+   "country": "KR",
+   "city": "경산시",
+   "sido": [
+    "대구광역시"
+   ],
+   "value": 265,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     390,
+     265,
+     455,
+     430,
+     410,
+     395,
+     335
+    ],
+    "kv23": [
+     146,
+     114,
+     108,
+     101,
+     94,
+     87,
+     86
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "수성구 신매동의 중심(추정). 한전ON 의 수성구 조회에 이 변전소가 나온다",
+   "serves": [
+    "대구광역시 수성구"
+   ],
+   "land": {
+    "cells": 3,
+    "open_flat_ha": 72,
+    "open_flat_ha_wide": 72,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 0.86,
+    "flat3_share": 0.97,
+    "low_share": 0,
+    "crop_share": 0.97
+   },
+   "sgg": [
+    "경산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8369,
+     "lon": 128.7373,
+     "cells": 3,
+     "ha": 72,
+     "sgg": "경산시",
+     "slope_mean_pct": 0.86,
+     "elev_mean_m": 44.5,
+     "crop_share": 0.97,
+     "industrial": false,
+     "km": 2.6
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경산시. 5km 안 열린 평지 72ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-500c8b34",
+   "name": "칠곡",
+   "country": "KR",
+   "city": "칠곡군",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 260,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     270,
+     260,
+     270,
+     270,
+     270,
+     270,
+     265
+    ],
+    "kv23": [
+     7,
+     5,
+     4,
+     2,
+     0,
+     14,
+     12
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 칠곡군"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 114,
+    "open_flat_ha_wide": 339,
+    "ind_flat_ha": 11,
+    "slope_mean_pct": 1.3,
+    "flat3_share": 0.91,
+    "low_share": 0,
+    "crop_share": 0.56
+   },
+   "sgg": [
+    "칠곡군"
+   ],
+   "industrial": [
+    "왜관3일반산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.9798,
+     "lon": 128.3791,
+     "cells": 3,
+     "ha": 69,
+     "sgg": "칠곡군",
+     "slope_mean_pct": 1.4,
+     "elev_mean_m": 29.4,
+     "crop_share": 0.44,
+     "industrial": false,
+     "km": 3.4
+    },
+    {
+     "lat": 35.9841,
+     "lon": 128.4124,
+     "cells": 2,
+     "ha": 44,
+     "sgg": "칠곡군",
+     "slope_mean_pct": 1.14,
+     "elev_mean_m": 27.1,
+     "crop_share": 0.74,
+     "industrial": false,
+     "km": 1.5
+    },
+    {
+     "lat": 35.9345,
+     "lon": 128.4118,
+     "cells": 1,
+     "ha": 11,
+     "sgg": "칠곡군",
+     "slope_mean_pct": 9.3,
+     "elev_mean_m": 30.3,
+     "crop_share": 0.41,
+     "industrial": true,
+     "km": 4.2
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "칠곡군. 5km 안 열린 평지 114ha, 산업용지에 걸친 빈 평지 11ha."
+  },
+  {
+   "id": "ss-12ea9225",
+   "name": "충주",
+   "country": "KR",
+   "city": "충주시",
+   "sido": [
+    "충청북도"
+   ],
+   "value": 255,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     580,
+     560,
+     565,
+     255,
+     465,
+     660,
+     570
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청북도 충주시"
+   ],
+   "land": {
+    "cells": 3,
+    "open_flat_ha": 67,
+    "open_flat_ha_wide": 90,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.78,
+    "flat3_share": 0.89,
+    "low_share": 0,
+    "crop_share": 0.84
+   },
+   "sgg": [
+    "충주시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 37.0416,
+     "lon": 127.9189,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "충주시",
+     "slope_mean_pct": 2.3,
+     "elev_mean_m": 72.2,
+     "crop_share": 0.99,
+     "industrial": false,
+     "km": 4.6
+    },
+    {
+     "lat": 37.0056,
+     "lon": 127.885,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "충주시",
+     "slope_mean_pct": 1.61,
+     "elev_mean_m": 70.7,
+     "crop_share": 0.81,
+     "industrial": false,
+     "km": 3.2
+    },
+    {
+     "lat": 36.9695,
+     "lon": 127.9072,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "충주시",
+     "slope_mean_pct": 1.41,
+     "elev_mean_m": 70.2,
+     "crop_share": 0.72,
+     "industrial": false,
+     "km": 3.6
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "충주시. 5km 안 열린 평지 67ha."
+  },
+  {
+   "id": "ss-68779414",
+   "name": "풍산",
+   "country": "KR",
+   "city": "안동시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 245,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     250,
+     245,
+     330,
+     275,
+     380,
+     410,
+     340
+    ],
+    "kv23": [
+     82,
+     69,
+     82,
+     69,
+     22,
+     5,
+     1
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 안동시",
+    "경상북도 예천군"
+   ],
+   "land": {
+    "cells": 18,
+    "open_flat_ha": 422,
+    "open_flat_ha_wide": 604,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.01,
+    "flat3_share": 0.94,
+    "low_share": 0,
+    "crop_share": 0.85
+   },
+   "sgg": [
+    "안동시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.5733,
+     "lon": 128.559,
+     "cells": 17,
+     "ha": 401,
+     "sgg": "안동시",
+     "slope_mean_pct": 0.94,
+     "elev_mean_m": 75.4,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 1.6
+    },
+    {
+     "lat": 36.5598,
+     "lon": 128.5588,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "안동시",
+     "slope_mean_pct": 2.49,
+     "elev_mean_m": 73.7,
+     "crop_share": 0.29,
+     "industrial": false,
+     "km": 4.2
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "안동시. 5km 안 열린 평지 422ha."
+  },
+  {
+   "id": "ss-3e7b5bcb",
+   "name": "반야월",
+   "country": "KR",
+   "city": "경산시",
+   "sido": [
+    "대구광역시"
+   ],
+   "value": 240,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     380,
+     300,
+     355,
+     350,
+     335,
+     325,
+     240
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "대구광역시 동구",
+    "대구광역시 수성구"
+   ],
+   "land": {
+    "cells": 20,
+    "open_flat_ha": 449,
+    "open_flat_ha_wide": 449,
+    "ind_flat_ha": 30,
+    "slope_mean_pct": 1.22,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.87
+   },
+   "sgg": [
+    "경산시",
+    "동구"
+   ],
+   "industrial": [
+    "안심공업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.8635,
+     "lon": 128.782,
+     "cells": 9,
+     "ha": 211,
+     "sgg": "경산시",
+     "slope_mean_pct": 0.87,
+     "elev_mean_m": 44.5,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 3.3
+    },
+    {
+     "lat": 35.8593,
+     "lon": 128.7543,
+     "cells": 9,
+     "ha": 195,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.69,
+     "elev_mean_m": 41.3,
+     "crop_share": 0.88,
+     "industrial": true,
+     "km": 0.6
+    },
+    {
+     "lat": 35.8459,
+     "lon": 128.7375,
+     "cells": 2,
+     "ha": 40,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.03,
+     "elev_mean_m": 41.7,
+     "crop_share": 0.8,
+     "industrial": false,
+     "km": 2.6
+    },
+    {
+     "lat": 35.8595,
+     "lon": 128.7321,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "동구",
+     "slope_mean_pct": 2.06,
+     "elev_mean_m": 39,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 1.3
+    },
+    {
+     "lat": 35.8641,
+     "lon": 128.7211,
+     "cells": 1,
+     "ha": 11,
+     "sgg": "동구",
+     "slope_mean_pct": 3.45,
+     "elev_mean_m": 40.1,
+     "crop_share": 0.43,
+     "industrial": true,
+     "km": 1.9
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경산시·동구. 5km 안 열린 평지 449ha, 산업용지에 걸친 빈 평지 30ha."
+  },
+  {
+   "id": "ss-abfb401f",
+   "name": "관양",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "경기도"
+   ],
+   "value": 225,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     240,
+     235,
+     230,
+     225,
+     235,
+     230,
+     230
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 안양시 동안구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경기도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-f51d5f55",
+   "name": "남인동",
+   "country": "KR",
+   "city": "칠곡군",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 225,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     225,
+     225,
+     230,
+     225,
+     230,
+     230,
+     230
+    ],
+    "kv23": [
+     82,
+     80,
+     79,
+     76,
+     75,
+     73,
+     71
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 구미시"
+   ],
+   "land": {
+    "cells": 2,
+    "open_flat_ha": 42,
+    "open_flat_ha_wide": 248,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.88,
+    "flat3_share": 0.85,
+    "low_share": 0,
+    "crop_share": 0.83
+   },
+   "sgg": [
+    "칠곡군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.0518,
+     "lon": 128.391,
+     "cells": 2,
+     "ha": 42,
+     "sgg": "칠곡군",
+     "slope_mean_pct": 1.88,
+     "elev_mean_m": 28.8,
+     "crop_share": 0.83,
+     "industrial": false,
+     "km": 4.2
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "칠곡군. 5km 안 열린 평지 42ha."
+  },
+  {
+   "id": "ss-c7e4175b",
+   "name": "화천",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "강원특별자치도"
+   ],
+   "value": 225,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     225,
+     250,
+     255,
+     255,
+     270,
+     275,
+     290
+    ],
+    "kv23": [
+     50,
+     49,
+     48,
+     47,
+     46,
+     44,
+     43
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "강원특별자치도 화천군"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "강원특별자치도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-b782247a",
+   "name": "풍천",
+   "country": "KR",
+   "city": "안동시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 220,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     220,
+     230,
+     325,
+     290,
+     315,
+     365,
+     425
+    ],
+    "kv23": [
+     166,
+     166,
+     166,
+     166,
+     166,
+     166,
+     166
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "안동시 풍천면의 중심(추정). 한전ON 의 안동시 조회에 이 변전소가 나온다",
+   "serves": [
+    "경상북도 안동시",
+    "경상북도 예천군"
+   ],
+   "land": {
+    "cells": 16,
+    "open_flat_ha": 368,
+    "open_flat_ha_wide": 724,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 0.78,
+    "flat3_share": 0.96,
+    "low_share": 0,
+    "crop_share": 0.85
+   },
+   "sgg": [
+    "안동시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.5334,
+     "lon": 128.4802,
+     "cells": 9,
+     "ha": 197,
+     "sgg": "안동시",
+     "slope_mean_pct": 0.98,
+     "elev_mean_m": 67.3,
+     "crop_share": 0.73,
+     "industrial": false,
+     "km": 2
+    },
+    {
+     "lat": 36.56,
+     "lon": 128.5365,
+     "cells": 7,
+     "ha": 171,
+     "sgg": "안동시",
+     "slope_mean_pct": 0.55,
+     "elev_mean_m": 74.7,
+     "crop_share": 0.98,
+     "industrial": false,
+     "km": 2.2
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "안동시. 5km 안 열린 평지 368ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-7a477d43",
+   "name": "반월",
+   "country": "KR",
+   "city": "안산시",
+   "sido": [
+    "경기도"
+   ],
+   "value": 215,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     280,
+     250,
+     240,
+     240,
+     225,
+     220,
+     215
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 안산시 단원구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 855,
+    "ind_flat_ha": 62,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [
+    "안산시"
+   ],
+   "industrial": [
+    "반월국가산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 37.3286,
+     "lon": 126.7804,
+     "cells": 2,
+     "ha": 31,
+     "sgg": "안산시",
+     "slope_mean_pct": 4.58,
+     "elev_mean_m": 7.1,
+     "crop_share": 0.67,
+     "industrial": true,
+     "km": 0.3
+    },
+    {
+     "lat": 37.3057,
+     "lon": 126.7355,
+     "cells": 1,
+     "ha": 18,
+     "sgg": "안산시",
+     "slope_mean_pct": 1.17,
+     "elev_mean_m": 2.1,
+     "crop_share": 0.05,
+     "industrial": true,
+     "km": 4.7
+    },
+    {
+     "lat": 37.3013,
+     "lon": 126.7468,
+     "cells": 1,
+     "ha": 13,
+     "sgg": "안산시",
+     "slope_mean_pct": 1.57,
+     "elev_mean_m": 1.7,
+     "crop_share": 0,
+     "industrial": true,
+     "km": 4.2
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "안산시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다, 산업용지에 걸친 빈 평지 62ha."
+  },
+  {
+   "id": "ss-baa39185",
+   "name": "원곡",
+   "country": "KR",
+   "city": "시흥시",
+   "sido": [
+    "경기도"
+   ],
+   "value": 215,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     280,
+     250,
+     240,
+     240,
+     225,
+     220,
+     215
+    ],
+    "kv23": [
+     71,
+     71,
+     70,
+     70,
+     66,
+     60,
+     55
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 시흥시",
+    "경기도 안산시 단원구"
+   ],
+   "land": {
+    "cells": 4,
+    "open_flat_ha": 88,
+    "open_flat_ha_wide": 634,
+    "ind_flat_ha": 12,
+    "slope_mean_pct": 1.3,
+    "flat3_share": 0.87,
+    "low_share": 0,
+    "crop_share": 0.63
+   },
+   "sgg": [
+    "시흥시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 37.3465,
+     "lon": 126.769,
+     "cells": 3,
+     "ha": 66,
+     "sgg": "시흥시",
+     "slope_mean_pct": 1.01,
+     "elev_mean_m": 4.8,
+     "crop_share": 0.69,
+     "industrial": false,
+     "km": 1.5
+    },
+    {
+     "lat": 37.3555,
+     "lon": 126.7576,
+     "cells": 2,
+     "ha": 34,
+     "sgg": "시흥시",
+     "slope_mean_pct": 2.2,
+     "elev_mean_m": 6.7,
+     "crop_share": 0.35,
+     "industrial": true,
+     "km": 3.3
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "시흥시. 5km 안 열린 평지 88ha, 산업용지에 걸친 빈 평지 12ha."
+  },
+  {
+   "id": "ss-b08cca9b",
+   "name": "자인",
+   "country": "KR",
+   "city": "경산시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 215,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     405,
+     215,
+     740,
+     695,
+     655,
+     600,
+     655
+    ],
+    "kv23": [
+     89,
+     81,
+     79,
+     71,
+     66,
+     61,
+     52
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 경산시"
+   ],
+   "land": {
+    "cells": 4,
+    "open_flat_ha": 88,
+    "open_flat_ha_wide": 271,
+    "ind_flat_ha": 27,
+    "slope_mean_pct": 1.53,
+    "flat3_share": 0.88,
+    "low_share": 0,
+    "crop_share": 0.85
+   },
+   "sgg": [
+    "경산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8137,
+     "lon": 128.8034,
+     "cells": 4,
+     "ha": 73,
+     "sgg": "경산시",
+     "slope_mean_pct": 2.11,
+     "elev_mean_m": 55.3,
+     "crop_share": 0.77,
+     "industrial": true,
+     "km": 3.6
+    },
+    {
+     "lat": 35.8272,
+     "lon": 128.8036,
+     "cells": 2,
+     "ha": 42,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.69,
+     "elev_mean_m": 50.5,
+     "crop_share": 0.86,
+     "industrial": false,
+     "km": 4.4
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경산시. 5km 안 열린 평지 88ha, 산업용지에 걸친 빈 평지 27ha."
+  },
+  {
+   "id": "ss-5f4c4809",
+   "name": "경산",
+   "country": "KR",
+   "city": "경산시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 210,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     390,
+     210,
+     635,
+     610,
+     580,
+     540,
+     405
+    ],
+    "kv23": [
+     105,
+     97,
+     91,
+     85,
+     78,
+     69,
+     59
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 경산시"
+   ],
+   "land": {
+    "cells": 19,
+    "open_flat_ha": 424,
+    "open_flat_ha_wide": 512,
+    "ind_flat_ha": 175,
+    "slope_mean_pct": 1.14,
+    "flat3_share": 0.97,
+    "low_share": 0,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "경산시"
+   ],
+   "industrial": [
+    "경산4일반산업단지",
+    "양산협업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.8858,
+     "lon": 128.799,
+     "cells": 9,
+     "ha": 200,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.03,
+     "elev_mean_m": 47,
+     "crop_share": 0.79,
+     "industrial": false,
+     "km": 2.9
+    },
+    {
+     "lat": 35.8407,
+     "lon": 128.8038,
+     "cells": 9,
+     "ha": 188,
+     "sgg": "경산시",
+     "slope_mean_pct": 1.72,
+     "elev_mean_m": 50.8,
+     "crop_share": 0.84,
+     "industrial": true,
+     "km": 3.1
+    },
+    {
+     "lat": 35.8945,
+     "lon": 128.8269,
+     "cells": 6,
+     "ha": 102,
+     "sgg": "경산시",
+     "slope_mean_pct": 2.2,
+     "elev_mean_m": 54,
+     "crop_share": 0.65,
+     "industrial": true,
+     "km": 2.2
+    },
+    {
+     "lat": 35.8589,
+     "lon": 128.7931,
+     "cells": 4,
+     "ha": 60,
+     "sgg": "경산시",
+     "slope_mean_pct": 2.26,
+     "elev_mean_m": 50.1,
+     "crop_share": 0.57,
+     "industrial": true,
+     "km": 3.9
+    },
+    {
+     "lat": 35.8539,
+     "lon": 128.8373,
+     "cells": 2,
+     "ha": 28,
+     "sgg": "경산시",
+     "slope_mean_pct": 6.66,
+     "elev_mean_m": 74.9,
+     "crop_share": 0.57,
+     "industrial": true,
+     "km": 2
+    }
+   ],
+   "cluster_count": 7,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경산시. 5km 안 열린 평지 424ha, 산업용지에 걸친 빈 평지 175ha."
+  },
+  {
+   "id": "ss-64ada749",
+   "name": "전주",
+   "country": "KR",
+   "city": "전주시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 210,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     400,
+     265,
+     390,
+     210,
+     400,
+     400,
+     280
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전북특별자치도 전주시 덕진구",
+    "전북특별자치도 전주시 완산구"
+   ],
+   "land": {
+    "cells": 24,
+    "open_flat_ha": 542,
+    "open_flat_ha_wide": 4012,
+    "ind_flat_ha": 73,
+    "slope_mean_pct": 1,
+    "flat3_share": 0.91,
+    "low_share": 0,
+    "crop_share": 0.88
+   },
+   "sgg": [
+    "전주시",
+    "완주군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8739,
+     "lon": 127.0209,
+     "cells": 7,
+     "ha": 164,
+     "sgg": "전주시",
+     "slope_mean_pct": 0.9,
+     "elev_mean_m": 7.3,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 4.3
+    },
+    {
+     "lat": 35.8876,
+     "lon": 127.0651,
+     "cells": 3,
+     "ha": 69,
+     "sgg": "전주시",
+     "slope_mean_pct": 1.08,
+     "elev_mean_m": 9,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 1.9
+    },
+    {
+     "lat": 35.9011,
+     "lon": 127.0817,
+     "cells": 3,
+     "ha": 62,
+     "sgg": "완주군",
+     "slope_mean_pct": 0.77,
+     "elev_mean_m": 9.8,
+     "crop_share": 0.79,
+     "industrial": false,
+     "km": 3.7
+    },
+    {
+     "lat": 35.8696,
+     "lon": 127.0874,
+     "cells": 3,
+     "ha": 62,
+     "sgg": "전주시",
+     "slope_mean_pct": 0.88,
+     "elev_mean_m": 13.3,
+     "crop_share": 0.83,
+     "industrial": true,
+     "km": 1.5
+    },
+    {
+     "lat": 35.8832,
+     "lon": 127.0984,
+     "cells": 2,
+     "ha": 47,
+     "sgg": "전주시",
+     "slope_mean_pct": 0.58,
+     "elev_mean_m": 11.3,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 3.2
+    }
+   ],
+   "cluster_count": 11,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전주시·완주군. 5km 안 열린 평지 542ha, 산업용지에 걸친 빈 평지 73ha."
+  },
+  {
+   "id": "ss-0fcc39f0",
+   "name": "당월",
+   "country": "KR",
+   "city": "울주군",
+   "sido": [
+    "울산광역시"
+   ],
+   "value": 205,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     245,
+     205,
+     215,
+     225,
+     230,
+     225,
+     230
+    ],
+    "kv23": [
+     123,
+     123,
+     123,
+     122,
+     122,
+     122,
+     121
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "울산광역시 울주군"
+   ],
+   "land": {
+    "cells": 4,
+    "open_flat_ha": 87,
+    "open_flat_ha_wide": 87,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.44,
+    "flat3_share": 0.91,
+    "low_share": 0.24,
+    "crop_share": 0.63
+   },
+   "sgg": [
+    "울주군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.4152,
+     "lon": 129.2925,
+     "cells": 3,
+     "ha": 66,
+     "sgg": "울주군",
+     "slope_mean_pct": 1.8,
+     "elev_mean_m": 4.6,
+     "crop_share": 0.83,
+     "industrial": false,
+     "km": 3.5
+    },
+    {
+     "lat": 35.4007,
+     "lon": 129.3583,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "울주군",
+     "slope_mean_pct": 0.31,
+     "elev_mean_m": 0,
+     "crop_share": 0,
+     "industrial": false,
+     "km": 2.4
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "울주군. 5km 안 열린 평지 87ha."
+  },
+  {
+   "id": "ss-48aec040",
+   "name": "금암",
+   "country": "KR",
+   "city": "화성시",
+   "sido": [
+    "경기도"
+   ],
+   "value": 200,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200
+    ],
+    "kv23": [
+     119,
+     118,
+     118,
+     115,
+     113,
+     130,
+     129
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "오산시 금암동(세마동 행정복지센터)의 중심(추정). 한전ON 의 오산시 조회에 이 변전소가 나온다",
+   "serves": [
+    "경기도 오산시"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 109,
+    "open_flat_ha_wide": 805,
+    "ind_flat_ha": 90,
+    "slope_mean_pct": 1.41,
+    "flat3_share": 0.88,
+    "low_share": 0,
+    "crop_share": 0.85
+   },
+   "sgg": [
+    "화성시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 37.2262,
+     "lon": 127.0294,
+     "cells": 6,
+     "ha": 108,
+     "sgg": "화성시",
+     "slope_mean_pct": 1.86,
+     "elev_mean_m": 21.7,
+     "crop_share": 0.7,
+     "industrial": true,
+     "km": 3.7
+    },
+    {
+     "lat": 37.1719,
+     "lon": 126.9903,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "화성시",
+     "slope_mean_pct": 1.46,
+     "elev_mean_m": 13.5,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 4.7
+    },
+    {
+     "lat": 37.1584,
+     "lon": 127.0016,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "화성시",
+     "slope_mean_pct": 1.68,
+     "elev_mean_m": 14.4,
+     "crop_share": 0.87,
+     "industrial": false,
+     "km": 4.8
+    },
+    {
+     "lat": 37.2081,
+     "lon": 127.0239,
+     "cells": 1,
+     "ha": 12,
+     "sgg": "화성시",
+     "slope_mean_pct": 4.77,
+     "elev_mean_m": 18.9,
+     "crop_share": 0.51,
+     "industrial": true,
+     "km": 2.7
+    },
+    {
+     "lat": 37.1858,
+     "lon": 127.0803,
+     "cells": 1,
+     "ha": 12,
+     "sgg": "화성시",
+     "slope_mean_pct": 4.12,
+     "elev_mean_m": 31.2,
+     "crop_share": 0.19,
+     "industrial": true,
+     "km": 3.5
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "화성시. 5km 안 열린 평지 109ha, 산업용지에 걸친 빈 평지 90ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-85c009c4",
+   "name": "벌교",
+   "country": "KR",
+   "city": "보성군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 200,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     200,
+     200,
+     200,
+     200,
+     200,
+     200,
+     200
+    ],
+    "kv23": [
+     127,
+     126,
+     125,
+     125,
+     124,
+     124,
+     123
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 고흥군",
+    "전남광주통합특별시 보성군"
+   ],
+   "land": {
+    "cells": 35,
+    "open_flat_ha": 799,
+    "open_flat_ha_wide": 1682,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.39,
+    "flat3_share": 0.92,
+    "low_share": 0.11,
+    "crop_share": 0.9
+   },
+   "sgg": [
+    "보성군",
+    "순천시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 34.8783,
+     "lon": 127.3331,
+     "cells": 31,
+     "ha": 709,
+     "sgg": "보성군",
+     "slope_mean_pct": 1.43,
+     "elev_mean_m": 12.6,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 0.4
+    },
+    {
+     "lat": 34.8378,
+     "lon": 127.366,
+     "cells": 3,
+     "ha": 70,
+     "sgg": "보성군",
+     "slope_mean_pct": 0.85,
+     "elev_mean_m": 1.9,
+     "crop_share": 0.91,
+     "industrial": false,
+     "km": 3.5
+    },
+    {
+     "lat": 34.8378,
+     "lon": 127.3496,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "보성군",
+     "slope_mean_pct": 1.81,
+     "elev_mean_m": 2.6,
+     "crop_share": 0.81,
+     "industrial": false,
+     "km": 2.5
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "보성군·순천시. 5km 안 열린 평지 799ha."
+  },
+  {
+   "id": "ss-a137ccc7",
+   "name": "탄소(SA)",
+   "country": "KR",
+   "city": "전주시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 190,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     610,
+     245,
+     345,
+     190,
+     520,
+     470,
+     260
+    ],
+    "kv23": [
+     119,
+     118,
+     117,
+     117,
+     116,
+     115,
+     115
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "전주시 덕진구 팔복동의 중심(추정). 한전ON 의 전주시 덕진구 조회에 이 변전소가 나온다",
+   "serves": [
+    "전북특별자치도 전주시 덕진구"
+   ],
+   "land": {
+    "cells": 11,
+    "open_flat_ha": 250,
+    "open_flat_ha_wide": 1195,
+    "ind_flat_ha": 34,
+    "slope_mean_pct": 1.1,
+    "flat3_share": 0.95,
+    "low_share": 0,
+    "crop_share": 0.86
+   },
+   "sgg": [
+    "전주시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8922,
+     "lon": 127.115,
+     "cells": 7,
+     "ha": 162,
+     "sgg": "전주시",
+     "slope_mean_pct": 1.05,
+     "elev_mean_m": 15.6,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 3.8
+    },
+    {
+     "lat": 35.8696,
+     "lon": 127.0985,
+     "cells": 3,
+     "ha": 55,
+     "sgg": "전주시",
+     "slope_mean_pct": 1.35,
+     "elev_mean_m": 13.7,
+     "crop_share": 0.64,
+     "industrial": true,
+     "km": 1.7
+    },
+    {
+     "lat": 35.8923,
+     "lon": 127.1316,
+     "cells": 1,
+     "ha": 24,
+     "sgg": "전주시",
+     "slope_mean_pct": 1.24,
+     "elev_mean_m": 18.6,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 4.9
+    },
+    {
+     "lat": 35.8788,
+     "lon": 127.1483,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "전주시",
+     "slope_mean_pct": 1.01,
+     "elev_mean_m": 24.9,
+     "crop_share": 0.84,
+     "industrial": false,
+     "km": 4.7
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전주시. 5km 안 열린 평지 250ha, 산업용지에 걸친 빈 평지 34ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-847826c7",
+   "name": "안계",
+   "country": "KR",
+   "city": "의성군",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 185,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     245,
+     185,
+     215,
+     240,
+     245,
+     255,
+     265
+    ],
+    "kv23": [
+     132,
+     132,
+     131,
+     131,
+     130,
+     130,
+     129
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 의성군"
+   ],
+   "land": {
+    "cells": 21,
+    "open_flat_ha": 486,
+    "open_flat_ha_wide": 1495,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.3,
+    "flat3_share": 0.9,
+    "low_share": 0,
+    "crop_share": 0.94
+   },
+   "sgg": [
+    "의성군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.367,
+     "lon": 128.4391,
+     "cells": 15,
+     "ha": 354,
+     "sgg": "의성군",
+     "slope_mean_pct": 0.93,
+     "elev_mean_m": 47.8,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 3.1
+    },
+    {
+     "lat": 36.3533,
+     "lon": 128.4557,
+     "cells": 6,
+     "ha": 132,
+     "sgg": "의성군",
+     "slope_mean_pct": 2.27,
+     "elev_mean_m": 52.1,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 2.2
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "의성군. 5km 안 열린 평지 486ha."
+  },
+  {
+   "id": "ss-cdc7fc68",
+   "name": "단양",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "충청북도"
+   ],
+   "value": 180,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     180,
+     190,
+     205,
+     215,
+     235,
+     250,
+     255
+    ],
+    "kv23": [
+     27,
+     25,
+     23,
+     21,
+     19,
+     17,
+     15
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청북도 단양군"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "충청북도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-90bac12f",
+   "name": "북충주",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "충청북도"
+   ],
+   "value": 180,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     675,
+     485,
+     405,
+     180,
+     330,
+     480,
+     420
+    ],
+    "kv23": [
+     109,
+     100,
+     90,
+     81,
+     63,
+     45,
+     44
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청북도 충주시"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 132,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "충청북도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-40f0afb1",
+   "name": "신내",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "서울특별시"
+   ],
+   "value": 170,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     215,
+     170,
+     245,
+     225,
+     230,
+     235,
+     200
+    ],
+    "kv23": [
+     13,
+     6,
+     4,
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "서울특별시 중랑구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "서울특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-111b68e6",
+   "name": "양북",
+   "country": "KR",
+   "city": "경주시",
+   "sido": [
+    "경상북도"
+   ],
+   "value": 170,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     205,
+     170,
+     175,
+     320,
+     315,
+     315,
+     315
+    ],
+    "kv23": [
+     123,
+     122,
+     121,
+     120,
+     120,
+     119,
+     118
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상북도 경주시"
+   ],
+   "land": {
+    "cells": 3,
+    "open_flat_ha": 66,
+    "open_flat_ha_wide": 66,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.55,
+    "flat3_share": 0.86,
+    "low_share": 0,
+    "crop_share": 0.7
+   },
+   "sgg": [
+    "경주시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.7734,
+     "lon": 129.4499,
+     "cells": 2,
+     "ha": 44,
+     "sgg": "경주시",
+     "slope_mean_pct": 1.54,
+     "elev_mean_m": 22.1,
+     "crop_share": 0.75,
+     "industrial": false,
+     "km": 0.3
+    },
+    {
+     "lat": 35.7506,
+     "lon": 129.4659,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "경주시",
+     "slope_mean_pct": 1.58,
+     "elev_mean_m": 9.3,
+     "crop_share": 0.58,
+     "industrial": false,
+     "km": 2.7
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "경주시. 5km 안 열린 평지 66ha."
+  },
+  {
+   "id": "ss-b4b11f5c",
+   "name": "상봉",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "서울특별시"
+   ],
+   "value": 165,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     210,
+     165,
+     280,
+     255,
+     260,
+     265,
+     225
+    ],
+    "kv23": [
+     92,
+     91,
+     91,
+     90,
+     90,
+     89,
+     82
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "서울특별시 중랑구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "서울특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-49a8b82d",
+   "name": "제천",
+   "country": "KR",
+   "city": "제천시",
+   "sido": [
+    "충청북도"
+   ],
+   "value": 165,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     165,
+     165,
+     180,
+     185,
+     210,
+     440,
+     440
+    ],
+    "kv23": [
+     29,
+     25,
+     22,
+     20,
+     17,
+     14,
+     12
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "충청북도 제천시"
+   ],
+   "land": {
+    "cells": 5,
+    "open_flat_ha": 118,
+    "open_flat_ha_wide": 118,
+    "ind_flat_ha": 31,
+    "slope_mean_pct": 2.77,
+    "flat3_share": 0.77,
+    "low_share": 0,
+    "crop_share": 0.92
+   },
+   "sgg": [
+    "제천시"
+   ],
+   "industrial": [
+    "제천제2일반산업단지",
+    "제천일반산업단지"
+   ],
+   "clusters": [
+    {
+     "lat": 37.1574,
+     "lon": 128.2067,
+     "cells": 5,
+     "ha": 118,
+     "sgg": "제천시",
+     "slope_mean_pct": 2.77,
+     "elev_mean_m": 287.8,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 0.5
+    },
+    {
+     "lat": 37.1531,
+     "lon": 128.1616,
+     "cells": 2,
+     "ha": 31,
+     "sgg": "제천시",
+     "slope_mean_pct": 3.97,
+     "elev_mean_m": 264.9,
+     "crop_share": 0.58,
+     "industrial": true,
+     "km": 4.5
+    }
+   ],
+   "cluster_count": 2,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "제천시. 5km 안 열린 평지 118ha, 산업용지에 걸친 빈 평지 31ha."
+  },
+  {
+   "id": "ss-ebf18e0a",
+   "name": "남안산",
+   "country": "KR",
+   "city": "화성시",
+   "sido": [
+    "경기도"
+   ],
+   "value": 150,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경기도 안산시 상록구"
+   ],
+   "land": {
+    "cells": 21,
+    "open_flat_ha": 499,
+    "open_flat_ha_wide": 1422,
+    "ind_flat_ha": 55,
+    "slope_mean_pct": 0.98,
+    "flat3_share": 0.97,
+    "low_share": 0.74,
+    "crop_share": 0.12
+   },
+   "sgg": [
+    "화성시",
+    "안산시"
+   ],
+   "industrial": [
+    "경기테크노파크"
+   ],
+   "clusters": [
+    {
+     "lat": 37.2791,
+     "lon": 126.7922,
+     "cells": 18,
+     "ha": 424,
+     "sgg": "화성시",
+     "slope_mean_pct": 0.87,
+     "elev_mean_m": 1.9,
+     "crop_share": 0.01,
+     "industrial": true,
+     "km": 1.8
+    },
+    {
+     "lat": 37.2659,
+     "lon": 126.8487,
+     "cells": 3,
+     "ha": 63,
+     "sgg": "화성시",
+     "slope_mean_pct": 2.07,
+     "elev_mean_m": 4.3,
+     "crop_share": 0.57,
+     "industrial": false,
+     "km": 4.5
+    },
+    {
+     "lat": 37.2928,
+     "lon": 126.8259,
+     "cells": 3,
+     "ha": 44,
+     "sgg": "안산시",
+     "slope_mean_pct": 2.63,
+     "elev_mean_m": 8.6,
+     "crop_share": 0.12,
+     "industrial": true,
+     "km": 0.9
+    },
+    {
+     "lat": 37.2749,
+     "lon": 126.8542,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "안산시",
+     "slope_mean_pct": 0.49,
+     "elev_mean_m": 3.7,
+     "crop_share": 0.9,
+     "industrial": false,
+     "km": 4.1
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "화성시·안산시. 5km 안 열린 평지 499ha, 산업용지에 걸친 빈 평지 55ha."
+  },
+  {
+   "id": "ss-d9184406",
+   "name": "서군산",
+   "country": "KR",
+   "city": "군산시",
+   "sido": [
+    "전북특별자치도"
+   ],
+   "value": 150,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     370,
+     440,
+     500,
+     600,
+     670,
+     170,
+     150
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "군산시 소룡동의 중심(추정). 한전ON 의 군산시 조회에 이 변전소가 나온다",
+   "serves": [
+    "전북특별자치도 군산시"
+   ],
+   "land": {
+    "cells": 32,
+    "open_flat_ha": 731,
+    "open_flat_ha_wide": 2987,
+    "ind_flat_ha": 358,
+    "slope_mean_pct": 0.64,
+    "flat3_share": 0.97,
+    "low_share": 0.13,
+    "crop_share": 0.88
+   },
+   "sgg": [
+    "군산시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.9575,
+     "lon": 126.6489,
+     "cells": 40,
+     "ha": 832,
+     "sgg": "군산시",
+     "slope_mean_pct": 0.88,
+     "elev_mean_m": 3.6,
+     "crop_share": 0.85,
+     "industrial": true,
+     "km": 1
+    },
+    {
+     "lat": 35.9352,
+     "lon": 126.6824,
+     "cells": 3,
+     "ha": 55,
+     "sgg": "군산시",
+     "slope_mean_pct": 2.47,
+     "elev_mean_m": 5.5,
+     "crop_share": 0.79,
+     "industrial": true,
+     "km": 4.4
+    },
+    {
+     "lat": 35.9892,
+     "lon": 126.6818,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "군산시",
+     "slope_mean_pct": 0.71,
+     "elev_mean_m": 5.3,
+     "crop_share": 0.27,
+     "industrial": false,
+     "km": 1.6
+    }
+   ],
+   "cluster_count": 3,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "군산시. 5km 안 열린 평지 731ha, 산업용지에 걸친 빈 평지 358ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-6e725b39",
+   "name": "노변",
+   "country": "KR",
+   "city": "수성구",
+   "sido": [
+    "대구광역시"
+   ],
+   "value": 145,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     145,
+     200,
+     145,
+     200,
+     230,
+     225,
+     165
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "대구광역시 수성구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 13,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [
+    "수성구"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.8374,
+     "lon": 128.6875,
+     "cells": 1,
+     "ha": 13,
+     "sgg": "수성구",
+     "slope_mean_pct": 3.96,
+     "elev_mean_m": 73.9,
+     "crop_share": 0.23,
+     "industrial": true,
+     "km": 0.9
+    }
+   ],
+   "cluster_count": 1,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "수성구. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다, 산업용지에 걸친 빈 평지 13ha."
+  },
+  {
+   "id": "ss-126d42c1",
+   "name": "수완",
+   "country": "KR",
+   "city": "장성군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 145,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     415,
+     145,
+     205,
+     425,
+     365,
+     445,
+     445
+    ],
+    "kv23": [
+     0,
+     61,
+     60,
+     58,
+     57,
+     55,
+     54
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "광산구 수완동의 중심(추정). 한전ON 의 광산구 조회에 이 변전소가 나온다",
+   "serves": [
+    "전남광주통합특별시 광산구"
+   ],
+   "land": {
+    "cells": 7,
+    "open_flat_ha": 152,
+    "open_flat_ha_wide": 984,
+    "ind_flat_ha": 125,
+    "slope_mean_pct": 1.21,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.83
+   },
+   "sgg": [
+    "장성군",
+    "광산구",
+    "서구",
+    "북구"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.2281,
+     "lon": 126.8049,
+     "cells": 8,
+     "ha": 161,
+     "sgg": "장성군",
+     "slope_mean_pct": 1.57,
+     "elev_mean_m": 27.2,
+     "crop_share": 0.8,
+     "industrial": true,
+     "km": 3
+    },
+    {
+     "lat": 35.1743,
+     "lon": 126.8438,
+     "cells": 4,
+     "ha": 63,
+     "sgg": "서구",
+     "slope_mean_pct": 1.82,
+     "elev_mean_m": 17.3,
+     "crop_share": 0.55,
+     "industrial": true,
+     "km": 2.6
+    },
+    {
+     "lat": 35.2014,
+     "lon": 126.8546,
+     "cells": 2,
+     "ha": 22,
+     "sgg": "광산구",
+     "slope_mean_pct": 2.75,
+     "elev_mean_m": 20,
+     "crop_share": 0.29,
+     "industrial": true,
+     "km": 3.2
+    },
+    {
+     "lat": 35.2194,
+     "lon": 126.8599,
+     "cells": 2,
+     "ha": 21,
+     "sgg": "북구",
+     "slope_mean_pct": 3.7,
+     "elev_mean_m": 24.2,
+     "crop_share": 0.29,
+     "industrial": true,
+     "km": 4.6
+    },
+    {
+     "lat": 35.2238,
+     "lon": 126.8434,
+     "cells": 1,
+     "ha": 11,
+     "sgg": "광산구",
+     "slope_mean_pct": 1.92,
+     "elev_mean_m": 28.9,
+     "crop_share": 0.27,
+     "industrial": true,
+     "km": 4
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "장성군·광산구·서구·북구. 5km 안 열린 평지 152ha, 산업용지에 걸친 빈 평지 125ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-c2c4d92c",
+   "name": "신송산",
+   "country": "KR",
+   "city": "당진시",
+   "sido": [
+    "충청남도"
+   ],
+   "value": 140,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     140,
+     140,
+     160,
+     280,
+     285,
+     280,
+     285
+    ],
+    "kv23": [
+     149,
+     147,
+     147,
+     145,
+     141,
+     137,
+     133
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "당진시 송산면의 중심(추정). 한전ON 의 당진시 조회에 이 변전소가 나온다",
+   "serves": [
+    "충청남도 당진시"
+   ],
+   "land": {
+    "cells": 56,
+    "open_flat_ha": 1310,
+    "open_flat_ha_wide": 2813,
+    "ind_flat_ha": 34,
+    "slope_mean_pct": 1.06,
+    "flat3_share": 0.93,
+    "low_share": 0.64,
+    "crop_share": 0.9
+   },
+   "sgg": [
+    "당진시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.9626,
+     "lon": 126.6491,
+     "cells": 39,
+     "ha": 892,
+     "sgg": "당진시",
+     "slope_mean_pct": 1.13,
+     "elev_mean_m": 2.4,
+     "crop_share": 0.89,
+     "industrial": true,
+     "km": 2.2
+    },
+    {
+     "lat": 36.9586,
+     "lon": 126.7165,
+     "cells": 15,
+     "ha": 345,
+     "sgg": "당진시",
+     "slope_mean_pct": 1.08,
+     "elev_mean_m": 2.9,
+     "crop_share": 0.86,
+     "industrial": false,
+     "km": 2.9
+    },
+    {
+     "lat": 36.9761,
+     "lon": 126.6433,
+     "cells": 2,
+     "ha": 49,
+     "sgg": "당진시",
+     "slope_mean_pct": 0.56,
+     "elev_mean_m": 0.3,
+     "crop_share": 0.97,
+     "industrial": false,
+     "km": 4.8
+    },
+    {
+     "lat": 36.9447,
+     "lon": 126.6661,
+     "cells": 1,
+     "ha": 25,
+     "sgg": "당진시",
+     "slope_mean_pct": 1.21,
+     "elev_mean_m": 4.3,
+     "crop_share": 1.05,
+     "industrial": false,
+     "km": 1.1
+    },
+    {
+     "lat": 36.9361,
+     "lon": 126.7167,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "당진시",
+     "slope_mean_pct": 2.42,
+     "elev_mean_m": 5.2,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 3.5
+    }
+   ],
+   "cluster_count": 6,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "당진시. 5km 안 열린 평지 1310ha, 산업용지에 걸친 빈 평지 34ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-fe0d392e",
+   "name": "산하",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "울산광역시"
+   ],
+   "value": 135,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     735,
+     140,
+     135,
+     560,
+     565,
+     480,
+     400
+    ],
+    "kv23": [
+     149,
+     139,
+     135,
+     138,
+     138,
+     138,
+     138
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "북구 산하동의 중심(추정). 한전ON 의 북구 조회에 이 변전소가 나온다",
+   "serves": [
+    "울산광역시 동구",
+    "울산광역시 북구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 63,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "울산광역시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-43fb7ab2",
+   "name": "구룡(>구룡SA로 이관)",
+   "country": "KR",
+   "city": "함안군",
+   "sido": [
+    "경상남도"
+   ],
+   "value": 130,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     130,
+     130,
+     130,
+     130,
+     130,
+     130,
+     130
+    ],
+    "kv23": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상남도 의령군"
+   ],
+   "land": {
+    "cells": 16,
+    "open_flat_ha": 370,
+    "open_flat_ha_wide": 850,
+    "ind_flat_ha": 78,
+    "slope_mean_pct": 1.08,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.85
+   },
+   "sgg": [
+    "함안군",
+    "의령군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.304,
+     "lon": 128.3167,
+     "cells": 12,
+     "ha": 274,
+     "sgg": "함안군",
+     "slope_mean_pct": 1.28,
+     "elev_mean_m": 10.9,
+     "crop_share": 0.87,
+     "industrial": true,
+     "km": 2.1
+    },
+    {
+     "lat": 35.3311,
+     "lon": 128.3115,
+     "cells": 3,
+     "ha": 63,
+     "sgg": "의령군",
+     "slope_mean_pct": 1.99,
+     "elev_mean_m": 11.9,
+     "crop_share": 0.8,
+     "industrial": true,
+     "km": 2.8
+    },
+    {
+     "lat": 35.3222,
+     "lon": 128.2949,
+     "cells": 2,
+     "ha": 45,
+     "sgg": "의령군",
+     "slope_mean_pct": 1.78,
+     "elev_mean_m": 12.4,
+     "crop_share": 0.81,
+     "industrial": false,
+     "km": 1.5
+    },
+    {
+     "lat": 35.3178,
+     "lon": 128.2728,
+     "cells": 2,
+     "ha": 24,
+     "sgg": "의령군",
+     "slope_mean_pct": 3.96,
+     "elev_mean_m": 14.9,
+     "crop_share": 0.34,
+     "industrial": true,
+     "km": 0.3
+    },
+    {
+     "lat": 35.2861,
+     "lon": 128.2945,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "의령군",
+     "slope_mean_pct": 1.46,
+     "elev_mean_m": 13.8,
+     "crop_share": 0.69,
+     "industrial": false,
+     "km": 3.5
+    }
+   ],
+   "cluster_count": 6,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "함안군·의령군. 5km 안 열린 평지 370ha, 산업용지에 걸친 빈 평지 78ha."
+  },
+  {
+   "id": "ss-23db0f58",
+   "name": "삼척",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "강원특별자치도"
+   ],
+   "value": 130,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     355,
+     290,
+     285,
+     130,
+     215,
+     180,
+     195
+    ],
+    "kv23": [
+     94,
+     93,
+     92,
+     91,
+     90,
+     90,
+     89
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "강원특별자치도 삼척시"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 21,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "강원특별자치도. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-34c0bc6a",
+   "name": "중계",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "서울특별시"
+   ],
+   "value": 125,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     140,
+     125,
+     275,
+     255,
+     315,
+     315,
+     315
+    ],
+    "kv23": [
+     76,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "서울특별시 노원구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 22,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "서울특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-988c7d07",
+   "name": "합천",
+   "country": "KR",
+   "city": "합천군",
+   "sido": [
+    "경상남도"
+   ],
+   "value": 125,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     125,
+     140,
+     155,
+     150,
+     180,
+     190,
+     305
+    ],
+    "kv23": [
+     45,
+     43,
+     42,
+     41,
+     40,
+     39,
+     38
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상남도 합천군"
+   ],
+   "land": {
+    "cells": 6,
+    "open_flat_ha": 124,
+    "open_flat_ha_wide": 553,
+    "ind_flat_ha": 35,
+    "slope_mean_pct": 3.31,
+    "flat3_share": 0.83,
+    "low_share": 0,
+    "crop_share": 0.81
+   },
+   "sgg": [
+    "합천군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.5799,
+     "lon": 128.176,
+     "cells": 2,
+     "ha": 35,
+     "sgg": "합천군",
+     "slope_mean_pct": 2.02,
+     "elev_mean_m": 29.8,
+     "crop_share": 0.72,
+     "industrial": true,
+     "km": 0.9
+    },
+    {
+     "lat": 35.5796,
+     "lon": 128.2202,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "합천군",
+     "slope_mean_pct": 3.02,
+     "elev_mean_m": 23,
+     "crop_share": 0.89,
+     "industrial": false,
+     "km": 4.9
+    },
+    {
+     "lat": 35.5708,
+     "lon": 128.198,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "합천군",
+     "slope_mean_pct": 4.82,
+     "elev_mean_m": 24,
+     "crop_share": 0.66,
+     "industrial": false,
+     "km": 3.1
+    },
+    {
+     "lat": 35.5531,
+     "lon": 128.1372,
+     "cells": 1,
+     "ha": 21,
+     "sgg": "합천군",
+     "slope_mean_pct": 3.88,
+     "elev_mean_m": 47.3,
+     "crop_share": 0.96,
+     "industrial": false,
+     "km": 4.1
+    },
+    {
+     "lat": 35.5888,
+     "lon": 128.1927,
+     "cells": 1,
+     "ha": 20,
+     "sgg": "합천군",
+     "slope_mean_pct": 1.46,
+     "elev_mean_m": 24.3,
+     "crop_share": 0.68,
+     "industrial": false,
+     "km": 2.5
+    }
+   ],
+   "cluster_count": 6,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "합천군. 5km 안 열린 평지 124ha, 산업용지에 걸친 빈 평지 35ha."
+  },
+  {
+   "id": "ss-20713fc8",
+   "name": "소태",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 120,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     120,
+     120,
+     120,
+     120,
+     120,
+     120,
+     120
+    ],
+    "kv23": [
+     106,
+     105,
+     104,
+     103,
+     102,
+     101,
+     100
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "동구 소태동의 중심(추정). 한전ON 의 동구 조회에 이 변전소가 나온다",
+   "serves": [
+    "전남광주통합특별시 남구",
+    "전남광주통합특별시 동구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 0,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전남광주통합특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-89b13550",
+   "name": "함양",
+   "country": "KR",
+   "city": "함양군",
+   "sido": [
+    "경상남도"
+   ],
+   "value": 120,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     120,
+     135,
+     160,
+     170,
+     135,
+     135,
+     190
+    ],
+    "kv23": [
+     108,
+     107,
+     105,
+     104,
+     103,
+     102,
+     100
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "경상남도 함양군"
+   ],
+   "land": {
+    "cells": 8,
+    "open_flat_ha": 174,
+    "open_flat_ha_wide": 237,
+    "ind_flat_ha": 46,
+    "slope_mean_pct": 1.76,
+    "flat3_share": 0.85,
+    "low_share": 0,
+    "crop_share": 0.8
+   },
+   "sgg": [
+    "함양군"
+   ],
+   "industrial": [
+    "이은농공단지",
+    "함양수동농공단지"
+   ],
+   "clusters": [
+    {
+     "lat": 35.5139,
+     "lon": 127.7399,
+     "cells": 6,
+     "ha": 105,
+     "sgg": "함양군",
+     "slope_mean_pct": 3.42,
+     "elev_mean_m": 157.9,
+     "crop_share": 0.68,
+     "industrial": true,
+     "km": 3.4
+    },
+    {
+     "lat": 35.5544,
+     "lon": 127.7786,
+     "cells": 2,
+     "ha": 41,
+     "sgg": "함양군",
+     "slope_mean_pct": 2.06,
+     "elev_mean_m": 144.7,
+     "crop_share": 0.75,
+     "industrial": false,
+     "km": 2.2
+    },
+    {
+     "lat": 35.5138,
+     "lon": 127.7785,
+     "cells": 2,
+     "ha": 41,
+     "sgg": "함양군",
+     "slope_mean_pct": 2.14,
+     "elev_mean_m": 132.9,
+     "crop_share": 0.73,
+     "industrial": false,
+     "km": 1.5
+    },
+    {
+     "lat": 35.5229,
+     "lon": 127.7675,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "함양군",
+     "slope_mean_pct": 1.87,
+     "elev_mean_m": 141.1,
+     "crop_share": 0.77,
+     "industrial": false,
+     "km": 1
+    },
+    {
+     "lat": 35.5274,
+     "lon": 127.784,
+     "cells": 1,
+     "ha": 10,
+     "sgg": "함양군",
+     "slope_mean_pct": 11.91,
+     "elev_mean_m": 146.8,
+     "crop_share": 0.46,
+     "industrial": true,
+     "km": 0.9
+    }
+   ],
+   "cluster_count": 5,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "함양군. 5km 안 열린 평지 174ha, 산업용지에 걸친 빈 평지 46ha."
+  },
+  {
+   "id": "ss-fad58c61",
+   "name": "북현덕",
+   "country": "KR",
+   "city": "평택시",
+   "sido": [
+    "경기도"
+   ],
+   "value": 112,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     118,
+     112,
+     250,
+     250,
+     250,
+     250,
+     250
+    ],
+    "kv23": [
+     0,
+     0,
+     137,
+     131,
+     124,
+     118,
+     112
+    ]
+   },
+   "planned": false,
+   "loc": "estimate",
+   "loc_note": "평택시 현덕면의 중심(추정). 한전ON 의 평택시 조회에 이 변전소가 나온다",
+   "serves": [
+    "경기도 평택시"
+   ],
+   "land": {
+    "cells": 46,
+    "open_flat_ha": 1055,
+    "open_flat_ha_wide": 3888,
+    "ind_flat_ha": 80,
+    "slope_mean_pct": 1.23,
+    "flat3_share": 0.9,
+    "low_share": 0.18,
+    "crop_share": 0.77
+   },
+   "sgg": [
+    "평택시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 36.9463,
+     "lon": 126.9356,
+     "cells": 17,
+     "ha": 391,
+     "sgg": "평택시",
+     "slope_mean_pct": 1.26,
+     "elev_mean_m": 6.6,
+     "crop_share": 0.87,
+     "industrial": false,
+     "km": 0.3
+    },
+    {
+     "lat": 36.9326,
+     "lon": 126.8908,
+     "cells": 14,
+     "ha": 330,
+     "sgg": "평택시",
+     "slope_mean_pct": 0.82,
+     "elev_mean_m": 3.5,
+     "crop_share": 0.49,
+     "industrial": false,
+     "km": 2.4
+    },
+    {
+     "lat": 36.969,
+     "lon": 126.9636,
+     "cells": 11,
+     "ha": 252,
+     "sgg": "평택시",
+     "slope_mean_pct": 1.28,
+     "elev_mean_m": 5,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 3.3
+    },
+    {
+     "lat": 36.955,
+     "lon": 126.8738,
+     "cells": 3,
+     "ha": 44,
+     "sgg": "평택시",
+     "slope_mean_pct": 4.45,
+     "elev_mean_m": 8.9,
+     "crop_share": 0.41,
+     "industrial": true,
+     "km": 4.5
+    },
+    {
+     "lat": 36.9687,
+     "lon": 126.913,
+     "cells": 2,
+     "ha": 41,
+     "sgg": "평택시",
+     "slope_mean_pct": 2.44,
+     "elev_mean_m": 7.7,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 2
+    }
+   ],
+   "cluster_count": 9,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "평택시. 5km 안 열린 평지 1055ha, 산업용지에 걸친 빈 평지 80ha. 변전소 위치는 추정이다."
+  },
+  {
+   "id": "ss-2a22fd11",
+   "name": "구례",
+   "country": "KR",
+   "city": "구례군",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 108,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     180,
+     108,
+     180,
+     180,
+     180,
+     180,
+     180
+    ],
+    "kv23": [
+     117,
+     111,
+     110,
+     110,
+     109,
+     108,
+     108
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 구례군",
+    "전남광주통합특별시 순천시"
+   ],
+   "land": {
+    "cells": 13,
+    "open_flat_ha": 298,
+    "open_flat_ha_wide": 647,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 2.22,
+    "flat3_share": 0.8,
+    "low_share": 0,
+    "crop_share": 0.92
+   },
+   "sgg": [
+    "구례군"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.2076,
+     "lon": 127.4973,
+     "cells": 4,
+     "ha": 94,
+     "sgg": "구례군",
+     "slope_mean_pct": 1.84,
+     "elev_mean_m": 26.6,
+     "crop_share": 0.93,
+     "industrial": false,
+     "km": 3.3
+    },
+    {
+     "lat": 35.2256,
+     "lon": 127.4808,
+     "cells": 4,
+     "ha": 94,
+     "sgg": "구례군",
+     "slope_mean_pct": 2.86,
+     "elev_mean_m": 54.2,
+     "crop_share": 0.94,
+     "industrial": false,
+     "km": 3.2
+    },
+    {
+     "lat": 35.2346,
+     "lon": 127.4533,
+     "cells": 4,
+     "ha": 88,
+     "sgg": "구례군",
+     "slope_mean_pct": 1.98,
+     "elev_mean_m": 40.5,
+     "crop_share": 0.88,
+     "industrial": false,
+     "km": 3.9
+    },
+    {
+     "lat": 35.1941,
+     "lon": 127.5137,
+     "cells": 1,
+     "ha": 23,
+     "sgg": "구례군",
+     "slope_mean_pct": 2.05,
+     "elev_mean_m": 28.7,
+     "crop_share": 0.95,
+     "industrial": false,
+     "km": 5
+    }
+   ],
+   "cluster_count": 4,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "구례군. 5km 안 열린 평지 298ha."
+  },
+  {
+   "id": "ss-04751e57",
+   "name": "금천",
+   "country": "KR",
+   "city": "나주시",
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 100,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100
+    ],
+    "kv23": [
+     75,
+     74,
+     73,
+     71,
+     70,
+     69,
+     67
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 나주시",
+    "전남광주통합특별시 남구"
+   ],
+   "land": {
+    "cells": 21,
+    "open_flat_ha": 481,
+    "open_flat_ha_wide": 1663,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": 1.18,
+    "flat3_share": 0.92,
+    "low_share": 0,
+    "crop_share": 0.87
+   },
+   "sgg": [
+    "나주시"
+   ],
+   "industrial": [],
+   "clusters": [
+    {
+     "lat": 35.0069,
+     "lon": 126.752,
+     "cells": 8,
+     "ha": 194,
+     "sgg": "나주시",
+     "slope_mean_pct": 0.88,
+     "elev_mean_m": 7.5,
+     "crop_share": 0.92,
+     "industrial": false,
+     "km": 3.9
+    },
+    {
+     "lat": 35.0299,
+     "lon": 126.8231,
+     "cells": 6,
+     "ha": 135,
+     "sgg": "나주시",
+     "slope_mean_pct": 1.04,
+     "elev_mean_m": 18.1,
+     "crop_share": 0.85,
+     "industrial": false,
+     "km": 2.1
+    },
+    {
+     "lat": 34.9935,
+     "lon": 126.774,
+     "cells": 2,
+     "ha": 48,
+     "sgg": "나주시",
+     "slope_mean_pct": 1.27,
+     "elev_mean_m": 11.1,
+     "crop_share": 0.96,
+     "industrial": false,
+     "km": 3
+    },
+    {
+     "lat": 35.0025,
+     "lon": 126.7685,
+     "cells": 2,
+     "ha": 42,
+     "sgg": "나주시",
+     "slope_mean_pct": 2.57,
+     "elev_mean_m": 10.8,
+     "crop_share": 0.84,
+     "industrial": false,
+     "km": 2.5
+    },
+    {
+     "lat": 35.0388,
+     "lon": 126.812,
+     "cells": 1,
+     "ha": 22,
+     "sgg": "나주시",
+     "slope_mean_pct": 0.63,
+     "elev_mean_m": 13.8,
+     "crop_share": 0.81,
+     "industrial": false,
+     "km": 3.4
+    }
+   ],
+   "cluster_count": 7,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "나주시. 5km 안 열린 평지 481ha."
+  },
+  {
+   "id": "ss-eabc27ae",
+   "name": "남광주",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 100,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100
+    ],
+    "kv23": [
+     44,
+     21,
+     19,
+     18,
+     16,
+     14,
+     12
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 남구"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 251,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전남광주통합특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  },
+  {
+   "id": "ss-0c25c339",
+   "name": "화순",
+   "country": "KR",
+   "city": null,
+   "sido": [
+    "전남광주통합특별시"
+   ],
+   "value": 100,
+   "unit": "MW",
+   "asof": "2026-12-03",
+   "basis": "한전ON 이 밝힌 154kV 여유용량의 2026~2032년 가운데 가장 작은 해의 값(계산). 접속을 보장하는 값이 아니다",
+   "headroom": {
+    "kv154": [
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100
+    ],
+    "kv23": [
+     84,
+     82,
+     81,
+     79,
+     78,
+     77,
+     75
+    ]
+   },
+   "planned": false,
+   "loc": "osm",
+   "loc_note": "OpenStreetMap 의 같은 이름 변전소",
+   "serves": [
+    "전남광주통합특별시 화순군"
+   ],
+   "land": {
+    "cells": 0,
+    "open_flat_ha": 0,
+    "open_flat_ha_wide": 282,
+    "ind_flat_ha": 0,
+    "slope_mean_pct": null,
+    "flat3_share": null,
+    "low_share": null,
+    "crop_share": null
+   },
+   "sgg": [],
+   "industrial": [],
+   "clusters": [],
+   "cluster_count": 0,
+   "sources": [
+    {
+     "n": 1,
+     "title": "한전ON — 전력공급 여유용량 조회(변전소별 154kV·22.9kV 여유)",
+     "url": "https://online.kepco.co.kr/EWM104D04",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전남광주통합특별시. 5km 안에 열린 평지가 칸의 80% 이상인 곳이 없다."
+  }
+ ]
+}

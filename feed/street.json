@@ -11789,53 +11789,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "ackman-bill-ackman-says-stock-market-a-casino-flags-95",
-   "group": "투자 거장",
-   "org": "Pershing Square",
-   "person": "Bill Ackman",
-   "kind": "report",
-   "title": "빌 애크먼 \"주식시장은 카지노\", 95% 레버리지 지적",
-   "title_orig": "Bill Ackman says stock market a casino, flags 95% leverage",
-   "url": "https://www.newsbytesapp.com/news/business/bill-ackman-says-stock-market-a-casino-flags-95-leverage/tldr",
-   "outlet": "NewsBytes",
-   "published_kst": "2026-11-03T21:49:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -2
-   },
-   "args": [
-    "자금 조달·신용",
-    "쏠림"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "blackstone-blackstone-urges-more-equity-financing-for-ai-in",
-   "group": "PE·대체투자",
-   "org": "Blackstone",
-   "person": null,
-   "kind": "report",
-   "title": "블랙스톤, AI 인프라 프로젝트에 지분 자금 조달 확대 촉구",
-   "title_orig": "Blackstone urges more equity financing for AI infrastructure projects",
-   "url": "https://cryptobriefing.com/blackstone-urges-more-equity-financing-for-ai-infrastructure-projects",
-   "outlet": "Crypto Briefing",
-   "published_kst": "2026-11-03T21:16:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }

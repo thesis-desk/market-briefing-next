@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T20:56:12+09:00",
+ "generated_kst": "2026-12-03T21:56:49+09:00",
  "reports": [
   {
    "slug": "sixsigma-ceo-3-2",
@@ -11365,6 +11365,11 @@
    "id": "inference-margins",
    "path": "data/inference-margins/index.json",
    "updated_kst": "2026-11-23T17:25:31+09:00"
+  },
+  {
+   "id": "kr-dc-sites",
+   "path": "data/kr-dc-sites/index.json",
+   "updated_kst": "2026-12-03T21:56:49+09:00"
   },
   {
    "id": "online-narratives",

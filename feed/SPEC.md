@@ -481,7 +481,7 @@
 
 ## data/<id>/ — 조사 자료 묶음
 
-한 질문을 두고 손으로 모은 기록이다. 화면에는 없고 feed 로만 나간다. 지금은 `apac-siting`(아시아·태평양 AI 컴퓨트 입지 비교), `ai-knowledge-work`(AI 는 코딩을 넘어 범용 지식노동으로 번지는가), `compute-balance`(누가 AI 컴퓨팅을 얼마나 갖고 쓰는가), `online-narratives`(X·Substack 의 글은 주가를 움직이는가), `open-weight-substitution`(오픈웨이트는 클로즈드 모델의 어느 일을 얼마나 가져가는가), `inference-margins`(오픈웨이트 추론을 파는 쪽에서 돈은 어디에 남는가)이다.
+한 질문을 두고 모은 기록이다. 조사 `kr-dc-sites` 만 화면(데이터센터 탭)이 있고 나머지는 feed 로만 나간다. 지금은 `apac-siting`(아시아·태평양 AI 컴퓨트 입지 비교), `ai-knowledge-work`(AI 는 코딩을 넘어 범용 지식노동으로 번지는가), `compute-balance`(누가 AI 컴퓨팅을 얼마나 갖고 쓰는가), `online-narratives`(X·Substack 의 글은 주가를 움직이는가), `open-weight-substitution`(오픈웨이트는 클로즈드 모델의 어느 일을 얼마나 가져가는가), `inference-margins`(오픈웨이트 추론을 파는 쪽에서 돈은 어디에 남는가), `kr-dc-sites`(국내 데이터센터 후보지와 트래커)이다.
 
 | 경로 | 내용 |
 | --- | --- |
@@ -662,3 +662,9 @@
 바뀐 것
 
 - `watch.json` 의 `demand` 에 `anthropic`(앤트로픽 매출 재가속의 참고 판정 — `demand.signals`·항목 상태에는 들지 않는다)을, `labels` 에 `pace`·`anthropic` 을 더했다. `demand.headline` 끝에 "앤트로픽 <판정>"이 붙는다. 기존 키는 그대로다.
+
+### 2026-12-03 — schema 1
+
+바뀐 것
+
+- 조사 `kr-dc-sites`(`data/kr-dc-sites/`)를 더했다. 묶음은 L1 후보 권역(`areas` — 2026~2032년 내내 154kV 여유가 100MW 이상인 변전소와 그 둘레의 열린 평지. 기록마다 `headroom`·`land`·`clusters`, 묶음에 `years`·`rule`·`summary`) · L2 국내 데이터센터 트래커(`tracker` — `kind`·`stage`·`mw`·`place`·`from`, 묶음에 `summary`)다. 가설은 없다. 변전소 좌표는 싣지 않고 후보 땅 덩어리의 중심만 싣는다.
