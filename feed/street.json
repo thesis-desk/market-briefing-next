@@ -8,13 +8,13 @@
    "value": 0,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 126
+   "items": 125
   },
   "market": {
    "value": -12,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 94
+   "items": 93
   },
   "by_group": [
    {
@@ -54,9 +54,9 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -51,
+    "ai_tech": -52,
     "ai_tech_orgs": 8,
-    "market": -36,
+    "market": -38,
     "market_orgs": 7
    },
    {
@@ -11745,45 +11745,6 @@
     "Blackstone 포트폴리오 기업의 LLM 지출이 전년 대비 약 20배 늘었다.",
     "AI 지출이 가장 많은 상위 사분위 기업은 3년간 매출이 약 두 배가 된 반면 미도입 기업은 거의 정체였다.",
     "AI를 집중적으로 쓰는 기업이 오히려 인력을 더 채용해, AI가 일자리를 줄인다는 통념과 배치된다고 말한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
-  },
-  {
-   "id": "menlo-2026-the-state-of-enterprise-ai",
-   "group": "벤처캐피털",
-   "org": "Menlo Ventures",
-   "person": null,
-   "kind": "publication",
-   "title": "2026: 기업 AI의 현황",
-   "title_orig": "2026: The State of Enterprise AI",
-   "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai",
-   "outlet": "Menlo Ventures",
-   "published_kst": "2026-11-03T23:00:00+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수",
-    "쏠림",
-    "경쟁·해자"
-   ],
-   "summary": "Menlo Ventures는 기업 AI 배포 지출이 1년 만에 330억 달러에서 1,770억 달러로 늘었고, 모델 개발에 쓴 1달러당 1.70달러의 매출이 나온다고 본다. AI가 소프트웨어 시장을 잠식하기보다 키우고 있어 'SaaSpocalypse' 우려는 과장이며, 에이전트가 이끄는 역량 중심 성장이 이어질 것으로 전망한다.",
-   "points": [
-    "기업 AI 배포 지출이 1년 만에 5.4배로 급증했고 에이전트가 성장을 가속하고 있다.",
-    "AI 사용에 쓰는 돈이 모델 개발 투자를 웃돌아 투자 회수가 이뤄지고 있다고 본다.",
-    "AI는 기존 소프트웨어 예산을 대체하기보다 신규 예산으로 시장을 키우고 있다고 주장한다.",
-    "기업의 실제 AI 지출이 계획을 크게 넘어선 것을 지속적 수요의 긍정 신호로 해석한다."
-   ],
-   "evidence": [
-    {
-     "ko": "AI는 기존 소프트웨어 예산을 대체하기보다 신규 예산으로 시장을 키우고 있다고 주장한다.",
-     "orig": "Far from the SaaSpocalypse some feared, our study finds AI creates abundance in every market it touches—across frontier and open-source models, labs and independent apps."
-    }
    ],
    "judged": {
     "basis": "full_text",

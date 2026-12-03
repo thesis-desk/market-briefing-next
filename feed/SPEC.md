@@ -667,4 +667,4 @@
 
 바뀐 것
 
-- 조사 `kr-dc-sites`(`data/kr-dc-sites/`)를 더했다. 묶음은 L1 후보 권역(`areas` — 어느 해부터 2032년까지 내내 154kV 여유가 100MW 이상인 변전소와 그 둘레의 열린 평지. 기록마다 `headroom`·`ready`(가용 시점)·`home`·`land`·`clusters`, 묶음에 `years`·`rule`·`summary`(`by_year` 포함)) · L2 국내 데이터센터 트래커(`tracker` — `kind`·`stage`·`mw`·`place`·`from`, 묶음에 `summary`)다. 가설은 없다. 변전소 좌표는 싣지 않고 후보 땅 덩어리의 중심만 싣는다.
+- 조사 `kr-dc-sites`(`data/kr-dc-sites/`)를 더했다. 묶음은 L1 후보 권역(`areas` — 어느 해부터 2032년까지 내내 154kV 여유가 100MW 이상인 변전소와 그 둘레의 열린 평지. 기록마다 `headroom`·`ready`(가용 시점)·`home`·`land`·`clusters`, 묶음에 `years`·`rule`·`summary`(`by_year` 포함)) · L2 국내 데이터센터 트래커(`tracker` — `kind`·`stage`·`mw`·`place`·`from`, 가동 중 시설의 `sgg`·`use`·`opened`, 묶음에 `summary`(`running` 포함)·`stats`(남이 센 전국 집계)·`pending`(확인 대기)·`operators`)다. 가설은 없다. 변전소 좌표는 싣지 않고 후보 땅 덩어리의 중심만 싣는다.

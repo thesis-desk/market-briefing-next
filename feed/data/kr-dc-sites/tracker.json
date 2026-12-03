@@ -1,17 +1,19 @@
 {
  "schema": 1,
  "bundle": "L2",
- "title": "국내 데이터센터 트래커 — 발표·착공·가동 단계의 대형 프로젝트",
- "updated_kst": "2026-12-03T21:49:10+09:00",
+ "title": "국내 데이터센터 트래커 — 가동 중 시설과 발표·착공 단계의 프로젝트",
+ "updated_kst": "2026-12-03T23:03:14+09:00",
  "measure": null,
  "notes": [
-  "손으로 쌓는 기록이다. 첫 기록은 조사 apac-siting 에서 원문을 확인한 한국 기록을 옮긴 것이고(from 이 원 기록을 가리킨다), 그 조사에 없던 프로젝트는 아직 넣지 않았다 — 빠진 것은 STATUS.md 에 있다.",
+  "손으로 쌓는 기록이다. 짓는 중·계획 단계의 첫 기록은 조사 apac-siting 에서 원문을 확인한 한국 기록을 옮긴 것이고(from 이 원 기록을 가리킨다), 가동 중 시설은 2026-12-03에 운영사 자료와 기사를 모아 저장한 원문에서 해당 구절을 확인한 것만 실었다.",
   "용량은 IT 기준이 기본이다. 수전만 공개된 값은 utility, 기준을 모르면 unknown 이고 수전을 IT 로 환산하지 않는다. 기준이 섞여 있어 summary 는 기준별로 따로 더한다.",
   "단계는 구상 → MoU → 발표 → 부지확보 → 착공 → 가동이다. 멈추거나 늦어진 건은 flag 에 적는다. kind 가 plan 인 기록은 부지가 정해지지 않은 회사·정부의 목표다.",
-  "place 는 지도에 점을 찍기 위한 시군구 안의 한 점이고 부지 좌표가 아니다. 부지가 정해지지 않은 건은 null 이다."
+  "가동 중 시설의 자리는 시군구까지만 적는다(sgg). 시군구를 원문에서 확인하지 못했으면 비워 둔다. 용도(use)는 colocation(빌려주는 상면)·cloud(자사 서비스용)·enterprise(그룹·금융 전산)·public(공공)으로 데스크가 나눈 것이다.",
+  "가동 중 시설 가운데 2022년 이전 자료로만 확인한 곳은 conf 가 low 이고 status_now 에 자료의 해를 적었다. 그 뒤에 닫았거나 주인이 바뀌었을 수 있다.",
+  "stats 는 남이 센 전국 집계(한전·한국데이터센터연합회)다. 이 기록이 전체의 얼마를 덮는지 보려고 싣는다. pending 은 이름은 확인했으나 가동·위치를 원문으로 확인하지 못해 기록으로 올리지 않은 시설이다."
  ],
  "summary": {
-  "projects": 11,
+  "projects": 94,
   "plans": 2,
   "stages": [
    {
@@ -50,13 +52,95 @@
    },
    {
     "stage": "가동",
-    "count": 1,
+    "count": 84,
     "mw": {
-     "utility": 270
+     "it": 228.4,
+     "utility": 579,
+     "unknown": 180
     },
-    "no_mw": 0
+    "no_mw": 62
    }
-  ]
+  ],
+  "running": {
+   "by_use": {
+    "colocation": 41,
+    "cloud": 12,
+    "enterprise": 23,
+    "public": 8
+   },
+   "by_sido": [
+    {
+     "sido": "경기도",
+     "count": 31,
+     "with_mw": 10
+    },
+    {
+     "sido": "서울특별시",
+     "count": 28,
+     "with_mw": 7
+    },
+    {
+     "sido": "부산광역시",
+     "count": 6,
+     "with_mw": 0
+    },
+    {
+     "sido": "강원특별자치도",
+     "count": 4,
+     "with_mw": 0
+    },
+    {
+     "sido": "대구광역시",
+     "count": 2,
+     "with_mw": 0
+    },
+    {
+     "sido": "대전광역시",
+     "count": 2,
+     "with_mw": 0
+    },
+    {
+     "sido": "인천광역시",
+     "count": 2,
+     "with_mw": 2
+    },
+    {
+     "sido": "전남광주통합특별시",
+     "count": 2,
+     "with_mw": 0
+    },
+    {
+     "sido": "충청남도",
+     "count": 2,
+     "with_mw": 0
+    },
+    {
+     "sido": "경상남도",
+     "count": 1,
+     "with_mw": 0
+    },
+    {
+     "sido": "경상북도",
+     "count": 1,
+     "with_mw": 0
+    },
+    {
+     "sido": "세종특별자치시",
+     "count": 1,
+     "with_mw": 1
+    },
+    {
+     "sido": "충청북도",
+     "count": 1,
+     "with_mw": 1
+    },
+    {
+     "sido": null,
+     "count": 1,
+     "with_mw": 1
+    }
+   ]
+  }
  },
  "records": [
   {
@@ -68,6 +152,9 @@
    "country": "KR",
    "city": "울산",
    "sido": "울산광역시",
+   "sgg": null,
+   "use": null,
+   "opened": null,
    "value": 100,
    "unit": "MW",
    "mw": {
@@ -154,6 +241,9 @@
    "country": "KR",
    "city": "파주",
    "sido": "경기도",
+   "sgg": "파주시",
+   "use": null,
+   "opened": null,
    "value": 200,
    "unit": "MW",
    "mw": {
@@ -204,6 +294,9 @@
    "country": "KR",
    "city": "동해",
    "sido": "강원특별자치도",
+   "sgg": "동해시",
+   "use": null,
+   "opened": null,
    "value": 100,
    "unit": "MW",
    "mw": {
@@ -254,6 +347,9 @@
    "country": "KR",
    "city": "구미",
    "sido": "경상북도",
+   "sgg": "구미시",
+   "use": null,
+   "opened": null,
    "value": 60,
    "unit": "MW",
    "mw": {
@@ -316,6 +412,9 @@
    "country": "KR",
    "city": "해남",
    "sido": "전남광주통합특별시",
+   "sgg": "해남군",
+   "use": null,
+   "opened": null,
    "value": 40,
    "unit": "MW",
    "mw": {
@@ -378,6 +477,9 @@
    "country": "KR",
    "city": "해남",
    "sido": "전남광주통합특별시",
+   "sgg": "해남군",
+   "use": null,
+   "opened": null,
    "value": 210,
    "unit": "MW",
    "mw": {
@@ -435,6 +537,9 @@
    "country": "KR",
    "city": "세종",
    "sido": "세종특별자치시",
+   "sgg": "",
+   "use": "cloud",
+   "opened": 2023,
    "value": 270,
    "unit": "MW",
    "mw": {
@@ -485,6 +590,9 @@
    "country": "KR",
    "city": "부산",
    "sido": "부산광역시",
+   "sgg": null,
+   "use": null,
+   "opened": null,
    "value": 125,
    "unit": "MW",
    "mw": {
@@ -535,6 +643,9 @@
    "country": "KR",
    "city": "전남(서남권)",
    "sido": "전남광주통합특별시",
+   "sgg": null,
+   "use": null,
+   "opened": null,
    "value": 20,
    "unit": "MW",
    "mw": {
@@ -602,6 +713,9 @@
    "country": "KR",
    "city": "포항",
    "sido": "경상북도",
+   "sgg": "포항시",
+   "use": null,
+   "opened": null,
    "value": 20,
    "unit": "MW",
    "mw": {
@@ -673,6 +787,9 @@
    "country": "KR",
    "city": "고양",
    "sido": "경기도",
+   "sgg": "고양시",
+   "use": null,
+   "opened": null,
    "value": null,
    "unit": "MW",
    "mw": {
@@ -815,6 +932,4330 @@
    "alt": [],
    "conf": "high",
    "note": "네이버클라우드·삼성SDS·SK텔레콤·NHN클라우드·LG유플러스·GS·카카오 등이 의장단에 들었고 자금은 국민성장펀드 등 정책금융으로 댄다고 했다."
+  },
+  {
+   "id": "op-4ae5209a",
+   "kind": "project",
+   "name": "KT클라우드 용산 IDC(KT DX IDC 용산)",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "용산구",
+   "sido": "서울특별시",
+   "sgg": "용산구",
+   "use": "colocation",
+   "opened": 2020,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2020",
+   "expansion": null,
+   "asof": "2022-07-07",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2022년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT 용산 IDC 본격 가동(뉴데일리)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2020/11/05/2020110500035.amp.html",
+     "date": "2020-11-05",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "KT클라우드 가산IDC 조감도 기사(비즈워치)",
+     "url": "https://news.bizwatch.co.kr/article/industry/2022/07/07/0023",
+     "date": "2022-07-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "서버 10만대 이상. 비즈워치 2022 기사는 '용산IDC(최대 400MW)'라 적었으나 단위·기준이 의심스러워 용량으로 싣지 않음(다른 출처로 확인 필요)."
+  },
+  {
+   "id": "op-1dd47467",
+   "kind": "project",
+   "name": "KT클라우드 가산 AI 데이터센터(가산 AI DC)",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "colocation",
+   "opened": 2025,
+   "value": 26,
+   "unit": "MW",
+   "mw": {
+    "value": 26,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2025-11-05",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT클라우드 '가산 AI 데이터센터' 개소(아주경제)",
+     "url": "https://www.ajunews.com/view/20251105174739965",
+     "date": "2025-11-05",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "kt cloud '가산 AI DC' 개소(데일리안)",
+     "url": "https://www.dailian.co.kr/news/view/1568966",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KT클라우드 가산IDC 조감도 기사(비즈워치)",
+     "url": "https://news.bizwatch.co.kr/article/industry/2022/07/07/0023",
+     "date": "2022-07-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2,
+    3
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "수전 40MW / IT 26MW. 연면적은 원문이 '약 1만1046평'. 지하5층·지상10층."
+  },
+  {
+   "id": "op-717014df",
+   "kind": "project",
+   "name": "KT클라우드 목동IDC 1센터",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "양천구",
+   "sido": "서울특별시",
+   "sgg": "양천구",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-09-02",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT, 수도권 IDC 인터넷 백본망 '10배 증설' 완료",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2021/09/02/2021090200020.amp.html",
+     "date": "2021-09-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KT IDC 11개 보유 기사(뉴데일리)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2016/11/02/2016110210108.amp.html",
+     "date": "2016-11-02",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-dab0f151",
+   "kind": "project",
+   "name": "KT클라우드 목동IDC 2센터",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "양천구",
+   "sido": "서울특별시",
+   "sgg": "양천구",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-09-02",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT, 수도권 IDC 인터넷 백본망 '10배 증설' 완료",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2021/09/02/2021090200020.amp.html",
+     "date": "2021-09-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KT IDC 11개 보유 기사(뉴데일리)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2016/11/02/2016110210108.amp.html",
+     "date": "2016-11-02",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-34e670e3",
+   "kind": "project",
+   "name": "KT클라우드 강남 IDC",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "강남구",
+   "sido": "서울특별시",
+   "sgg": "강남구",
+   "use": "colocation",
+   "opened": 2007,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2007",
+   "expansion": null,
+   "asof": "2021-09-02",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT, 수도권 IDC 인터넷 백본망 '10배 증설' 완료",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2021/09/02/2021090200020.amp.html",
+     "date": "2021-09-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KT IDC 11개 보유 기사(뉴데일리)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2016/11/02/2016110210108.amp.html",
+     "date": "2016-11-02",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "강남 IDC 2007년 구축(뉴데일리 2016)."
+  },
+  {
+   "id": "op-81165a44",
+   "kind": "project",
+   "name": "KT클라우드 여의도 IDC",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "영등포구",
+   "sido": "서울특별시",
+   "sgg": "영등포구",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-09-02",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT, 수도권 IDC 인터넷 백본망 '10배 증설' 완료",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2021/09/02/2021090200020.amp.html",
+     "date": "2021-09-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KT IDC 11개 보유 기사(뉴데일리)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2016/11/02/2016110210108.amp.html",
+     "date": "2016-11-02",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-c618c943",
+   "kind": "project",
+   "name": "KT클라우드 분당 IDC",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "성남시",
+   "sido": "경기도",
+   "sgg": "성남시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2022-07-07",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2022년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT, 수도권 IDC 인터넷 백본망 '10배 증설' 완료",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2021/09/02/2021090200020.amp.html",
+     "date": "2021-09-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KT클라우드 가산IDC 조감도 기사(비즈워치)",
+     "url": "https://news.bizwatch.co.kr/article/industry/2022/07/07/0023",
+     "date": "2022-07-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-efa84cc9",
+   "kind": "project",
+   "name": "KT클라우드 남구로 IDC",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "구로구",
+   "sido": "서울특별시",
+   "sgg": "구로구",
+   "use": "colocation",
+   "opened": 2021,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2021",
+   "expansion": null,
+   "asof": "2021-05-12",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT Opens 'Namguro IDC'(아시아경제 영문)",
+     "url": "https://www.asiae.co.kr/en/article/2021051208571009457",
+     "date": "2021-05-12",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "다른 사업자(드림마크원) 건물을 빌려 쓰는 '브랜드 IDC'."
+  },
+  {
+   "id": "op-f3e208ff",
+   "kind": "project",
+   "name": "KT클라우드 부산 IDC",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": "부산광역시",
+   "sgg": null,
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-03-16",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "시군구·현재 가동 여부는 2021년 기사 기준."
+  },
+  {
+   "id": "op-ba14cd4a",
+   "kind": "project",
+   "name": "KT클라우드 대구 IDC",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": "대구광역시",
+   "sgg": null,
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-03-16",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "시군구·현재 가동 여부는 2021년 기사 기준."
+  },
+  {
+   "id": "op-e1a3ac3a",
+   "kind": "project",
+   "name": "KT클라우드 김해 IDC(김해 글로벌데이터센터)",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "김해시",
+   "sido": "경상남도",
+   "sgg": "김해시",
+   "use": "colocation",
+   "opened": 2011,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2011",
+   "expansion": null,
+   "asof": "2016-11-02",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2016년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT IDC 11개 보유 기사(뉴데일리)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2016/11/02/2016110210108.amp.html",
+     "date": "2016-11-02",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "2016년 기사 기준. 현재 운영 주체(KT클라우드 이관 여부) 미확인."
+  },
+  {
+   "id": "op-bb85951a",
+   "kind": "project",
+   "name": "KT클라우드 천안 CDC(목천 클라우드 데이터센터)",
+   "operator": "KT클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "천안시",
+   "sido": "충청남도",
+   "sgg": "천안시",
+   "use": "cloud",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-03-16",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KT 천안CDC 방문기(디지털데일리)",
+     "url": "https://www.ddaily.co.kr/page/view/2011072811211716343",
+     "date": "2011-07-28",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[산업리포트]AI·클라우드 시대 급부상한 '데이터센터'",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "건물 면적 840평(2011년 기사). 기존 위성센터를 개조. 현재 가동 여부는 2021년 기사('충남 천안 … CDC 운영')까지만 확인."
+  },
+  {
+   "id": "op-26d8d359",
+   "kind": "project",
+   "name": "LG유플러스 평촌메가센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "안양시",
+   "sido": "경기도",
+   "sgg": "안양시",
+   "use": "colocation",
+   "opened": 2015,
+   "value": 165,
+   "unit": "MW",
+   "mw": {
+    "value": 165,
+    "basis": "utility"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2015",
+   "expansion": null,
+   "asof": "2021-08-05",
+   "basis": "수전(계약) 용량. IT 용량으로 환산하지 않았다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[LG유플러스 ESG](하)IDC(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[LG유플러스 ESG](하)IDC, 최고 수준의 전력효율(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "연면적 85,547㎡(전자신문). LG 보도자료(2024-05-02)는 '평촌메가센터(약 1만 7282제곱미터)'라 적어 면적 기준이 다름(대지·건축면적 추정). 동 이름은 원문에 없음(안양시까지만)."
+  },
+  {
+   "id": "op-bf86900e",
+   "kind": "project",
+   "name": "LG유플러스 평촌2센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "안양시",
+   "sido": "경기도",
+   "sgg": "안양시",
+   "use": "colocation",
+   "opened": 2023,
+   "value": 90,
+   "unit": "MW",
+   "mw": {
+    "value": 90,
+    "basis": "utility"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2023",
+   "expansion": "수전용량 90MW 중 계약 45MW, 나머지 45MW 는 전력계통영향평가 미통과로 미확보(딜사이트 2026-10-16)",
+   "asof": "2026-10-16",
+   "basis": "수전(계약) 용량. IT 용량으로 환산하지 않았다",
+   "status_now": "2023년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "LG유플러스 ESG IDC '평촌2센터' 준공(LG 보도자료)",
+     "url": "https://www.lg.co.kr/media/release/26919",
+     "date": "2023-10-26",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "평촌2센터 전력 확보 기사(딜사이트)",
+     "url": "https://dealsite.co.kr/articles/168986/075055",
+     "date": "2026-10-16",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "서버 20만대 이상 수용. 실제 공급 계약전력은 45MW."
+  },
+  {
+   "id": "op-df78ad4c",
+   "kind": "project",
+   "name": "LG유플러스 논현센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "강남구",
+   "sido": "서울특별시",
+   "sgg": "강남구",
+   "use": "colocation",
+   "opened": 1999,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "1999",
+   "expansion": null,
+   "asof": "2021-08-05",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[LG유플러스 ESG](하)IDC, 최고 수준의 전력효율(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "개소 연도만 확인."
+  },
+  {
+   "id": "op-f95483f7",
+   "kind": "project",
+   "name": "LG유플러스 서초1센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "서초구",
+   "sido": "서울특별시",
+   "sgg": "서초구",
+   "use": "colocation",
+   "opened": 2001,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2001",
+   "expansion": null,
+   "asof": "2021-08-05",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[LG유플러스 ESG](하)IDC, 최고 수준의 전력효율(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "개소 연도만 확인. MW·면적 미확인."
+  },
+  {
+   "id": "op-a1e4eba1",
+   "kind": "project",
+   "name": "LG유플러스 서초2센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "서초구",
+   "sido": "서울특별시",
+   "sgg": "서초구",
+   "use": "colocation",
+   "opened": 2002,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2002",
+   "expansion": null,
+   "asof": "2021-08-05",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[LG유플러스 ESG](하)IDC, 최고 수준의 전력효율(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "개소 연도만 확인. MW·면적 미확인."
+  },
+  {
+   "id": "op-fabdbcd3",
+   "kind": "project",
+   "name": "LG유플러스 가산센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "colocation",
+   "opened": 2009,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2009",
+   "expansion": null,
+   "asof": "2021-08-05",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[LG유플러스 ESG](하)IDC, 최고 수준의 전력효율(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "개소 연도만 확인. MW·면적 미확인."
+  },
+  {
+   "id": "op-0063b684",
+   "kind": "project",
+   "name": "LG유플러스 상암센터",
+   "operator": "LG유플러스",
+   "tenant": null,
+   "country": "KR",
+   "city": "마포구",
+   "sido": "서울특별시",
+   "sgg": "마포구",
+   "use": "colocation",
+   "opened": 2013,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2013",
+   "expansion": null,
+   "asof": "2021-08-05",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[LG유플러스 ESG](하)IDC, 최고 수준의 전력효율(전자신문)",
+     "url": "https://www.etnews.com/20210805000050",
+     "date": "2021-08-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "개소 연도만 확인. MW·면적 미확인."
+  },
+  {
+   "id": "op-dd89d800",
+   "kind": "project",
+   "name": "SK브로드밴드 서초 IDC",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "서초구",
+   "sido": "서울특별시",
+   "sgg": "서초구",
+   "use": "colocation",
+   "opened": 2000,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2000",
+   "expansion": null,
+   "asof": "2026-08-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2000년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK브로드밴드 IDC 사업 기사(딜사이트)",
+     "url": "https://dealsite.co.kr/articles/109010",
+     "date": "2023-08-23",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK텔레콤, AIDC 인프라 기업 세운다…'SK호라이즌'(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026082717423562481",
+     "date": "2026-08-27",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "'2000년 서초 IDC 건립'(딜사이트)."
+  },
+  {
+   "id": "op-0a0598f8",
+   "kind": "project",
+   "name": "SK브로드밴드 가산 IDC(SEOUL#3)",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "colocation",
+   "opened": 2021,
+   "value": 46,
+   "unit": "MW",
+   "mw": {
+    "value": 46,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2021",
+   "expansion": null,
+   "asof": "2026-08-27",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2021년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[산업리포트]데이터센터(전자신문)",
+     "url": "https://m.etnews.com/20210316000104",
+     "date": "2021-03-16",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK텔레콤, AIDC 인프라 기업 세운다…'SK호라이즌'(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026082717423562481",
+     "date": "2026-08-27",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "2021년 개소(뉴스토마토 2024-08-21 '2021년 문을 연 가산 데이터센터'). SK텔레콤 '가산 AIDC'(2024-12-30 가동, 랙당 44kW)는 이 건물 안에 들어선 것이라 별도 시설로 세지 않음."
+  },
+  {
+   "id": "op-47b73c09",
+   "kind": "project",
+   "name": "SK브로드밴드 일산 IDC(1센터)",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "고양시",
+   "sido": "경기도",
+   "sgg": "고양시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-08-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK브로드밴드 IDC 사업 기사(딜사이트)",
+     "url": "https://dealsite.co.kr/articles/109010",
+     "date": "2023-08-23",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "SK텔레콤, AIDC 인프라 기업 세운다…'SK호라이즌'(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026082717423562481",
+     "date": "2026-08-27",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "일산은 두 곳."
+  },
+  {
+   "id": "op-bfb2280a",
+   "kind": "project",
+   "name": "SK브로드밴드 일산 IDC(2센터)",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "고양시",
+   "sido": "경기도",
+   "sgg": "고양시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2025-06-23",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK브로드밴드 IDC 사업 기사(딜사이트)",
+     "url": "https://dealsite.co.kr/articles/109010",
+     "date": "2023-08-23",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "전자신문 2021-03 기사는 '올해 하반기 오픈 목표로 … 일산 소재 신규 센터 건립 중'."
+  },
+  {
+   "id": "op-a836afb6",
+   "kind": "project",
+   "name": "SK브로드밴드 분당 IDC(1센터)",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "성남시",
+   "sido": "경기도",
+   "sgg": "성남시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-08-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK브로드밴드 IDC 사업 기사(딜사이트)",
+     "url": "https://dealsite.co.kr/articles/109010",
+     "date": "2023-08-23",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "SK텔레콤, AIDC 인프라 기업 세운다…'SK호라이즌'(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026082717423562481",
+     "date": "2026-08-27",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-3b18ae69",
+   "kind": "project",
+   "name": "SK브로드밴드 분당 2센터",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "성남시",
+   "sido": "경기도",
+   "sgg": "성남시",
+   "use": "colocation",
+   "opened": 2023,
+   "value": 6,
+   "unit": "MW",
+   "mw": {
+    "value": 6,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2023",
+   "expansion": null,
+   "asof": "2025-06-23",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2023년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK브로드밴드 IDC 사업 기사(딜사이트)",
+     "url": "https://dealsite.co.kr/articles/109010",
+     "date": "2023-08-23",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "2023년 4월 개소(기사 2023-08-23 의 '지난 4월')."
+  },
+  {
+   "id": "op-0384ff75",
+   "kind": "project",
+   "name": "SK브로드밴드 양주 데이터센터",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "양주시",
+   "sido": "경기도",
+   "sgg": "양주시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-08-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK텔레콤, AIDC 인프라 기업 세운다…'SK호라이즌'(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026082717423562481",
+     "date": "2026-08-27",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "SK Broadband: Yangju(Baxtel)",
+     "url": "https://baxtel.com/data-center/sk-broadband-yangju",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-81394795",
+   "kind": "project",
+   "name": "SK브로드밴드 부산 센텀 데이터센터",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "해운대구",
+   "sido": "부산광역시",
+   "sgg": "해운대구",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-08-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK텔레콤, AIDC 인프라 기업 세운다…'SK호라이즌'(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026082717423562481",
+     "date": "2026-08-27",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SK브로드밴드, 울산에 이어 판교까지…DC 확장(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "시군구는 '센텀' 지명에서 추정. 해저케이블 연계 부산 IDC(딜사이트)."
+  },
+  {
+   "id": "op-ba1fb392",
+   "kind": "project",
+   "name": "SK브로드밴드 판교 데이터센터",
+   "operator": "SK브로드밴드",
+   "tenant": null,
+   "country": "KR",
+   "city": "성남시",
+   "sido": "경기도",
+   "sgg": "성남시",
+   "use": "colocation",
+   "opened": 2015,
+   "value": 30,
+   "unit": "MW",
+   "mw": {
+    "value": 30,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2015",
+   "expansion": null,
+   "asof": "2025-06-23",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2015년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK브로드밴드, 울산에 이어 판교까지(IB토마토)",
+     "url": "https://ibtomato.com/View.aspx?no=15352&type=1",
+     "date": "2025-06-23",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "판교 DC 매각 기사(비즈워치)",
+     "url": "https://news.bizwatch.co.kr/article/mobile/2025/05/15/0024",
+     "date": "2025-05-15",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 SK C&C(현 SK AX)에서 SK브로드밴드로 약 5000억원에 매각. 가동률 90%."
+  },
+  {
+   "id": "op-688a7a6e",
+   "kind": "project",
+   "name": "삼성SDS 구미 데이터센터",
+   "operator": "삼성SDS",
+   "tenant": null,
+   "country": "KR",
+   "city": "구미시",
+   "sido": "경상북도",
+   "sgg": "구미시",
+   "use": "enterprise",
+   "opened": 1996,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "1996",
+   "expansion": null,
+   "asof": "2026-07-31",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "1996년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "IDC 30년 '뚝심'…삼성SDS(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202404220002",
+     "date": "2024-04-22",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "삼성SDS의 AI 인프라 800MW 셈법(인사이트)",
+     "url": "https://www.insight.co.kr/news/565662",
+     "date": "2026-07-31",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "구미에는 별도 신규 AI 데이터센터 추진 중."
+  },
+  {
+   "id": "op-ba1e21fb",
+   "kind": "project",
+   "name": "삼성SDS 수원 데이터센터",
+   "operator": "삼성SDS",
+   "tenant": null,
+   "country": "KR",
+   "city": "수원시",
+   "sido": "경기도",
+   "sgg": "수원시",
+   "use": "enterprise",
+   "opened": 2007,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2007",
+   "expansion": null,
+   "asof": "2026-07-31",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2007년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "IDC 30년 '뚝심'…삼성SDS(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202404220002",
+     "date": "2024-04-22",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "삼성SDS의 AI 인프라 800MW 셈법(인사이트)",
+     "url": "https://www.insight.co.kr/news/565662",
+     "date": "2026-07-31",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-afa1d6d3",
+   "kind": "project",
+   "name": "삼성SDS 상암 데이터센터",
+   "operator": "삼성SDS",
+   "tenant": null,
+   "country": "KR",
+   "city": "마포구",
+   "sido": "서울특별시",
+   "sgg": "마포구",
+   "use": "enterprise",
+   "opened": 2015,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2015",
+   "expansion": null,
+   "asof": "2026-07-31",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2015년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "IDC 30년 '뚝심'…삼성SDS(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202404220002",
+     "date": "2024-04-22",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "삼성SDS의 AI 인프라 800MW 셈법(인사이트)",
+     "url": "https://www.insight.co.kr/news/565662",
+     "date": "2026-07-31",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-bca868fc",
+   "kind": "project",
+   "name": "삼성SDS 춘천 데이터센터",
+   "operator": "삼성SDS",
+   "tenant": null,
+   "country": "KR",
+   "city": "춘천시",
+   "sido": "강원특별자치도",
+   "sgg": "춘천시",
+   "use": "cloud",
+   "opened": 2019,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2019",
+   "expansion": null,
+   "asof": "2026-07-31",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2019년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "IDC 30년 '뚝심'…삼성SDS(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202404220002",
+     "date": "2024-04-22",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "삼성SDS의 AI 인프라 800MW 셈법(인사이트)",
+     "url": "https://www.insight.co.kr/news/565662",
+     "date": "2026-07-31",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "용량·면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-066110ea",
+   "kind": "project",
+   "name": "삼성SDS 동탄 데이터센터",
+   "operator": "삼성SDS",
+   "tenant": null,
+   "country": "KR",
+   "city": "화성시",
+   "sido": "경기도",
+   "sgg": "화성시",
+   "use": "cloud",
+   "opened": 2023,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2023",
+   "expansion": null,
+   "asof": "2026-07-31",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2023년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "IDC 30년 '뚝심'…삼성SDS(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202404220002",
+     "date": "2024-04-22",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "삼성SDS의 AI 인프라 800MW 셈법(인사이트)",
+     "url": "https://www.insight.co.kr/news/565662",
+     "date": "2026-07-31",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "국내 첫 HPC 전용, 2023년 3월 가동."
+  },
+  {
+   "id": "op-ef9b65b1",
+   "kind": "project",
+   "name": "LG CNS 상암 IT센터",
+   "operator": "LG CNS",
+   "tenant": null,
+   "country": "KR",
+   "city": "마포구",
+   "sido": "서울특별시",
+   "sgg": "마포구",
+   "use": "enterprise",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2025-02-28",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "LG CNS 데이터센터, 행안부 '재해경감 우수기업 인증'(LG 보도자료)",
+     "url": "https://www.lg.co.kr/media/release/28701",
+     "date": "2025-02-28",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "LG CNS-이지스자산운용 협업 기사(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202309200045",
+     "date": "2023-09-20",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "MW·면적·개소 연도 미확인."
+  },
+  {
+   "id": "op-b9b36b73",
+   "kind": "project",
+   "name": "LG CNS 부산 글로벌 클라우드 데이터센터",
+   "operator": "LG CNS",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": "부산광역시",
+   "sgg": null,
+   "use": "cloud",
+   "opened": 2013,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2013",
+   "expansion": null,
+   "asof": "2025-02-28",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2013년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "LG CNS 부산 데이터센터 기사(아시아경제)",
+     "url": "https://www.asiae.co.kr/article/2013021709533457907",
+     "date": "2013-02-17",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "LG CNS 데이터센터, 행안부 '재해경감 우수기업 인증'(LG 보도자료)",
+     "url": "https://www.lg.co.kr/media/release/28701",
+     "date": "2025-02-28",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "2012년 12월 완공, 2013년 초 가동. 서버 7만2000대 규모. 시군구(강서구 미음지구로 알려짐)는 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-f0091237",
+   "kind": "project",
+   "name": "LG CNS 가산 데이터센터",
+   "operator": "LG CNS",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "enterprise",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2025-02-28",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "LG CNS 데이터센터, 행안부 '재해경감 우수기업 인증'(LG 보도자료)",
+     "url": "https://www.lg.co.kr/media/release/28701",
+     "date": "2025-02-28",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "LG CNS-이지스자산운용 협업 기사(이코노미스트)",
+     "url": "https://economist.co.kr/article/view/ecn202309200045",
+     "date": "2023-09-20",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "LG CNS 소유·운영. MW·면적·개소 연도 미확인."
+  },
+  {
+   "id": "op-028e7f43",
+   "kind": "project",
+   "name": "현대오토에버 파주 데이터센터",
+   "operator": "현대오토에버",
+   "tenant": null,
+   "country": "KR",
+   "city": "파주시",
+   "sido": "경기도",
+   "sgg": "파주시",
+   "use": "enterprise",
+   "opened": null,
+   "value": 14,
+   "unit": "MW",
+   "mw": {
+    "value": 14,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2022-06-23",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2022년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "현대오토에버 데이터센터 스토리(현대자동차그룹)",
+     "url": "https://www.hyundaimotorgroup.com/ko/story/CONT0000000000037326",
+     "date": "2022-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-71bdee50",
+   "kind": "project",
+   "name": "현대오토에버 광주 데이터센터",
+   "operator": "현대오토에버",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": null,
+   "sgg": null,
+   "use": "enterprise",
+   "opened": null,
+   "value": 10,
+   "unit": "MW",
+   "mw": {
+    "value": 10,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2022-06-23",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2022년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "현대오토에버 데이터센터 스토리(현대자동차그룹)",
+     "url": "https://www.hyundaimotorgroup.com/ko/story/CONT0000000000037326",
+     "date": "2022-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "'광주'가 어느 광주인지 원문에 없음."
+  },
+  {
+   "id": "op-b90f1371",
+   "kind": "project",
+   "name": "현대오토에버 의왕 데이터센터",
+   "operator": "현대오토에버",
+   "tenant": null,
+   "country": "KR",
+   "city": "의왕시",
+   "sido": "경기도",
+   "sgg": "의왕시",
+   "use": "enterprise",
+   "opened": null,
+   "value": 6,
+   "unit": "MW",
+   "mw": {
+    "value": 6,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2022-06-23",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2022년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "현대오토에버 데이터센터 스토리(현대자동차그룹)",
+     "url": "https://www.hyundaimotorgroup.com/ko/story/CONT0000000000037326",
+     "date": "2022-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "면적은 원문에서 확인하지 못했다."
+  },
+  {
+   "id": "op-454a4528",
+   "kind": "project",
+   "name": "롯데이노베이트 서울(가산) 데이터센터",
+   "operator": "롯데이노베이트",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "enterprise",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-09-04",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "롯데정보통신, 용인 '글로벌 클라우드 데이터센터' 준공(아이뉴스24)",
+     "url": "https://www.inews24.com/view/1355791",
+     "date": "2021-04-05",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "외부 데이터센터 뚫은 롯데이노베이트(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026090411145561342",
+     "date": "2026-09-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "그룹 통합 센터. MW·면적 미확인."
+  },
+  {
+   "id": "op-a5224400",
+   "kind": "project",
+   "name": "롯데이노베이트 대전 데이터센터",
+   "operator": "롯데이노베이트",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": "대전광역시",
+   "sgg": null,
+   "use": "enterprise",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-09-04",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "롯데정보통신, 용인 '글로벌 클라우드 데이터센터' 준공(아이뉴스24)",
+     "url": "https://www.inews24.com/view/1355791",
+     "date": "2021-04-05",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "외부 데이터센터 뚫은 롯데이노베이트(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026090411145561342",
+     "date": "2026-09-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "재해복구 센터."
+  },
+  {
+   "id": "op-e7a986c1",
+   "kind": "project",
+   "name": "롯데이노베이트 용인 데이터센터(기존)",
+   "operator": "롯데이노베이트",
+   "tenant": null,
+   "country": "KR",
+   "city": "용인시",
+   "sido": "경기도",
+   "sgg": "용인시",
+   "use": "enterprise",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2021-04-05",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "롯데정보통신, 용인 '글로벌 클라우드 데이터센터' 준공(아이뉴스24)",
+     "url": "https://www.inews24.com/view/1355791",
+     "date": "2021-04-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "2021년 기사상 '가산, 대전, 용인에 이어 4번째' — 용인에 기존 센터와 글로벌 클라우드 데이터센터 두 곳으로 읽힘."
+  },
+  {
+   "id": "op-ba6c3ae1",
+   "kind": "project",
+   "name": "롯데이노베이트 용인 글로벌 클라우드 데이터센터",
+   "operator": "롯데이노베이트",
+   "tenant": null,
+   "country": "KR",
+   "city": "용인시",
+   "sido": "경기도",
+   "sgg": "용인시",
+   "use": "cloud",
+   "opened": 2021,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2021",
+   "expansion": "안산 40MW 데이터센터(이지스자산운용 발주, 2027년 준공 예정) 위탁운영 수주 — 자체 센터 아님",
+   "asof": "2026-09-04",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2021년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "롯데정보통신, 용인 '글로벌 클라우드 데이터센터' 준공(아이뉴스24)",
+     "url": "https://www.inews24.com/view/1355791",
+     "date": "2021-04-05",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "외부 데이터센터 뚫은 롯데이노베이트(MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026090411145561342",
+     "date": "2026-09-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "2021-04-02 준공식. MW·면적 미확인."
+  },
+  {
+   "id": "op-9a93083a",
+   "kind": "project",
+   "name": "신세계아이앤씨 김포 데이터센터",
+   "operator": "신세계아이앤씨",
+   "tenant": null,
+   "country": "KR",
+   "city": "김포시",
+   "sido": "경기도",
+   "sgg": "김포시",
+   "use": "enterprise",
+   "opened": 2019,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2019",
+   "expansion": null,
+   "asof": "2019-10-15",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2019년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "신세계아이앤씨 김포 데이터센터 개소(지디넷코리아)",
+     "url": "https://zdnet.co.kr/view/?no=20191015125754",
+     "date": "2019-10-15",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "면적은 원문 표현 '총면적'. MW 미확인."
+  },
+  {
+   "id": "op-09ceb369",
+   "kind": "project",
+   "name": "Equinix SL1",
+   "operator": "Equinix",
+   "tenant": null,
+   "country": "KR",
+   "city": "마포구",
+   "sido": "서울특별시",
+   "sgg": "마포구",
+   "use": "colocation",
+   "opened": 2019,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2019",
+   "expansion": null,
+   "asof": "2026-12",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2019년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Equinix SL1",
+     "url": "https://www.equinix.com/data-centers/asia-pacific-colocation/korea-colocation/seoul-data-center/sl1",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Equinix SL1",
+     "url": "https://www.equinix.com/data-centers/asia-pacific-colocation/korea-colocation/seoul-data-center/sl1",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "삼성SDS 상암 IT센터 3층 임차 상면(자체 건물 아님). 면적은 33,174 ft²를 환산. MW는 페이지에 없음."
+  },
+  {
+   "id": "op-a58347f6",
+   "kind": "project",
+   "name": "Digital Realty ICN10",
+   "operator": "Digital Realty",
+   "tenant": null,
+   "country": "KR",
+   "city": "마포구",
+   "sido": "서울특별시",
+   "sgg": "마포구",
+   "use": "colocation",
+   "opened": 2022,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2022",
+   "expansion": null,
+   "asof": "2026-12",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2022년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Seoul ICN10",
+     "url": "https://www.digitalrealty.com/data-centers/asia-pacific/seoul/icn10",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Seoul ICN10",
+     "url": "https://www.digitalrealty.com/data-centers/asia-pacific/seoul/icn10",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "위치·건물 면적(10층, 15,200㎡)은 운영사 페이지로 확인. 서울 목록 페이지에는 ICN10 한 곳만 나옴."
+  },
+  {
+   "id": "op-8e4dcbb9",
+   "kind": "project",
+   "name": "Digital Edge SEL1",
+   "operator": "Digital Edge",
+   "tenant": null,
+   "country": "KR",
+   "city": "강남구",
+   "sido": "서울특별시",
+   "sgg": "강남구",
+   "use": "colocation",
+   "opened": null,
+   "value": 2,
+   "unit": "MW",
+   "mw": {
+    "value": 2,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-12",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Data Center Market Insights: South Korea",
+     "url": "https://www.digitaledgedc.com/resources/data-centers/data-center-market-insights-south-korea/",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "2021년 세종텔레콤에서 인수한 센터(역삼). 운영사 글 기준 2MW. 준공 연도 미확인."
+  },
+  {
+   "id": "op-acbd8a0f",
+   "kind": "project",
+   "name": "Digital Edge SEL2",
+   "operator": "Digital Edge (SK에코플랜트 합작)",
+   "tenant": null,
+   "country": "KR",
+   "city": "부평구",
+   "sido": "인천광역시",
+   "sgg": "부평구",
+   "use": "colocation",
+   "opened": 2024,
+   "value": 36,
+   "unit": "MW",
+   "mw": {
+    "value": 36,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2024",
+   "expansion": "100MW+ 캠퍼스의 1단계. 두 번째 건물(SEL3) 계획. 별도로 안산 SEL5(60MW, 90MVA 수전 계약) 개발 발표(2026-06).",
+   "asof": "2026-06-08",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2024년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Digital Edge Announces Availability of 36MW Data Center in South Korea",
+     "url": "https://www.prnewswire.com/apac/news-releases/digital-edge-announces-availability-of-36mw-data-center-in-south-korea-302277202.html",
+     "date": "2024-10-16",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Digital Edge Switches on 36MW Data Centre in Incheon, Korea",
+     "url": "https://www.mingtiandi.com/real-estate/data-centres/digital-edge-switches-on-36mw-data-centre-in-incheon-korea",
+     "date": "2024-10-16",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Digital Edge Secures Fully Powered Ansan Data Center Site",
+     "url": "https://www.koreaherald.com/article/10765938",
+     "date": "2026-06-08",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "36MW의 기준(IT/수전)은 원문에 없음. 운영사 사이트는 한국 '6 Data Centers, 180+ MW'라고 적으나 계획분 포함으로 보임."
+  },
+  {
+   "id": "op-1834958c",
+   "kind": "project",
+   "name": "STT Seoul 1",
+   "operator": "STT GDC Korea (STT GDC·효성중공업 합작)",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "colocation",
+   "opened": 2026,
+   "value": 30,
+   "unit": "MW",
+   "mw": {
+    "value": 30,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2026",
+   "expansion": null,
+   "asof": "2026-06-17",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2026년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "STT GDC 서울 첫 AI데이터센터 가보니",
+     "url": "https://www.dt.co.kr/article/12068093",
+     "date": "2026-06-17",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "STT GDC, 내달 '가산 新 센터' 가동 앞두고 인프라 검증 완수",
+     "url": "https://hellot.net/news/article.html?no=112696",
+     "date": "2026-05-20",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2026-06-16 개소, 본격 가동일은 2026-07-01(디지털타임스). 한전 수전 40MW 이중 인입. 30MW는 설계 최대 IT 부하이며 실제 입주 부하는 미공개."
+  },
+  {
+   "id": "op-19677527",
+   "kind": "project",
+   "name": "KR1 Gangnam Data Centre",
+   "operator": "Empyrion Digital",
+   "tenant": null,
+   "country": "KR",
+   "city": "서초구",
+   "sido": "서울특별시",
+   "sgg": "서초구",
+   "use": "colocation",
+   "opened": 2025,
+   "value": 29.4,
+   "unit": "MW",
+   "mw": {
+    "value": 29.4,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2025-07-02",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KR1 Gangnam Data Centre",
+     "url": "https://empyriondigital.com/data-centers/kr1/",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Empyrion Digital celebrates grand opening of KR1 Gangnam Data Centre",
+     "url": "https://www.prnewswire.com/apac/news-releases/empyrion-digital-celebrates-grand-opening-of-kr1-gangnam-data-centre-302496674.html",
+     "date": "2025-07-02",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "A Large Data Center Opens in Gangnam Yangjae",
+     "url": "https://www.asiae.co.kr/en/article/2025030714313639317",
+     "date": "2025-03-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2,
+    3
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "값이 엇갈림: 운영사 29.4MW IT·30,714㎡(지상 9층, 'colocation space'로도 표기) / 아시아경제(2025-03) '40MW'·연면적 60,000㎡(지하 3층~지상 9층). 40MW는 수전으로 보이나 원문에 기준 없음."
+  },
+  {
+   "id": "op-f6b7aaf0",
+   "kind": "project",
+   "name": "하남 데이터센터(하남IDC)",
+   "operator": "맥쿼리인프라(소유·그린디지털인프라) / LG CNS(전체 임차·운영)",
+   "tenant": null,
+   "country": "KR",
+   "city": "하남시",
+   "sido": "경기도",
+   "sgg": "하남시",
+   "use": "colocation",
+   "opened": 2023,
+   "value": 40,
+   "unit": "MW",
+   "mw": {
+    "value": 40,
+    "basis": "utility"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2023",
+   "expansion": null,
+   "asof": "2024-07-30",
+   "basis": "수전(계약) 용량. IT 용량으로 환산하지 않았다",
+   "status_now": "2023년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "하남 데이터센터 | 맥쿼리한국인프라투융자회사",
+     "url": "https://www.mkif.com/ko/assets/hanam-data-center.html",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "맥쿼리인프라펀드, 40MW 하이퍼스케일급 하남데이터센터 매매 계약 체결",
+     "url": "https://www.macquarie.com/kr/ko/news/2024/macquarie-asset-management-acquires-hanam-data-centre-in-korea.html",
+     "date": "2024-07-30",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "수전 40MW / 목표 IT 부하 25.44MW. 건물 준공일 2023-11-28, 지하 2층~지상 10층. 이지스자산운용이 개발해 2024년 맥쿼리인프라에 매각. 인수 당시 잔여 구축공사가 남아 있었고 실제 가동 IT 부하는 미공개."
+  },
+  {
+   "id": "op-ec46fa6f",
+   "kind": "project",
+   "name": "용인 죽전 퍼시픽써니 데이터센터",
+   "operator": "퍼시픽자산운용(발주) / LG CNS(구축·운영)",
+   "tenant": null,
+   "country": "KR",
+   "city": "용인시",
+   "sido": "경기도",
+   "sgg": "용인시",
+   "use": "colocation",
+   "opened": 2025,
+   "value": 64,
+   "unit": "MW",
+   "mw": {
+    "value": 64,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2025-10-24",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "현대건설, 국내 최대 하이퍼스케일 데이터센터 준공",
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/94370",
+     "date": "2025-10-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Hyundai E&C Completes Korea's Largest 'Yongin Jukjeon Data Center'",
+     "url": "https://www.asiae.co.kr/en/article/2025102409044302488",
+     "date": "2025-10-24",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "LG CNS, 국내 최대 규모 '죽전 데이터센터' 구축",
+     "url": "https://www.lg.co.kr/media/release/24608",
+     "date": "2022-03-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "IT 64MW / 수전 100MW. 데이터센터 2개동. 연면적 9만9,125㎡(준공 보도) / 99,070㎡·지상 4층 지하 4층(2022년 LG CNS 보도자료). CPPIB·신한금융투자 공동 투자. 실제 입주 부하 미공개."
+  },
+  {
+   "id": "op-39f2c717",
+   "kind": "project",
+   "name": "케이스퀘어데이터센터 가산",
+   "operator": "코람코자산운용(개발·소유) / LG유플러스(운영)",
+   "tenant": null,
+   "country": "KR",
+   "city": "금천구",
+   "sido": "서울특별시",
+   "sgg": "금천구",
+   "use": "colocation",
+   "opened": 2025,
+   "value": 26,
+   "unit": "MW",
+   "mw": {
+    "value": 26,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": "코람코가 안산 성곡 약 40MW(DCI 협력), 의정부 용현 100MW, 부산 장림을 별도 개발 중(가동 전).",
+   "asof": "2025-09-26",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "코람코, '가산 데이터센터' 가동식 열려...본격 운영",
+     "url": "https://www.fnnews.com/news/202509261302578747",
+     "date": "2025-09-26",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "코람코, '가산 데이터센터' 가동식 열려...본격 운영",
+     "url": "https://www.fnnews.com/news/202509261302578747",
+     "date": "2025-09-26",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "IT 26MW / 한전 수전 40MW. 2025-09-26 가동식. 한국경제(2026-01)는 소재지를 '구로구 가산동'으로 적었으나 가산동은 금천구(파이낸셜뉴스 표기)."
+  },
+  {
+   "id": "op-abaf5d37",
+   "kind": "project",
+   "name": "에포크 안양 센터",
+   "operator": "액티스·GS건설(개발) / 디씨브릿지(운영 참여)",
+   "tenant": null,
+   "country": "KR",
+   "city": "안양시",
+   "sido": "경기도",
+   "sgg": "안양시",
+   "use": "colocation",
+   "opened": 2024,
+   "value": 40,
+   "unit": "MW",
+   "mw": {
+    "value": 40,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2024",
+   "expansion": null,
+   "asof": "2024-01-24",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2024년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "GS건설, 하이퍼스케일 '에포크 안양 데이터센터' 준공",
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/42426",
+     "date": "2024-01-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "GS Construction ... 'Epoch Anyang Center' Completed",
+     "url": "https://www.asiae.co.kr/en/article/2024012409572159004",
+     "date": "2024-01-24",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "40MW의 기준(IT/수전)은 원문에 없음. 2024-01-24 준공식. 연면적 미확인."
+  },
+  {
+   "id": "op-ef87199e",
+   "kind": "project",
+   "name": "과천 IDC(KINX)",
+   "operator": "케이아이엔엑스(KINX)",
+   "tenant": null,
+   "country": "KR",
+   "city": "과천시",
+   "sido": "경기도",
+   "sgg": "과천시",
+   "use": "colocation",
+   "opened": 2024,
+   "value": 10,
+   "unit": "MW",
+   "mw": {
+    "value": 10,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2024",
+   "expansion": null,
+   "asof": "2024-10-21",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2024년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KINX, 과천 데이터센터 개관",
+     "url": "https://www.cio.com/article/3572416/",
+     "date": "2024-10-21",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "KINX Data Center",
+     "url": "https://www.kinx.net/infrastructure/dc/?lang=en",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "KINX 자체 건물(8번째 센터). 랙 수 미확인."
+  },
+  {
+   "id": "op-aed87753",
+   "kind": "project",
+   "name": "도곡 1센터(KINX)",
+   "operator": "케이아이엔엑스(KINX)",
+   "tenant": null,
+   "country": "KR",
+   "city": "강남구",
+   "sido": "서울특별시",
+   "sgg": "강남구",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2026-12",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KINX Data Center",
+     "url": "https://www.kinx.net/infrastructure/dc/?lang=en",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "대림아크로텔 5층(건물 일부). 용량·면적·개소 연도 미확인. 동 이름은 센터명 기준."
+  },
+  {
+   "id": "op-093af5ef",
+   "kind": "project",
+   "name": "과천 IDC(가비아)",
+   "operator": "가비아",
+   "tenant": null,
+   "country": "KR",
+   "city": "과천시",
+   "sido": "경기도",
+   "sgg": "과천시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": "맥쿼리(MAIF4)와 합작해 안산 40MW를 시작으로 누적 100MW 이상 개발 계획(2026-03 발표, 가동 전).",
+   "asof": "2026-03-03",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "가비아-맥쿼리 하이퍼스케일 IDC 개발 협력",
+     "url": "https://www.inews24.com/view/1944530",
+     "date": "2026-03-03",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "가동 중임은 기사로 확인."
+  },
+  {
+   "id": "op-91075e4e",
+   "kind": "project",
+   "name": "호스트웨이 IDC(분당)",
+   "operator": "호스트웨이",
+   "tenant": null,
+   "country": "KR",
+   "city": "성남시",
+   "sido": "경기도",
+   "sgg": "성남시",
+   "use": "colocation",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2007-07-09",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2007년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "호스트웨이, 데이터센터 보안의 전형을 보여주다",
+     "url": "https://m.boannews.com/html/detail.html?idx=6807",
+     "date": "2007-07-09",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "KINX Data Center",
+     "url": "https://www.kinx.net/infrastructure/dc/?lang=en",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "건물 약 4,500평(약 14,900㎡ 환산)은 2007년 기사 값이라 면적으로 싣지 않음. 현재도 KINX가 분당1 센터로 사용. 용량·준공 연도 미확인."
+  },
+  {
+   "id": "op-ca5a8039",
+   "kind": "project",
+   "name": "Microsoft 부산 제1 데이터센터",
+   "operator": "Microsoft",
+   "tenant": null,
+   "country": "KR",
+   "city": "강서구",
+   "sido": "부산광역시",
+   "sgg": "강서구",
+   "use": "cloud",
+   "opened": 2020,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2020",
+   "expansion": null,
+   "asof": "2024-09-24",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2020년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "마이크로소프트, 두 번째 부산 데이터센터 준공",
+     "url": "https://m.boannews.com/html/detail.html?idx=133038",
+     "date": "2024-09-24",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "자체 건물. 용량·면적은 공개 자료에서 못 찾음."
+  },
+  {
+   "id": "op-04c4dbf3",
+   "kind": "project",
+   "name": "Microsoft 부산 제2 데이터센터",
+   "operator": "Microsoft",
+   "tenant": null,
+   "country": "KR",
+   "city": "강서구",
+   "sido": "부산광역시",
+   "sgg": "강서구",
+   "use": "cloud",
+   "opened": 2024,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2024",
+   "expansion": "부산시와 AI 클라우드용 데이터센터 추가 건립 협력 추진(2024-09 준공식 때 발표).",
+   "asof": "2024-09-24",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2024년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "마이크로소프트, 두 번째 부산 데이터센터 준공",
+     "url": "https://m.boannews.com/html/detail.html?idx=133038",
+     "date": "2024-09-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Microsoft Completes Second Busan Data Center",
+     "url": "https://www.asiae.co.kr/en/article/2024092307292760171",
+     "date": "2024-09-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "자체 건물, 2024-09-23 준공식. '첫 번째보다 더 큰 규모'라고만 나오고 용량·면적 수치는 없음."
+  },
+  {
+   "id": "op-08ac0daa",
+   "kind": "project",
+   "name": "각 춘천",
+   "operator": "네이버(네이버클라우드)",
+   "tenant": null,
+   "country": "KR",
+   "city": "춘천시",
+   "sido": "강원특별자치도",
+   "sgg": "춘천시",
+   "use": "cloud",
+   "opened": 2013,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2013",
+   "expansion": null,
+   "asof": "2024-04-29",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2013년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "'헛돈' 비아냥에도 IDC에 '진심'",
+     "url": "https://economist.co.kr/article/view/ecn202404210013",
+     "date": "2024-04-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "수전·IT 용량(MW)은 원문에 없음. 각 세종 270MW 가 '각 춘천의 6.7배(이코노미스트는 6.75배)'라는 표현만 있어 환산하면 약 40MW 이나 직접 수치가 아니라 넣지 않음. 서버 수용은 약 10만 유닛(랙 수 아님). 2013-06-13 공개."
+  },
+  {
+   "id": "op-5fa163d9",
+   "kind": "project",
+   "name": "카카오 데이터센터 안산",
+   "operator": "카카오",
+   "tenant": null,
+   "country": "KR",
+   "city": "안산시",
+   "sido": "경기도",
+   "sgg": "안산시",
+   "use": "cloud",
+   "opened": 2023,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2023",
+   "expansion": null,
+   "asof": "2024-06-12",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2023년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "카카오, 첫 자체 데이터센터 '카카오 데이터센터 안산' 준공",
+     "url": "https://www.kakaocorp.com/page/detail/10638",
+     "date": "2023-09-26",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "카카오, 안정성 극대화한 첫 IDC '카카오 데이터센터 안산' 공개",
+     "url": "https://www.kakaocorp.com/page/detail/11097",
+     "date": "2024-06-12",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "카카오 안산 데이터센터 준공식",
+     "url": "https://economist.co.kr/article/view/ecn202309260055",
+     "date": "2023-09-26",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "전력 용량(MW)은 카카오 자료·기사 어디에도 없음. 개소 연도는 준공(2023-09-26) 기준, 가동 시작은 2024-01. 한양대 ERICA 캠퍼스 내(동 이름은 원문에 없음). 서버 12만 대, 저장 6EB."
+  },
+  {
+   "id": "op-710a5777",
+   "kind": "project",
+   "name": "NHN클라우드 판교 데이터센터 NCC1(구 TCC1)",
+   "operator": "NHN클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": "성남시",
+   "sido": "경기도",
+   "sgg": "성남시",
+   "use": "cloud",
+   "opened": 2015,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2015",
+   "expansion": null,
+   "asof": "2026-05-13",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2015년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "NHN엔터 클라우드 데이터센터, 무엇이 다를까",
+     "url": "https://www.ddaily.co.kr/page/view/2019012415295503727",
+     "date": "2019-01-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "NHN클라우드 양평 데이터센터 기사",
+     "url": "https://ceoscoredaily.com/page/view/2026051314214197874",
+     "date": "2026-05-13",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "NHN, 경남 김해에 두번째 데이터센터 짓는다",
+     "url": "https://byline.network/2020/06/09878/",
+     "date": "2020-06-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "용량(MW)·연면적·랙 수는 확인 못함. NHN 사옥 플레이허브 안에 있음. PUE 2018년 1.33(디지털데일리). 2026-07부터 크래프톤용 B300 GPU 약 1,000장을 '판교 데이터센터'에 구축했다는 보도(뉴데일리 2026-08-19) 있음."
+  },
+  {
+   "id": "op-11d84378",
+   "kind": "project",
+   "name": "NHN클라우드 광주 국가AI데이터센터",
+   "operator": "NHN클라우드",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": "전남광주통합특별시",
+   "sgg": null,
+   "use": "public",
+   "opened": 2023,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2023",
+   "expansion": null,
+   "asof": "2024-03-25",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2023년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[르포] 노트북 50만대 연산, 1초 컷",
+     "url": "https://www.mt.co.kr/tech/2024/03/25/2024032418325988802",
+     "date": "2024-03-25",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "용량(MW)은 원문에 없음. 랙당 전력밀도 15kW, 연산 88.5PF, 저장 107PB, H100 1,000개 이상. 과기정통부·광주시 'AI 중심 산업융합 집적단지' 사업의 시설이라 용도를 공공으로 두었으나 운영은 민간(NHN클라우드)이다. 구 이름은 원문에 없음."
+  },
+  {
+   "id": "op-7efb3ba1",
+   "kind": "project",
+   "name": "NHN 팩토리X 서울(양평 AI 데이터센터, 임차)",
+   "operator": "NHN클라우드(액티스 데이터센터 일부 임차)",
+   "tenant": null,
+   "country": "KR",
+   "city": "영등포구",
+   "sido": "서울특별시",
+   "sgg": "영등포구",
+   "use": "cloud",
+   "opened": 2026,
+   "value": 13,
+   "unit": "MW",
+   "mw": {
+    "value": 13,
+    "basis": "it"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2026",
+   "expansion": null,
+   "asof": "2026-08-07",
+   "basis": "회사·보도가 밝힌 IT 용량",
+   "status_now": "2026년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[르포] 엔비디아 칩 7656장 열기, 물로 식힌다",
+     "url": "https://zdnet.co.kr/view/?no=20260807083031",
+     "date": "2026-08-07",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[르포] 엔비디아 칩 7656장 열기, 물로 식힌다",
+     "url": "https://zdnet.co.kr/view/?no=20260807083031",
+     "date": "2026-08-07",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "NHN클라우드, 양평 AI 데이터센터 가동",
+     "url": "https://v.daum.net/v/20260513095308760",
+     "date": "2026-05-13",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "13MW는 NHN 임차분 IT 전력. B200 GPU 7,656장, 랙당 최대 75kW, 층당 약 3.2MW(뉴데일리 2026-08-19)."
+  },
+  {
+   "id": "op-125eb6fc",
+   "kind": "project",
+   "name": "하나금융그룹 통합데이터센터(청라)",
+   "operator": "하나금융그룹(하나금융티아이)",
+   "tenant": null,
+   "country": "KR",
+   "city": "서해구",
+   "sido": "인천광역시",
+   "sgg": "서해구",
+   "use": "enterprise",
+   "opened": 2017,
+   "value": 20,
+   "unit": "MW",
+   "mw": {
+    "value": 20,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2017",
+   "expansion": "하나은행이 추가 신규 부지 확보를 초기 검토 중(디지털데일리 2026-06-23).",
+   "asof": "2026-09-30",
+   "basis": "기준(IT·수전)이 밝혀지지 않은 용량",
+   "status_now": "2017년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[르포] 하나금융 청라에 '보안 철옹성' 구축했다",
+     "url": "https://www.dt.co.kr/article/12086705",
+     "date": "2026-09-30",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "하나금융그룹 '청라 시대' 개막",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1314616",
+     "date": "2026-09-22",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "하나금융 '청라 HQ' 가보니",
+     "url": "https://inews24.com/view/2010540",
+     "date": "2026-09-30",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "'전력 2만㎾'가 수전용량인지 IT 용량인지 원문에 안 적힘. 연면적은 '약 6만6000㎡'."
+  },
+  {
+   "id": "op-b663a618",
+   "kind": "project",
+   "name": "KB 통합IT센터(김포)",
+   "operator": "KB국민은행(KB금융그룹)",
+   "tenant": null,
+   "country": "KR",
+   "city": "김포시",
+   "sido": "경기도",
+   "sgg": "김포시",
+   "use": "enterprise",
+   "opened": 2019,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2019",
+   "expansion": "KB국민은행이 신규 데이터센터 개념 설계를 마치고 부지 실사 중이나 미확정(디지털데일리 2026-06-23).",
+   "asof": "2020-04-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2020년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[현장르포] KB금융그룹 통합IT센터를 가다",
+     "url": "https://www.etnews.com/20200427000127",
+     "date": "2020-04-27",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "\"디지털 역량 강화\" KB금융, 통합IT센터 준공",
+     "url": "https://m.dailian.co.kr/news/view/812212",
+     "date": "2019-07-21",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "KB국민은행 차세대 주전산센터, 김포한강신도시에 건립 추진",
+     "url": "https://www.ddaily.co.kr/page/view/2016090408574590337",
+     "date": "2016-09-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "연면적이 엇갈림: 준공 뒤 현장 기사 40,236㎡(전자신문 2020) / 2016년 설계 발주 당시 계획 45,500㎡(디지털데일리). 준공 뒤 수치를 넣음. 용량(MW)은 없음. 비상발전기 9대, 전산실 3,200평. 동 이름은 2016년 계획 기사 기준."
+  },
+  {
+   "id": "op-960b88ff",
+   "kind": "project",
+   "name": "NH통합IT센터(의왕)",
+   "operator": "NH농협은행·농협중앙회",
+   "tenant": null,
+   "country": "KR",
+   "city": "의왕시",
+   "sido": "경기도",
+   "sgg": "의왕시",
+   "use": "enterprise",
+   "opened": 2016,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2016",
+   "expansion": null,
+   "asof": "2022-11-16",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2022년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[기획] 디지털금융의 심장을 가다-NH통합IT센터",
+     "url": "https://www.etnews.com/20221116000118",
+     "date": "2022-11-16",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "금융그룹 데이터센터 이전 '활발'",
+     "url": "https://www.etnews.com/20160304000173",
+     "date": "2016-03-06",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "연면적이 엇갈림: 92,356.21㎡(전자신문 2022) / 91,570㎡(전자신문 2016). 최근 값을 넣음. 2016-01 준공. 용량(MW) 없음."
+  },
+  {
+   "id": "op-fe55dd92",
+   "kind": "project",
+   "name": "BNK금융그룹 IT센터(미음)",
+   "operator": "BNK금융그룹(BNK시스템)",
+   "tenant": null,
+   "country": "KR",
+   "city": "강서구",
+   "sido": "부산광역시",
+   "sgg": "강서구",
+   "use": "enterprise",
+   "opened": 2017,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2017",
+   "expansion": null,
+   "asof": "2023-06-19",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2017년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[르포] 디지털금융의 심장을 가다-BNK금융그룹 IT센터",
+     "url": "https://www.etnews.com/20230619000135",
+     "date": "2023-06-19",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "금융그룹 데이터센터 이전 '활발'",
+     "url": "https://www.etnews.com/20160304000173",
+     "date": "2016-03-06",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "연면적 44,260㎡(2023 현장 기사) / 44,204㎡(2016 계획)로 조금 다름. 연면적은 전산센터(지상 5층)와 개발센터(지하 2·지상 9층)를 합친 IT센터 전체. 용량 없음."
+  },
+  {
+   "id": "op-efe441bc",
+   "kind": "project",
+   "name": "우리금융 상암센터",
+   "operator": "우리금융그룹(우리FIS)",
+   "tenant": null,
+   "country": "KR",
+   "city": "마포구",
+   "sido": "서울특별시",
+   "sgg": "마포구",
+   "use": "enterprise",
+   "opened": 2009,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2009",
+   "expansion": "우리금융이 남양주 왕숙지구에 최대 100MW급 통합 IT센터를 추진(디지털데일리 2026-06-23) — 가동 전.",
+   "asof": "2016-09-04",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2016년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "[CIOBIZ+] View Point-우리금융정보시스템 대표",
+     "url": "https://m.etnews.com/200911050292",
+     "date": "2009-11-09",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "KB국민은행 차세대 주전산센터 기사",
+     "url": "https://www.ddaily.co.kr/page/view/2016090408574590337",
+     "date": "2016-09-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "연면적·용량 확인 못함. 2009-09 준공 검사, 계열사 통합 이전은 2010년. 구 이름(마포구)은 원문에 없고 상암동 소재지로 채움."
+  },
+  {
+   "id": "op-43f835be",
+   "kind": "project",
+   "name": "신한금융 죽전 데이터센터",
+   "operator": "신한금융그룹(신한은행)",
+   "tenant": null,
+   "country": "KR",
+   "city": "용인시",
+   "sido": "경기도",
+   "sgg": "용인시",
+   "use": "enterprise",
+   "opened": 2014,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2014",
+   "expansion": "신한은행이 남양주 왕숙지구에 약 50MW 규모 신규 데이터센터 건립을 확정, 죽전 제1센터와 액티브-액티브로 운영 구상(디지털데일리 2026-06-23) — 가동 전.",
+   "asof": "2026-06-23",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2014년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "KB국민은행 차세대 주전산센터 기사",
+     "url": "https://www.ddaily.co.kr/page/view/2016090408574590337",
+     "date": "2016-09-04",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "5대 시중은행 자체 IDC 건립 '박차'",
+     "url": "https://www.ddaily.co.kr/page/view/2026062310290287769",
+     "date": "2026-06-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "연면적·용량·준공 연도 확인 못함. 2014년은 '이전 마무리' 시점이지 준공 연도가 아님."
+  },
+  {
+   "id": "op-27050852",
+   "kind": "project",
+   "name": "코스콤 안양 데이터센터",
+   "operator": "코스콤",
+   "tenant": null,
+   "country": "KR",
+   "city": "안양시",
+   "sido": "경기도",
+   "sgg": "안양시",
+   "use": "enterprise",
+   "opened": 2002,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2002",
+   "expansion": "차세대 안양 데이터센터 2024-11 착공, 2026년 말 준공 목표(PUE 1.5 목표).",
+   "asof": "2026-03-13",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2002년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "코스콤, 차세대 안양 데이터센터 구축",
+     "url": "https://www.ddaily.co.kr/page/view/2026031309071822356",
+     "date": "2026-03-13",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "규모(면적·용량) 확인 못함. 금융투자업계 전산·재해복구 센터라 일부는 외부 고객용(코로케이션 성격)일 수 있음."
+  },
+  {
+   "id": "op-310e3a31",
+   "kind": "project",
+   "name": "한국수출입은행 IT센터(용인)",
+   "operator": "한국수출입은행",
+   "tenant": null,
+   "country": "KR",
+   "city": "용인시",
+   "sido": "경기도",
+   "sgg": "용인시",
+   "use": "enterprise",
+   "opened": 2025,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2025-06-26",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "수출입은행, 용인 IT센터 개소",
+     "url": "https://www.dailian.co.kr/news/view/1515150/",
+     "date": "2025-06-26",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "9,877㎡는 부지면적(연면적 아님). 수은 인재개발원 부지. 2025-06-25 개소식. 용량 없음."
+  },
+  {
+   "id": "op-3c4a03c4",
+   "kind": "project",
+   "name": "한국예탁결제원 일산센터(주전산센터)",
+   "operator": "한국예탁결제원",
+   "tenant": null,
+   "country": "KR",
+   "city": "고양시",
+   "sido": "경기도",
+   "sgg": "고양시",
+   "use": "enterprise",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2020-10-29",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2020년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Korea Securities Depository Replaces Outdated Equipment at Data Center",
+     "url": "https://www.asiae.co.kr/en/article/2020102915140155372",
+     "date": "2020-10-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "규모 확인 못함. 예탁결제원은 일산(주센터)·서울 본사(재해복구)·부산 본사 3개 센터를 운영한다고만 나옴. 고양시는 일산 소재지로 채움. 한국거래소 센터와는 다른 시설."
+  },
+  {
+   "id": "op-e26a06b8",
+   "kind": "project",
+   "name": "국가정보자원관리원 대전본원(대전센터)",
+   "operator": "행정안전부 국가정보자원관리원",
+   "tenant": null,
+   "country": "KR",
+   "city": "유성구",
+   "sido": "대전광역시",
+   "sgg": "유성구",
+   "use": "public",
+   "opened": 2005,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2005",
+   "expansion": "2030년까지 폐쇄 확정, 대체 센터는 공주센터 50km 안에서 입지 선정 중(디지털데일리 2026-09-27).",
+   "asof": "2026-09-27",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2005년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "예고된 재앙이었나…옛 전화국 건물 개조한 '국가' 데이터센터의 한계",
+     "url": "https://v.daum.net/v/20250930060138595",
+     "date": "2025-09-30",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "[국정자원 화재 1년④] 2030년 대전본원 폐쇄 확정",
+     "url": "https://www.ddaily.co.kr/page/view/2026092315593876557",
+     "date": "2026-09-27",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "연면적·용량·서버 수는 공개 자료에서 확인 못함. 2025-09-26 전산실 화재로 709개 시스템 중단. 대전·광주센터 가동률 95% 수준(2026-06)."
+  },
+  {
+   "id": "op-00a8589c",
+   "kind": "project",
+   "name": "국가정보자원관리원 광주센터",
+   "operator": "행정안전부 국가정보자원관리원",
+   "tenant": null,
+   "country": "KR",
+   "city": null,
+   "sido": "전남광주통합특별시",
+   "sgg": null,
+   "use": "public",
+   "opened": 2007,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2007",
+   "expansion": null,
+   "asof": "2024-06-20",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2007년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "행안부, 정부 클라우드 전용 데이터센터 '대구센터' 개청",
+     "url": "https://m.boannews.com/html/detail.html?idx=130716",
+     "date": "2024-06-20",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "소재 구·규모 확인 못함."
+  },
+  {
+   "id": "op-5338bd57",
+   "kind": "project",
+   "name": "국가정보자원관리원 대구센터",
+   "operator": "행정안전부 국가정보자원관리원",
+   "tenant": null,
+   "country": "KR",
+   "city": "동구",
+   "sido": "대구광역시",
+   "sgg": "동구",
+   "use": "public",
+   "opened": 2024,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2024",
+   "expansion": null,
+   "asof": "2024-06-20",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2024년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "행안부, 정부 클라우드 전용 데이터센터 '대구센터' 개청",
+     "url": "https://m.boannews.com/html/detail.html?idx=130716",
+     "date": "2024-06-20",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "국가정보자원관리원, '대구센터 신축 사업' 착공보고회 개최",
+     "url": "https://m.boannews.com/html/detail.html?idx=82773",
+     "date": "2019-09-05",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "국가정보자원관리원 대구센터 전산환경구축 본격 개시",
+     "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156535361",
+     "date": "2022-11-09",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "연면적 35,396㎡는 2019년 착공 때 계획값(행정동·전산동·방문자센터 합계)이고 준공 뒤 수치는 확인 못함. 개청식 2024-06-19, 전산환경 구축은 2022-11 시작. 클라우드 전용 센터로 전산실 일부를 삼성SDS·KT클라우드·NHN클라우드에 임대(민관협력형 PPP)."
+  },
+  {
+   "id": "op-bf988b00",
+   "kind": "project",
+   "name": "국가정보자원관리원 공주센터(백업센터)",
+   "operator": "행정안전부 국가정보자원관리원",
+   "tenant": null,
+   "country": "KR",
+   "city": "공주시",
+   "sido": "충청남도",
+   "sgg": "공주시",
+   "use": "public",
+   "opened": 2025,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2025-10-24",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "우여곡절 끝에 문 연 공주센터",
+     "url": "https://www.khan.co.kr/article/202510241557001/",
+     "date": "2025-10-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "'비상사태 대비' 국정자원 공주센터",
+     "url": "https://mobile.newsis.com/view/NISX20250929_0003348369",
+     "date": "2025-09-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "note": "화생방·내진·EMP 차폐 특수시설. 규모 확인 못함."
+  },
+  {
+   "id": "op-ca9b134b",
+   "kind": "project",
+   "name": "기상청 국가기상슈퍼컴퓨터센터",
+   "operator": "기상청",
+   "tenant": null,
+   "country": "KR",
+   "city": "청주시",
+   "sido": "충청북도",
+   "sgg": "청주시",
+   "use": "public",
+   "opened": null,
+   "value": 14,
+   "unit": "MW",
+   "mw": {
+    "value": 14,
+    "basis": "utility"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2023-09-06",
+   "basis": "수전(계약) 용량. IT 용량으로 환산하지 않았다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "국가기상슈퍼컴퓨터센터 전력설비",
+     "url": "https://www.weather.go.kr/super/electric.jsp",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "수백억 투자한 기상슈퍼컴퓨터, 어떻게 쓰이나",
+     "url": "https://zdnet.co.kr/view/?no=20230906104735",
+     "date": "2023-09-06",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "변압기 합계 17,000kVA(4호기 2,500kVA×2, 5호기 3,000kVA×2 등), 비상발전기 10,750kW. 개소 연도·면적은 확인 못함. 페이지에 게시일 없음."
+  },
+  {
+   "id": "op-c8e1f058",
+   "kind": "project",
+   "name": "국민건강보험공단 건강보험 데이터센터(원주)",
+   "operator": "국민건강보험공단",
+   "tenant": null,
+   "country": "KR",
+   "city": "원주시",
+   "sido": "강원특별자치도",
+   "sgg": "원주시",
+   "use": "public",
+   "opened": null,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": null,
+   "expansion": null,
+   "asof": "2023-06-01",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "가동 중이다. 문을 연 해는 확인하지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "건강보험 웹진 2023년 6월호",
+     "url": "https://www.nhis.or.kr/static/alim/paper/oldpaper/202306/sub/section4_1.html",
+     "date": "2023-06-01",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "원주 본부 안. 면적·용량 없음. 웹진 날짜는 호수(2023년 6월호) 기준."
+  },
+  {
+   "id": "op-989b33de",
+   "kind": "project",
+   "name": "건강보험심사평가원 디지털 클라우드 센터(원주 2사옥)",
+   "operator": "건강보험심사평가원",
+   "tenant": null,
+   "country": "KR",
+   "city": "원주시",
+   "sido": "강원특별자치도",
+   "sgg": "원주시",
+   "use": "public",
+   "opened": 2025,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2025-12-12",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "심평원, '디지털 클라우드 센터' 본격 가동",
+     "url": "https://www.dailymedi.com/news/news_view.php?wr_id=931925",
+     "date": "2025-12-12",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "랙 534개는 '최대 수용 가능' 기준(기존 1사옥 265개의 2배 이상). 기존 1사옥 데이터센터는 랙 가동률 98%. 2사옥으로 확장 이전. 용량 없음."
+  },
+  {
+   "id": "op-90ccbe4c",
+   "kind": "project",
+   "name": "IBK기업은행 하남데이터센터",
+   "operator": "IBK기업은행",
+   "tenant": null,
+   "country": "KR",
+   "city": "하남시",
+   "sido": "경기도",
+   "sgg": "하남시",
+   "use": "enterprise",
+   "opened": 2025,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "2025",
+   "expansion": null,
+   "asof": "2026-10-13",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2025년에 문을 열어 가동 중이다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "델 테크놀로지스, IBK기업은행 사이버 복원력 강화 지원",
+     "url": "https://etnews.com/20261013000034",
+     "date": "2026-10-13",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "면적·용량·준공일 확인 못함. 개소 연도는 서비스 시작(2025-05) 기준."
+  },
+  {
+   "id": "op-e4d13ae9",
+   "kind": "project",
+   "name": "코스콤 여의도 데이터센터",
+   "operator": "코스콤",
+   "tenant": null,
+   "country": "KR",
+   "city": "영등포구",
+   "sido": "서울특별시",
+   "sgg": "영등포구",
+   "use": "enterprise",
+   "opened": 1996,
+   "value": null,
+   "unit": "MW",
+   "mw": {
+    "value": null,
+    "basis": "unknown"
+   },
+   "stage": "가동",
+   "flag": null,
+   "online": "1996",
+   "expansion": null,
+   "asof": "2020-08-19",
+   "basis": "용량이 공개되지 않았거나 원문에서 찾지 못했다",
+   "status_now": "2020년 자료에서 운영 중으로 확인했고 그 뒤의 상태는 보지 못했다.",
+   "place": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Koscom Builds Data Center in Yeouido",
+     "url": "https://www.asiae.co.kr/en/article/2020081910524683981",
+     "date": "2020-08-19",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "1996년 완공, 2019-03부터 전산실 재구축 뒤 2020-08 새 전산실로 이전(장비 약 650대). 규모 확인 못함. 구 이름(영등포구)은 여의도 소재지로 채움."
+  }
+ ],
+ "stats": [
+  {
+   "id": "kepco-running-count",
+   "what": "운영 중 데이터센터 수(한전)",
+   "value": 161,
+   "unit": "곳",
+   "asof": "2026-02",
+   "definition": "한전이 데이터센터 용도로 파악한 전기사용 고객(정보공개 청구 자료를 인용한 기사). 전기사용신청 정보·사용용도·주생산품으로 가려낸 것이라 실제 현황과 다를 수 있다",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-running-mw",
+   "what": "운영 중 데이터센터의 계약전력 합(한전)",
+   "value": 2669,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "계약전력(수전 기준)이고 IT 용량이 아니다",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-capital-count",
+   "what": "수도권 데이터센터 수(한전)",
+   "value": 101,
+   "unit": "곳",
+   "asof": "2026-02",
+   "definition": "서울·인천·경기. 161곳의 62.7%",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-capital-mw",
+   "what": "수도권 데이터센터의 계약전력(한전)",
+   "value": 2100,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "전체의 78.7%",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-rest-count",
+   "what": "비수도권 데이터센터 수(한전)",
+   "value": 60,
+   "unit": "곳",
+   "asof": "2026-02",
+   "definition": "강원·충청·호남·영남·제주. 161곳의 37.3%",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-rest-mw",
+   "what": "비수도권 데이터센터의 계약전력(한전)",
+   "value": 569,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "전체의 21.3%",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-seoul-count",
+   "what": "서울 데이터센터 수(한전)",
+   "value": 51,
+   "unit": "곳",
+   "asof": "2026-02",
+   "definition": "한전 자료의 지역별 내역. 기사는 전기사용신청 161건·2,669MW의 내역이라 적었고, 합이 운영 161곳·2,669MW와 같아 운영 시설의 내역으로 읽었다(데스크 해석)",
+   "source": {
+    "title": "[AI 인프라전③] 업계 '전력 병목 우려' 한목소리",
+    "url": "https://www.ddaily.co.kr/page/view/2026061717512416573",
+    "date": "2026-06-17"
+   }
+  },
+  {
+   "id": "kepco-seoul-mw",
+   "what": "서울 데이터센터의 계약전력(한전)",
+   "value": 853,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "한전 자료의 지역별 내역. 기사는 전기사용신청 161건·2,669MW의 내역이라 적었고, 합이 운영 161곳·2,669MW와 같아 운영 시설의 내역으로 읽었다(데스크 해석)",
+   "source": {
+    "title": "[AI 인프라전③] 업계 '전력 병목 우려' 한목소리",
+    "url": "https://www.ddaily.co.kr/page/view/2026061717512416573",
+    "date": "2026-06-17"
+   }
+  },
+  {
+   "id": "kepco-gyeonggi-count",
+   "what": "경기 데이터센터 수(한전)",
+   "value": 41,
+   "unit": "곳",
+   "asof": "2026-02",
+   "definition": "한전 자료의 지역별 내역. 기사는 전기사용신청 161건·2,669MW의 내역이라 적었고, 합이 운영 161곳·2,669MW와 같아 운영 시설의 내역으로 읽었다(데스크 해석)",
+   "source": {
+    "title": "[AI 인프라전③] 업계 '전력 병목 우려' 한목소리",
+    "url": "https://www.ddaily.co.kr/page/view/2026061717512416573",
+    "date": "2026-06-17"
+   }
+  },
+  {
+   "id": "kepco-gyeonggi-mw",
+   "what": "경기 데이터센터의 계약전력(한전)",
+   "value": 994,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "한전 자료의 지역별 내역. 기사는 전기사용신청 161건·2,669MW의 내역이라 적었고, 합이 운영 161곳·2,669MW와 같아 운영 시설의 내역으로 읽었다(데스크 해석)",
+   "source": {
+    "title": "[AI 인프라전③] 업계 '전력 병목 우려' 한목소리",
+    "url": "https://www.ddaily.co.kr/page/view/2026061717512416573",
+    "date": "2026-06-17"
+   }
+  },
+  {
+   "id": "kepco-incheon-count",
+   "what": "인천 데이터센터 수(한전)",
+   "value": 9,
+   "unit": "곳",
+   "asof": "2026-02",
+   "definition": "한전 자료의 지역별 내역. 기사는 전기사용신청 161건·2,669MW의 내역이라 적었고, 합이 운영 161곳·2,669MW와 같아 운영 시설의 내역으로 읽었다(데스크 해석)",
+   "source": {
+    "title": "[AI 인프라전③] 업계 '전력 병목 우려' 한목소리",
+    "url": "https://www.ddaily.co.kr/page/view/2026061717512416573",
+    "date": "2026-06-17"
+   }
+  },
+  {
+   "id": "kepco-incheon-mw",
+   "what": "인천 데이터센터의 계약전력(한전)",
+   "value": 253,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "한전 자료의 지역별 내역. 기사는 전기사용신청 161건·2,669MW의 내역이라 적었고, 합이 운영 161곳·2,669MW와 같아 운영 시설의 내역으로 읽었다(데스크 해석)",
+   "source": {
+    "title": "[AI 인프라전③] 업계 '전력 병목 우려' 한목소리",
+    "url": "https://www.ddaily.co.kr/page/view/2026061717512416573",
+    "date": "2026-06-17"
+   }
+  },
+  {
+   "id": "kepco-pending-count",
+   "what": "데이터센터 전기사용 신청(한전, 가동 전)",
+   "value": 178,
+   "unit": "건",
+   "asof": "2026-02",
+   "definition": "한전에 접수된 데이터센터 전기사용 신청. 디지털데일리는 같은 시점을 178호·10.7GW로 적었다",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kepco-pending-mw",
+   "what": "데이터센터 전기사용 신청의 계약전력 합(한전, 가동 전)",
+   "value": 10068,
+   "unit": "MW",
+   "asof": "2026-02",
+   "definition": "운영 중 계약전력의 약 4배",
+   "source": {
+    "title": "[3대 메가프로젝트] 운영 물량의 4배가 공급 대기",
+    "url": "https://www.sidae.com/article/2026090114233397629",
+    "date": "2026-09-07"
+   }
+  },
+  {
+   "id": "kdcc-count",
+   "what": "국내 데이터센터 수(한국데이터센터연합회)",
+   "value": 182,
+   "unit": "곳",
+   "asof": "2025",
+   "definition": "연합회 자체 조사. 상면면적 500㎡ 이상, 민간과 공공을 합한 수",
+   "source": {
+    "title": "데이터센터 산업 세미나(KDCC 김현기 책임연구원 발표)",
+    "url": "https://kharn.kr/news/article.html?no=31912",
+    "date": "2026-09-15"
+   }
+  },
+  {
+   "id": "kdcc-private-count",
+   "what": "국내 민간 데이터센터 수(한국데이터센터연합회)",
+   "value": 111,
+   "unit": "곳",
+   "asof": "2025",
+   "definition": "182곳 가운데 민간 시설",
+   "source": {
+    "title": "데이터센터 산업 세미나(KDCC 발표)",
+    "url": "https://kharn.kr/news/article.html?no=31912",
+    "date": "2026-09-15"
+   }
+  },
+  {
+   "id": "kdcc-avg-utility-mw",
+   "what": "데이터센터 한 곳의 수전용량 평균(한국데이터센터연합회)",
+   "value": 19.38,
+   "unit": "MW",
+   "asof": "2025",
+   "definition": "조사 대상 시설의 수전 최대용량 평균. 같은 발표에서 IT 용량 평균은 10MW 안팎",
+   "source": {
+    "title": "데이터센터 산업 세미나(KDCC 발표)",
+    "url": "https://kharn.kr/news/article.html?no=31912",
+    "date": "2026-09-15"
+   }
+  },
+  {
+   "id": "kdcc-commercial-it-mw",
+   "what": "상업용 데이터센터의 IT 전력 용량(한국데이터센터연합회 보고서)",
+   "value": 1000,
+   "unit": "MW",
+   "asof": "2025",
+   "definition": "기사 표현은 '1000㎿를 넘어섰다'(2020년 398MW). 정확한 값은 기사에 없다",
+   "source": {
+    "title": "\"韓데이터센터 전력 수요 폭증…3년뒤 1.5GW 돌파\"",
+    "url": "https://www.etnews.com/20260601000377",
+    "date": "2026-06-01"
+   }
+  },
+  {
+   "id": "kdcc-new-sites",
+   "what": "새로 짓고 있거나 계획 중인 데이터센터 부지(한국데이터센터연합회 보고서)",
+   "value": 72,
+   "unit": "곳",
+   "asof": "2025",
+   "definition": "추진·계획 단계의 부지 수",
+   "source": {
+    "title": "KDCC, 데이터센터시장·전망 보고서 발간",
+    "url": "https://www.kharn.kr/news/article.html?no=31546",
+    "date": "2026-08-09"
+   }
+  }
+ ],
+ "operators": [
+  {
+   "operator": "KT클라우드",
+   "note": "센터 수가 자료마다 다르다(2016년 기사 11곳, 2021년 기사 13곳). 센터별 용량·면적은 원문에서 찾지 못했다."
+  },
+  {
+   "operator": "SK브로드밴드",
+   "note": "데이터센터 사업은 인적분할로 세워질 SK호라이즌(가칭)으로 넘어갈 예정이다(2026년 8~9월 보도). 센터별 용량은 대부분 공개되지 않았다."
+  },
+  {
+   "operator": "삼성SDS",
+   "note": "센터별 용량은 공개되지 않았다. 과천을 포함한 6곳의 합이 '110MW 이상'이다(2026년 2분기 실적자료를 인용한 기사, 기준은 적혀 있지 않다)."
+  },
+  {
+   "operator": "현대오토에버",
+   "note": "2022년 6월 기사 기준 국내 3곳이고 그 뒤는 확인하지 못했다. 용량의 기준(IT·수전)은 원문에 없다."
+  }
+ ],
+ "pending": [
+  {
+   "name": "청주 IDC",
+   "operator": "KT클라우드",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "광주 IDC",
+   "operator": "KT클라우드",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "과천 데이터센터",
+   "operator": "삼성SDS",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "인천 데이터센터",
+   "operator": "LG CNS",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "죽전 데이터센터(ICT부문)",
+   "operator": "한화시스템",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "CJ송도IDC",
+   "operator": "CJ올리브네트웍스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "대덕 데이터센터",
+   "operator": "SK AX",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "분당 IDC(세종네트웍스 IDC)",
+   "operator": "세종텔레콤(세종네트웍스)",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "가산2센터",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 안양",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 대구",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 대전",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 부산코스콤",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 부산초량",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 부산아미",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "U+ 광주",
+   "operator": "LG유플러스",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "SL2x",
+   "operator": "Equinix (xScale)",
+   "why": "문을 열었는지 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "SL4",
+   "operator": "Equinix",
+   "why": "문을 열었는지 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "PUS1",
+   "operator": "Digital Edge",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "고양 삼송 데이터센터",
+   "operator": "이지스자산운용(개발) / LG CNS(운영)",
+   "why": "문을 열었는지 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "KINX 임차 센터(가산·상암1·상암2·분당1·분당2·평촌)",
+   "operator": "케이아이엔엑스(KINX)",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "인천 IDC(드림마크원)",
+   "operator": "드림마크원(드림라인 자회사)",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "스마일서브 자체 데이터센터",
+   "operator": "스마일서브(iwinv)",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "마곡 2호 AI 엣지 데이터센터(DCP)",
+   "operator": "디씨피(DCP)",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "AWS 서울 리전",
+   "operator": "Amazon Web Services",
+   "why": "입주한 건물이 공개되지 않은 클라우드 리전이라 시설로 세지 않았다"
+  },
+  {
+   "name": "Google Cloud 서울 리전",
+   "operator": "Google",
+   "why": "입주한 건물이 공개되지 않은 클라우드 리전이라 시설로 세지 않았다"
+  },
+  {
+   "name": "Alibaba Cloud 한국 리전",
+   "operator": "Alibaba Cloud",
+   "why": "입주한 건물이 공개되지 않은 클라우드 리전이라 시설로 세지 않았다"
+  },
+  {
+   "name": "Oracle Cloud 서울·춘천 리전",
+   "operator": "Oracle",
+   "why": "입주한 건물이 공개되지 않은 클라우드 리전이라 시설로 세지 않았다"
+  },
+  {
+   "name": "Tencent Cloud 서울 리전",
+   "operator": "Tencent Cloud",
+   "why": "입주한 건물이 공개되지 않은 클라우드 리전이라 시설로 세지 않았다"
+  },
+  {
+   "name": "KDB산업은행 하남 IT센터",
+   "operator": "KDB산업은행",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
+  },
+  {
+   "name": "KISTI 국가슈퍼컴퓨팅센터(대전 본원)",
+   "operator": "한국과학기술정보연구원(KISTI)",
+   "why": "가동 여부나 위치를 원문으로 확인하지 못했다"
   }
  ]
 }
