@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-03T23:29:20+09:00",
+ "updated_kst": "2026-12-04T05:18:28+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
    "value": -1,
    "label": "엇갈림",
-   "orgs": 36,
-   "items": 129
+   "orgs": 37,
+   "items": 128
   },
   "market": {
-   "value": -12,
+   "value": -8,
    "label": "엇갈림",
-   "orgs": 27,
+   "orgs": 29,
    "items": 94
   },
   "by_group": [
@@ -28,22 +28,22 @@
     "group": "PE·대체투자",
     "ai_tech": 0,
     "ai_tech_orgs": 2,
-    "market": -17,
-    "market_orgs": 3
+    "market": 0,
+    "market_orgs": 4
    },
    {
     "group": "자산운용",
-    "ai_tech": 7,
+    "ai_tech": 9,
     "ai_tech_orgs": 5,
     "market": 4,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 7,
-    "ai_tech_orgs": 6,
-    "market": 18,
-    "market_orgs": 6
+    "ai_tech": 6,
+    "ai_tech_orgs": 7,
+    "market": 23,
+    "market_orgs": 7
    },
    {
     "group": "컨설팅",
@@ -112,10 +112,10 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -8,
-    "ai_tech_orgs": 24,
-    "market": -11,
-    "market_orgs": 16
+    "ai_tech": -7,
+    "ai_tech_orgs": 25,
+    "market": -4,
+    "market_orgs": 18
    }
   ],
   "args": {
@@ -268,6 +268,42 @@
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
+   "id": "blue-owl-blue-owl-sees-wealth-investors-coming-back-to-pr",
+   "group": "PE·대체투자",
+   "org": "Blue Owl",
+   "person": null,
+   "kind": "report",
+   "title": "Blue Owl, 자산가 투자자들이 사모신용으로 돌아오는 것을 목격",
+   "title_orig": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
+   "url": "https://www.wealthmanagement.com/alternative-investments/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
+   "outlet": "Wealth Management",
+   "published_kst": "2026-12-03T18:39:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "Blue Owl의 Sean Connor는 직접대출의 신용 건전성과 투자 성과가 확인되면서 자산가들의 사모신용 신뢰가 돌아오고 있으며 2027년은 훨씬 건설적일 것이라고 봤다. 변동금리 자산이라 금리 상승이 순풍이라고 설명했다. Ros Price는 AI의 소프트웨어 기업 교란 우려가 직접대출 펀더멘털을 해치지 않았고 현재 환경이 매력적이라고 했다.",
+   "points": [
+    "Blue Owl 글로벌 프라이빗 웰스 CEO Sean Connor는 투자자들이 직접대출 전략의 신용 품질과 투자 수익 측면에서 지속적인 성과를 지켜볼 수 있었다고 말했다.",
+    "Connor는 변곡점에 도달한 느낌이 들며, 2027년은 훨씬 더 건설적인 환경이 될 것이라고 생각한다고 말했다.",
+    "Connor는 취리히에서의 인터뷰에서 글로벌 금리의 상승 추세가 사모신용 투자자에게 순풍으로 작용하고 있다고 말했다.",
+    "Connor는 직접대출 자산이 변동금리여서 금리 상승의 혜택을 봐 왔으며, 비상장 BDC에 대한 신뢰가 달마다 커졌다고 말했다.",
+    "Connor는 사모펀드(PE) 업계 내 통합이 회사에 가장 큰 기회 중 하나일 수 있다고 덧붙였다.",
+    "EMEA 프라이빗 웰스 대표 Ros Price는 AI가 소프트웨어 기업을 교란할 수 있다는 우려가 기초 신용 펀더멘털의 광범위한 악화로 이어지지 않았다고 말했다.",
+    "Price는 그런 우려가 현실화되지 않았고 대체로 직접대출 펀더멘털에도 영향을 주지 않았으며, 오히려 시장 환경이 순풍이 되었다고 말했다.",
+    "Price는 더 높은 금리와 안정되는 스프레드의 조합이 현재 환경을 직접대출에 매력적으로 만든다고 덧붙였다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
    "id": "chanos-shots-fired-jim-chanos-says-tesla-s-fsd-is-still",
    "group": "투자 거장",
    "org": "Jim Chanos",
@@ -326,6 +362,51 @@
     "AI가 통화정책에 미치는 영향을 둘러싼 불확실성 때문에 중앙은행은 더 유연하고 탄력적인 정책 틀을 채택해야 한다.",
     "중앙은행은 고용, 임금, 생산성, 금융 여건, 인플레이션 기대에 관한 데이터를 면밀히 점검하고, 단일 전망이 아니라 다양한 경제 시나리오에 기반해 결정을 내려야 한다.",
     "사이버 공간에는 국경이 없기 때문에 어느 나라도 이러한 과제를 혼자 해결할 수 없으며, 국제 협력이 중요하다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "citi-citigroup-reveals-s-p-500-2027-target-as-it-expe",
+   "group": "투자은행",
+   "org": "Citi",
+   "person": null,
+   "kind": "report",
+   "title": "Citigroup, S&P 500 2027년 목표 공개… AI 트레이드가 '진화'할 것으로 예상",
+   "title_orig": "Citigroup reveals S&P 500 2027 target as it expects AI trade to 'evolve'",
+   "url": "https://invezz.com/news/2026/12/03/citigroup-reveals-sp-500-2027-target-as-it-expects-ai-trade-to-evolve",
+   "outlet": "Invezz",
+   "published_kst": "2026-12-03T10:11:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "전력·공급 제약",
+    "금리·거시"
+   ],
+   "summary": "Citi의 Scott Chronert는 2027년 말 S&P 500 목표를 8,300으로 제시하며 약 12% 상승 여력을 봤다. AI 인프라 투자는 계속 핵심 동력이지만 수혜주가 이미 가격에 반영됐고 장기 성장 궤적은 완만해진다고 본다. 반도체 이익 둔화는 이미 과도하게 반영됐다고 평가했다.",
+   "points": [
+    "Citigroup은 수요일 S&P 500의 2027년 말 목표치를 8,300포인트로 제시했다.",
+    "AI는 여전히 중요한 주제이지만, 인프라 구축의 더 의미 있는 펀더멘털 수혜자들은 이미 잘 식별돼 있고 그에 맞게 가격에 반영돼 있다.",
+    "Citi는 AI 인프라 투자의 장기 궤적이 완만해질 것으로 보지만, 전면적인 붕괴까지는 예상하지 않는다.",
+    "전망에는 AI 구축의 장기 펀더멘털 궤적이 아래쪽·바깥쪽으로 이동하되 기울기는 여전히 플러스라는 가정이 내포돼 있다.",
+    "Citi는 2027년 S&P 500 기업의 주당순이익이 415달러에 이를 것으로 예상하며, 이는 현재 애널리스트 컨센서스인 약 430달러보다 낮다.",
+    "Citi의 견해에는 반도체 이익 성장 궤적이 점진적으로 악화한다는 가정이 내포돼 있지만, 이는 이미 과도하게 반영(할인)돼 있다.",
+    "AI 컴퓨트 수요와 데이터센터 구축 문제의 해소가 핵심이다.",
+    "Citi의 전망은 2027년 1분기에 연준의 추가 긴축이 있고 하반기에 금리가 낮아지는 것을 반영한다."
+   ],
+   "evidence": [
+    {
+     "ko": "전망에는 AI 구축의 장기 펀더멘털 궤적이 아래쪽·바깥쪽으로 이동하되 기울기는 여전히 플러스라는 가정이 내포돼 있다.",
+     "orig": "\"Implicit in the outlook is that the longer-term fundamental trajectory for the AI buildout will move lower and out, albeit with a still positive slope,\" Citi added."
+    }
    ],
    "judged": {
     "basis": "full_text",
@@ -11775,72 +11856,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "damodaran-the-anthropic-feedback-loop-the-cost-of-capital",
-   "group": "투자 거장",
-   "org": "NYU Stern",
-   "person": "Aswath Damodaran",
-   "kind": "publication",
-   "title": "앤트로픽 피드백 루프: 자본비용 착각과 주의 분산!",
-   "title_orig": "The Anthropic Feedback Loop: The Cost of Capital Delusion and Diversion!",
-   "url": "https://aswathdamodaran.blogspot.com/2026/11/the-anthropic-feedback-loop-cost-of.html",
-   "outlet": "Aswath Damodaran (Musings on Markets)",
-   "published_kst": "2026-11-04T05:11:36+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "자금 조달·신용",
-    "수요·채택",
-    "경쟁·해자"
-   ],
-   "summary": "다모다란은 Anthropic 가치를 약 1.45조 달러로 보는 자신의 평가를 스스로 비판적으로 점검한다. 가장 취약한 가정은 10년 뒤 매출 1조 달러이고, 자본비용 9.74%를 지나치게 낮다고 보는 반론은 역사 자료와 시장 내재 수익률에 비추어 근거가 약하다고 반박한다. 약정 부채는 시간에 걸쳐 분산돼 있어 단기 부도 위험은 크지 않다고 본다.",
-   "points": [
-    "평가에서 가장 중요하고 취약한 변수는 10년 뒤 1조 달러 매출이라는 목표 매출 가정이다.",
-    "자기자본비용 15~20%는 금리가 10% 이상이던 1980년대 초에나 가능한 수준이어서 현재 시장에서는 방어하기 어렵다.",
-    "컴퓨트 약정은 크지만 만기가 분산돼 있어 단기 부도 위험이 과장돼 있다고 본다.",
-    "AI 시장에서 해자는 고객 이탈을 막는 고착성(stickiness)으로 만들 수 있고, Claude 에이전트가 그 경로가 될 수 있다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
-  },
-  {
-   "id": "pimco-cre-a-reset-not-a-replay",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": "Latvi Karui, Russell Ganaway",
-   "kind": "publication",
-   "title": "CRE: 재설정이지 재현이 아니다",
-   "title_orig": "CRE: A Reset, Not a Replay",
-   "url": "https://www.youtube.com/watch?v=G_gCJoP_B3k",
-   "outlet": "PIMCO (유튜브)",
-   "published_kst": "2026-11-04T04:11:34+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션",
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "PIMCO는 실질금리 상승으로 상업용 부동산 가치가 다시 압박받을 수 있지만, 신용시장은 2023년 같은 충격 신호를 보이지 않는다고 본다. 이번 국면은 신용 악화의 시작이라기보다 할인율 중심의 가치 재조정이며, 만기 도래 물량과 재융자 비용 때문에 섹터별 편차는 클 것이라고 한다.",
-   "points": [
-    "대부분의 섹터에서 cap rate 스프레드가 역사적 하단 부근이라, 펀더멘털이 나빠지지 않아도 금리 압력에 가치가 취약하다.",
-    "REIT 주식은 크게 조정됐지만 REIT 채권과 CMBS는 견조해, 이번 국면은 신용 악화가 아닌 가치 재조정으로 해석된다.",
-    "2023년과 달리 금리 상승이 신용 공급 위축을 동반하지 않았다는 점이 핵심 차이다.",
-    "약한 자산과 차입자의 재융자 위험은 남아 있으나 전체 신용 환경은 더 건전하다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }

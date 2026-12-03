@@ -1,7 +1,29 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-04T02:36:31+09:00",
+ "generated_kst": "2026-12-04T05:18:28+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-15-7-cfo-ubs",
+   "type": "article",
+   "title": "식스시그마 : 코어위브의 빚은 엔비디아 보증이 아니라 고객 계약의 질과 선불금으로 갚는다",
+   "companies": [
+    {
+     "name": "CoreWeave",
+     "ticker": "CRWV"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA"
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-04T05:14:48+09:00",
+   "revised_kst": "2026-12-04T05:14:48+09:00",
+   "revision": 1,
+   "summary": "CFO 발언상 엔비디아의 용량 보증은 없고, 새 담보 대출 금리(SOFR+3.25%p, 7~7.5%)와 2027년 자금 계획은 고객 계약의 질과 선불금에 기댄다. 다만 전부 회사 경영진의 설명이어서 대출 마감과 선불금 입금이 확인될 때까지는 주장으로 읽어야 한다(확신 중간).",
+   "path": "reports/sixsigma-15-7-cfo-ubs.json"
+  },
   {
    "slug": "google-research-introducing-medgemma-2-our-most-capable-open",
    "type": "article",
@@ -11412,7 +11434,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-03T23:29:20+09:00",
+  "updated_kst": "2026-12-04T05:18:28+09:00",
   "path": "street.json"
  },
  "calendar": {
