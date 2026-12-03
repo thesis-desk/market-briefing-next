@@ -1,7 +1,41 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-03T23:03:14+09:00",
+ "generated_kst": "2026-12-03T23:29:20+09:00",
  "reports": [
+  {
+   "slug": "mistral-mistral-crash-dynamics",
+   "type": "article",
+   "title": "Mistral AI : 차량 충돌 해석도 LLM처럼 데이터·모델 규모로 일반화된다는 물리 파운데이션 모델 Crashtral",
+   "companies": [
+    {
+     "name": "Mistral AI",
+     "ticker": null
+    }
+   ],
+   "event": "Mistral Crash Dynamics(Crashtral) 발표",
+   "event_date": "2026-12-03",
+   "published_kst": "2026-12-03T23:25:49+09:00",
+   "revised_kst": "2026-12-03T23:25:49+09:00",
+   "revision": 1,
+   "summary": "Mistral은 정면충돌 한 가지 하중 조건에서 여러 차종을 함께 학습한 모델이 차종별 전문 모델을 이기고 규모와 함께 좋아진다는 근거를 내놓았다. 다만 근거는 모두 자사가 만든 시뮬레이션 데이터와 자체 벤치마크이고, 고객 쪽은 아직 평가·탐색 단계라 매출로 이어지는 시점과 규모는 2027년 이후에야 판단할 수 있다.",
+   "path": "reports/mistral-mistral-crash-dynamics.json"
+  },
+  {
+   "slug": "invest-like-the-best-what-michael-dell-sees-that-the-market",
+   "type": "interview",
+   "title": "마이클 델 인터뷰 : AI 인프라 수요의 실체와 델의 AI 전환·모듈형 데이터센터",
+   "companies": [
+    {
+     "name": "Dell Technologies",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-03T23:21:48+09:00",
+   "revised_kst": "2026-12-03T23:21:48+09:00",
+   "revision": 1,
+   "summary": "마이클 델은 시장의 AI 인프라 과잉 우려에도 서버·네트워킹 매출 100% 이상 성장, 늘어나는 백로그, 경쟁사 대비 약 4배라는 규모를 근거로 낙관을 유지했다. 다만 수요의 다수가 AI 랩에서 나오고 기업 확산은 아직 초입이라는 그의 진단은 성장 여지인 동시에 고객 집중 위험이다. 그가 스스로 꼽은 신용 공급 한도가 가장 현실적인 제약으로 보인다.",
+   "path": "reports/invest-like-the-best-what-michael-dell-sees-that-the-market.json"
+  },
   {
    "slug": "sixsigma-ceo-3-2",
    "type": "article",
@@ -11326,7 +11360,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-03T14:19:25+09:00",
+  "updated_kst": "2026-12-03T23:29:20+09:00",
   "path": "street.json"
  },
  "calendar": {
