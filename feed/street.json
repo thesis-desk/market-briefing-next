@@ -5,10 +5,10 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 1,
    "label": "엇갈림",
    "orgs": 37,
-   "items": 132
+   "items": 131
   },
   "market": {
    "value": -12,
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -38,
+    "ai_tech": -39,
     "ai_tech_orgs": 9,
     "market": -36,
     "market_orgs": 7
