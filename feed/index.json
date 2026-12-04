@@ -1,7 +1,41 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-04T15:43:39+09:00",
+ "generated_kst": "2026-12-04T17:32:00+09:00",
  "reports": [
+  {
+   "slug": "jpmorgan-2027-equities-outlook-what-s-driving-markets-and",
+   "type": "article",
+   "title": "JPMorgan : 2027년은 임금발 재긴축과 AI 불확실성의 해, AI 쏠림을 풀고 가치·신용카드로 넓힐 때",
+   "companies": [
+    {
+     "name": "JPMorgan Chase",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-04T17:32:00+09:00",
+   "revised_kst": "2026-12-04T17:32:00+09:00",
+   "revision": 1,
+   "summary": "JPMorgan 시장정보 데스크는 2027년 상반기에 임금 상승이 인플레이션을 다시 밀어 올려 긴축이 재개된다고 본다. AI 관련 불확실성이 풀리기 전까지는 AI 비중을 줄이고 가치 팩터·신용카드로 넓히라는 것이 이들의 권고다. 다만 수치 근거가 얇고 연준 경로는 자막 오류 가능성이 있다. 방향은 참고할 만하지만 판단의 근거로 쓰기에는 검증 장치가 부족하다.",
+   "path": "reports/jpmorgan-2027-equities-outlook-what-s-driving-markets-and.json"
+  },
+  {
+   "slug": "semafor-what-jensen-huang-s-testimony-means-for-nvidia-and",
+   "type": "interview",
+   "title": "Semafor 기자단 대담 : 젠슨 황 청문회 이후 NVIDIA의 정치 리스크와 지배구조",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "event": "젠슨 황 NVIDIA CEO 미 상원 청문회 직후 Semafor 라이브 분석",
+   "event_date": "2026-12-03",
+   "published_kst": "2026-12-04T17:22:53+09:00",
+   "revised_kst": "2026-12-04T17:22:53+09:00",
+   "revision": 1,
+   "summary": "청문회는 NVIDIA의 매출보다 정치적 보호막과 지배구조의 취약성을 드러냈다. 시장은 대통령의 ‘문제없음’ 판정을 전제로 거의 반응하지 않았지만, 그 전제는 차기 의회와 트럼프의 태도 변화에 따라 흔들릴 수 있다. 단기는 중립, 중기는 약한 악재로 본다.",
+   "path": "reports/semafor-what-jensen-huang-s-testimony-means-for-nvidia-and.json"
+  },
   {
    "slug": "ubs-tech-2026-hpe",
    "type": "interview",
@@ -11703,7 +11737,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-04T14:25:32+09:00",
+  "updated_kst": "2026-12-04T17:26:45+09:00",
   "path": "street.json"
  },
  "calendar": {

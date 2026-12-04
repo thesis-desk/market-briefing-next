@@ -1,8 +1,42 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-04T14:25:32+09:00",
+ "updated_kst": "2026-12-04T17:26:45+09:00",
  "items": [
+  {
+   "id": "jpmorgan-2027-equities-outlook-what-s-driving-markets-and",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": "Andrew Tyler",
+   "kind": "publication",
+   "title": "2027 주식 전망: 시장을 움직이는 요인과 다음 국면",
+   "title_orig": "2027 equities outlook: What’s driving markets and what’s next?",
+   "url": "https://www.youtube.com/watch?v=TP-mre7F_1U",
+   "outlet": "JPMorgan (유튜브)",
+   "published_kst": "2026-12-04T15:08:09+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "쏠림",
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "summary": "화자는 소비자와 AI 설비투자가 이끄는 미국 성장이 견조해 위험자산이 relatively 잘 버틸 수 있다고 본다. 다만 AI는 2027년 이익 성장의 60~70%를 차지하는 기회이자 위험이어서, 공급·전력·규제 불확실성이 해소되기 전에는 AI 비중 확대보다 비AI·가치주로의 순환이 합리적이라고 본다. 포지셔닝이 매우 가벼워 시장이 긍정적으로 반응할 여지가 있다고 신중히 낙관한다.",
+   "points": [
+    "글로벌 주식 포지셔닝이 10년 기준 하위 10% 수준으로 가벼워, 내년 시장이 긍정적으로 반응할 여지가 있다고 본다.",
+    "AI는 2027년 이익 성장의 큰 비중을 차지하지만 기회이자 위험이며, 불확실성이 핵심 테마다.",
+    "AI 관련 명확성이 확보되지 않으면 기술주에서 다른 영역으로의 순환이 나타날 수 있다고 본다.",
+    "AI와 비AI 종목 간 이익 성장 격차가 줄어 시장 확산(broadening out) 흐름을 뒷받침한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "blackrock-2027-investment-outlook-how-ai-bonds-and-market",
    "group": "자산운용",
@@ -75,6 +109,27 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-ai-investment-supercycle-is-not-over-says-blackr",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock \"AI 투자 슈퍼사이클은 끝나지 않았다\"",
+   "title_orig": "AI investment supercycle is not over, says BlackRock",
+   "url": "https://www.estatesgazette.co.uk/news/ai-investment-supercycle-is-not-over-says-blackrock",
+   "outlet": "estatesgazette",
+   "published_kst": "2026-12-04T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "ark-still-think-driverless-trucks-are-years-away",
