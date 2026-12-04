@@ -1,8 +1,138 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-05T05:23:19+09:00",
+ "updated_kst": "2026-12-05T08:31:09+09:00",
  "items": [
+  {
+   "id": "doubleline-don-t-fear-the-reaper",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Ken Shinoda",
+   "kind": "publication",
+   "title": "Don’t Fear the Reaper (죽음의 사신을 두려워하지 마라)",
+   "title_orig": "Don’t Fear the Reaper",
+   "url": "https://www.youtube.com/watch?v=DvrXySuJVoU",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-05T08:16:49+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "화자는 11월 기술주 급락으로 주식시장이 위축됐지만 최악은 지났다고 본다. 밸류에이션이 2022년 이후 가장 싸고 데이터센터 투자가 다소 느려져도 실적이 무너지진 않을 것이라며 주식 반등과 스프레드 축소를 예상한다. 경기침체는 임박하지 않았다고 본다.",
+   "points": [
+    "주식 밸류에이션이 2022년 침체 우려 시기 이후 가장 싸졌다고 본다.",
+    "데이터센터 투자가 다소 느려지더라도 실적이 붕괴하지는 않을 것이라고 본다.",
+    "VIX가 40에 이르면 대개 시장 바닥 신호였다는 과거 사례를 근거로 든다.",
+    "경제가 견조해 주식이 반등하고 크레딧 스프레드도 다시 좁혀질 것으로 예상한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-fixed-income-enters-2027-on-firmer-footing",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Andrew Sheets",
+   "kind": "publication",
+   "title": "고정수익 시장, 2027년을 더 단단한 기반에서 맞이하다",
+   "title_orig": "Fixed Income Enters 2027 on Firmer Footing",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-05T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "투자 회수"
+   ],
+   "summary": "Morgan Stanley의 Andrew Sheets는 2027년 채권시장을 건설적으로 본다. 성장 지속과 더 나은 시작 수익률, 신용 재평가가 근거이며 투자등급 선호를 밝힌다. AI 투자 자금 조달은 약 6,500억 달러에서 9,400억 달러로 늘어 시장이 소화할 부담이지만 구조화 금융 확대로 일부 완화될 것으로 본다. 에너지 가격이 최대 불확실성이다.",
+   "points": [
+    "2027년 미국 종합채권지수 수익률을 약 7%로 전망하며, 이는 S&P 500 기대수익률의 절반 수준이다.",
+    "재평가 이후 신용에 대해 더 건설적으로 보며 투자등급을 저등급보다 선호한다.",
+    "AI 관련 자금 조달은 내년 약 9,400억 달러로 늘어 시장이 소화해야 할 큰 쟁점이다.",
+    "투자가 칩과 장비로 옮겨가면서 구조화 금융이 비중을 늘려 무담보 신용시장의 부담을 덜 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "blackrock-jeffrey-rosenberg-on-november-jobs-report-and-fe",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Jeffrey Rosenberg",
+   "kind": "publication",
+   "title": "Jeffrey Rosenberg의 11월 고용보고서 및 연준 전망 분석 | Bloomberg TV",
+   "title_orig": "Jeffrey Rosenberg on November Jobs Report and Fed Outlook | Bloomberg TV",
+   "url": "https://www.youtube.com/watch?v=1L2hdyj8l_g",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-05T05:29:35+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "Rosenberg는 11월 고용보고서의 마이너스 수치를 변동성 큰 노이즈로 보고 단기 전망을 바꾸지 않는다고 말한다. 경제의 핵심 동력은 AI 투자와 자산효과가 떠받친 소비이며, AI 트레이드가 약해지면 주식시장을 통해 금융여건이 긴축되어 연준 대응이 달라질 수 있다고 본다.",
+   "points": [
+    "고용보고서는 컨센서스 대비 편차가 큰 노이즈여서 단기 전망을 크게 바꾸지 못한다.",
+    "주식시장은 고용 지표보다 AI 트레이드에 더 주목하고 있다.",
+    "AI 트레이드가 경제를 움직이는 더 선행적인 지표다.",
+    "연준 정책의 가장 큰 전달 경로는 자산효과를 통한 주식시장이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-rick-rieder-on-bloomberg-jobs-report-fed-policy",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Rick Rieder",
+   "kind": "publication",
+   "title": "Rick Rieder의 Bloomberg 인터뷰: 고용 보고서, 연준 정책, AI, 우량 채권의 기회",
+   "title_orig": "Rick Rieder on Bloomberg: Jobs Report, Fed Policy, AI and Opportunities in High-Quality Fixed Income",
+   "url": "https://www.youtube.com/watch?v=ux0ZcGJ1Q_o",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-05T05:23:53+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "summary": "Rieder는 약한 고용 지표를 AI를 포함한 생산성 향상의 결과로 보며 경제 자체는 탄탄하다고 평가한다. 나스닥 조정과 대규모 자금 조달 때문에 시장이 불안정하다고 보지만, 우량 크레딧의 높은 수익률과 일부 기술주의 할인된 가격은 기회로 본다. 연말 시장은 변동성 속에서도 대체로 양호하리라 전망한다.",
+   "points": [
+    "AI를 포함한 생산성 향상이 약한 고용 지표의 배경이며, AI의 비중은 앞으로 더 커질 것이라고 본다.",
+    "나스닥이 고점 대비 20% 넘게 하락해 대규모 자금 조달이 필요한 시기에 금융 여건이 취약해졌다고 경고한다.",
+    "우량 발행사의 채권에서 7~8%대 수익률을 확보할 수 있어 투자 환경이 매우 좋다고 평가한다.",
+    "하락한 날에는 컴퓨트·메모리 등 일부 우량 기술주를 할인된 배수에 살 기회가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "elad-gil-ai-is-making-capital-labor-interchangeable",
    "group": "벤처캐피털",
@@ -131,6 +261,42 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-morgan-stanley-s-2027-fixed-income-outlook-7-ret",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "Morgan Stanley의 2027년 채권 전망: 7% 수익률과 길트가 미국 국채보다 나은 이유",
+   "title_orig": "Morgan Stanley's 2027 Fixed Income Outlook: 7% Returns and Why Gilts Beat Treasuries",
+   "url": "https://247wallst.com/cards/the-call-is-that-bond-markets-have-overpriced-how-much-tight-podcast-episode-01m91h7t11hwxee82p10zegqjk",
+   "outlet": "24/7 Wall St.",
+   "published_kst": "2026-12-04T21:59:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "정책·지정학"
+   ],
+   "summary": "Morgan Stanley는 시장이 중앙은행 긴축 여지를 과대 반영했다고 보고, 5% 안팎의 시작 수익률 덕분에 미국 종합채권지수가 향후 12개월 약 7%의 수익률을 낼 것으로 전망했다. 우량 등급 선호(투자등급>하이일드, 단일A 이상 지방채, 영국 국채·독일 국채 선호)를 제시했고, 유가 상승이 핵심 위험이라고 짚었다. AI 관련 자금 조달은 내년 약 9,400억 달러로 늘고 칩 담보 구조화 금융 비중이 커질 것으로 봤다.",
+   "points": [
+    "시장은 실제로 나타날 것보다 더 많은 중앙은행 긴축을 이미 가격에 반영했으며, 이는 추가 인상이 오기 전에도 현재 수익률이 투자자에게 상당한 역할을 해 준다는 뜻이다.",
+    "Morgan Stanley는 향후 12개월간 미국 종합채권지수(U.S. Aggregate Bond Index)의 수익률을 약 7%로 전망한다. 이는 S&P 500 예상 수익률의 약 절반이다.",
+    "연준은 12월과 3월에 금리를 인상한 뒤 2027년 나머지 기간 동결할 것으로 예상되며, 10년물 금리는 2027년 말 5% 부근에서 마감할 것으로 본다.",
+    "채권 내 포지셔닝은 전반적으로 우량 쪽을 선호한다. 투자등급을 하이일드보다 선호하고, 지방채는 신용등급을 단일A 이상으로 유지하라고 권고하며, 면세 수요가 순신규 공급을 충분히 흡수할 것으로 본다.",
+    "금리 부문에서는 영국 국채(길트)와 독일 국채(분트)를 선호한다. 영란은행(BoE)이 25bp 인상을 두 차례만 더 할 것으로 예상하는 반면, 시장은 이미 세 차례 넘는 인상을 반영하고 있기 때문이다.",
+    "AI 관련 총 자금 조달은 올해 약 6,500억 달러에서 내년 약 9,400억 달러로 늘 것으로 본다. 설비투자가 칩과 장비 쪽으로 이동하면서 해당 자산을 담보로 한 구조화 금융이 더 큰 비중을 맡아 전통적인 무담보 신용시장의 부담을 일부 덜어줄 것으로 예상한다.",
+    "이 낙관적 전망의 핵심 위험은 에너지다. 유가가 높게 유지되면 인플레이션이 더 끈질기게 이어져 중앙은행이 기본 시나리오의 연준 2회 인상보다 더 많이 움직여야 할 수 있다. 전망은 내년 유가가 배럴당 75달러 쪽으로 내려간다고 가정한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ubs-house-view-daily-ai-encryption-warnings-reinforc",

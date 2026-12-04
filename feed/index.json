@@ -1,7 +1,75 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-05T05:23:19+09:00",
+ "generated_kst": "2026-12-05T08:46:23+09:00",
  "reports": [
+  {
+   "slug": "semianalysis-no-red-flags-jensen-is-back-but-things",
+   "type": "article",
+   "title": "SemiAnalysis : 젠슨은 복귀했지만 미·중 통제 확전은 되돌릴 수 없다 — AI 칩·데이터센터 공급에 정치적 상한이 씌워진다",
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "SK hynix",
+     "ticker": null
+    },
+    {
+     "name": "Samsung",
+     "ticker": null
+    },
+    {
+     "name": "YMTC",
+     "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-05T08:27:23+09:00",
+   "revised_kst": "2026-12-05T08:27:23+09:00",
+   "revision": 1,
+   "summary": "SemiAnalysis는 무역통계로 동남아를 거친 GPU 유출을 보인 뒤, 미국의 원격 접근 규칙(BIS IFR)이 법제화(RASA)와 장비 통제(MATCH)로 이어지고 중국은 IP·소재·부품·오픈소스 연구로 맞대응한다고 본다. 결론은 이미 설치된 칩·데이터센터의 가치가 오른다는 것이다. 방향은 설득력이 있지만, 유출 규모와 사업 영향 수치의 상당 부분은 글쓴이의 유료 모델에 기대고 있어 독자가 검증하기 어렵다.",
+   "path": "reports/semianalysis-no-red-flags-jensen-is-back-but-things.json"
+  },
+  {
+   "slug": "sources-sequoia-s-alfred-lin-on-the-state-of-ai-investing",
+   "type": "interview",
+   "title": "Alfred Lin(세쿼이아) 인터뷰 : AI 시대 '전설적 기업'의 기준과 세쿼이아의 재정비, OpenAI·Anthropic 베팅",
+   "companies": [
+    {
+     "name": "Sequoia Capital",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Kalshi",
+     "ticker": null
+    },
+    {
+     "name": "DoorDash",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-05T08:21:19+09:00",
+   "revised_kst": "2026-12-05T08:21:19+09:00",
+   "revision": 1,
+   "summary": "Alfred Lin은 AI가 '전설적 기업'의 기준을 시가총액 수십조 달러, 투자 차익 $1,000억으로 끌어올렸다고 본다. 세쿼이아의 재정비는 그 기준에 맞춘 소수 집중 투자로 돌아가는 일이라고 설명했다. 새로 확인된 것은 Anthropic에 늦게 들어가 상장 때 추가로 샀다는 투자 경위, 그리고 젠슨 황 복귀 청원에 대한 입장 정도다. 나머지는 벤처 투자자의 서사이고, 숫자로 검증할 근거는 적다.",
+   "path": "reports/sources-sequoia-s-alfred-lin-on-the-state-of-ai-investing.json"
+  },
   {
    "slug": "nvidia-dev-how-nvidia-nim-tuning-delivers-2x-throughput-for",
    "type": "article",
@@ -11971,7 +12039,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-05T05:23:19+09:00",
+  "updated_kst": "2026-12-05T08:31:09+09:00",
   "path": "street.json"
  },
  "calendar": {
@@ -11979,15 +12047,15 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-04T18:07:26+09:00",
+  "updated_kst": "2026-12-05T08:46:23+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-04T18:07:26+09:00",
+  "updated_kst": "2026-12-05T08:46:23+09:00",
   "path": "market.json"
  },
  "prices": {
-  "updated_kst": "2026-12-04T18:06:07+09:00",
+  "updated_kst": "2026-12-05T08:43:32+09:00",
   "path": "prices.json"
  },
  "datasets": [
