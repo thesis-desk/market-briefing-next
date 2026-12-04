@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-04T08:59:13+09:00",
+ "generated_kst": "2026-12-04T11:32:09+09:00",
  "reports": [
+  {
+   "slug": "reinvent-2026-amzn-3",
+   "type": "interview",
+   "title": "스와미 시바수브라마니안 (AWS re:Invent 2026) : 에이전트 시대의 데이터 인프라 — agent-ready Aurora, DuckDB 기반 Athena, AWS Context",
+   "companies": [
+    {
+     "name": "아마존",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-04T11:32:09+09:00",
+   "revised_kst": "2026-12-04T11:32:09+09:00",
+   "revision": 1,
+   "summary": "스와미는 에이전트가 POC를 벗어나지 못하는 원인을 데이터·컨텍스트와 신뢰 경계로 진단하고, Aurora·Athena(DuckDB)·AWS Context를 그 답으로 묶었다. 제품 방향은 일관되지만 대부분 preview이거나 내년 초 GA이고 가격과 매출 기여는 다루지 않았다. 아마존 실적에 미치는 영향은 2027년 이후에야 확인할 수 있다.",
+   "path": "reports/reinvent-2026-amzn-3.json"
+  },
+  {
+   "slug": "reinvent-2026-amzn-2",
+   "type": "interview",
+   "title": "루바 보르노·맷 가먼 (AWS re:Invent 2026) : 에이전트 도입의 병목은 파트너 현장, FDE와 마켓플레이스로 푼다",
+   "companies": [
+    {
+     "name": "아마존",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-04T11:25:25+09:00",
+   "revised_kst": "2026-12-04T11:25:25+09:00",
+   "revision": 1,
+   "summary": "AWS는 파트너 기조연설에서 에이전트 도입이 막히는 곳을 기술이 아니라 현장 배치, 신뢰, 업무 재설계로 짚었다. 그 해법으로 FDE 인증, 마이그레이션 자금 집행 자동화, 마켓플레이스 Agent Mode를 파트너 쪽에 내놓았다. 가먼 CEO는 파트너 없이는 1년 뒤 고객 도입이 실망스러울 것이라고 직접 말했다. 다만 나온 수치는 모두 고른 사례이거나 거래액(TCV) 기준이어서 AWS 매출 규모로 옮길 근거는 없다.",
+   "path": "reports/reinvent-2026-amzn-2.json"
+  },
   {
    "slug": "ubs-tech-2026-flex",
    "type": "interview",

@@ -11755,42 +11755,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "damodaran-dean-of-valuation-aswath-damodaran-trims-his-ant",
-   "group": "투자 거장",
-   "org": "NYU Stern",
-   "person": "Aswath Damodaran",
-   "kind": "report",
-   "title": "‘가치평가의 대가’ Aswath Damodaran, Anthropic IPO 평가를 소폭 하향… 1조 달러 매출 목표의 ‘취약성’ 지적",
-   "title_orig": "‘Dean Of Valuation’ Aswath Damodaran Trims His Anthropic IPO View, Flags ‘Fragility’ Of $1-Trillion Revenue Target",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dean-valuation-aswath-damodaran-trims-090204116.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-04T10:02:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "자금 조달·신용",
-    "경쟁·해자"
-   ],
-   "summary": "Damodaran은 Anthropic의 IPO 시 자기자본 가치를 기존 1조 4,750억 달러에서 1조 4,500억 달러로 소폭 낮췄지만, 3분기 실적이 자신의 논지나 향후 12개월 매출 1,000억 달러 전망을 크게 바꾸지는 않는다고 했다. 가치평가의 핵심 변수는 10년 내 1조 달러에 이르는 목표 매출이며, 이 가정은 어느 한 부분만 실패해도 무너질 수 있어 취약하다고 보았다. 매출 성장이 미달하면 이익률 압박, 컴퓨팅 약정의 유휴화, 부도 위험 상승으로 이어질 수 있다고 경고했다.",
-   "points": [
-    "Damodaran은 Anthropic의 자기자본 가치를 1조 4,500억 달러로 추정하며, 이는 이전 추정치 1조 4,750억 달러에서 소폭 내린 것이다. 다만 분기 실적이 자신의 논지나 향후 12개월 매출 1,000억 달러 전망을 실질적으로 바꾸지는 않는다고 인정했다.",
-    "내 가치평가가 가장 크게 좌우되는 변수 하나를 꼽으라면, 10년 안에 1조 달러에 이를 것으로 추정하는 Anthropic의 목표 매출 추정치다.",
-    "목표 매출 가정이 취약한 이유는 이야기를 이루는 여러 부분 중 어느 하나라도 실패하면 영향을 받기 쉽고, 한 부분이 실패하면 그것이 다시 이야기의 다른 부분들에 연쇄적인 파급 효과를 미치기 때문이다.",
-    "1조 달러 매출을 달성하면 Anthropic은 Amazon, Walmart 같은 거인과 나란히 서게 되지만, Anthropic은 소프트웨어 수준의 영업이익률을 유지해야 한다는 결정적 차이가 있다. 이를 위해서는 강한 가격 결정력으로 프리미엄 AI 시장을 장악하고 고객이 쉽게 떠나지 않는 'sticky'한 AI 에이전트를 만들어야 한다고 했다.",
-    "목표 매출에 못 미치면 운영상 문제가 연쇄적으로 터져, Anthropic 매출에 의존하는 여러 기업의 사업이 위협받을 것이라고 덧붙였다.",
-    "매출 성장이 미달하면 이익률이 압박받고, 수천억 달러 규모의 계약상 컴퓨팅 약정이 놀게 되며, 회사의 궁극적 부도 위험이 높아진다고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
