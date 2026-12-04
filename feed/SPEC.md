@@ -238,7 +238,7 @@
 {
  "schema": 1, "updated_kst": "…", "unit": "십억 달러",
  "quarters": [{"end": "2025-12", "label": "4Q25"}, {"end": "2026-09", "label": "3Q26"}],
- "rules": {"turn_count": 2, "high_pos": 90, "decel_pt": 1},
+ "rules": {"turn_count": 2, "high_pos": 90, "decel_pt": 1, "lab_flat_pct": 2},
  "labels": {"state": {"ok": "유지", "warn": "경계", "turn": "꺾임", "none": "보류"}, "move": {…}, "stance": {…}, "verdict": {…}},
  "items": [
   {"id": "capex", "no": 1, "title": "빅테크 설비투자 가이던스", "question": "…", "state": "warn", "headline": "…",
@@ -259,7 +259,7 @@
 
 - 항목은 화면 순서대로 넷이다: `capex`(빅테크 설비투자 가이던스) · `financing`(자금 조달 구조) · `demand`(최종 수요 매출) · `supply`(공급망 선행지표).
 - 무엇이 무엇인가: `question` 은 사용자가 적은 물음이다. 값(`capex`·`values`·`growth`·스프레드·가격·가이던스)은 확인된 사실이다. 상태(`state`)·`signals`·`headline`·`total`·`pace`·`fcf_note` 는 규칙으로 계산한 값이다(AI 없음). `theses[].verdict` 는 AI 의 해석이다. 상태와 가설 판정은 섞지 않는다.
-- `state`: `ok`(유지) | `warn`(경계) | `turn`(꺾임) | `none`(보류, 판단할 값이 없음). 항목의 상태는 신호 가운데 꺾임이 `rules.turn_count` 개 이상이면 꺾임, 하나라도 경계·꺾임이면 경계, 그 밖에는 유지다. 신호마다의 규칙은 첫 화면의 "상태를 정하는 규칙"과 `docs/areas/digest.md` 의 "감시 대상"에 있고, 문턱값은 `rules`(`high_pos`: 52주 범위 안 자리 %, `decel_pt`: 성장률 둔화 %p)와 행마다의 `widen_bp`·`drop_pct` 다.
+- `state`: `ok`(유지) | `warn`(경계) | `turn`(꺾임) | `none`(보류, 판단할 값이 없음). 항목의 상태는 신호 가운데 꺾임이 `rules.turn_count` 개 이상이면 꺾임, 하나라도 경계·꺾임이면 경계, 그 밖에는 유지다. 신호마다의 규칙은 첫 화면의 "상태를 정하는 규칙"과 `docs/areas/digest.md` 의 "감시 대상"에 있고, 문턱값은 `rules`(`high_pos`: 52주 범위 안 자리 %, `decel_pt`: 성장률 둔화 %p, `lab_flat_pct`: 랩 연환산 매출이 이만큼(%) 넘게 늘지 않으면 제자리)와 행마다의 `widen_bp`·`drop_pct` 다.
 - `quarters[].end` 는 분기 말의 달이다. 분기 값의 목록(`capex`·`values`·`growth`)은 `quarters` 와 길이·순서가 같고, 회사가 밝히지 않은 분기는 `null` 이다. 그 이유는 같은 자리의 `why_blank` 에 있다(빈 칸이 없으면 키가 없다). 화면처럼 최근 여섯 분기까지만 나간다. 금액의 단위는 `unit`(십억 달러)이다.
 - `report` 는 그 값을 옮겨 온 실적 리포트의 슬러그(`reports/<슬러그>.json`)다. 없으면 `null`.
 - `theses[].verdict`: `supported` | `mixed` | `weakened` | `broken` | `null`(아직 점검 전). `recent` 는 자료가 있던 최근 점검 여덟 번까지이고, `when` 은 일일 점검이면 날짜, 주간 점검이면 `2026-W46` 같은 주다.
@@ -278,7 +278,8 @@
 - `demand`
   - `clouds[].growth` 는 클라우드 사업의 전년 대비 매출 성장률(%)이다. `label` 은 사업 이름이다(마이크로소프트는 Azure 금액을 밝히지 않아 Microsoft Cloud).
   - `pace` 는 설비투자와 클라우드 매출이 함께 있는 첫 분기(`from`)부터 가장 최근 분기(`to`)까지의 증가 배수(`capex_x`·`revenue_x`)다. `lag` 은 매출이 더 느린가다. 설비투자는 회사 전체이고 계절을 맞추지 않았다.
-  - `labs` 는 AI 랩의 연환산 매출(회사 정의 지표)이다. 조사 자료 묶음 `data/ai-knowledge-work/spend.json` 의 기록에서 읽는다. 값을 비운 랩은 `value` 가 `null` 이고, 보도된 범위(`range`, 원문 미확인)가 있으면 함께 나간다.
+  - `labs` 는 AI 랩의 연환산 매출(회사 정의 지표)이다. 조사 자료 묶음 `data/ai-knowledge-work/spend.json` 의 기록에서 읽는다. 값을 비운 랩은 `value` 가 `null` 이고, 보도된 범위(`range`, 원문 미확인)가 있으면 함께 나간다. `signal` 은 가장 최근 값이 앞 값보다 낮으면 꺾임, `rules.lab_flat_pct` 넘게 늘지 않았으면 경계다.
+  - `lab_activity` 는 랩 활동이다(설정이 없으면 `null`; 줄마다의 `signal` 이 `demand.signals` 에 들어간다). `window_weeks` 는 창의 주 수, `rows[]` 는 개발자 활동 계열마다 `key`(계열 이름, 몫은 `계열/견준 계열`), `kind`(`volume` 물량 | `share` 두 계열의 주간 비율), `vendor`, `source`, `unit`, `last`·`last_at`(가장 늦은 끝난 주의 값 — 몫은 비율 — 과 그 주의 시작일), `now_pct`·`prev_pct`(최근 `window_weeks` 주 평균 ÷ 앞 `window_weeks` 주 평균 − 1, 그 앞 창끼리), `drop_pct`(몫의 기준), `trend`(최근 주들의 값)다. 물량은 `now_pct` 가 마이너스면 경계, `prev_pct` 도 마이너스면 꺾임이고, 몫은 `now_pct` 가 −`drop_pct` 보다 낮으면 경계까지만 간다.
   - `usage` 는 회사가 실적 발표에서 밝힌 AI 사용량이다(분기 값, 사실). `metric` 은 `api_tokens`(모델 API 처리 토큰, `unit` 분당 십억 개) | `app_users`(AI 앱 사용자, `unit` 억 명), `values` 는 `quarters` 와 같은 순서이고 빈 칸의 이유는 `why_blank` 에 있다. `basis` 에 정의와 회사의 표현("이상"·"약", MAU·사용자)이 적혀 있다. 지금은 알파벳만 있다. `signal` 은 가장 최근 값이 앞 값보다 낮으면 꺾임이다. 실적 발표라 1~2개월 늦게 나오는 확인용이어서 `demand.signals` 와 항목 상태에는 들어가지 않는다(화면에서도 접어 둔다).
   - `ramp` 는 기업의 AI 결제(Ramp AI Index, 미국 기업의 카드·매입 결제)다(설정이 없으면 `null`). `growth.months` 는 최근 달(`YYYY-MM`), `growth.rows[]` 는 회사(`vendor`, 원천의 이름)마다 기업 토큰 결제액의 전월 대비(`values_pct`, %)와 `signal`(가장 최근 달이 마이너스면 경계, 두 달 연속이면 꺾임 — `demand.signals` 에 들어간다). `adoption`·`per_employee` 는 가장 최근 달(`month`)의 값과 전월 대비 차(`rows[]` 의 `name`·`value`·`change`; 비중은 %, 1인당 지출은 달러), `token_index` 는 가장 최근 주(`week`, 주가 끝나는 일요일)의 사용량·결제액 지수(2026-01-11 주 = 100)다. 원천이 판마다 지난 값을 고친다.
   - `capacity` 는 용량 압박 — 회사 상태 페이지의 장애다(설정이 없으면 `null`, 상태에 넣지 않는다). `weeks` 는 끝난 주의 시작일(월요일), `rows[]` 는 회사(`vendor`)마다 `counts`·`hours`(주마다 장애 건수·시간, 기록이 덮지 않는 주는 `null`), `recent`(최근 `recent_weeks` 주의 합 `count`·`hours`, 모자라면 `null`), `prior_avg`(그 앞 주들의 주 평균 건수), `since`(기록 시작), `last`(가장 최근 장애)다. 회사마다 장애를 올리는 기준이 달라 회사끼리 견주지 않는다.

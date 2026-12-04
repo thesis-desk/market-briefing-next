@@ -2,7 +2,7 @@
  "schema": 1,
  "bundle": "K3",
  "title": "지출과 매출 — 랩·도구·고객",
- "updated_kst": "2026-11-20T08:42:35+09:00",
+ "updated_kst": "2026-12-04T13:20:13+09:00",
  "measure": null,
  "notes": [
   "실제로 나간 돈이다. 회계 매출(감사 여부)과 회사 정의 지표(연환산 매출, 순매출유지율)를 basis·definition 에서 가른다.",
@@ -15,8 +15,8 @@
  ],
  "summary": {
   "records": 50,
-  "with_value": 47,
-  "with_series": 40,
+  "with_value": 48,
+  "with_series": 41,
   "by_hypothesis": {
    "H1": {
     "지지": 36,
@@ -346,11 +346,25 @@
    "country": "ZZ",
    "city": null,
    "metric": "OpenAI 연환산 매출",
-   "value": null,
+   "value": 50,
    "unit": "십억 달러",
-   "asof": "2026-09",
-   "basis": "OpenAI 연환산 매출 — 보도마다 다르고 원문을 열지 못했다",
-   "definition": null,
+   "asof": "2026-11-30",
+   "basis": "OpenAI 연환산 매출('약 500억 달러') — 회사가 투자자에게 밝힌 값과 내부 수치를 옮긴 보도. 회사 발표문은 없다",
+   "definition": "정의는 공개되지 않았다. 9월에 널리 보도된 680억~700억 달러는 파트너의 총매출을 넣은 값이고 500억 달러는 그것을 뺀 값으로 전해진다.",
+   "series": [
+    {
+     "period": "2026-09-30",
+     "value": 50,
+     "src": 1,
+     "note": "회사가 투자자에게 '9월 말 약 500억 달러'라고 밝혔다는 보도"
+    },
+    {
+     "period": "2026-11-30",
+     "value": 50,
+     "src": 2,
+     "note": "'11월 말 500억 달러, 두 달 전과 거의 같다'(월스트리트저널을 옮긴 보도)"
+    }
+   ],
    "range": {
     "low": 50,
     "high": 70
@@ -363,27 +377,50 @@
     "H1": "지지",
     "H2": "중립"
    },
-   "side_basis": "어느 값이든 1년 전보다 크게 늘었다는 방향은 같다. 값의 폭이 커서 침투율 계산에 폭으로 넣는다.",
+   "side_basis": "1년 전보다 크게 늘었다는 방향은 같다. 다만 9월 말부터 11월 말까지 두 달은 제자리다. 정의에 따라 500억~700억 달러로 갈려 침투율 계산에는 폭으로 넣는다.",
    "sources": [
     {
      "n": 1,
+     "title": "CNBC — Nvidia, Oracle, CoreWeave and other AI stocks sink on OpenAI revenue report",
+     "url": "https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html",
+     "date": "2026-10-08",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "DigitalToday — OpenAI set to miss internal Q4 revenue target as growth stalls on weak GPT-6.2 response",
+     "url": "https://www.digitaltoday.co.kr/en/view/135165/openai-set-to-miss-internal-q4-revenue-target-as-growth-stalls-on-weak-gpt-62-response",
+     "date": "2026-12-04",
+     "read": "partial"
+    },
+    {
+     "n": 3,
      "title": "Axios — Scoop: OpenAI's annual recurring revenue nears $70B",
      "url": "https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
      "date": "2026-09-29",
      "read": "search_summary"
     },
     {
-     "n": 2,
+     "n": 4,
      "title": "Channel Insider — Anthropic Widens Lead Over OpenAI as Revenue Run Rate Hits $65 Billion",
      "url": "https://www.channelinsider.com/news-and-trends/news-anthropic-revenue-run-rate-outpaces-openai/",
      "date": null,
      "read": "search_summary"
     }
    ],
-   "value_src": [],
-   "alt": [],
-   "conf": "low",
-   "note": "검색 요약에서 9월 말 약 500억 달러(파이낸셜타임스 인용)와 약 700억 달러(Axios)가 엇갈렸다. 고르지 못해 값은 비우고 범위로 적었다. 회사마다 연환산 정의가 다르다."
+   "value_src": [
+    2
+   ],
+   "alt": [
+    {
+     "value": 68,
+     "basis": "파트너의 총매출을 넣은 9월 말 값(680억~700억 달러로 보도)",
+     "url": "https://axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b"
+    }
+   ],
+   "conf": "med",
+   "note": "9월 말 값은 CNBC, 11월 말 값은 월스트리트저널(2026-12-03)을 옮긴 DigitalToday 에서 읽었다. 월스트리트저널 원문은 열지 않았다. 같은 보도는 이 값이 내부 4분기 전망보다 '거의 20%' 낮다고 전한다. 파트너의 총매출을 넣은 값(alt)을 고르지 않은 까닭은 회사가 투자자에게 밝힌 쪽이 500억 달러이기 때문이다. 범위(range)는 정의의 폭이다.",
+   "revised_kst": "2026-12-04T13:20:13+09:00"
   },
   {
    "id": "ramp-ai-spend-per-employee",
