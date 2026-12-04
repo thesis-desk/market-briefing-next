@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-04T15:21:28+09:00",
+ "updated_kst": "2026-12-04T15:43:39+09:00",
  "question": "국내에서 100MW 이상 데이터센터 캠퍼스를 둘 수 있는 곳은 어디이고, 지금 어디에 지어지고 있는가",
  "bundles": [
   {
@@ -17,9 +17,9 @@
    "file": "tracker.json",
    "title": "국내 데이터센터 트래커 — 가동 중 시설과 발표·착공 단계의 프로젝트",
    "status": "collecting",
-   "records": 96,
+   "records": 255,
    "verified_share": 1,
-   "updated_kst": "2026-12-03T23:03:14+09:00"
+   "updated_kst": "2026-12-04T15:43:39+09:00"
   }
  ],
  "hypotheses": [],
