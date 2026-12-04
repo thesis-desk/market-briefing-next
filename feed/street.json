@@ -5,10 +5,10 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -3,
+   "value": -2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 123
+   "items": 122
   },
   "market": {
    "value": -8,
@@ -19,7 +19,7 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 32,
+    "ai_tech": 35,
     "ai_tech_orgs": 9,
     "market": -17,
     "market_orgs": 3
@@ -122,11 +122,11 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 27
     },
     {
      "tag": "밸류에이션",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "자금 조달·신용",
@@ -134,7 +134,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 21
+     "n": 20
     },
     {
      "tag": "금리·거시",
