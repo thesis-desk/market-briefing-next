@@ -8,13 +8,13 @@
    "value": -2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 120
+   "items": 119
   },
   "market": {
    "value": -8,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 90
+   "items": 89
   },
   "by_group": [
    {
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 38
+     "n": 37
     },
     {
      "tag": "투자 회수",
@@ -176,7 +176,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 11
+     "n": 10
     },
     {
      "tag": "전력·공급 제약",
@@ -184,11 +184,11 @@
     },
     {
      "tag": "자금 조달·신용",
-     "n": 9
+     "n": 8
     },
     {
      "tag": "정책·지정학",
-     "n": 8
+     "n": 7
     },
     {
      "tag": "쏠림",
@@ -11767,49 +11767,6 @@
     "가치투자자는 보통 5년 뒤 이익을 추정한 다음 그 이익이 현재 얼마의 가치가 있는지 판단한다. 마크스는 기술이 얼마나 빨리 바뀌는지를 고려할 때, 이런 방식이 Anthropic 같은 기업에도 믿을 만한지 의문을 제기했다.",
     "마크스는 최근 AI 시장이 흔들린 뒤 나오고 있는 회의론을 환영했다.",
     "2월 26일 오크트리 메모에서 마크스는 AI의 잠재력을 인정하면서도 기술의 진보와 투자 가격의 매력을 구분했다. 그가 선호한 대응은 신중하게 고른 적정 수준의 투자 비중이었다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-morgan-stanley-ceo-says-ai-investment-is-in-the",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "Morgan Stanley CEO, AI 투자는 '9이닝 경기의 2회 정도'",
-   "title_orig": "Morgan Stanley CEO says AI investment is 'in the second inning of a nine-inning game'",
-   "url": "https://biz.heraldcorp.com/article/10925660",
-   "outlet": "Herald Business",
-   "published_kst": "2026-11-04T18:00:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "금리·거시",
-    "정책·지정학"
-   ],
-   "summary": "Ted Pick CEO는 AI 투자가 아직 초기 단계라며 향후 10년간 누적 투자가 10조~15조 달러에 이를 수 있고 장기 수익이 이어질 것이라고 했다. Mike Wilson은 중간선거와 AI 지출 우려 등으로 S&P 500이 단기 조정을 받을 수 있지만 이는 매수 기회이며 이후 8,000선까지 오를 것으로 전망했다.",
-   "points": [
-    "Morgan Stanley의 Ted Pick CEO는 AI 투자에 대해, 세계가 '9이닝 경기 가운데 대략 2회' 정도에 와 있다고 말했다.",
-    "Pick은 홍콩금융관리국(HKMA)이 주최한 글로벌 투자 서밋에서, 향후 10년간 AI 누적 투자가 10조~15조 달러에 이를 수 있다고 말했다.",
-    "Pick은 투자 수익이 장기적으로 계속될 것이라고 말했고, 생산성 향상으로 미국 실질 GDP가 연간 0.5~0.7%포인트 높아질 수 있다고 전망했다.",
-    "Pick은 미국 주요 주가지수 구성 종목 중 상당수가 10% 가까이 하락해 조정 구간에 근접하고 있다는 초기 징후가 있다고 언급했다.",
-    "Morgan Stanley는 앞서 향후 몇 주 안에 여러 차례 '조정 국면'이 나타나 주가가 일시적으로 하락할 수 있으며, 이것이 투자자에게 좋은 진입 기회가 될 것이라고 예상했다.",
-    "미국 주식 수석 전략가 Mike Wilson은 미국 중간선거, AI 지출 우려, 유동성 제약 등의 요인으로 S&P 500이 최근 고점보다 약 9% 낮은 7,100선 부근까지 일시적으로 떨어질 수 있다고 말했다.",
-    "Wilson은 단기 조정이 끝나면, 이란 전쟁이 투자심리를 짓누르는 상황에서도 S&P 500이 8,000선까지 상승할 것으로 내다봤다.",
-    "Wilson은 중간선거가 역사적으로 시장에 역풍이었지만, 선거 후 6개월~1년 동안은 상승 확률이 100%였다는 데이터가 있다고 언급했다."
-   ],
-   "evidence": [
-    {
-     "ko": "Morgan Stanley의 Ted Pick CEO는 AI 투자에 대해, 세계가 '9이닝 경기 가운데 대략 2회' 정도에 와 있다고 말했다.",
-     "orig": "Morgan Stanley CEO Ted Pick offered a striking assessment of AI investment, saying the world is \"roughly in the second inning of a nine-inning game.\""
-    }
    ],
    "judged": {
     "basis": "full_text",
