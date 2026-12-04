@@ -1,7 +1,39 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-05T02:28:46+09:00",
+ "generated_kst": "2026-12-05T05:23:19+09:00",
  "reports": [
+  {
+   "slug": "nvidia-dev-how-nvidia-nim-tuning-delivers-2x-throughput-for",
+   "type": "article",
+   "title": "NVIDIA Technical Blog : 런타임 설정 튜닝만으로 오픈 모델의 GPU당 출력 토큰 처리량을 최대 2배로 높인다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-05T05:20:06+09:00",
+   "revised_kst": "2026-12-05T05:20:06+09:00",
+   "revision": 1,
+   "summary": "헤드라인은 '최대 2배'지만 실질 메시지는 58개 모델–GPU 조합의 기하평균 1.39배입니다. 하드웨어와 가중치를 그대로 두고 런타임 설정만 바꿔 얻은 값입니다. 다만 이득의 대부분이 공개 엔진에서도 재현할 수 있는 설정에서 나옵니다. 따라서 NVIDIA에 주는 의미는 독점 기술의 해자라기보다 모델 출시 직후 튜닝 시간을 줄여 주는 데 있다고 봅니다(확신 중간).",
+   "path": "reports/nvidia-dev-how-nvidia-nim-tuning-delivers-2x-throughput-for.json"
+  },
+  {
+   "slug": "meta-engineering-meta-long-memory-search",
+   "type": "article",
+   "title": "Meta Engineering : 광고 추천에 장기 이력을 RAG 방식으로 골라 넣으면, 이력을 선형으로 늘릴 때보다 연산 대비 5~10배 효율로 클릭률·전환율을 올린다",
+   "companies": [
+    {
+     "name": "Meta",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-05T05:16:13+09:00",
+   "revised_kst": "2026-12-05T05:16:13+09:00",
+   "revision": 1,
+   "summary": "Meta는 사용자 참여 이력 전체를 문서 묶음처럼 색인하고, 광고 요청마다 관련성과 다양성을 함께 따져 일부만 꺼내 랭킹 모델에 넣는다. 이 방식이 2025년부터 주요 광고 랭킹 모델에 배포돼 CTR 1%, 전환율 1.2% 개선을 냈다고 밝혔다. 광고 성과를 키우는 축이 모델 크기에서 데이터 이력으로 넓어졌다는 점은 의미가 있다. 다만 기준선, 실험 설계, 매출 연결 고리가 공개되지 않아 실적 추정을 바꿀 근거로 쓰기는 어렵다고 본다(확신 낮음).",
+   "path": "reports/meta-engineering-meta-long-memory-search.json"
+  },
   {
    "slug": "a16z-charts-of-the-week-situation-monitoring-is-so-ba",
    "type": "article",
@@ -11939,7 +11971,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-05T02:25:02+09:00",
+  "updated_kst": "2026-12-05T05:23:19+09:00",
   "path": "street.json"
  },
  "calendar": {

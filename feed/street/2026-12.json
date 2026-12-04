@@ -1,8 +1,38 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-05T02:25:02+09:00",
+ "updated_kst": "2026-12-05T05:23:19+09:00",
  "items": [
+  {
+   "id": "elad-gil-ai-is-making-capital-labor-interchangeable",
+   "group": "벤처캐피털",
+   "org": "Elad Gil",
+   "person": "Elad Gil",
+   "kind": "publication",
+   "title": "AI가 자본과 노동을 서로 대체 가능하게 만들고 있다",
+   "title_orig": "AI is making capital & labor interchangeable",
+   "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
+   "outlet": "Elad Gil",
+   "published_kst": "2026-12-05T04:42:46+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택"
+   ],
+   "summary": "AI 덕분에 자본을 토큰이나 GPU 비용으로 바꿔 인지 노동을 직접 살 수 있게 되어, 역사상 처음으로 자본과 노동이 서로 대체 가능해졌다고 주장한다. 기업은 인력 채용에서 인력과 에이전트를 섞는 방식을 거쳐 자본으로 에이전트를 직접 사는 방식으로 옮겨갈 것이라고 본다. 다만 검증과 책임 등 인간이 필요한 부분이 남아 대체는 부분적이며, 소득 분배가 자본 쪽으로 기울 수 있다고 덧붙인다.",
+   "points": [
+    "AI가 역사상 처음으로 자본과 노동을 직접 교환 가능하게 만들고 있으나 충분히 논의되지 않는다고 주장한다.",
+    "미래에는 자금을 모아 토큰이나 GPU 비용을 내고 곧바로 에이전트 노동력으로 바꾸게 될 것이라고 본다.",
+    "달러당 AI 역량이 빠르게 올라 일정 수준의 인지 노동 가격이 계속 내려간다고 본다.",
+    "검증·책임·목표 설정 등은 여전히 사람이나 제도가 필요해 대체는 부분적이라고 단서를 단다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "blackrock-blackrock-s-rieder-says-ai-debt-boom-creating-in",
    "group": "자산운용",
@@ -101,6 +131,111 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ubs-house-view-daily-ai-encryption-warnings-reinforc",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Aaron Kreischer",
+   "kind": "publication",
+   "title": "House View Daily | AI 암호화 경고가 사이버보안의 장기적 매력을 강화",
+   "title_orig": "House View Daily | AI encryption warnings reinforce cybersecurity's long-term appeal",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261204_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-12-04T21:43:32+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자",
+    "밸류에이션"
+   ],
+   "summary": "UBS CIO는 AI발 암호화 위협 경고가 사이버보안 투자와 도입을 더 뒷받침한다고 본다. 사이버보안 지출이 2026년 2,400억 달러에서 2029년 3,230억 달러로 늘 것으로 전망한다. 경쟁력 있는 사이버보안 선도 기업과 프런티어 AI 랩에서 장기 기회를 보지만, 최근 랠리로 밸류에이션상 선별이 필요하다고 말한다.",
+   "points": [
+    "글로벌 사이버보안 지출이 2026년 2,400억 달러에서 2029년 3,230억 달러로 늘어날 것으로 전망한다.",
+    "프런티어 AI 랩이 사이버보안 지출에서 점유율을 확대해 기존 업체와의 경쟁이 심해질 수 있다.",
+    "해자를 가진 사이버보안·AI 기업에 장기 기회가 있지만 최근 랠리 탓에 밸류에이션상 선별이 필요하다.",
+    "당장의 양자컴퓨팅 위협은 과장됐지만 디지털 자산 보안에 대한 의문은 커졌다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "goldman-goldman-says-buy-these-6-ai-stocks-with-the-data",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "Goldman, 데이터센터 붐은 정점과 거리가 멀다며 AI 종목 6개 매수 권고",
+   "title_orig": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking",
+   "url": "https://www.businessinsider.com/goldman-sachs-ai-stocks-to-buy-nvda-mu-adi-2026-12",
+   "outlet": "Insider",
+   "published_kst": "2026-12-04T20:07:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "전력·공급 제약",
+    "정책·지정학",
+    "밸류에이션"
+   ],
+   "summary": "Goldman Sachs의 James Schneider는 시장이 AI 인프라 투자 정점을 2027년으로 잘못 보고 있다며, 투자가 2027년까지 이어지고 2028년에도 견조하게 성장할 것으로 전망했다. Nvidia, AMD, Broadcom 등 반도체·장비 종목을 매수 의견으로 제시했고, 데이터센터 건설 중단 법안 우려도 크지 않다고 봤다.",
+   "points": [
+    "시장 우려에도 불구하고 AI 인프라 구축이 2027년까지 이어지고 2028년에도 견조한 성장이 있을 것으로 보며, 이 분야에 대해 전반적으로 긍정적인 시각을 유지한다. 또한 에이전틱 AI와 시장점유율 변화가 컴퓨트 분야의 경쟁 구도를 재편할 것으로 예상한다.",
+    "연말 전에 주가가 더 오를 만한 촉매는 별로 없을 수 있음을 인정하지만, 현재 수준에서 일부 종목은 위험 대비 보상이 매력적이라고 본다.",
+    "Applied Materials는 증착·식각 장비에 대한 노출이 커서 GAA 로직과 적층 메모리 구조에 대한 추가 지출 덕분에 상대적으로 동종 업체보다 좋은 성과를 낼 것으로 본다. 목표주가는 580달러다.",
+    "Broadcom은 네트워킹과 맞춤형 실리콘에서의 규모를 활용해 맞춤형 실리콘 성장의 큰 몫을 가져갈 것이며, 최상급 네트워킹 자산과 우호적인 위험 대비 보상을 갖췄다고 본다. 목표주가는 460달러다.",
+    "Lam Research는 증착·식각 노출이 커서 동종 업체보다 좋은 성과를 낼 위치에 있으며, 총마진 약 55% 목표를 향해 나아가면서 2028년까지 강한 모멘텀이 이어질 것으로 예상한다. 목표주가는 380달러다.",
+    "Micron은 현재 수준에서 주가가 잘못 평가되어 있으며, 2028년 수급이 느슨해질 위험이 있음에도 여기서 상승 여력이 있다고 본다. 목표주가는 1,100달러다.",
+    "2027년 약 35GW의 데이터센터 건설은 비교적 위험이 낮다고 보고, 2028년에는 비교적 위험이 낮은 글로벌 추가분 35GW가 '하한'이며 건설 프로젝트가 진행되면 최대 55~60GW까지 가능하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "fidelity-fidelity-expert-says-this-s-p-500-correction-is",
+   "group": "자산운용",
+   "org": "Fidelity",
+   "person": null,
+   "kind": "report",
+   "title": "Fidelity 전문가: 이번 S&P 500 조정은 '흔한 조정'",
+   "title_orig": "Fidelity Expert Says: This S&P 500 Correction Is \"Garden Variety\"",
+   "url": "https://www.aol.com/articles/fidelity-expert-says-p-500-182002000.html",
+   "outlet": "AOL",
+   "published_kst": "2026-12-04T19:20:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [],
+   "summary": "Fidelity의 글로벌 매크로 디렉터 Jurrien Timmer는 최근 S&P 500 조정을 장기적으로 보면 흔한 '평범한 조정'이라고 평가했다. Fidelity 조사에 따르면 S&P 500은 평균적으로 매년 10% 조정, 3년에 한 번 15% 조정을 겪으며, 1980~2025년 연평균 수익률은 13.3%, 연중 최대 하락폭 평균은 14%였다.",
+   "points": [
+    "Jurrien Timmer는 11월 24일 X 게시글에서, 이번 S&P 500 조정이 큰 틀에서 보면 '흔한(평범한) 조정'이지만 실시간으로 겪을 때는 그보다 더 심하게 느껴진다고 썼다.",
+    "Fidelity 조사에 따르면 S&P 500은 평균적으로 매년 10% 조정을 한 번, 3년마다 15% 조정을 한 번 겪는 경향이 있다.",
+    "1980~2025년 S&P 500 과거 수익률에 대한 Fidelity의 또 다른 분석에서, 해당 기간 평균 주식시장 수익률은 연환산 13.3%였고 매년 기록한 최대 하락폭의 평균은 14%였다."
+   ],
+   "evidence": [
+    {
+     "ko": "Jurrien Timmer는 11월 24일 X 게시글에서, 이번 S&P 500 조정이 큰 틀에서 보면 '흔한(평범한) 조정'이지만 실시간으로 겪을 때는 그보다 더 심하게 느껴진다고 썼다.",
+     "orig": "He wrote that this recent S&P 500 correction was a \"garden variety correction in the grand scheme of things, although it feels worse than that in real time.\""
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "goldman-goldman-vice-chair-why-rate-hikes-won-t-slow-ai",
