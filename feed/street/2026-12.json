@@ -1,8 +1,42 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-04T17:26:45+09:00",
+ "updated_kst": "2026-12-04T20:16:42+09:00",
  "items": [
+  {
+   "id": "goldman-goldman-vice-chair-why-rate-hikes-won-t-slow-ai",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Rob Kaplan",
+   "kind": "publication",
+   "title": "Goldman 부회장: 금리 인상이 AI 설비투자를 둔화시키지 않는 이유",
+   "title_orig": "Goldman Vice Chair: Why Rate Hikes Won't Slow AI Capex",
+   "url": "https://www.youtube.com/watch?v=jMNKHaGBtlY",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-12-04T19:00:33+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Kaplan는 최근 AI 관련 매도세와 신용 스프레드 확대가 데이터센터·전력 투자를 다소 늦출 수 있지만 2027~28년에는 영향이 크지 않다고 본다. 2027년의 핵심은 AI 도입이 기업 마진과 창업을 끌어올리는 효과이며, 도입 속도가 상향 서프라이즈일 수 있다고 말한다. 연준은 12월에 인상할 가능성이 높다고 본다.",
+   "points": [
+    "최근 매도세와 신용 스프레드 확대는 데이터센터·전력 투자를 한계적으로만 늦추며 2027~28년에는 영향이 크지 않다고 본다.",
+    "2027년에는 AI 도입이 대기업 마진과 창업, 신규 사업 형성에 도움이 된다는 점이 부각될 것이라고 본다.",
+    "AI 도입 속도와 기업들의 도입 성과가 2027년에 상향 서프라이즈를 낼 가능성이 크다고 본다.",
+    "연준이 12월에 금리를 올릴 가능성이 높다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "jpmorgan-2027-equities-outlook-what-s-driving-markets-and",
    "group": "투자은행",

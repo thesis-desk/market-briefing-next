@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-04T17:26:45+09:00",
+ "updated_kst": "2026-12-04T20:16:42+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -33,14 +33,14 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 10,
+    "ai_tech": 9,
     "ai_tech_orgs": 5,
     "market": 4,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 5,
+    "ai_tech": 7,
     "ai_tech_orgs": 7,
     "market": 23,
     "market_orgs": 7
@@ -176,14 +176,14 @@
     },
     {
      "tag": "금리·거시",
-     "n": 10
-    },
-    {
-     "tag": "전력·공급 제약",
-     "n": 9
+     "n": 11
     },
     {
      "tag": "자금 조달·신용",
+     "n": 9
+    },
+    {
+     "tag": "전력·공급 제약",
      "n": 8
     },
     {
@@ -199,6 +199,40 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "goldman-goldman-vice-chair-why-rate-hikes-won-t-slow-ai",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Rob Kaplan",
+   "kind": "publication",
+   "title": "Goldman 부회장: 금리 인상이 AI 설비투자를 둔화시키지 않는 이유",
+   "title_orig": "Goldman Vice Chair: Why Rate Hikes Won't Slow AI Capex",
+   "url": "https://www.youtube.com/watch?v=jMNKHaGBtlY",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-12-04T19:00:33+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Kaplan는 최근 AI 관련 매도세와 신용 스프레드 확대가 데이터센터·전력 투자를 다소 늦출 수 있지만 2027~28년에는 영향이 크지 않다고 본다. 2027년의 핵심은 AI 도입이 기업 마진과 창업을 끌어올리는 효과이며, 도입 속도가 상향 서프라이즈일 수 있다고 말한다. 연준은 12월에 인상할 가능성이 높다고 본다.",
+   "points": [
+    "최근 매도세와 신용 스프레드 확대는 데이터센터·전력 투자를 한계적으로만 늦추며 2027~28년에는 영향이 크지 않다고 본다.",
+    "2027년에는 AI 도입이 대기업 마진과 창업, 신규 사업 형성에 도움이 된다는 점이 부각될 것이라고 본다.",
+    "AI 도입 속도와 기업들의 도입 성과가 2027년에 상향 서프라이즈를 낼 가능성이 크다고 본다.",
+    "연준이 12월에 금리를 올릴 가능성이 높다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "jpmorgan-2027-equities-outlook-what-s-driving-markets-and",
    "group": "투자은행",
@@ -11736,37 +11770,6 @@
     "파운데이션 모델 기업들은 자사 모델이 처리하는 데이터와 워크플로를 통해 이들 기업이 어떻게 운영되는지 이미 파악하고 있어, 경쟁 제품을 낼 기회를 찾기가 더 쉽다고 주장했다.",
     "OpenAI의 구글 문서 편집 흐름과 채팅에 대한 구글 드라이브/문서 통합을 언급하며 둘 다 매우 좋다고 평가했다.",
     "파운데이션 모델 기업들이 애플리케이션 기능을 내놓는 속도가 매우 흥미롭다고 언급했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "howard-marks-billionaire-howard-marks-has-a-warning-for-ai-in",
-   "group": "투자 거장",
-   "org": "Oaktree Capital",
-   "person": "Howard Marks",
-   "kind": "report",
-   "title": "억만장자 하워드 마크스의 AI 투자자 경고: 서두른다고 '보상'은 없다",
-   "title_orig": "Billionaire Howard Marks Has a Warning for AI Investors: There’s “No Reward” for Rushing In",
-   "url": "https://247wallst.com/investing/2026/11/04/billionaire-howard-marks-has-a-warning-for-ai-investors-theres-no-reward-for-rushing-in",
-   "outlet": "24/7 Wall St.",
-   "published_kst": "2026-11-04T18:23:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "summary": "마크스는 투자 업계에서 과잉 매매에 주는 보상은 없다고 말했다. Anthropic 같은 기업은 기술 변화가 빨라 5년 뒤 이익을 추정하는 방식이 믿을 만한지 의문을 제기했다. 최근 AI 시장 조정 이후 나온 회의론을 환영했고, 2월 메모에서는 AI의 잠재력은 인정하되 신중하게 고른 적정 규모의 투자를 선호했다.",
-   "points": [
-    "투자 업계에서는 과잉 매매(hyperactivity)에 대한 보상이 없다.",
-    "가치투자자는 보통 5년 뒤 이익을 추정한 다음 그 이익이 현재 얼마의 가치가 있는지 판단한다. 마크스는 기술이 얼마나 빨리 바뀌는지를 고려할 때, 이런 방식이 Anthropic 같은 기업에도 믿을 만한지 의문을 제기했다.",
-    "마크스는 최근 AI 시장이 흔들린 뒤 나오고 있는 회의론을 환영했다.",
-    "2월 26일 오크트리 메모에서 마크스는 AI의 잠재력을 인정하면서도 기술의 진보와 투자 가격의 매력을 구분했다. 그가 선호한 대응은 신중하게 고른 적정 수준의 투자 비중이었다."
    ],
    "judged": {
     "basis": "full_text",
