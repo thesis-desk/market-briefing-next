@@ -1,7 +1,118 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-04T13:20:13+09:00",
+ "generated_kst": "2026-12-04T14:41:06+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-hpe",
+   "type": "interview",
+   "title": "HPE 섀넌 크로스 (UBS Global Technology and AI Conference 2026) : 수요 지속성 반론, 네트워킹 공급 전환과 마진, 현금흐름",
+   "companies": [
+    {
+     "name": "HPE",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-04T14:41:06+09:00",
+   "revised_kst": "2026-12-04T14:41:06+09:00",
+   "revision": 1,
+   "summary": "HPE는 이중 주문·주문 취소 징후가 없다는 근거를 들어 수요 둔화 우려를 정면으로 부인했다. 다만 FY27 성과는 수요가 아니라 네트워킹 수주를 하반기에 매출로 바꾸는 공급 전환과, 부품 원가 상승분을 1대1로만 넘기는 서버 마진 압박을 얼마나 다루느냐에 달려 있다. 회사 스스로도 '증명할 것이 많다'고 인정했다.",
+   "path": "reports/ubs-tech-2026-hpe.json"
+  },
+  {
+   "slug": "reinvent-2026-amzn-4",
+   "type": "interview",
+   "title": "AWS Matt Wood·Ron Diamant 외 (AWS re:Invent 2026) : 용량을 흐름으로 공급하는 법, Trainium4의 10배, Ergo의 작업당 경제성",
+   "companies": [
+    {
+     "name": "아마존",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-04T14:36:42+09:00",
+   "revised_kst": "2026-12-04T14:36:42+09:00",
+   "revision": 1,
+   "summary": "AWS는 마지막 기조연설에서 공급 측 효율을 수치로 내놓았다. 임대 계약~가동 기간을 약 30개월에서 약 12개월로 줄였고, 기존 설비에서 연 750MW(기준 불명)를 추가로 활용하며, 라우터를 69% 감축했다. 칩·모델의 수직 통합(Trainium4 연산 10배, Ergo)도 같은 방식으로 제시했다. 용량 제약 완화와 원가 우위를 뒷받침하는 재료이지만 거의 모두 회사 자체 측정이다. 매출·CAPEX·마진 수치가 없어 실적 추정에 바로 넣을 수 있는 값은 적다.",
+   "path": "reports/reinvent-2026-amzn-4.json"
+  },
+  {
+   "slug": "blackrock-2027-investment-outlook-how-ai-bonds-and-market",
+   "type": "article",
+   "title": "BlackRock : 2027년 AI는 '구축'에서 '채택'으로, 채권은 다시 포트폴리오로",
+   "companies": [
+    {
+     "name": "BlackRock",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-04T14:29:48+09:00",
+   "revised_kst": "2026-12-04T14:29:48+09:00",
+   "revision": 1,
+   "summary": "BlackRock은 공급 제약이 지배하는 체제가 2026년에 자산 가격에 대부분 반영됐다고 본다. 그래서 2027년에는 AI 구축이 아니라 비(非)AI 업종의 실제 채택 증거가 보상받고, 미국 성장은 2% 안팎으로 식으며, 채권이 다시 쓸모를 찾는다고 전망한다. 방향은 일관되지만 '이미 반영됐다'와 '채택 증거'를 판단할 수치를 내놓지 않아 근거는 얇다.",
+   "path": "reports/blackrock-2027-investment-outlook-how-ai-bonds-and-market.json"
+  },
+  {
+   "slug": "semianalysis-the-everything-store-now-sells-annapurna",
+   "type": "article",
+   "title": "SemiAnalysis : Annapurna 실리콘이 외부 판매 제품이 됐고, 무기는 경쟁사 마진 아래의 가격이다",
+   "companies": [
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Cerebras",
+     "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    },
+    {
+     "name": "Intel",
+     "ticker": null
+    },
+    {
+     "name": "Astera Labs",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026",
+   "published_kst": "2026-12-04T14:21:43+09:00",
+   "revised_kst": "2026-12-04T14:21:43+09:00",
+   "revision": 1,
+   "summary": "re:Invent 2026에서 Amazon은 SRAM 디코드 칩(Trn3SR)과 Trainium4 로드맵, Graviton5 확장을 함께 내놓았다. 글의 핵심은 사양 경쟁이 아니라 가격 구조다. Annapurna가 별도 손익 조직이 되었고 경쟁사의 60~70%대 총마진 아래로 들어갈 여지가 있어, Trainium·Graviton을 외부에 팔 근거가 생겼다는 주장이다. 방향은 설득력이 있다. 다만 외부 판매 가격과 물량은 공개되지 않았고, 고객은 규모·조건이 없는 Meta의 Graviton 계약 하나만 언급됐다. Trainium4는 테이프아웃 전이고, Trn3SR 성능 수치는 조건이 빠진 회사 발표다. 확인된 것은 설계의 방향까지다.",
+   "path": "reports/semianalysis-the-everything-store-now-sells-annapurna.json"
+  },
+  {
+   "slug": "sixsigma-80-cfo-ubs",
+   "type": "article",
+   "title": "식스시그마 : 낸드 현물가가 빠져도 장기계약 바닥 가격만으로 마진 약 80%라 샌디스크 마진은 같이 무너지지 않는다",
+   "companies": [
+    {
+     "name": "샌디스크",
+     "ticker": "SNDK"
+    },
+    {
+     "name": "UBS",
+     "ticker": null
+    }
+   ],
+   "event": "UBS 30th Annual Global Technology and AI Conference 대담",
+   "event_date": "2026-12-02",
+   "published_kst": "2026-12-04T14:15:21+09:00",
+   "revised_kst": "2026-12-04T14:15:21+09:00",
+   "revision": 1,
+   "summary": "샌디스크 경영진의 논리는 두 가지다. 데이터센터 고객은 현물 시장에서 사지 않고, 이들과의 장기계약은 바닥 가격에서도 마진이 약 80%이며 금융 보증이 붙어 있다. 다만 마진 80%, 보증 구조, 96% 고객 비중은 모두 경영진의 말이고 계약 문서나 외부 검증은 영상에 없으며, 계약 물량 밖 가격과 중국 CSP 수요, 계약 하한이 실제로 지켜지는지가 남은 변수다. 확신은 중간이다.",
+   "path": "reports/sixsigma-80-cfo-ubs.json"
+  },
   {
    "slug": "reinvent-2026-day3",
    "type": "event",
@@ -11592,7 +11703,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-04T05:18:28+09:00",
+  "updated_kst": "2026-12-04T14:25:32+09:00",
   "path": "street.json"
  },
  "calendar": {

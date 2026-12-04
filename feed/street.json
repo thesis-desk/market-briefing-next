@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-04T05:18:28+09:00",
+ "updated_kst": "2026-12-04T14:25:32+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -35,14 +35,14 @@
     "group": "자산운용",
     "ai_tech": 11,
     "ai_tech_orgs": 5,
-    "market": 3,
+    "market": 4,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
     "ai_tech": 6,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 24,
     "market_orgs": 7
    },
    {
@@ -112,10 +112,10 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -7,
+    "ai_tech": -8,
     "ai_tech_orgs": 25,
-    "market": -4,
-    "market_orgs": 18
+    "market": -1,
+    "market_orgs": 19
    }
   ],
   "args": {
@@ -199,6 +199,79 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "blackrock-2027-investment-outlook-how-ai-bonds-and-market",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Jean Boivin",
+   "kind": "publication",
+   "title": "2027 투자 전망: AI, 채권, 시장 위험이 포트폴리오를 어떻게 바꾸고 있는가 | The Bid 팟캐스트",
+   "title_orig": "2027 Investment Outlook: How AI, Bonds and Market Risks Are Changing Portfolios | The Bid podcast",
+   "url": "https://www.youtube.com/watch?v=F_e2JogAYto",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-04T14:00:31+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "쏠림",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "Jean Boivin은 AI가 건설 중심 국면에서 실제 도입·가치 창출 국면으로 넘어가며, 건설 속도가 둔화되면 AI의 성장 기여도가 줄어 미국 성장률이 2%대로 낮아질 것으로 본다. 미국 주식은 비중확대하되 AI 도입 기업 중심의 반(反)집중 포지셔닝을 선호하고, 금리가 재설정된 만큼 채권(특히 단기)이 매력적이라고 본다. 최대 불확실성은 AI 사용 기업에서 경제적 가치가 입증되는 속도다.",
+   "points": [
+    "AI 건설 속도가 둔화되면 계획대로 진행되더라도 AI의 성장 기여도는 줄어든다.",
+    "시장은 이제 건설 자체가 아니라 AI를 쓰는 비AI 기업의 실질적 도입 증거에 보상할 것이다.",
+    "가장 큰 불확실성은 AI를 생산하는 기업이 아니라 사용하는 기업에서 경제적 가치가 나타나는지다.",
+    "미국 주식은 비중확대하되 AI 도입 확산에 초점을 둔 반집중 포지셔닝이 매력적이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "goldman-the-importance-of-staying-invested-through-marke",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "publication",
+   "title": "시장 사이클 내내 투자를 유지하는 것의 중요성",
+   "title_orig": "The Importance of Staying Invested Through Market Cycles",
+   "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges",
+   "outlet": "Goldman Sachs Exchanges",
+   "published_kst": "2026-12-04T14:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학",
+    "쏠림"
+   ],
+   "summary": "화자는 시장이 공포와 탐욕으로 극단까지 움직이며 비합리적일 수 있으므로 패닉하지 말고 미국 주식에 계속 투자하라고 주장한다. 2026년 이익이 매우 강하고 2027년도 견조할 것으로 보며, 이란 전쟁·관세 같은 지정학 위험은 대체로 미국 경제와 이익에 큰 영향을 주지 않았다고 본다. 반면 신흥국은 매우 신중하게 접근하고 암호화폐 등은 전략 자산이 아니라고 한다.",
+   "points": [
+    "시장은 공포와 탐욕으로 극단까지 움직이며, 그 지점에 가장 큰 기회가 있다.",
+    "확신이 높지 않다면 포트폴리오를 건드리지 말고 투자를 유지해야 하며, 미국 주식에 대해 그렇게 권고한다.",
+    "최근 S&P 500의 큰 변동에도 2026년 이익은 매우 강하고 2027년도 견조할 것으로 본다.",
+    "이란 전쟁과 관세 등 지정학 위험에도 미국 경제는 놀라울 만큼 회복력을 보였고 이익도 매우 강했다."
+   ],
+   "evidence": [
+    {
+     "ko": "확신이 높지 않다면 포트폴리오를 건드리지 말고 투자를 유지해야 하며, 미국 주식에 대해 그렇게 권고한다.",
+     "orig": "Otherwise, just stay invested, and just like a very good physician, do not invade the body."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "ark-still-think-driverless-trucks-are-years-away",
    "group": "자산운용",

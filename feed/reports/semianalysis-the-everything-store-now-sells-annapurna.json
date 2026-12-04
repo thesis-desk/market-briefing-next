@@ -1,0 +1,533 @@
+{
+ "schema": 1,
+ "slug": "semianalysis-the-everything-store-now-sells-annapurna",
+ "type": "article",
+ "title": "SemiAnalysis : Annapurna 실리콘이 외부 판매 제품이 됐고, 무기는 경쟁사 마진 아래의 가격이다",
+ "summary": "re:Invent 2026에서 Amazon은 SRAM 디코드 칩(Trn3SR)과 Trainium4 로드맵, Graviton5 확장을 함께 내놓았다. 글의 핵심은 사양 경쟁이 아니라 가격 구조다. Annapurna가 별도 손익 조직이 되었고 경쟁사의 60~70%대 총마진 아래로 들어갈 여지가 있어, Trainium·Graviton을 외부에 팔 근거가 생겼다는 주장이다. 방향은 설득력이 있다. 다만 외부 판매 가격과 물량은 공개되지 않았고, 고객은 규모·조건이 없는 Meta의 Graviton 계약 하나만 언급됐다. Trainium4는 테이프아웃 전이고, Trn3SR 성능 수치는 조건이 빠진 회사 발표다. 확인된 것은 설계의 방향까지다.",
+ "companies": [
+  {
+   "name": "Amazon",
+   "ticker": null
+  },
+  {
+   "name": "Nvidia",
+   "ticker": null
+  },
+  {
+   "name": "Cerebras",
+   "ticker": null
+  },
+  {
+   "name": "AMD",
+   "ticker": null
+  },
+  {
+   "name": "Intel",
+   "ticker": null
+  },
+  {
+   "name": "Astera Labs",
+   "ticker": null
+  }
+ ],
+ "event": "AWS re:Invent 2026",
+ "prev_slug": null,
+ "published_kst": "2026-12-04T14:21:43+09:00",
+ "revised_kst": "2026-12-04T14:21:43+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "SemiAnalysis — The Everything Store Now Sells Annapurna Silicon",
+   "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+   "date": "2026-12-04",
+   "access": "paid",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 기준이며 유료 구간(Graviton 외부 판매 기회, RNG 네트워크)까지 읽음. 그림 25개 속 글자와 수치는 확인하지 못함(캡션만 확인). 시스템 비교표, Trn4 사양표, 네트워크 토폴로지 그림의 세부 값은 본문에 적힌 것만 반영함."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Annapurna는 이제 AWS 임대용 칩을 만드는 조직이 아니라, Trainium·Graviton을 외부에 직접 파는 머천트 실리콘 공급자가 되려 한다. 경쟁 머천트 실리콘 업체가 큰 마진을 붙이고 있어, Amazon이 마진을 붙이고도 그보다 낮은 가격으로 파고들 기회가 크다고 본다. 외부 판매에서 가장 돋보이는 제품은 Trainium보다 Graviton일 수 있다고 본다.",
+     "src": 1,
+     "loc": "도입부; The Graviton Merchant Silicon Opportunity"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "Annapurna가 AWS에서 떨어져 나와 외부 판매를 준비한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "2025년 12월 조직 개편으로 Annapurna는 Peter DeSantis가 이끄는 별도 조직 아래로 들어갔다. 이 조직은 AWS CEO Matt Garman이 아니라 Amazon CEO Andy Jassy에게 직접 보고하고, AWS 밖의 별도 손익(P&L)을 가진다.",
+      "Q3 2026 실적 콜에서 Jassy는 Trainium3를 내년부터 외부에 판매한다고 밝혔다. AWS를 통한 임대가 아니라 머천트 판매 방식이다.",
+      "글은 Trainium뿐 아니라 Graviton CPU도 외부 판매 근거가 강하다고 본다.",
+      "Trainium3는 InferenceX에 올라가 GB300 대비 달러당 성능에서 앞선 결과를 냈다. SemiAnalysis는 자체 마이크로벤치마크 결과가 ML 워크로드 전용으로 처음부터 설계한다는 Trainium 마이크로아키텍처 철학을 뒷받침한다고 본다."
+     ],
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "view",
+     "text": "조직이 Jassy 직속의 별도 손익으로 바뀐 것이 이 글 전체의 전제다. 외부 판매가 실제로 일어나면 Annapurna의 이익은 AWS 마진과 따로 잡히고, 칩 가격을 AWS 인스턴스 가격과 별개로 정할 수 있다. 다만 글이 제시하는 외부 판매 근거는 세 가지가 전부다. 실적 콜 발언 한 줄, 아래의 마진 구조, 규모와 조건이 적히지 않은 Meta의 Graviton 계약이다. 가격과 물량에 대한 정보는 없다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "Trn3SR: 칩당 SRAM을 크게 늘리고 KVCache는 DRAM 풀에 맡긴다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Trainium3SR은 SRAM 기반 저지연 디코드 전용 칩이다. 이로써 Amazon은 Cerebras, Nvidia Groq와 같은 고속 추론 시장에 들어온다. SemiAnalysis는 10월 초에 Accelerator Model 구독자에게 이 시스템을 미리 알렸다고 밝힌다.",
+      "패키지당 SRAM은 4GB로, 웨이퍼 스케일인 Cerebras를 빼면 최대다. Nvidia Groq LP30(칩당 500MB)의 약 8배다.",
+      "레티클 크기의 TSMC N5 다이 4개를 MCM으로 묶었다. LP30은 레티클 크기의 단일 다이다. 다이 면적의 상당 부분을 SRAM에 쓰기 때문에 칩당 연산은 FP4 기준 약 1PF에 그친다. 저지연 디코드는 연산이 병목이 되는 경우가 드물어 합리적인 절충이라고 평가한다.",
+      "N5 공정에 CoWoS와 HBM을 쓰지 않아 공급망 핵심 병목을 피하고 빠르게 물량을 늘릴 수 있다. 다만 시스템 단계에서는 범용 DDR5 서버 DRAM이 여전히 병목이다.",
+      "칩당 SRAM 대역폭은 약 400TB/s다. Amazon은 Trn3SR이 1.1T 파라미터 Ergo 1.0을 사용자당 2,200 tokens/s로 서빙한다고 발표했다. Trn3만으로 서빙할 때보다 5배 빠르다.",
+      "Trn3SR은 디코드 전용이다. 프리필은 HBM 기반 Trainium 서버가 맡는다. 짝은 Trainium3이지만 Trainium2와 이후 세대와도 호환된다."
+     ],
+     "src": 1,
+     "loc": "Trainium3SR; Trainium3SR Decode"
+    },
+    {
+     "kind": "quote",
+     "speaker": "SemiAnalysis",
+     "text": "컨텍스트 길이나 단일 턴·멀티 턴 여부를 모르면 이 숫자는 큰 의미가 없다. 현대 에이전트 작업을 대표하는 워크로드라면 Trn3SR의 속도는 아마 꽤 낮을 것이다.",
+     "src": 1,
+     "loc": "Trainium3SR"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Cerebras는 1T급 모델인 Kimi K2.6에서 사용자당 981 tokens/s를 기록했다(Artificial Analysis 측정). 입력 10,000, 출력 500 토큰의 단일 턴 요청이어서 에이전트 워크로드와는 거리가 멀다.",
+      "이 측정은 CS-3 기준이다. CS-4는 웨이퍼당 대역폭이 2배여서 크게 빨라질 전망이다. 다만 Kimi K2.6 서빙에 웨이퍼가 약 20장 필요해 토큰당 비용이 매우 비싸다고 본다."
+     ],
+     "src": 1,
+     "loc": "Trainium3SR"
+    },
+    {
+     "kind": "fact_table",
+     "title": "SRAM 디코드 시스템 비교(본문에 적힌 값만)",
+     "head": [
+      "항목",
+      "Amazon Trn3SR",
+      "Nvidia Groq LP30 / LPX",
+      "Cerebras"
+     ],
+     "rows": [
+      [
+       "SRAM",
+       "칩당 4GB, 슬레드당 32GB, 랙당 512GB(128칩)",
+       "칩당 500MB",
+       "WSE-3 웨이퍼당 44GB"
+      ],
+      [
+       "실리콘",
+       "N5 레티클 다이 4개 MCM, 칩당 FP4 약 1PF",
+       "레티클 단일 다이",
+       "웨이퍼 스케일"
+      ],
+      [
+       "KVCache 위치",
+       "슬레드 안 CXL DDR5 풀(슬레드당 2~4TB 추정)에서 SRAM으로 끌어옴",
+       "어텐션은 Rubin GPU의 HBM에서 처리(AFD). 트레이당 최대 256GB DDR5가 FPGA 뒤에 있음",
+       "웨이퍼 위에 모두 올려야 함(외부 DRAM 없음)"
+      ],
+      [
+       "1T급 모델 배치",
+       "랙 2개 필요(1T 가중치 FP4 약 530GB)",
+       "원문에 없음",
+       "Kimi K2.6에 웨이퍼 약 20장"
+      ],
+      [
+       "공개 속도",
+       "Ergo 1.1T, 사용자당 2,200 tok/s(조건 미공개, Amazon 발표)",
+       "원문에 없음",
+       "Kimi K2.6, 사용자당 981 tok/s(CS-3, 입출력 10,000:500 단일 턴)"
+      ]
+     ],
+     "src": 1,
+     "loc": "Trainium3SR; Trainium3SR System; The DRAM pool; Trainium3SR vs Groq 3 LPX and Cerebras"
+    },
+    {
+     "kind": "view",
+     "text": "두 속도 수치(2,200 대 981, 약 2.2배)는 모델, 입출력 길이, 측정 주체가 모두 다르다. 우열의 근거로 쓰면 안 된다. 글도 이 점을 스스로 밝힌다. 비교 가능한 축은 칩당 SRAM 용량과 KVCache 처리 방식이고, 여기서는 Trn3SR이 구조적으로 다르다는 주장이 설득력 있다. 속도와 토큰 단가는 제3자 측정이 나올 때까지 판단을 보류한다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "기존 랙을 재사용하고, KVCache는 프리필이 밀어 넣는 DRAM 풀로 푼다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Trainium3 PDS 공랭 랙을 재사용한다. 새로 만든 것은 Trn3SR 컴퓨트 슬레드뿐이다. NeuronLink 스위치 트레이, 백플레인, 관리 노드, 전력 공급은 그대로 쓴다. 이미 검증·양산 중인 부품이라 시스템 구동 기간이 짧다.",
+      "랙 하나에 2U Trn3SR 슬레드 최대 16개, 1U NeuronLink 스위치 트레이 4개, 듀얼 소켓 Intel Xeon 헤드 노드 트레이 2개가 들어간다.",
+      "슬레드 하나에는 Trn3SR 8개(SRAM 32GB), 1.6T Nitro v7 NIC 1개, CXL로 제어하는 DDR5 캐니스터 4개, 2단 PCIe Gen6 스위치가 있다. 1단 스위치는 Astera Labs Scorpio 48L 4개다.",
+      "슬라이스 하나는 칩 2개, PCIe 스위치 1개, DRAM 캐니스터 1개, NIC 400G로 구성되고, 슬레드당 4개다. 스위치 레인은 칩에 x16(칩당 x8), EFA NIC에 x8, DDR5 캐니스터에 x16, 2단 스위치 업링크에 x8로 배분된다(추정).",
+      "DRAM 캐니스터마다 Astera Leo CXL 메모리 컨트롤러가 1개 있다. 슬레드 DRAM 용량은 SRAM보다 두 자릿수 크며, 모듈에 따라 2~4TB로 추정한다."
+     ],
+     "src": 1,
+     "loc": "Trainium3SR System; The DRAM pool"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "EFA의 역할은 둘이다. 첫째, 프리필 서버가 KVCache를 레이어별로 나눠 해당 레이어를 가진 슬레드의 DRAM 풀로 보낸다. 둘째, 여러 랙에 걸친 파이프라인에서 활성값을 전달한다. 1T 모델도 랙 2개가 필요하므로 수조 파라미터급 모델은 KVCache를 빼고도 여러 랙에 걸친다.",
+      "랙 사이 연결은 NeuronLink가 아니라 EFA다. 기존 AEC는 스위치를 거쳐 여러 랙에 닿을 만큼 도달 거리가 길지 않다. 랙 간 NeuronLink는 NPO가 준비된 이후 세대에서 가능해진다.",
+      "Annapurna도 슬라이스당 400G EFA가 과잉 공급이라고 본다. 그래도 지연을 줄이려고 1.6T Nitro v7을 택했다. 스위치 1홉 지연은 3.6µs다(Amazon 주장).",
+      "DRAM 풀이 하는 일은 세 가지다. ① 프리필과 디코드의 타이밍을 떼어 SRAM이 네트워크 지터 때문에 놀지 않게 한다. ② KV 전송을 디코드 쪽이 끌어오는 방식에서 프리필 쪽이 밀어 넣는 방식으로 바꾼다. 이를 위해 약 6개월 전 NIXL에 KV push 지원이 추가됐다. ③ 사용자 교체를 밀리초 이하로 처리하고 다음 사용자의 KVCache를 미리 불러온다.",
+      "약점도 적는다. 긴 추론·코딩 출력에는 맞지만, 짧은 턴의 에이전트 루프에서는 DRAM을 기다리거나 유휴 사용자를 SRAM에 붙잡아 두느라 칩이 멈출 가능성이 크다.",
+      "운영 모드는 둘이다. UltraSpeed는 디코드 전체를 Trn3SR에서 돌린다. UltraEfficient는 어텐션과 FFN을 분리(AFD)해, MoE 레이어와 슬라이딩 윈도 어텐션은 Trn3SR에서, 긴 컨텍스트의 글로벌 어텐션만 HBM 기반 Trainium3에서 돌린다. 그래서 약 4개 레이어 중 1개만 Trainium3로 간다."
+     ],
+     "src": 1,
+     "loc": "EFA; The DRAM pool; Trainium3SR Decode"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "모델은 파이프라인으로 배치하고, 각 스테이지 안에서는 텐서 병렬로 나눈다. Cerebras는 웨이퍼 밖 대역폭이 제한돼 한 레이어를 여러 웨이퍼에 텐서 병렬로 나누기 어렵다.",
+      "Amazon 예시에서는 스테이지마다 칩 4개를 쓰고 슬레드당 2스테이지를 둔다. 스테이지 0은 임베딩, 1~8은 트랜스포머 레이어 2개씩, 9는 LM 헤드이며 랙 0에서 랙 1로 갔다가 돌아온다.",
+      "랙 안의 스테이지 간 홉은 NeuronLink 스위치 트레이를 거쳐 1µs 미만이다. 랙 사이 홉은 EFA로 스위치 계층 수에 따라 3.6~10µs다.",
+      "익스퍼트 병렬은 주 전략이 아니다. SRAM 칩은 대역폭이 넉넉해 산술 강도를 높일 필요가 작고, 라우터 트래픽이 파이프라인보다 지연을 더 키운다.",
+      "고정 파이프라인인데도 스위치를 두는 이유는 두 가지다. 칩이나 슬레드가 고장 나면 우회할 수 있고, 한 레이어를 여러 슬레드에 나눌 때 홉 수를 줄일 수 있다."
+     ],
+     "src": 1,
+     "loc": "Trn3SR's Decode Pipeline"
+    },
+    {
+     "kind": "view",
+     "text": "Ergo가 슬라이딩 윈도 어텐션과 글로벌 어텐션을 3:1로 섞은 구조와, UltraEfficient 모드에서 약 4분의 1 레이어만 HBM 쪽으로 보내는 설계는 서로 맞물려 있다. 회사가 자사 칩에 맞는 모델 구조를 고른 것으로 읽힌다. 이 해석은 글이 직접 말하지 않은 것이고 확신은 중간이다. 그렇다면 Trn3SR의 효율 수치는 이 비율을 따르지 않는 외부 모델에서는 덜 나올 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "Amazon에게 Cerebras가 더는 필요 없다는 신호",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Amazon과 Cerebras는 3월에 다년 협력을 발표했다. AWS 데이터센터의 Bedrock에 CS-3를 배치하고, Trainium이 프리필, 웨이퍼가 디코드를 맡아 EFA로 잇는 구조다.",
+      "Trn3SR 발표는 같은 날 나온 Nvidia–Cerebras 협력 발표에 가려졌다. SemiAnalysis는 Nvidia–Cerebras 협력을 대체로 실속 없다고 본다.",
+      "Groq LPX와 비교한 Trn3SR의 차이는 셋이다. 첫째, 칩·랙당 SRAM이 훨씬 많다. 둘째, DRAM 풀로 KVCache를 처리한다. 반면 Nvidia는 어텐션 레이어를 LPX에서 디코드하지 않도록 설계해 고객을 AFD 쪽으로 밀며, AFD에는 몇 가지 문제가 따른다. 셋째, TCO가 다르다.",
+      "TCO 측면에서, AWS는 내부적으로 BOM 원가만 낸다. Nvidia 고객은 LPX 시스템에 70% 이상의 총마진을 얹어 낸다(BOM의 3.3배 이상). Amazon은 적정 마진을 붙이고도 Groq 가격 아래로 내려갈 여지가 크다고 본다.",
+      "Nvidia가 Groq에서 LP30을 얻은 것은 200억 달러 규모 라이선스 계약을 통해서다. 향후 LPU 세대는 패키징으로 칩당 SRAM을 크게 늘려 대응할 수 있다고 본다."
+     ],
+     "src": 1,
+     "loc": "Trainium3SR vs Groq 3 LPX and Cerebras"
+    },
+    {
+     "kind": "quote",
+     "speaker": "SemiAnalysis",
+     "text": "역설적이게도 Cerebras에 더 큰 영향을 준 것은 Trainium3SR 발표였다. Amazon이 빠른 디코드에 더는 Cerebras가 필요 없다는 신호이기 때문이다.",
+     "orig": "However, ironically the Trainium3SR announcement was the more impactful one for Cerebras, as it signals that Amazon no longer needs Cerebras for fast decode.",
+     "src": 1,
+     "loc": "Trainium3SR vs Groq 3 LPX and Cerebras"
+    },
+    {
+     "kind": "view",
+     "text": "내부 사용 기준으로 BOM과 Nvidia 판매가를 비교하면 AWS 자체 배치의 원가 우위는 설명된다. 그러나 외부에 팔 때는 Amazon도 마진을 붙이므로 같은 비교가 그대로 성립하지 않는다. 글은 Trn3SR의 BOM을 다음 유료 모델에서 공개하겠다고만 하고 이번 글에는 숫자를 싣지 않았다. 따라서 Groq 가격보다 낮출 여지가 크다는 판단은 아직 검증할 수 없는 정성 주장이다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "Trainium4는 사양 목표가 올랐지만 아직 테이프아웃 전이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "발표된 Trainium4 정보는 적다. 헤드라인 칩 사양을 갱신했고, 스케일업 크기가 최대 1,152라고 예고했다. 칩은 아직 테이프아웃 전이다. 1년 전 re:Invent 2025 시점의 Trainium3는 이미 테이프아웃해 TSMC에서 초기 웨이퍼를 가공하고 있었다.",
+      "FP4 최대 연산 목표는 Trainium3 대비 10배다. 작년 첫 공개 때는 6배였다. 상향분의 상당 부분은 Annapurna가 Opus를 써서 찾아낸 30% 에너지 효율 개선에서 나왔다.",
+      "나머지 목표는 그대로다. 메모리 대역폭 5배, 용량 2배, PCIe 7 기반 PHY로 NeuronLink 대역폭 2배다. 초기 구성은 HBM4 12-hi 8스택이다.",
+      "대역폭을 정확히 5배로 맞추려면 핀 속도가 12Gbps여야 한다. 그런데 Samsung HBM4의 최대치는 약 11Gbps여서 실제로는 약 4.6배로 본다.",
+      "Amazon이 Trn4 시기에 맞춰 HBM4E 8-hi도 주문하고 있어 두 가지 버전이 나올 가능성이 있다. HBM4E 버전은 대역폭이 5배를 넘을 수 있지만, 용량은 288GB에서 256GB로 줄어든다."
+     ],
+     "src": 1,
+     "loc": "Trainium4"
+    },
+    {
+     "kind": "view",
+     "text": "10배로 올린 연산 목표는 테이프아웃 전 칩의 숫자다. 메모리 대역폭에 대해서는 글 스스로 발표치(5배)를 4.6배로 낮춰 읽었다. 투자 판단에서는 연산 목표보다 테이프아웃 시점이 작년보다 늦다는 사실이 더 중요하다. Trainium4가 Trainium3처럼 발표 1년 뒤 양산에 들어간다는 전제는 이번 글로는 세울 수 없다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "Trainium4 시스템: 구리 144칩에서 광학 1,152칩으로",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Amazon은 re:Invent에서 시스템을 보여 주지 않았다. 아래는 SemiAnalysis가 공개한 시스템 정보다. 정보를 어디서 얻었는지는 밝히지 않았고, 공급망 정보라고 적은 것은 Mariana-XL 검증뿐이다.",
+      "1차 버전 Teton Big Max는 구리 전용이다. 랙 하나에 컴퓨트 트레이 18개와 스위치 트레이 10개를 9-10-9로 쌓아 랙당 72칩이다. PCIe 7 AEC로 랙 2개를 묶어 스케일업 144를 만든다.",
+      "컴퓨트 트레이에는 JBOG 트레이당 Trainium4(Maverick)가 4개 들어간다. 랙 간 구리 연결에는 Molex Si-Fly 커넥터(Samtec 라이선스)를 칩마다 1개씩 쓰는 플라이오버 케이블 구조를 예상한다. 128G PCIe 7 신호를 UBB로, 특히 랙 밖까지 보내기 어렵기 때문이다. 트레이 설계가 아직 유동적이어서 혼합형일 가능성이 있다고 본다. 대부분의 링크는 UBB PCB(EM-896k2, M9급 CCL)로 두고 랙 간 구리 연결만 Si-Fly로 하는 구조다.",
+      "리타이머, PCIe 스위치, PCIe 7→6 기어박스가 들어가며 공급사는 Astera Labs(Aries 7)다. 공급망에서는 Trainium3 두 개를 한 보드에 올린 Mariana-XL로 Trainium4 보드를 미리 검증하고 있다.",
+      "2차 버전 Teton Big Max Plus는 1차보다 반년 뒤에 나오는 전광학 버전이다. NPO 모듈을 Si-Fly로 연결하고, 트레이당 2칩, 랙당 36트레이(72칩)이며 스케일업 스위치는 별도 랙에 둔다. 컴퓨트 랙 16개를 묶어 NL1152를 만든다. 이름을 밝히지 않은 광커넥터 수혜 기업이 있다고 한다.",
+      "프로토콜은 주로 PCIe 7이고, Amazon이 발표한 NVLink Fusion 옵션도 PCIe 7 PHY 위에서 돈다."
+     ],
+     "src": 1,
+     "loc": "Teton 4 Big Max: Copper Version; Teton 4 Big Max “Plus”: Optical Version; Trainium4 Scale-Up Networking"
+    },
+    {
+     "kind": "fact_table",
+     "title": "Trainium4 랙 두 가지(SemiAnalysis 파악)",
+     "head": [
+      "항목",
+      "Teton Big Max(구리)",
+      "Teton Big Max Plus(NPO)"
+     ],
+     "rows": [
+      [
+       "시기",
+       "먼저 출시",
+       "1차보다 반년 뒤, NPO 준비 시"
+      ],
+      [
+       "트레이·랙 구성",
+       "트레이당 4칩, 18트레이 + 스위치 10트레이(랙당 72칩)",
+       "트레이당 2칩, 36트레이(랙당 72칩), 스위치는 별도 랙"
+      ],
+      [
+       "스케일업 크기",
+       "144(랙 2개, AEC)",
+       "1,152(컴퓨트 랙 16개)"
+      ],
+      [
+       "칩당 레인",
+       "160레인 = 트레이 내 64 + 백플레인 80(16은 예비) + 인접 랙 16",
+       "트레이 내 칩 간 전기 32 + 광학 128(32레인 광엔진 4개). 광섬유는 144레인으로 16레인 예비"
+      ],
+      [
+       "칩당 랙 간 대역폭(방향당)",
+       "약 2Tbps",
+       "약 16Tbps(구리의 8배)"
+      ],
+      [
+       "스위치",
+       "320레인 PCIe 7 스위치 기준 랙당 2개 평면 × 10개. 576레인 스위치가 나오면 1개 평면",
+       "NL288은 320레인 1개 평면. NL576부터 320레인 2개 평면 또는 576레인 1개 평면. NL1152는 576레인 2개 평면(평면당 576칩), 평면당 스위치 144개"
+      ]
+     ],
+     "src": 1,
+     "loc": "Teton Big Max: Trainium4 on copper; Trainium4 on NPO"
+    },
+    {
+     "kind": "view",
+     "text": "NL1152는 NPO와 576레인 PCIe 7 스위치라는 두 가지 미출시 부품에 동시에 걸려 있다. 글에 따르면 320레인 스위치 네 개 평면으로는 이 트레이 설계에서 연결이 끊기는 쌍이 생긴다. 따라서 대형 스케일업 일정은 고반경(high-radix) 스위치와 광학 부품의 준비 시점이 정한다. 그 전까지 실질적인 스케일업 단위는 구리 144로 보는 것이 보수적이다."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "Graviton5는 제품군을 넓혔고, EDA에서의 우위는 한 세대짜리다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Graviton5 EC2는 13개 인스턴스 패밀리로 늘었다. 기존 M9g(d)·C9g(d)·R9g(d)·T9g에 스토리지 최적화 I9g·I9ge(3세대 Nitro SSD 최대 45TB·120TB), 네트워크 최적화 C9gn, 고메모리 X9g·X9gd·X9gdz가 더해졌다.",
+      "Graviton5는 Neoverse V3 코어 192개(3.3GHz 고정), 공유 L3 192MiB, PCIe 6.0 64레인, DDR5-8800 12채널을 갖춘다. 48코어 컴퓨트 다이 4개로 패키지당 TSMC N3 실리콘이 레티클 약 2장 분량이다.",
+      "X9gdz는 소켓당 코어 절반을 끄고 3.75GHz로 돌린다(기본 대비 14% 높음). 코어당 메모리 대역폭은 2배가 되고, 코어당 메모리는 16GiB로 같으며 총량은 1536GiB다(X9gd는 3072GiB). 목표는 상용 EDA 워크로드다.",
+      "Amazon은 AMD EPYC Turin-HF(전 코어 5GHz) 기반 X8aedz 대비 로직 시뮬레이션 29%, STA 17%, P&R 5%, 사인오프 2% 이상 빠르고 비용과 전력도 낮다고 주장한다. Annapurna가 수년간 Graviton으로 자사 칩을 설계하며 EDA 3사에 Arm 최적화를 압박한 결과로 본다.",
+      "C9gn은 Graviton5 단독 패밀리 가운데 유일하게 1.6Tbps Nitro v7과 EFA 5세대를 쓴다. 소켓당 800Gbps 중 600Gbps가 고객용이다. C8gn 대비 패킷 처리 성능 최대 50%, 인터넷 게이트웨이 대역폭 2배를 주장한다. 나머지 Graviton5 인스턴스는 Nitro v6에 머문다."
+     ],
+     "src": 1,
+     "loc": "Graviton5 Expansion"
+    },
+    {
+     "kind": "fact",
+     "text": "X9gdz의 비교 기준인 Turin은 2024년에 나온 Zen 5 제품이다. X9gdz는 Zen 6 Venice가 나오는 시점에 직전 세대 x86을 상대로 프리뷰에 들어간다. Zen 6 Venice-HF는 소켓당 96코어에 최대 5.3GHz, L3 384MiB, DDR5-8000 또는 MRDIMM-12800 16채널을 제공한다.",
+     "src": 1,
+     "loc": "Graviton5 Expansion"
+    },
+    {
+     "kind": "quote",
+     "speaker": "SemiAnalysis",
+     "text": "Zen 6의 IPC 향상, 더 높은 메모리 대역폭과 캐시가 더해지면 Venice 기반 후속 인스턴스가 EDA 우위를 전반적으로 되찾고, 훨씬 많은 워크로드에서 크게 앞설 가능성이 높다.",
+     "src": 1,
+     "loc": "Graviton5 Expansion"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "외부 판매의 진짜 주력은 Graviton이고, 근거는 x86의 총마진이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Graviton은 여러 지표에서 최고 성능 CPU가 아니다. 그러나 코어당 성능보다 코어당 비용을 보는 고코어 수, 클라우드 네이티브 구간에서는 경쟁력이 있다. Meta와 Amazon의 대규모 Graviton 계약이 이를 입증한다고 본다.",
+      "내년 Graviton5 출하는 수백만 개로 예상한다. 이 구간에서 Amazon이 AMD, Intel, 다른 Arm 서버 CPU의 강력한 경쟁자가 된다고 본다.",
+      "Graviton BOM에는 IP 라이선스 외의 마진이 겹겹이 쌓이지 않는다. 라이선스 가운데 가장 큰 몫은 Arm 로열티다. 순수 BOM 원가로는 설계 역량이 더 강한 AMD가 코어당 원가가 가장 낮다.",
+      "최종 고객은 AMD 서버 CPU에 약 65%, Intel에 약 60%의 총마진을 낸다. Amazon은 Graviton을 30% 마진에 팔아도 x86 중 가장 싼 선택지보다 코어당 비용이 낮다. Turin Dense를 40% 마진에 판다고 가정해야 겨우 비슷해진다.",
+      "다른 Arm 선택지는 약하다. Nvidia Vera는 비싸다. Arm AGI CPU(Phoenix)는 Socionext와 함께 설계해 원가 우위가 줄었다. Qualcomm Arm 서버 CPU는 2027년 말이나 2028년에야 나온다.",
+      "Amazon의 RNG(랜덤 그래프) 네트워크는 같은 조건의 팻트리보다 약 43% 싸다(SemiAnalysis AI Networking Model). 절감분은 주로 스위치와 트랜시버에서 나오며 지연이나 복원력의 손실은 없다고 본다. AWS는 프런트엔드와 엣지에 RNG만 쓰고, GPU·Trainium 백엔드는 10p10u에 머문다."
+     ],
+     "src": 1,
+     "loc": "The Graviton Merchant Silicon Opportunity"
+    },
+    {
+     "kind": "calc",
+     "text": "글의 마진 수치가 함축하는 원가 여유다. 판매가가 BOM ÷ (1 − 총마진)이라면, Graviton을 30% 마진에 팔 때 AMD 일반 서버 CPU(약 65%)와 판매가가 같아지려면 Graviton의 코어당 BOM이 AMD의 약 2.0배까지 높아도 된다. Intel(약 60%) 대비로는 약 1.75배다. 글이 Turin Dense를 40%에 팔아야 겨우 비슷해진다고 한 것은, Graviton의 코어당 BOM이 Turin Dense보다 약 17% 높다는 뜻으로 읽힌다.",
+     "inputs": [
+      {
+       "name": "Graviton 가정 마진",
+       "value": "30%"
+      },
+      {
+       "name": "AMD 서버 CPU 총마진",
+       "value": "약 65%"
+      },
+      {
+       "name": "Intel 서버 CPU 총마진",
+       "value": "약 60%"
+      },
+      {
+       "name": "Turin Dense 비교 마진",
+       "value": "40%"
+      }
+     ],
+     "formula": "허용 BOM 배수 = (1 − 경쟁사 마진)의 역수 ÷ (1 − 0.30)의 역수 = 0.70 ÷ (1 − 경쟁사 마진). 0.70 ÷ 0.35 = 2.0, 0.70 ÷ 0.40 = 1.75, 0.70 ÷ 0.60 ≈ 1.17"
+    },
+    {
+     "kind": "view",
+     "text": "이 계산은 AMD가 머천트 고객에게도 약 65% 마진을 계속 받는다는 전제 위에 서 있다. 대형 고객이 평균보다 낮은 가격에 산다면 실제 여유는 이보다 좁을 수 있다(원문에 근거가 없는 추정이다). AMD도 Turin Dense처럼 코어 밀도를 높인 제품으로 마진을 낮춰 대응할 수 있다. Amazon의 원가 여유는 실재한다. 그러나 30% 마진은 Amazon이 그 가격을 받는다는 뜻이 아니라, 가격을 낮출 수 있는 바닥을 보여 주는 숫자로 읽어야 한다. Meta 계약은 글이 입증 근거로 들지만 규모와 조건은 적혀 있지 않다."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "h": "Amazon Ergo: 보수적인 구조의 오픈 웨이트 모델",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Amazon Frontier Model Research(FMR)가 오픈 웨이트 모델 Ergo를 공개했다. 총 1.1T 파라미터에 활성 55B인 MoE이며, 라우팅 익스퍼트 256개 중 8개와 공유 익스퍼트 1개를 쓴다. 어텐션은 GQA이고 슬라이딩 윈도 대 글로벌 비율은 3:1이다.",
+      "DeepSeek R1(2025년 1월) 이후의 구조 혁신은 거의 쓰지 않았다. 글은 이 절제를 높이 평가하고 데이터 파이프라인에 집중한 점을 좋게 본다.",
+      "눈에 띄는 선택은 두 가지다. FFN에 SwiGLU 대신 ReLU²를 썼는데, 집필 시점에 이를 쓴 오픈 프런티어 모델은 없다. 커널 퓨전과 활성 희소성 최적화에 유리하고 게이트 프로젝션 연산과 가중치를 줄인다. 다른 하나는 Sandwich Norm 위에 분산을 보존하는 잔차 게이트를 얹은 것이다."
+     ],
+     "src": 1,
+     "loc": "Amazon Ergo"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "h": "근거는 어디서 왔나",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "독자가 확인할 수 있는 근거: re:Invent 2026 발표(Ergo 사양, Trn3SR의 SRAM 용량과 2,200 tok/s, Trn4 연산 10배와 Opus를 쓴 효율 개선, 스케일업 1,152, Graviton5 인스턴스와 EDA 성능, C9gn), Q3 2026 실적 콜에서의 Jassy 발언, InferenceX의 Trainium3 결과(글에는 결론만 있음), Artificial Analysis의 Cerebras 측정값, vLLM 자료.",
+      "SemiAnalysis만 가진 근거: 자체 마이크로벤치마크, 10월에 구독자에게 미리 알린 Trn3SR 정보, 슬레드 내부 구성과 PCIe 레인 배분(일부는 추정이라고 밝힘), DRAM 2~4TB 추정, Trainium4 패키지와 플로어플랜, Teton Big Max 두 버전의 시스템·PCB·커넥터 정보, Amazon의 HBM4E 8-hi 주문, 서버 CPU 총마진 추정, Graviton5 수백만 개 출하 전망, RNG 43% 절감(AI Networking Model)."
+     ],
+     "src": 1,
+     "loc": "전문"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "h": "누가 득을 보고 누가 손해를 보나(글쓴이 지목)",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Amazon(Annapurna): 경쟁사 마진을 자기 기회로 삼아 Trainium과 Graviton을 외부에 팔 여지가 있다.",
+      "Cerebras: Trn3SR로 Amazon이 빠른 디코드에 Cerebras를 필요로 하지 않게 됐다는 신호가 나왔다. Nvidia와의 협력 발표는 실속이 적다고 본다.",
+      "Nvidia(Groq LPX): SRAM 용량, KVCache 처리, TCO에서 Trn3SR에 밀린다고 본다. 다만 이후 LPU 세대가 패키징으로 따라잡을 여지가 있다고 덧붙인다.",
+      "AMD·Intel: 클라우드 네이티브 고코어 구간에서 Graviton과 경쟁한다. 단, AMD는 Venice로 EDA 우위를 되찾을 가능성이 높다고 본다.",
+      "Arm 기반 경쟁 CPU(Nvidia Vera, Arm Phoenix, Qualcomm): 가격이나 시기 면에서 약하다.",
+      "공급사: Astera Labs는 Trn3SR의 Scorpio PCIe 스위치와 Leo CXL 컨트롤러, Trn4의 Aries 7 리타이머·스위치·기어박스를 공급한다. Trn4 플라이오버 커넥터로는 Molex Si-Fly(Samtec 라이선스) 사용을 예상한다. 광커넥터 수혜 기업은 이름을 밝히지 않았다.",
+      "Trn3SR은 CoWoS와 HBM이 필요 없지만 DDR5 서버 DRAM에는 의존한다. Trn4 시기에는 HBM4와 HBM4E 8-hi를 쓴다. Samsung HBM4의 핀 속도(약 11Gbps)가 대역폭 목표의 제약으로 언급된다."
+     ],
+     "src": 1,
+     "loc": "전문"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "원가 비교가 섞여 있다. Trn3SR의 TCO 우위는 AWS가 내부적으로 BOM만 낸다는 데서 나온다. 반면 글의 결론은 외부 판매다. 외부 고객은 Amazon이 붙이는 마진을 내므로, 두 상황을 하나의 우위로 이어 붙이면 우위가 부풀려진다. 글은 30% 마진 같은 정성적 여유로 이 간극을 메운다.",
+      "성능 근거가 약하다. Trn3SR 2,200 tok/s는 조건이 공개되지 않은 회사 발표이고, Cerebras 981 tok/s는 다른 모델·조건의 측정값이다. Trainium3가 GB300보다 달러당 성능이 낫다는 InferenceX 결과도 이 글에는 결론만 있고 수치가 없다. 에이전트형 멀티 턴 조건에서 Trn3SR을 측정한 결과는 이 글에 없다.",
+      "빠진 반대 근거가 있다. 외부 판매에 필요한 소프트웨어 스택(Neuron 컴파일러와 프레임워크), 고객 지원, 온프레미스 배치 형태는 언급하지 않는다. Graviton 외부 판매에서 Arm 로열티와 라이선스 조건이 머천트 판매에 어떻게 적용되는지도 다루지 않는다. 짧은 턴의 에이전트 루프에서 칩이 멈출 수 있다는 약점은 스스로 밝혔지만, 그 비중을 수치로 따지지 않았다.",
+      "일정 위험이 가볍게 다뤄졌다. Trainium4가 테이프아웃 전이고 1년 전 Trainium3보다 늦다는 사실을 적었지만, 연산 목표 10배라는 헤드라인과 시스템 상세가 이 일정 위험을 가린다. NL1152는 NPO와 576레인 스위치가 모두 준비돼야 가능하다.",
+      "글쓴이의 이해관계: 본문 곳곳에서 Accelerator Model, AI Hardware and Components Model, AI Networking Model 구독과 영업 문의를 권한다. 가장 검증하기 어려운 정보(Trn4 시스템, BOM, 광커넥터 수혜 기업)일수록 유료 모델로 미룬다. 숨겨 둔 정보가 투자 판단의 핵심 변수라는 점을 감안해 읽어야 한다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "h": "투자자 관점의 정리",
+   "layer": "investor",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "확인된 것: Annapurna가 Jassy 직속의 별도 손익 조직이 됐고, Trainium3 외부 판매는 실적 콜에서 약속됐다. Trn3SR이 발표됐고 Graviton5는 13개 패밀리로 넓어졌다. 내부 칩을 외부 상품으로 바꾸려는 조직과 제품 라인업은 갖춰졌다(확신 높음).",
+      "새로 나온 것: SRAM 디코드에서 KVCache를 DRAM 풀로 처리하는 구조와, 외부 판매의 주력이 Trainium이 아니라 Graviton일 수 있다는 관점이다. Graviton은 마진 겹침이 적고 x86의 60~65% 마진이 넓은 우산이 되므로, 실적에 먼저 잡힐 머천트 매출은 GPU 대체보다 CPU 쪽일 가능성이 있다(확신 중간).",
+      "답해지지 않은 것: 외부 판매 가격, 고객 이름(Meta 외), 물량, Annapurna 손익이 공시에 따로 나타나는지 여부다. 이것이 없으면 Amazon 실적 추정에 머천트 실리콘 매출을 독립 항목으로 넣을 근거가 없다. 지금은 AWS의 원가 절감(설비투자 효율)으로만 반영하는 것이 맞다(확신 중간).",
+      "위험: Trainium4 테이프아웃 지연, NPO와 576레인 스위치 일정, DDR5 공급 제약(Trn3SR 시스템 병목), Venice 출시 후 Graviton의 EDA 우위 상실. AI 가속기 쪽 밸류에이션 전제에서 Trainium4 대형 스케일업은 2차 버전(구리 버전보다 반년 뒤) 이후로 미뤄 잡는 편이 보수적이다.",
+      "다음 확인 지표: ① 내년 Trainium3·Graviton 외부 판매 첫 고객과 계약 형태 ② Trn3SR에 대한 제3자 측정(에이전트형 멀티 턴 조건) ③ Trainium4 테이프아웃 발표 시점 ④ AWS–Cerebras 협력의 확대 또는 축소 ⑤ AMD 서버 CPU 마진과 하이퍼스케일러 가격의 변화."
+     ]
+    },
+    {
+     "kind": "view",
+     "items": [
+      "Amazon: 호재, 중간 강도. 원가 구조와 조직은 외부 판매를 뒷받침한다. 다만 매출 규모를 판단할 근거가 아직 없다. 외부 판매 첫 계약이 내년에 확인되지 않으면 중립으로 낮춘다. 주가와 배수 자료가 원문에 없어 얼마나 반영됐는지는 판단하지 않는다(확신 중간).",
+      "Cerebras: 악재, 중간 강도. Amazon과의 3월 협력이 Trn3SR로 대체될 수 있다는 신호다. CS-4의 대역폭 2배와 Nvidia 협력은 일부 상쇄 요인이지만 글은 후자를 실속 없다고 본다. AWS가 CS 시스템 배치를 늘린다는 확인이 나오면 판정을 바꾼다(확신 중간).",
+      "Nvidia: 약한 악재. 영향 범위는 Groq LPX 기반 고속 디코드 시장에 한정된다. Amazon이 고속 디코드에서 자체 대안을 확보했다는 의미는 있지만, 글이 다룬 범위는 디코드 틈새와 LPX 마진이다. 다음 LPU 세대가 칩당 SRAM을 크게 늘리면 중립으로 바꾼다(확신 낮음).",
+      "AMD: 혼재, 중립에 가까운 약한 악재. 클라우드 네이티브 고코어 구간에서는 Graviton 외부 판매가 가격 압력이 된다. EDA처럼 단일 스레드 성능이 중요한 구간은 Venice로 되찾을 가능성이 높다고 글이 본다. Graviton 외부 고객이 Meta 이외로 넓어지면 악재 쪽으로 기운다(확신 낮음).",
+      "Intel: 약한 악재. 약 60% 마진의 서버 CPU가 Graviton 가격의 우산 아래 놓인다. 글이 Intel에 대해 따로 다룬 내용은 적고, Trn3SR 헤드 노드에 Xeon이 쓰인다는 정도다(확신 낮음).",
+      "Astera Labs: 호재, 중간 강도. Trn3SR(Scorpio 스위치, Leo CXL)과 Trainium4(Aries 7 리타이머·스위치·기어박스) 양쪽에 공급사로 지목됐다. 다만 슬레드당 탑재량과 단가는 원문에 없다. Trainium4가 지연되면 PCIe 7 부품 매출 시점도 밀린다(확신 중간).",
+      "Arm: 약한 호재. Graviton BOM의 최대 라이선스 항목이 Arm 로열티이므로 출하가 늘면 수혜를 본다. 반면 자체 AGI CPU(Phoenix)는 원가 우위가 줄었다고 평가돼 두 효과가 엇갈린다(확신 낮음).",
+      "Molex·Samtec(Si-Fly), 메모리 공급사(HBM4·HBM4E·DDR5), EDA 3사, Qualcomm: 원문에 판정할 근거가 부족하다. 메모리는 공급사별 배분이 적혀 있지 않고, 이름을 밝히지 않은 광커넥터 수혜 기업은 판정할 수 없다."
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-04T14:18:42+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-04T14:21:43+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토에서 일곱 가지를 고쳤다. 제목과 주장 한 줄의 가격 표현, Groq LPX의 AFD 표현, Trainium4 시스템 정보의 출처 단정, Si-Fly 채택의 확정 표현(두 곳), 이어 붙인 Venice 인용, InferenceX의 주체 단정(두 절)이다. 이번 확인에서 고친 곳을 원문과 다시 대조했고, 고친 내용이 원문과 맞으며 다른 절과도 어긋나지 않음을 확인했다. 구독 출처 인용은 3개, 각 200자 이하로 한도를 지킨다.",
+  "history": []
+ }
+}
