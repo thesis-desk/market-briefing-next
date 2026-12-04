@@ -1,7 +1,101 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-04T23:22:50+09:00",
+ "generated_kst": "2026-12-05T02:28:46+09:00",
  "reports": [
+  {
+   "slug": "a16z-charts-of-the-week-situation-monitoring-is-so-ba",
+   "type": "article",
+   "title": "a16z : 정치 역풍 속에서도 데이터센터 착공과 광고·소비자 AI 수요는 아직 꺾이지 않았다",
+   "companies": [
+    {
+     "name": "X",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    },
+    {
+     "name": "Unity Software",
+     "ticker": null
+    },
+    {
+     "name": "Stripe",
+     "ticker": null
+    },
+    {
+     "name": "Rockstar",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-05T02:28:46+09:00",
+   "revised_kst": "2026-12-05T02:28:46+09:00",
+   "revision": 1,
+   "summary": "주간 차트 모음이라 주장 하나를 깊게 논증한 글은 아니다. 투자 판단에 직접 쓸 만한 것은 데이터센터 착공이 단기적으로 이어진다는 근거(Goldman·Dodge)와 Unity 광고 사업의 AI 가속 두 가지다. X 체류시간, 에이전트 쇼핑, GTA VI 수치는 상대치이거나 외삽값이어서 방향 확인 이상으로 쓰기 어렵다.",
+   "path": "reports/a16z-charts-of-the-week-situation-monitoring-is-so-ba.json"
+  },
+  {
+   "slug": "openai-expanding-ai-access-california-government",
+   "type": "article",
+   "title": "OpenAI : 캘리포니아 주·지방정부 공무원에게 ChatGPT Enterprise를 좌석료 없이 연다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-05T02:17:07+09:00",
+   "revised_kst": "2026-12-05T02:17:07+09:00",
+   "revision": 1,
+   "summary": "좌석 단위가 아니라 사용량 단위로 받는 가격 구조를 주 전체 계약으로 깔아, 공공 부문에서 계약 문턱을 없애고 사용량으로 수익을 내려는 확장 전략으로 읽힌다. 채택 규모, 사용량 단가, 매출 기여는 원문에 없어 재무적 의미는 아직 판단할 수 없다.",
+   "path": "reports/openai-expanding-ai-access-california-government.json"
+  },
+  {
+   "slug": "sixsigma-ai-5",
+   "type": "article",
+   "title": "식스시그마 : AI 발견을 계기로 미국 정부가 암호 교체를 '당장'으로 앞당겼고, 교체 수요는 보안 업체로 흐른다",
+   "companies": [
+    {
+     "name": "팔로알토 네트웍스",
+     "ticker": null
+    },
+    {
+     "name": "클라우드플레어",
+     "ticker": null
+    },
+    {
+     "name": "IBM",
+     "ticker": null
+    },
+    {
+     "name": "지스케일러",
+     "ticker": null
+    },
+    {
+     "name": "실스크",
+     "ticker": null
+    },
+    {
+     "name": "아르킷 퀀텀",
+     "ticker": null
+    },
+    {
+     "name": "앤트로픽",
+     "ticker": null
+    },
+    {
+     "name": "오픈AI",
+     "ticker": null
+    }
+   ],
+   "event": "미국 정부 양자내성암호 즉시 전환 권고",
+   "event_date": "2026-12-02",
+   "published_kst": "2026-12-05T02:15:05+09:00",
+   "revised_kst": "2026-12-05T02:15:05+09:00",
+   "revision": 1,
+   "summary": "영상의 사건 순서와 정부 성명은 원문 안에서 일관되지만, 어떤 암호가 어떻게 약해졌는지는 공개되지 않았다. 교체 일정이 앞당겨진 것은 확인된 사실이어서 암호 교체 수혜주는 방향성이 분명하나, 개별 종목 수혜 폭은 근거가 부족하다. 확신은 중간이다.",
+   "path": "reports/sixsigma-ai-5.json"
+  },
   {
    "slug": "ubs-tech-2026-snow",
    "type": "interview",
@@ -11845,11 +11939,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-04T23:16:52+09:00",
+  "updated_kst": "2026-12-05T02:25:02+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-04T02:18:50+09:00",
+  "updated_kst": "2026-12-05T02:17:38+09:00",
   "path": "calendar.json"
  },
  "watch": {
