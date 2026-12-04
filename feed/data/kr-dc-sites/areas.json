@@ -2,7 +2,7 @@
  "schema": 1,
  "bundle": "L1",
  "title": "후보 권역 — 154kV 여유가 열리는 변전소와 그 둘레의 열린 평지",
- "updated_kst": "2026-12-03T22:48:05+09:00",
+ "updated_kst": "2026-12-04T15:21:28+09:00",
  "measure": null,
  "notes": [
   "권역 하나가 변전소 하나다. 값(value)은 한전ON '전력공급 여유용량 조회'가 밝힌 154kV 여유의 2026~2032년 가운데 가장 작은 해의 값이고, 연도별 값은 headroom 에 있다. 여유는 한전이 화면에 낸 값이며 접속을 보장하지 않는다(전력계통영향평가와 송전선 건설은 따로다).",
@@ -12,7 +12,10 @@
   "열린 평지의 대부분은 농경지다(crop_share). 농업진흥지역·용도지역·소유·침수 위험은 보지 않았다 — 필지 단계의 확인이 남아 있다. 군사시설·보호구역·공항(OpenStreetMap 에 그려진 것)만 뺐다.",
   "덩어리(clusters)는 맞닿은 후보 칸의 묶음이고 좌표는 그 묶음 한가운데에 가장 가까운 칸의 중심이다(변전소 좌표가 아니다). km 는 변전소에서 가장 가까운 칸까지의 거리다.",
   "변전소 위치는 OpenStreetMap 의 같은 이름 변전소(loc = osm)이거나, 이름이 같은 읍면동의 중심으로 둔 추정(loc = estimate)이다. 추정 권역의 땅 값은 변전소가 그 읍면동 한가운데 있다고 본 값이라 몇 km 어긋날 수 있다.",
-  "summary.by_sido 는 한전 표 전체(변전소 858곳)를 시도별로 더한 값이다. 한 변전소가 두 시도의 표에 함께 나오면 두 시도에 모두 센다."
+  "summary.by_sido 는 한전 표 전체(변전소 858곳)를 시도별로 더한 값이다. 한 변전소가 두 시도의 표에 함께 나오면 두 시도에 모두 센다.",
+  "수용 규모(fit)는 문턱이다: 맞닿은 빈 땅(가장 넓은 덩어리)이 score.tiers_mw × score.ha_per_mw 를 넘는가, 가용 시점의 확정 여유가 그 MW 를 넘는가. 둘 다 넘는 가장 큰 문턱이 fit.mw 이고, 땅이 작은 문턱에도 못 미치면 null 이다. 땅이 문턱보다 넓다고 점수를 더 주지 않는다.",
+  "접근성(access)은 가장 넓은 후보 땅의 중심에서 잰 직선거리(km)다: 서울 중심, 인구 100만 이상 도시 가운데 가장 가까운 곳, 국제 해저케이블 육양지(TeleGeography 의 육양지 점 — 육양국 건물의 자리가 아니다), 고속도로 나들목, 고속열차 역. 도로·통신 관로의 실제 거리가 아니다.",
+  "점수(score)는 데스크 가정이다(100점, 배점과 거리 구간은 묶음의 score 에 있다): 전력 40(가용 시점 20 + 확정 여유 20, 여유는 가장 큰 문턱까지만) · 수요지 25(서울 15 + 대도시 10) · 통신 15(육양지) · 교통 10(나들목 6 + 고속열차 역 4) · 용도 10(산업용지 안에 문턱 이상의 빈 평지). 수용 규모가 없는 권역은 점수를 내지 않는다. 총점보다 항목별 값을 먼저 본다."
  ],
  "inputs": [
   {
@@ -33,7 +36,12 @@
   {
    "name": "OpenStreetMap 한국 추출본(Geofabrik)",
    "url": "https://download.geofabrik.de/asia/south-korea.html",
-   "note": "변전소 위치·산업용지·배제 구역·행정경계, ODbL"
+   "note": "변전소 위치·산업용지·배제 구역·행정경계, 고속도로 나들목·철도역·도시 중심과 인구, ODbL"
+  },
+  {
+   "name": "TeleGeography Submarine Cable Map",
+   "url": "https://www.submarinecablemap.com/country/south-korea",
+   "note": "국제 해저케이블 육양지와 닿는 케이블"
   }
  ],
  "asof": "2026-12-03",
@@ -58,6 +66,80 @@
   "ind_min_ha": 10,
   "low_elev_m": 3,
   "clusters_per_area": 5
+ },
+ "score": {
+  "tiers_mw": [
+   60,
+   300
+  ],
+  "ha_per_mw": 0.1,
+  "city_min_pop": 1000000,
+  "weights": {
+   "ready": 20,
+   "headroom": 20,
+   "seoul": 15,
+   "city": 10,
+   "landing": 15,
+   "ic": 6,
+   "rail": 4,
+   "zoning": 10
+  },
+  "km": {
+   "seoul": [
+    40,
+    300
+   ],
+   "city": [
+    20,
+    100
+   ],
+   "landing": [
+    30,
+    250
+   ],
+   "ic": [
+    3,
+    25
+   ],
+   "rail": [
+    10,
+    60
+   ]
+  },
+  "landing": [
+   {
+    "name": "부산",
+    "cables": "APCN-2 · APG · EAC-C2C · FNAL/RNAL · KJCN · NCP · SJC2 (예정: JAKO 2027, E2A 2029)"
+   },
+   {
+    "name": "거제",
+    "cables": "TPE"
+   },
+   {
+    "name": "태안 신두리",
+    "cables": "EAC-C2C"
+   },
+   {
+    "name": "군산",
+    "cables": "AUG East (2029 예정)",
+    "planned": true
+   }
+  ],
+  "cities": [
+   "대구",
+   "대전",
+   "창원",
+   "수원",
+   "부산",
+   "광주",
+   "고양",
+   "용인",
+   "인천",
+   "서울",
+   "울산"
+  ],
+  "rail_stations": 74,
+  "junctions": 1922
  },
  "summary": {
   "totals": {
@@ -525,6 +607,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 390,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 99.9,
+    "city": {
+     "name": "수원",
+     "km": 74.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 21.9
+    },
+    "ic": {
+     "name": "해미IC",
+     "km": 9.7
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 56.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 91.4
+    }
+   },
+   "score": {
+    "total": 84.2,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 11.5,
+    "city": 3.2,
+    "landing": 15,
+    "ic": 4.2,
+    "rail": 0.3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -654,6 +776,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 158,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 247,
+    "city": {
+     "name": "대구",
+     "km": 24.4
+    },
+    "landing": {
+     "name": "부산",
+     "km": 85.7
+    },
+    "ic": {
+     "name": "원제교차로",
+     "km": 4.5
+    },
+    "rail": {
+     "name": "영천",
+     "km": 7.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 191.6
+    }
+   },
+   "score": {
+    "total": 83.3,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 3.1,
+    "city": 9.4,
+    "landing": 11.2,
+    "ic": 5.6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -774,6 +936,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 281,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 246,
+    "city": {
+     "name": "대구",
+     "km": 22.4
+    },
+    "landing": {
+     "name": "부산",
+     "km": 85.6
+    },
+    "ic": {
+     "name": "청통와촌IC",
+     "km": 4.4
+    },
+    "rail": {
+     "name": "영천",
+     "km": 9.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 189.6
+    }
+   },
+   "score": {
+    "total": 83.6,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 3.1,
+    "city": 9.7,
+    "landing": 11.2,
+    "ic": 5.6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -922,6 +1124,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 295,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 248.4,
+    "city": {
+     "name": "대구",
+     "km": 27.2
+    },
+    "landing": {
+     "name": "부산",
+     "km": 74.6
+    },
+    "ic": {
+     "name": "현풍",
+     "km": 1.1
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 25.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 157.7
+    }
+   },
+   "score": {
+    "total": 82.8,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 3,
+    "city": 9.1,
+    "landing": 12,
+    "ic": 6,
+    "rail": 2.7,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -1015,6 +1257,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 201,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 32.8,
+    "city": {
+     "name": "수원",
+     "km": 14.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 89.4
+    },
+    "ic": {
+     "name": "매송IC",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "수원",
+     "km": 11.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 146.5
+    }
+   },
+   "score": {
+    "total": 95.8,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.9,
+    "ic": 6,
+    "rail": 3.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -1147,6 +1429,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 209,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 306.4,
+    "city": {
+     "name": "광주",
+     "km": 49.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 193.5
+    },
+    "ic": {
+     "name": "죽림",
+     "km": 2.1
+    },
+    "rail": {
+     "name": "목포",
+     "km": 10.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 127.8
+    }
+   },
+   "score": {
+    "total": 70.2,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 0,
+    "city": 6.3,
+    "landing": 3.9,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -1221,6 +1543,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -1310,6 +1640,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 13,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 276.6,
+    "city": {
+     "name": "울산",
+     "km": 48.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 95.5
+    },
+    "ic": {
+     "name": "우복",
+     "km": 1.8
+    },
+    "rail": {
+     "name": "포항",
+     "km": 10.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 237.1
+    }
+   },
+   "score": {
+    "total": 78.2,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 1.3,
+    "city": 6.4,
+    "landing": 10.5,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -1451,6 +1821,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 2229,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 79.5,
+    "city": {
+     "name": "고양",
+     "km": 75.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 200.7
+    },
+    "ic": {
+     "name": "청산IC",
+     "km": 33.7
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 73.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 257.3
+    }
+   },
+   "score": {
+    "total": 59.2,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 12.7,
+    "city": 3.1,
+    "landing": 3.4,
+    "ic": 0,
+    "rail": 0,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -1566,6 +1976,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 501,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 145.3,
+    "city": {
+     "name": "대전",
+     "km": 73.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 34.5
+    },
+    "ic": {
+     "name": "대천IC",
+     "km": 3.8
+    },
+    "rail": {
+     "name": "공주",
+     "km": 47.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 39.8
+    }
+   },
+   "score": {
+    "total": 73.7,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 8.9,
+    "city": 3.3,
+    "landing": 14.7,
+    "ic": 5.8,
+    "rail": 1,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -1696,6 +2146,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 136,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 246.4,
+    "city": {
+     "name": "광주",
+     "km": 37
+    },
+    "landing": {
+     "name": "거제",
+     "km": 140.5
+    },
+    "ic": {
+     "name": "순창IC",
+     "km": 4.4
+    },
+    "rail": {
+     "name": "곡성",
+     "km": 13.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 79.4
+    }
+   },
+   "score": {
+    "total": 67.8,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 3.1,
+    "city": 7.9,
+    "landing": 7.5,
+    "ic": 5.6,
+    "rail": 3.7,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -1799,6 +2289,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 502,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 151.3,
+    "city": {
+     "name": "대전",
+     "km": 55.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 54.1
+    },
+    "ic": {
+     "name": "서부여IC",
+     "km": 3
+    },
+    "rail": {
+     "name": "논산",
+     "km": 27.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 27.4
+    }
+   },
+   "score": {
+    "total": 76.2,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 8.6,
+    "city": 5.6,
+    "landing": 13.4,
+    "ic": 6,
+    "rail": 2.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -1914,6 +2444,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 94,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 182,
+    "city": {
+     "name": "대전",
+     "km": 87.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 68.9
+    },
+    "ic": {
+     "name": "남북10교차로",
+     "km": 6.1
+    },
+    "rail": {
+     "name": "익산",
+     "km": 37.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 18.4
+    }
+   },
+   "score": {
+    "total": 77.6,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 6.8,
+    "city": 1.5,
+    "landing": 12.3,
+    "ic": 5.2,
+    "rail": 1.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -2019,6 +2589,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 29,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 307.4,
+    "city": {
+     "name": "광주",
+     "km": 45.9
+    },
+    "landing": {
+     "name": "거제",
+     "km": 140.2
+    },
+    "ic": {
+     "name": "보성IC",
+     "km": 2.2
+    },
+    "rail": {
+     "name": "순천",
+     "km": 41.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 133.9
+    }
+   },
+   "score": {
+    "total": 71.8,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 0,
+    "city": 6.8,
+    "landing": 7.5,
+    "ic": 6,
+    "rail": 1.5,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -2160,6 +2770,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 48,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 306.4,
+    "city": {
+     "name": "광주",
+     "km": 60
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 190.6
+    },
+    "ic": {
+     "name": "신장교차로",
+     "km": 5.4
+    },
+    "rail": {
+     "name": "목포",
+     "km": 10.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 129.1
+    }
+   },
+   "score": {
+    "total": 58.4,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 0,
+    "city": 5,
+    "landing": 4.1,
+    "ic": 5.3,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -2234,6 +2884,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -2323,6 +2981,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 88,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 122.7,
+    "city": {
+     "name": "대전",
+     "km": 96.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 3.6
+    },
+    "ic": {
+     "name": "홍성IC",
+     "km": 18.7
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 71.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 76.4
+    }
+   },
+   "score": {
+    "total": 67.4,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 10.2,
+    "city": 0.5,
+    "landing": 15,
+    "ic": 1.7,
+    "rail": 0,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -2413,6 +3111,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 44,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 241,
+    "city": {
+     "name": "대구",
+     "km": 7.4
+    },
+    "landing": {
+     "name": "부산",
+     "km": 84.1
+    },
+    "ic": {
+     "name": "동대구 IC",
+     "km": 1.6
+    },
+    "rail": {
+     "name": "동대구",
+     "km": 4.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 175.8
+    }
+   },
+   "score": {
+    "total": 74.7,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 3.4,
+    "city": 10,
+    "landing": 11.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -2515,6 +3253,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 624,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 103.1,
+    "city": {
+     "name": "수원",
+     "km": 76.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 18.9
+    },
+    "ic": {
+     "name": "해미IC",
+     "km": 4
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 53.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 85.1
+    }
+   },
+   "score": {
+    "total": 75.6,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 11.4,
+    "city": 3,
+    "landing": 15,
+    "ic": 5.7,
+    "rail": 0.5,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -2644,6 +3422,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 904,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 180.1,
+    "city": {
+     "name": "대전",
+     "km": 72.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 76.2
+    },
+    "ic": {
+     "name": "군산",
+     "km": 7.7
+    },
+    "rail": {
+     "name": "익산",
+     "km": 17.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 1.9
+    }
+   },
+   "score": {
+    "total": 80.4,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 6.9,
+    "city": 3.5,
+    "landing": 11.9,
+    "ic": 4.7,
+    "rail": 3.4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -2759,6 +3577,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 1473,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 184.4,
+    "city": {
+     "name": "대전",
+     "km": 85.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 73.4
+    },
+    "ic": {
+     "name": "남북10교차로",
+     "km": 0
+    },
+    "rail": {
+     "name": "익산",
+     "km": 32.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 13.9
+    }
+   },
+   "score": {
+    "total": 78.7,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 6.7,
+    "city": 1.8,
+    "landing": 12,
+    "ic": 6,
+    "rail": 2.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -2848,6 +3706,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 29,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 181.9,
+    "city": {
+     "name": "용인",
+     "km": 169.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 261.8
+    },
+    "ic": {
+     "name": "옥계",
+     "km": 0.6
+    },
+    "rail": {
+     "name": "정동진",
+     "km": 8.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 274.8
+    }
+   },
+   "score": {
+    "total": 66.8,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 6.8,
+    "city": 0,
+    "landing": 0,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -2921,6 +3819,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -3023,6 +3929,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 22,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 201,
+    "city": {
+     "name": "대구",
+     "km": 36.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 122.3
+    },
+    "ic": {
+     "name": "괴평",
+     "km": 2.6
+    },
+    "rail": {
+     "name": "김천",
+     "km": 19.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 150.5
+    }
+   },
+   "score": {
+    "total": 81.5,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 5.7,
+    "city": 7.9,
+    "landing": 8.7,
+    "ic": 6,
+    "rail": 3.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -3164,6 +4110,46 @@
     }
    ],
    "cluster_count": 7,
+   "fit": {
+    "mw": 300,
+    "land_ha": 230,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 190.6,
+    "city": {
+     "name": "대구",
+     "km": 47.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 131.2
+    },
+    "ic": {
+     "name": "동김천IC",
+     "km": 3.8
+    },
+    "rail": {
+     "name": "김천",
+     "km": 5.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 134.3
+    }
+   },
+   "score": {
+    "total": 70.7,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 6.3,
+    "city": 6.5,
+    "landing": 8.1,
+    "ic": 5.8,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -3307,6 +4293,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 654,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 306.3,
+    "city": {
+     "name": "광주",
+     "km": 41.8
+    },
+    "landing": {
+     "name": "거제",
+     "km": 179.4
+    },
+    "ic": {
+     "name": "금정",
+     "km": 10.8
+    },
+    "rail": {
+     "name": "나주",
+     "km": 22.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 127.8
+    }
+   },
+   "score": {
+    "total": 69,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 0,
+    "city": 7.3,
+    "landing": 4.8,
+    "ic": 3.9,
+    "rail": 3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -3436,6 +4462,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 125,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 72.4,
+    "city": {
+     "name": "고양",
+     "km": 69.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 193.9
+    },
+    "ic": {
+     "name": "청산IC",
+     "km": 28.2
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 66.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 249.4
+    }
+   },
+   "score": {
+    "total": 60.7,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 13.1,
+    "city": 3.8,
+    "landing": 3.8,
+    "ic": 0,
+    "rail": 0,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -3564,6 +4630,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 45,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 77,
+    "city": {
+     "name": "수원",
+     "km": 47.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 48.1
+    },
+    "ic": {
+     "name": "당진IC",
+     "km": 4.2
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 31.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 103
+    }
+   },
+   "score": {
+    "total": 81.3,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 12.9,
+    "city": 6.6,
+    "landing": 13.8,
+    "ic": 5.7,
+    "rail": 2.3,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -3638,6 +4744,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -3780,6 +4894,46 @@
     }
    ],
    "cluster_count": 12,
+   "fit": {
+    "mw": 300,
+    "land_ha": 159,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 223.7,
+    "city": {
+     "name": "광주",
+     "km": 44.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 118.1
+    },
+    "ic": {
+     "name": "내장산IC",
+     "km": 5.8
+    },
+    "rail": {
+     "name": "정읍",
+     "km": 6.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 45.6
+    }
+   },
+   "score": {
+    "total": 69.5,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 4.4,
+    "city": 6.9,
+    "landing": 9,
+    "ic": 5.2,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -3924,6 +5078,46 @@
     }
    ],
    "cluster_count": 9,
+   "fit": {
+    "mw": 300,
+    "land_ha": 667,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 146.4,
+    "city": {
+     "name": "대전",
+     "km": 32.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 69.1
+    },
+    "ic": {
+     "name": "서논산",
+     "km": 2.2
+    },
+    "rail": {
+     "name": "논산",
+     "km": 6.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 41.8
+    }
+   },
+   "score": {
+    "total": 89.6,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 8.9,
+    "city": 8.4,
+    "landing": 12.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -4052,6 +5246,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 186,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 185.4,
+    "city": {
+     "name": "대구",
+     "km": 53.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 136.3
+    },
+    "ic": {
+     "name": "동김천IC",
+     "km": 5.8
+    },
+    "rail": {
+     "name": "김천",
+     "km": 8.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 129.3
+    }
+   },
+   "score": {
+    "total": 79.4,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 6.6,
+    "city": 5.8,
+    "landing": 7.8,
+    "ic": 5.2,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -4198,6 +5432,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 453,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 109.1,
+    "city": {
+     "name": "수원",
+     "km": 85.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 17.9
+    },
+    "ic": {
+     "name": "해미IC",
+     "km": 20.6
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 69.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 92
+    }
+   },
+   "score": {
+    "total": 69,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 11,
+    "city": 1.8,
+    "landing": 15,
+    "ic": 1.2,
+    "rail": 0,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -4300,6 +5574,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 152,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 209.1,
+    "city": {
+     "name": "대구",
+     "km": 33.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 112.8
+    },
+    "ic": {
+     "name": "남김천IC",
+     "km": 7.5
+    },
+    "rail": {
+     "name": "김천",
+     "km": 15.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 137.6
+    }
+   },
+   "score": {
+    "total": 71.3,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 5.2,
+    "city": 8.3,
+    "landing": 9.4,
+    "ic": 4.8,
+    "rail": 3.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -4419,6 +5733,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 66,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 264.2,
+    "city": {
+     "name": "대구",
+     "km": 42.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 79.3
+    },
+    "ic": {
+     "name": "북건천",
+     "km": 3
+    },
+    "rail": {
+     "name": "경주",
+     "km": 11.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 210.8
+    }
+   },
+   "score": {
+    "total": 70.8,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 2.1,
+    "city": 7.2,
+    "landing": 11.6,
+    "ic": 6,
+    "rail": 3.9,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -4560,6 +5914,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 92,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 272,
+    "city": {
+     "name": "울산",
+     "km": 36
+    },
+    "landing": {
+     "name": "부산",
+     "km": 73.3
+    },
+    "ic": {
+     "name": "건천",
+     "km": 3.3
+    },
+    "rail": {
+     "name": "경주",
+     "km": 3.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 215.6
+    }
+   },
+   "score": {
+    "total": 71.5,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 1.6,
+    "city": 8,
+    "landing": 12,
+    "ic": 5.9,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -4703,6 +6097,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 180,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 215,
+    "city": {
+     "name": "대구",
+     "km": 31.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 107.3
+    },
+    "ic": {
+     "name": "성주IC",
+     "km": 1.4
+    },
+    "rail": {
+     "name": "김천",
+     "km": 22
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 137.7
+    }
+   },
+   "score": {
+    "total": 82.2,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 4.9,
+    "city": 8.6,
+    "landing": 9.7,
+    "ic": 6,
+    "rail": 3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -4848,6 +6282,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 288,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 287.6,
+    "city": {
+     "name": "광주",
+     "km": 26.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 177.6
+    },
+    "ic": {
+     "name": "복암교차로",
+     "km": 1.2
+    },
+    "rail": {
+     "name": "나주",
+     "km": 7.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 109
+    }
+   },
+   "score": {
+    "total": 74.7,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 0.7,
+    "city": 9.1,
+    "landing": 4.9,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -4923,6 +6397,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -5053,6 +6535,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 85,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 251.5,
+    "city": {
+     "name": "대구",
+     "km": 28.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 83.6
+    },
+    "ic": {
+     "name": "영천",
+     "km": 2.8
+    },
+    "rail": {
+     "name": "영천",
+     "km": 4.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 196.6
+    }
+   },
+   "score": {
+    "total": 83,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 2.8,
+    "city": 8.9,
+    "landing": 11.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -5142,6 +6664,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 136,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 106.6,
+    "city": {
+     "name": "용인",
+     "km": 72
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 141.7
+    },
+    "ic": {
+     "name": "충주",
+     "km": 6
+    },
+    "rail": {
+     "name": "충주",
+     "km": 2.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 151.7
+    }
+   },
+   "score": {
+    "total": 71.3,
+    "ready": 20,
+    "headroom": 20,
+    "seoul": 11.2,
+    "city": 3.5,
+    "landing": 7.4,
+    "ic": 5.2,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -5287,6 +6849,46 @@
     }
    ],
    "cluster_count": 8,
+   "fit": {
+    "mw": 60,
+    "land_ha": 199,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 263.3,
+    "city": {
+     "name": "광주",
+     "km": 20.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 153.2
+    },
+    "ic": {
+     "name": "오산교차로",
+     "km": 9
+    },
+    "rail": {
+     "name": "광주송정",
+     "km": 16.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 84.7
+    }
+   },
+   "score": {
+    "total": 75.8,
+    "ready": 20,
+    "headroom": 19.3,
+    "seoul": 2.1,
+    "city": 9.9,
+    "landing": 6.6,
+    "ic": 4.4,
+    "rail": 3.5,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -5402,6 +7004,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 67,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 252.3,
+    "city": {
+     "name": "대구",
+     "km": 41.1
+    },
+    "landing": {
+     "name": "부산",
+     "km": 92.1
+    },
+    "ic": {
+     "name": "동영천",
+     "km": 6.2
+    },
+    "rail": {
+     "name": "영천",
+     "km": 9.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 206.6
+    }
+   },
+   "score": {
+    "total": 68.8,
+    "ready": 20,
+    "headroom": 18.7,
+    "seoul": 2.8,
+    "city": 7.4,
+    "landing": 10.8,
+    "ic": 5.1,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -5533,6 +7175,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 47,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 237,
+    "city": {
+     "name": "대구",
+     "km": 41.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 90.9
+    },
+    "ic": {
+     "name": "해인사 나들목",
+     "km": 3.1
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 37.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 137
+    }
+   },
+   "score": {
+    "total": 67.5,
+    "ready": 20,
+    "headroom": 18,
+    "seoul": 3.6,
+    "city": 7.3,
+    "landing": 10.8,
+    "ic": 6,
+    "rail": 1.8,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -5622,6 +7304,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 72,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 248,
+    "city": {
+     "name": "대구",
+     "km": 12.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 77.7
+    },
+    "ic": {
+     "name": "수성",
+     "km": 3.7
+    },
+    "rail": {
+     "name": "경산",
+     "km": 2.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 181.1
+    }
+   },
+   "score": {
+    "total": 72.2,
+    "ready": 20,
+    "headroom": 17.7,
+    "seoul": 3,
+    "city": 10,
+    "landing": 11.7,
+    "ic": 5.8,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -5724,6 +7446,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 69,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 215.9,
+    "city": {
+     "name": "대구",
+     "km": 23.4
+    },
+    "landing": {
+     "name": "부산",
+     "km": 105.9
+    },
+    "ic": {
+     "name": "왜관IC",
+     "km": 4.6
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 18.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 148.1
+    }
+   },
+   "score": {
+    "total": 70.5,
+    "ready": 20,
+    "headroom": 17.3,
+    "seoul": 4.9,
+    "city": 9.6,
+    "landing": 9.8,
+    "ic": 5.6,
+    "rail": 3.3,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -5813,6 +7575,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 22,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 105.7,
+    "city": {
+     "name": "용인",
+     "km": 71.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 142.1
+    },
+    "ic": {
+     "name": "충주",
+     "km": 5.5
+    },
+    "rail": {
+     "name": "충주",
+     "km": 0.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 152.8
+    }
+   },
+   "score": {
+    "total": 68.5,
+    "ready": 20,
+    "headroom": 17,
+    "seoul": 11.2,
+    "city": 3.6,
+    "landing": 7.4,
+    "ic": 5.3,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -5916,6 +7718,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 401,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 178.6,
+    "city": {
+     "name": "대구",
+     "km": 78
+    },
+    "landing": {
+     "name": "부산",
+     "km": 160.7
+    },
+    "ic": {
+     "name": "서안동 나들목",
+     "km": 6.1
+    },
+    "rail": {
+     "name": "안동",
+     "km": 10.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 176.9
+    }
+   },
+   "score": {
+    "total": 61.4,
+    "ready": 20,
+    "headroom": 16.3,
+    "seoul": 7,
+    "city": 2.8,
+    "landing": 6.1,
+    "ic": 5.2,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -6061,6 +7903,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 211,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 248.3,
+    "city": {
+     "name": "대구",
+     "km": 16.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 79.4
+    },
+    "ic": {
+     "name": "경산 나들목",
+     "km": 1.5
+    },
+    "rail": {
+     "name": "경산",
+     "km": 6.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 184.9
+    }
+   },
+   "score": {
+    "total": 80.6,
+    "ready": 20,
+    "headroom": 16,
+    "seoul": 3,
+    "city": 10,
+    "landing": 11.6,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -6134,6 +8016,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -6207,6 +8097,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -6280,6 +8178,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -6383,6 +8289,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 197,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 176,
+    "city": {
+     "name": "대구",
+     "km": 74.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 158.3
+    },
+    "ic": {
+     "name": "남안동 나들목",
+     "km": 13.8
+    },
+    "rail": {
+     "name": "안동",
+     "km": 18
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 168.7
+    }
+   },
+   "score": {
+    "total": 57.9,
+    "ready": 20,
+    "headroom": 14.7,
+    "seoul": 7.2,
+    "city": 3.2,
+    "landing": 6.3,
+    "ic": 3.1,
+    "rail": 3.4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -6500,6 +8446,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 31,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 31.7,
+    "city": {
+     "name": "인천",
+     "km": 15.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 90.4
+    },
+    "ic": {
+     "name": "남안산IC",
+     "km": 2.5
+    },
+    "rail": {
+     "name": "광명",
+     "km": 13.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 151
+    }
+   },
+   "score": {
+    "total": 89.9,
+    "ready": 20,
+    "headroom": 14.3,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.9,
+    "ic": 6,
+    "rail": 3.7,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -6603,6 +8589,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 66,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 30.6,
+    "city": {
+     "name": "인천",
+     "km": 13.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 91.8
+    },
+    "ic": {
+     "name": "남안산IC",
+     "km": 2.1
+    },
+    "rail": {
+     "name": "광명",
+     "km": 12.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 153
+    }
+   },
+   "score": {
+    "total": 89.9,
+    "ready": 20,
+    "headroom": 14.3,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.8,
+    "ic": 6,
+    "rail": 3.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -6705,6 +8731,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 73,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 253.8,
+    "city": {
+     "name": "대구",
+     "km": 19.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 73.6
+    },
+    "ic": {
+     "name": "경산 나들목",
+     "km": 7.2
+    },
+    "rail": {
+     "name": "경산",
+     "km": 6.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 187.3
+    }
+   },
+   "score": {
+    "total": 77.9,
+    "ready": 20,
+    "headroom": 14.3,
+    "seoul": 2.7,
+    "city": 10,
+    "landing": 12,
+    "ic": 4.9,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -6849,6 +8915,46 @@
     }
    ],
    "cluster_count": 7,
+   "fit": {
+    "mw": 60,
+    "land_ha": 200,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 247.4,
+    "city": {
+     "name": "대구",
+     "km": 17.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 81.4
+    },
+    "ic": {
+     "name": "경산 나들목",
+     "km": 1.4
+    },
+    "rail": {
+     "name": "경산",
+     "km": 9.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 186.3
+    }
+   },
+   "score": {
+    "total": 78.5,
+    "ready": 20,
+    "headroom": 14,
+    "seoul": 3,
+    "city": 10,
+    "landing": 11.5,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -6992,6 +9098,46 @@
     }
    ],
    "cluster_count": 11,
+   "fit": {
+    "mw": 60,
+    "land_ha": 164,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 187.8,
+    "city": {
+     "name": "대전",
+     "km": 62.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 96.3
+    },
+    "ic": {
+     "name": "대흥 교차로",
+     "km": 2.2
+    },
+    "rail": {
+     "name": "익산",
+     "km": 10.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 27.7
+    }
+   },
+   "score": {
+    "total": 75.7,
+    "ready": 20,
+    "headroom": 14,
+    "seoul": 6.5,
+    "city": 4.7,
+    "landing": 10.5,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -7094,6 +9240,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 66,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 316.1,
+    "city": {
+     "name": "울산",
+     "km": 13.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 38.1
+    },
+    "ic": {
+     "name": "온양",
+     "km": 2.7
+    },
+    "rail": {
+     "name": "태화강",
+     "km": 14.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 239.2
+    }
+   },
+   "score": {
+    "total": 67.7,
+    "ready": 20,
+    "headroom": 13.7,
+    "seoul": 0,
+    "city": 10,
+    "landing": 14.4,
+    "ic": 6,
+    "rail": 3.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -7167,6 +9353,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -7284,6 +9478,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 709,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 299.9,
+    "city": {
+     "name": "광주",
+     "km": 53.9
+    },
+    "landing": {
+     "name": "거제",
+     "km": 117.7
+    },
+    "ic": {
+     "name": "벌교IC",
+     "km": 5.5
+    },
+    "rail": {
+     "name": "순천",
+     "km": 17.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 132.4
+    }
+   },
+   "score": {
+    "total": 56.8,
+    "ready": 20,
+    "headroom": 13.3,
+    "seoul": 0,
+    "city": 5.8,
+    "landing": 9,
+    "ic": 5.3,
+    "rail": 3.4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -7412,6 +9646,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 162,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 186.2,
+    "city": {
+     "name": "대전",
+     "km": 56.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 99.9
+    },
+    "ic": {
+     "name": "신미 교차로",
+     "km": 0.9
+    },
+    "rail": {
+     "name": "전주",
+     "km": 6.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 35.1
+    }
+   },
+   "score": {
+    "total": 75,
+    "ready": 20,
+    "headroom": 12.7,
+    "seoul": 6.6,
+    "city": 5.5,
+    "landing": 10.2,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -7514,6 +9788,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 354,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 186.1,
+    "city": {
+     "name": "대구",
+     "km": 56.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 142.1
+    },
+    "ic": {
+     "name": "서의성IC",
+     "km": 4.5
+    },
+    "rail": {
+     "name": "의성",
+     "km": 22.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 159.4
+    }
+   },
+   "score": {
+    "total": 60.3,
+    "ready": 20,
+    "headroom": 12.3,
+    "seoul": 6.6,
+    "city": 5.4,
+    "landing": 7.4,
+    "ic": 5.6,
+    "rail": 3,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -7587,6 +9901,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -7660,6 +9982,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -7733,6 +10063,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -7835,6 +10173,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 44,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 297.2,
+    "city": {
+     "name": "울산",
+     "km": 28.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 78.4
+    },
+    "ic": {
+     "name": "동경주",
+     "km": 2.6
+    },
+    "rail": {
+     "name": "태화강",
+     "km": 27.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 245.9
+    }
+   },
+   "score": {
+    "total": 60.7,
+    "ready": 20,
+    "headroom": 11.3,
+    "seoul": 0.2,
+    "city": 8.9,
+    "landing": 11.7,
+    "ic": 6,
+    "rail": 2.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -7908,6 +10286,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -7997,6 +10383,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 118,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 117.9,
+    "city": {
+     "name": "용인",
+     "km": 91.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 174.2
+    },
+    "ic": {
+     "name": "송학IC",
+     "km": 4.6
+    },
+    "rail": {
+     "name": "제천",
+     "km": 3.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 186.3
+    }
+   },
+   "score": {
+    "total": 57.3,
+    "ready": 20,
+    "headroom": 11,
+    "seoul": 10.5,
+    "city": 1,
+    "landing": 5.2,
+    "ic": 5.6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -8128,6 +10554,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 424,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 35.9,
+    "city": {
+     "name": "수원",
+     "km": 21
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 85.7
+    },
+    "ic": {
+     "name": "시화 나들목",
+     "km": 6.4
+    },
+    "rail": {
+     "name": "광명",
+     "km": 17.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 145.6
+    }
+   },
+   "score": {
+    "total": 84.6,
+    "ready": 20,
+    "headroom": 10,
+    "seoul": 15,
+    "city": 9.9,
+    "landing": 11.2,
+    "ic": 5.1,
+    "rail": 3.4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -8243,6 +10709,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 832,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 180.9,
+    "city": {
+     "name": "대전",
+     "km": 79.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 72.4
+    },
+    "ic": {
+     "name": "남북10교차로",
+     "km": 6.1
+    },
+    "rail": {
+     "name": "익산",
+     "km": 26.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 8
+    }
+   },
+   "score": {
+    "total": 69.5,
+    "ready": 20,
+    "headroom": 10,
+    "seoul": 6.9,
+    "city": 2.6,
+    "landing": 12.1,
+    "ic": 5.2,
+    "rail": 2.7,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -8332,6 +10838,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 13,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 245.2,
+    "city": {
+     "name": "대구",
+     "km": 8.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 79.2
+    },
+    "ic": {
+     "name": "수성",
+     "km": 0.3
+    },
+    "rail": {
+     "name": "경산",
+     "km": 4.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 176.6
+    }
+   },
+   "score": {
+    "total": 74.5,
+    "ready": 20,
+    "headroom": 9.7,
+    "seoul": 3.2,
+    "city": 10,
+    "landing": 11.6,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -8476,6 +11022,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 161,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 259.9,
+    "city": {
+     "name": "광주",
+     "km": 8.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 154.1
+    },
+    "ic": {
+     "name": "남장성IC",
+     "km": 1.2
+    },
+    "rail": {
+     "name": "장성",
+     "km": 8.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 82.3
+    }
+   },
+   "score": {
+    "total": 68.5,
+    "ready": 20,
+    "headroom": 9.7,
+    "seoul": 2.3,
+    "city": 10,
+    "landing": 6.5,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -8617,6 +11203,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 892,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 73.1,
+    "city": {
+     "name": "수원",
+     "km": 47.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 48.6
+    },
+    "ic": {
+     "name": "당진IC",
+     "km": 9.3
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 38
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 110.6
+    }
+   },
+   "score": {
+    "total": 78.8,
+    "ready": 20,
+    "headroom": 9.3,
+    "seoul": 13.1,
+    "city": 6.6,
+    "landing": 13.7,
+    "ic": 4.3,
+    "rail": 1.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -8691,6 +11317,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -8833,6 +11467,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 274,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 278.2,
+    "city": {
+     "name": "창원",
+     "km": 34.3
+    },
+    "landing": {
+     "name": "거제",
+     "km": 53.2
+    },
+    "ic": {
+     "name": "군북 나들목",
+     "km": 2.5
+    },
+    "rail": {
+     "name": "마산",
+     "km": 24.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 160.9
+    }
+   },
+   "score": {
+    "total": 70.4,
+    "ready": 20,
+    "headroom": 8.7,
+    "seoul": 1.3,
+    "city": 8.2,
+    "landing": 13.4,
+    "ic": 6,
+    "rail": 2.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -8906,6 +11580,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -8979,6 +11661,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -9120,6 +11810,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 35,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 245.1,
+    "city": {
+     "name": "대구",
+     "km": 50.3
+    },
+    "landing": {
+     "name": "거제",
+     "km": 86.2
+    },
+    "ic": {
+     "name": "해인사 나들목",
+     "km": 12.9
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 47
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 137
+    }
+   },
+   "score": {
+    "total": 63.2,
+    "ready": 20,
+    "headroom": 8.3,
+    "seoul": 3.2,
+    "city": 6.2,
+    "landing": 11.2,
+    "ic": 3.3,
+    "rail": 1,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -9194,6 +11924,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -9338,6 +12076,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 105,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 237.7,
+    "city": {
+     "name": "대구",
+     "km": 87.5
+    },
+    "landing": {
+     "name": "거제",
+     "km": 105.6
+    },
+    "ic": {
+     "name": "함양 나들목",
+     "km": 2.2
+    },
+    "rail": {
+     "name": "남원",
+     "km": 36.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 103.7
+    }
+   },
+   "score": {
+    "total": 60.9,
+    "ready": 20,
+    "headroom": 8,
+    "seoul": 3.6,
+    "city": 1.6,
+    "landing": 9.8,
+    "ic": 6,
+    "rail": 1.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -9479,6 +12257,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 391,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 68.9,
+    "city": {
+     "name": "수원",
+     "km": 36.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 63.6
+    },
+    "ic": {
+     "name": "평택호",
+     "km": 3.2
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 14.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 110
+    }
+   },
+   "score": {
+    "total": 81,
+    "ready": 20,
+    "headroom": 7.5,
+    "seoul": 13.3,
+    "city": 8,
+    "landing": 12.7,
+    "ic": 5.9,
+    "rail": 3.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -9608,6 +12426,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 94,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 265.8,
+    "city": {
+     "name": "광주",
+     "km": 59
+    },
+    "landing": {
+     "name": "거제",
+     "km": 108.2
+    },
+    "ic": {
+     "name": "황전IC",
+     "km": 7.4
+    },
+    "rail": {
+     "name": "구례구",
+     "km": 6.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 108.9
+    }
+   },
+   "score": {
+    "total": 52.8,
+    "ready": 20,
+    "headroom": 7.2,
+    "seoul": 2,
+    "city": 5.1,
+    "landing": 9.7,
+    "ic": 4.8,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -9750,6 +12608,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 135,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 281.7,
+    "city": {
+     "name": "광주",
+     "km": 14.6
+    },
+    "landing": {
+     "name": "거제",
+     "km": 164.8
+    },
+    "ic": {
+     "name": "동나주",
+     "km": 0.5
+    },
+    "rail": {
+     "name": "나주",
+     "km": 9.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 104.3
+    }
+   },
+   "score": {
+    "total": 53.6,
+    "ready": 20,
+    "headroom": 6.7,
+    "seoul": 1.1,
+    "city": 10,
+    "landing": 5.8,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -9823,6 +12721,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -9896,6 +12802,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -9969,6 +12883,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -10045,6 +12967,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -10134,6 +13064,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 16,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 79.3,
+    "city": {
+     "name": "용인",
+     "km": 59.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 155
+    },
+    "ic": {
+     "name": "서원주IC",
+     "km": 4.3
+    },
+    "rail": {
+     "name": "서원주",
+     "km": 1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 182.8
+    }
+   },
+   "score": {
+    "total": 71.5,
+    "ready": 16.7,
+    "headroom": 11,
+    "seoul": 12.7,
+    "city": 5,
+    "landing": 6.5,
+    "ic": 5.6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -10251,6 +13221,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 75,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 289,
+    "city": {
+     "name": "울산",
+     "km": 21.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 47.1
+    },
+    "ic": {
+     "name": "서울산IC",
+     "km": 5.5
+    },
+    "rail": {
+     "name": "울산",
+     "km": 6.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 216
+    }
+   },
+   "score": {
+    "total": 77.9,
+    "ready": 16.7,
+    "headroom": 17.7,
+    "seoul": 0.6,
+    "city": 9.8,
+    "landing": 13.8,
+    "ic": 5.3,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -10342,6 +13352,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 17,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 286.8,
+    "city": {
+     "name": "울산",
+     "km": 20.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 62.2
+    },
+    "ic": {
+     "name": "활천IC",
+     "km": 1.4
+    },
+    "rail": {
+     "name": "경주",
+     "km": 12
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 224.8
+    }
+   },
+   "score": {
+    "total": 73,
+    "ready": 16.7,
+    "headroom": 13,
+    "seoul": 0.8,
+    "city": 9.9,
+    "landing": 12.8,
+    "ic": 6,
+    "rail": 3.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -10445,6 +13495,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 42,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 119.6,
+    "city": {
+     "name": "용인",
+     "km": 97.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 184.4
+    },
+    "ic": {
+     "name": "무도교차로",
+     "km": 8.7
+    },
+    "rail": {
+     "name": "제천",
+     "km": 16.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 199.1
+    }
+   },
+   "score": {
+    "total": 46.8,
+    "ready": 16.7,
+    "headroom": 7,
+    "seoul": 10.4,
+    "city": 0.3,
+    "landing": 4.5,
+    "ic": 4.4,
+    "rail": 3.5,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -10534,6 +13624,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 19,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 93.5,
+    "city": {
+     "name": "용인",
+     "km": 71.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 163
+    },
+    "ic": {
+     "name": "남원주 나들목",
+     "km": 5.2
+    },
+    "rail": {
+     "name": "원주",
+     "km": 5.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 185.3
+    }
+   },
+   "score": {
+    "total": 66.8,
+    "ready": 16.7,
+    "headroom": 9.3,
+    "seoul": 11.9,
+    "city": 3.6,
+    "landing": 5.9,
+    "ic": 5.4,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -10623,6 +13753,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 22,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 88,
+    "city": {
+     "name": "용인",
+     "km": 66.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 158.7
+    },
+    "ic": {
+     "name": "남원주 나들목",
+     "km": 1.6
+    },
+    "rail": {
+     "name": "원주",
+     "km": 0.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 182.9
+    }
+   },
+   "score": {
+    "total": 59.6,
+    "ready": 16.7,
+    "headroom": 10.3,
+    "seoul": 12.2,
+    "city": 4.2,
+    "landing": 6.2,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -10696,6 +13866,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -10785,6 +13963,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 20,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 294.7,
+    "city": {
+     "name": "울산",
+     "km": 18
+    },
+    "landing": {
+     "name": "부산",
+     "km": 42.8
+    },
+    "ic": {
+     "name": "서울산IC",
+     "km": 1.5
+    },
+    "rail": {
+     "name": "울산",
+     "km": 2.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 220
+    }
+   },
+   "score": {
+    "total": 59.8,
+    "ready": 16.7,
+    "headroom": 8.7,
+    "seoul": 0.3,
+    "city": 10,
+    "landing": 14.1,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -10858,6 +14076,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -10922,6 +14148,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -10995,6 +14229,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11059,6 +14301,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11124,6 +14374,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11188,6 +14446,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11316,6 +14582,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 44,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 75.9,
+    "city": {
+     "name": "서울",
+     "km": 75.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 190.2
+    },
+    "ic": {
+     "name": "춘천",
+     "km": 11
+    },
+    "rail": {
+     "name": "양평",
+     "km": 52.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 234.2
+    }
+   },
+   "score": {
+    "total": 49.1,
+    "ready": 16.7,
+    "headroom": 8,
+    "seoul": 12.9,
+    "city": 3,
+    "landing": 4.1,
+    "ic": 3.8,
+    "rail": 0.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -11389,6 +14695,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11462,6 +14776,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11565,6 +14887,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 12,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 44,
+    "city": {
+     "name": "용인",
+     "km": 9.8
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 92
+    },
+    "ic": {
+     "name": "신리교차로",
+     "km": 2.5
+    },
+    "rail": {
+     "name": "동탄",
+     "km": 2.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 138.4
+    }
+   },
+   "score": {
+    "total": 92.3,
+    "ready": 16.7,
+    "headroom": 20,
+    "seoul": 14.8,
+    "city": 10,
+    "landing": 10.8,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -11638,6 +15000,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11702,6 +15072,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11775,6 +15153,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -11890,6 +15276,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 44,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 205.2,
+    "city": {
+     "name": "대구",
+     "km": 52.5
+    },
+    "landing": {
+     "name": "부산",
+     "km": 132.3
+    },
+    "ic": {
+     "name": "북의성 나들목",
+     "km": 9.2
+    },
+    "rail": {
+     "name": "의성",
+     "km": 1.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 181.4
+    }
+   },
+   "score": {
+    "total": 63.4,
+    "ready": 16.7,
+    "headroom": 19,
+    "seoul": 5.5,
+    "city": 5.9,
+    "landing": 8,
+    "ic": 4.3,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -11963,6 +15389,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -12104,6 +15538,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 242,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 281.3,
+    "city": {
+     "name": "창원",
+     "km": 27.5
+    },
+    "landing": {
+     "name": "거제",
+     "km": 49.9
+    },
+    "ic": {
+     "name": "함안 나들목",
+     "km": 1.7
+    },
+    "rail": {
+     "name": "마산",
+     "km": 18.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 167.1
+    }
+   },
+   "score": {
+    "total": 73.1,
+    "ready": 13.3,
+    "headroom": 16.7,
+    "seoul": 1.1,
+    "city": 9.1,
+    "landing": 13.6,
+    "ic": 6,
+    "rail": 3.3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -12177,6 +15651,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -12267,6 +15749,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 203,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 273.7,
+    "city": {
+     "name": "울산",
+     "km": 50.2
+    },
+    "landing": {
+     "name": "부산",
+     "km": 96.2
+    },
+    "ic": {
+     "name": "인주",
+     "km": 1.3
+    },
+    "rail": {
+     "name": "포항",
+     "km": 8.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 234.6
+    }
+   },
+   "score": {
+    "total": 61.5,
+    "ready": 13.3,
+    "headroom": 20,
+    "seoul": 1.5,
+    "city": 6.2,
+    "landing": 10.5,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -12340,6 +15862,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -12429,6 +15959,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 158,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 267.3,
+    "city": {
+     "name": "울산",
+     "km": 61.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 107.5
+    },
+    "ic": {
+     "name": "영일만교차로",
+     "km": 3
+    },
+    "rail": {
+     "name": "포항",
+     "km": 2.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 236.1
+    }
+   },
+   "score": {
+    "total": 59.7,
+    "ready": 13.3,
+    "headroom": 20,
+    "seoul": 1.9,
+    "city": 4.8,
+    "landing": 9.7,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -12519,6 +16089,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 191,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 267.3,
+    "city": {
+     "name": "울산",
+     "km": 63.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 109.8
+    },
+    "ic": {
+     "name": "영일만교차로",
+     "km": 1.3
+    },
+    "rail": {
+     "name": "포항",
+     "km": 5.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 237.7
+    }
+   },
+   "score": {
+    "total": 59.3,
+    "ready": 13.3,
+    "headroom": 20,
+    "seoul": 1.9,
+    "city": 4.5,
+    "landing": 9.6,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -12622,6 +16232,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 84,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 137.9,
+    "city": {
+     "name": "대전",
+     "km": 42
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 54.8
+    },
+    "ic": {
+     "name": "부여IC",
+     "km": 6.1
+    },
+    "rail": {
+     "name": "공주",
+     "km": 16.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 42.8
+    }
+   },
+   "score": {
+    "total": 71.9,
+    "ready": 13.3,
+    "headroom": 20,
+    "seoul": 9.4,
+    "city": 7.2,
+    "landing": 13.3,
+    "ic": 5.2,
+    "rail": 3.5,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -12695,6 +16345,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -12826,6 +16484,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 95,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 230.8,
+    "city": {
+     "name": "대구",
+     "km": 16
+    },
+    "landing": {
+     "name": "부산",
+     "km": 91
+    },
+    "ic": {
+     "name": "다사",
+     "km": 3.8
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 11.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 153.2
+    }
+   },
+   "score": {
+    "total": 60.1,
+    "ready": 13.3,
+    "headroom": 12.3,
+    "seoul": 4,
+    "city": 10,
+    "landing": 10.8,
+    "ic": 5.8,
+    "rail": 3.9,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -12899,6 +16597,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13044,6 +16750,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 65,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 225.1,
+    "city": {
+     "name": "대구",
+     "km": 15
+    },
+    "landing": {
+     "name": "부산",
+     "km": 96.8
+    },
+    "ic": {
+     "name": "북다사",
+     "km": 3.7
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 9.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 154.2
+    }
+   },
+   "score": {
+    "total": 69.8,
+    "ready": 13.3,
+    "headroom": 12,
+    "seoul": 4.3,
+    "city": 10,
+    "landing": 10.4,
+    "ic": 5.8,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -13117,6 +16863,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13183,6 +16937,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13256,6 +17018,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13330,6 +17100,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13403,6 +17181,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13476,6 +17262,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13557,6 +17351,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13621,6 +17423,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13740,6 +17550,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 256,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 234.5,
+    "city": {
+     "name": "대구",
+     "km": 13.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 87.2
+    },
+    "ic": {
+     "name": "달서",
+     "km": 2.6
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 9.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 156.4
+    }
+   },
+   "score": {
+    "total": 65.5,
+    "ready": 13.3,
+    "headroom": 7.3,
+    "seoul": 3.8,
+    "city": 10,
+    "landing": 11.1,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -13804,6 +17654,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -13877,6 +17735,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -14006,6 +17872,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 568,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 61.8,
+    "city": {
+     "name": "수원",
+     "km": 32.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 63
+    },
+    "ic": {
+     "name": "서평택IC",
+     "km": 4.4
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 21.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 117.3
+    }
+   },
+   "score": {
+    "total": 74.7,
+    "ready": 13.3,
+    "headroom": 7.7,
+    "seoul": 13.7,
+    "city": 8.5,
+    "landing": 12.8,
+    "ic": 5.6,
+    "rail": 3.1,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -14084,6 +17990,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -14199,6 +18113,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 1574,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 169.3,
+    "city": {
+     "name": "대전",
+     "km": 66.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 65.8
+    },
+    "ic": {
+     "name": "동서천IC",
+     "km": 4.5
+    },
+    "rail": {
+     "name": "익산",
+     "km": 22.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 9.4
+    }
+   },
+   "score": {
+    "total": 76.1,
+    "ready": 13.3,
+    "headroom": 20,
+    "seoul": 7.5,
+    "city": 4.1,
+    "landing": 12.6,
+    "ic": 5.6,
+    "rail": 3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -14301,6 +18255,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 22,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 58.3,
+    "city": {
+     "name": "용인",
+     "km": 40.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 140.3
+    },
+    "ic": {
+     "name": "대신IC",
+     "km": 1.6
+    },
+    "rail": {
+     "name": "양평",
+     "km": 14.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 175.5
+    }
+   },
+   "score": {
+    "total": 59.7,
+    "ready": 13.3,
+    "headroom": 8,
+    "seoul": 13.9,
+    "city": 7.4,
+    "landing": 7.5,
+    "ic": 6,
+    "rail": 3.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -14375,6 +18369,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -14490,6 +18492,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 277,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 60.8,
+    "city": {
+     "name": "수원",
+     "km": 29.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 66.9
+    },
+    "ic": {
+     "name": "청북IC",
+     "km": 3.3
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 15.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 117.9
+    }
+   },
+   "score": {
+    "total": 84.9,
+    "ready": 13.3,
+    "headroom": 17,
+    "seoul": 13.8,
+    "city": 8.8,
+    "landing": 12.5,
+    "ic": 5.9,
+    "rail": 3.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -14618,6 +18660,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 372,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 107.8,
+    "city": {
+     "name": "대전",
+     "km": 68.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 28.3
+    },
+    "ic": {
+     "name": "예산예당호",
+     "km": 7
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 40.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 72.5
+    }
+   },
+   "score": {
+    "total": 79.8,
+    "ready": 13.3,
+    "headroom": 20,
+    "seoul": 11.1,
+    "city": 4,
+    "landing": 15,
+    "ic": 4.9,
+    "rail": 1.5,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -14759,6 +18841,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 143,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 70.8,
+    "city": {
+     "name": "수원",
+     "km": 38.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 59.6
+    },
+    "ic": {
+     "name": "포승",
+     "km": 2
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 18.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 107.9
+    }
+   },
+   "score": {
+    "total": 83.8,
+    "ready": 13.3,
+    "headroom": 17.3,
+    "seoul": 13.2,
+    "city": 7.7,
+    "landing": 13,
+    "ic": 6,
+    "rail": 3.3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -14889,6 +19011,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 67,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 288.6,
+    "city": {
+     "name": "창원",
+     "km": 39.2
+    },
+    "landing": {
+     "name": "거제",
+     "km": 45.9
+    },
+    "ic": {
+     "name": "진성 나들목",
+     "km": 3
+    },
+    "rail": {
+     "name": "진주",
+     "km": 12.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 163.1
+    }
+   },
+   "score": {
+    "total": 69.7,
+    "ready": 10,
+    "headroom": 17.7,
+    "seoul": 0.7,
+    "city": 7.6,
+    "landing": 13.9,
+    "ic": 6,
+    "rail": 3.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -14991,6 +19153,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 335,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 26.2,
+    "city": {
+     "name": "인천",
+     "km": 9.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 96.8
+    },
+    "ic": {
+     "name": "연성IC",
+     "km": 1.7
+    },
+    "rail": {
+     "name": "광명",
+     "km": 9.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 158
+    }
+   },
+   "score": {
+    "total": 85.4,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.4,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -15121,6 +19323,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 1960,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 197.5,
+    "city": {
+     "name": "광주",
+     "km": 69.8
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 98.9
+    },
+    "ic": {
+     "name": "북김제",
+     "km": 5.9
+    },
+    "rail": {
+     "name": "김제",
+     "km": 0.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 25.1
+    }
+   },
+   "score": {
+    "total": 69.2,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 5.9,
+    "city": 3.8,
+    "landing": 10.3,
+    "ic": 5.2,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -15239,6 +19481,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 952,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 191.1,
+    "city": {
+     "name": "대전",
+     "km": 72.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 91.8
+    },
+    "ic": {
+     "name": "서김제",
+     "km": 3
+    },
+    "rail": {
+     "name": "김제",
+     "km": 6.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 18.2
+    }
+   },
+   "score": {
+    "total": 70.5,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 6.3,
+    "city": 3.4,
+    "landing": 10.8,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -15328,6 +19610,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 91,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 234.4,
+    "city": {
+     "name": "대구",
+     "km": 5.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 89.9
+    },
+    "ic": {
+     "name": "봉무IC",
+     "km": 1.1
+    },
+    "rail": {
+     "name": "동대구",
+     "km": 4.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 170.2
+    }
+   },
+   "score": {
+    "total": 74.7,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 3.8,
+    "city": 10,
+    "landing": 10.9,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -15471,6 +19793,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 2020,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 207.1,
+    "city": {
+     "name": "광주",
+     "km": 63.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 99.3
+    },
+    "ic": {
+     "name": "부안",
+     "km": 7.1
+    },
+    "rail": {
+     "name": "정읍",
+     "km": 20.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 28.4
+    }
+   },
+   "score": {
+    "total": 68.4,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 5.4,
+    "city": 4.6,
+    "landing": 10.3,
+    "ic": 4.9,
+    "rail": 3.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -15536,6 +19898,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -15600,6 +19970,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -15673,6 +20051,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -15796,6 +20182,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 2120,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 200.3,
+    "city": {
+     "name": "광주",
+     "km": 67.8
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 104.9
+    },
+    "ic": {
+     "name": "김제",
+     "km": 2.1
+    },
+    "rail": {
+     "name": "김제",
+     "km": 7.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 31.9
+    }
+   },
+   "score": {
+    "total": 69.7,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 5.8,
+    "city": 4,
+    "landing": 9.9,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -15901,6 +20327,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 1462,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 99.4,
+    "city": {
+     "name": "수원",
+     "km": 68.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 32.9
+    },
+    "ic": {
+     "name": "예산수덕사",
+     "km": 4.4
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 35.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 80.4
+    }
+   },
+   "score": {
+    "total": 68.2,
+    "ready": 10,
+    "headroom": 10.3,
+    "seoul": 11.6,
+    "city": 3.9,
+    "landing": 14.8,
+    "ic": 5.6,
+    "rail": 2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -16006,6 +20472,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 23,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 219.4,
+    "city": {
+     "name": "광주",
+     "km": 79.7
+    },
+    "landing": {
+     "name": "거제",
+     "km": 130.4
+    },
+    "ic": {
+     "name": "장수 나들목",
+     "km": 11.3
+    },
+    "rail": {
+     "name": "남원",
+     "km": 28.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 78.8
+    }
+   },
+   "score": {
+    "total": 56.3,
+    "ready": 10,
+    "headroom": 14.7,
+    "seoul": 4.7,
+    "city": 2.5,
+    "landing": 8.2,
+    "ic": 3.7,
+    "rail": 2.5,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -16149,6 +20655,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 987,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 214.4,
+    "city": {
+     "name": "광주",
+     "km": 53.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 115.5
+    },
+    "ic": {
+     "name": "태인IC",
+     "km": 3.1
+    },
+    "rail": {
+     "name": "정읍",
+     "km": 11
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 41.2
+    }
+   },
+   "score": {
+    "total": 69.8,
+    "ready": 10,
+    "headroom": 20,
+    "seoul": 4.9,
+    "city": 5.8,
+    "landing": 9.2,
+    "ic": 6,
+    "rail": 3.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -16214,6 +20760,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -16287,6 +20841,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -16361,6 +20923,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -16506,6 +21076,46 @@
     }
    ],
    "cluster_count": 8,
+   "fit": {
+    "mw": 300,
+    "land_ha": 162,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 272.3,
+    "city": {
+     "name": "광주",
+     "km": 6.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 166.4
+    },
+    "ic": {
+     "name": "벽진",
+     "km": 2.8
+    },
+    "rail": {
+     "name": "광주송정",
+     "km": 3.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 94.8
+    }
+   },
+   "score": {
+    "total": 64,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 1.6,
+    "city": 10,
+    "landing": 5.7,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -16625,6 +21235,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 42,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 296.7,
+    "city": {
+     "name": "울산",
+     "km": 15.2
+    },
+    "landing": {
+     "name": "부산",
+     "km": 63.5
+    },
+    "ic": {
+     "name": "남경주",
+     "km": 6.2
+    },
+    "rail": {
+     "name": "태화강",
+     "km": 15.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 236.1
+    }
+   },
+   "score": {
+    "total": 57.6,
+    "ready": 6.7,
+    "headroom": 9.3,
+    "seoul": 0.2,
+    "city": 10,
+    "landing": 12.7,
+    "ic": 5.1,
+    "rail": 3.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -16766,6 +21416,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 653,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 285.2,
+    "city": {
+     "name": "광주",
+     "km": 20.1
+    },
+    "landing": {
+     "name": "거제",
+     "km": 172.1
+    },
+    "ic": {
+     "name": "신천교차로",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "나주",
+     "km": 2.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 107.1
+    }
+   },
+   "score": {
+    "total": 52.9,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 0.9,
+    "city": 10,
+    "landing": 5.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -16830,6 +21520,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -16973,6 +21671,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 434,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 165.8,
+    "city": {
+     "name": "대전",
+     "km": 46.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 78
+    },
+    "ic": {
+     "name": "다송교차로",
+     "km": 5
+    },
+    "rail": {
+     "name": "익산",
+     "km": 15.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 26.2
+    }
+   },
+   "score": {
+    "total": 71.9,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 7.7,
+    "city": 6.7,
+    "landing": 11.7,
+    "ic": 5.5,
+    "rail": 3.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -17116,6 +21854,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 121,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 286,
+    "city": {
+     "name": "창원",
+     "km": 15.2
+    },
+    "landing": {
+     "name": "부산",
+     "km": 40.2
+    },
+    "ic": {
+     "name": "북창원",
+     "km": 7.8
+    },
+    "rail": {
+     "name": "창원",
+     "km": 10.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 183.5
+    }
+   },
+   "score": {
+    "total": 67.1,
+    "ready": 6.7,
+    "headroom": 16.7,
+    "seoul": 0.8,
+    "city": 10,
+    "landing": 14.3,
+    "ic": 4.7,
+    "rail": 3.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -17191,6 +21969,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -17281,6 +22067,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 13,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 197.3,
+    "city": {
+     "name": "대구",
+     "km": 74.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 152.2
+    },
+    "ic": {
+     "name": "안막교차로",
+     "km": 6.9
+    },
+    "rail": {
+     "name": "안동",
+     "km": 10.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 194.1
+    }
+   },
+   "score": {
+    "total": 61.2,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 5.9,
+    "city": 3.1,
+    "landing": 6.7,
+    "ic": 4.9,
+    "rail": 3.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -17386,6 +22212,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 84,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 190,
+    "city": {
+     "name": "대전",
+     "km": 57.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 105.5
+    },
+    "ic": {
+     "name": "동전주IC 교차로",
+     "km": 2.2
+    },
+    "rail": {
+     "name": "전주",
+     "km": 1.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 40.4
+    }
+   },
+   "score": {
+    "total": 58.2,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 6.3,
+    "city": 5.3,
+    "landing": 9.9,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -17459,6 +22325,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -17606,6 +22480,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 209,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 176.6,
+    "city": {
+     "name": "대전",
+     "km": 48.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 91.8
+    },
+    "ic": {
+     "name": "익산",
+     "km": 1.8
+    },
+    "rail": {
+     "name": "익산",
+     "km": 14.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 32.6
+    }
+   },
+   "score": {
+    "total": 65.4,
+    "ready": 6.7,
+    "headroom": 14.7,
+    "seoul": 7.1,
+    "city": 6.4,
+    "landing": 10.8,
+    "ic": 6,
+    "rail": 3.7,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -17680,6 +22594,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -17744,6 +22666,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -17887,6 +22817,46 @@
     }
    ],
    "cluster_count": 8,
+   "fit": {
+    "mw": 60,
+    "land_ha": 507,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 183.3,
+    "city": {
+     "name": "대전",
+     "km": 52.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 99.3
+    },
+    "ic": {
+     "name": "완주",
+     "km": 2.3
+    },
+    "rail": {
+     "name": "전주",
+     "km": 7.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 37
+    }
+   },
+   "score": {
+    "total": 64.3,
+    "ready": 6.7,
+    "headroom": 14.7,
+    "seoul": 6.7,
+    "city": 5.9,
+    "landing": 10.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -17951,6 +22921,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -18092,6 +23070,46 @@
     }
    ],
    "cluster_count": 9,
+   "fit": {
+    "mw": 60,
+    "land_ha": 153,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 62.2,
+    "city": {
+     "name": "용인",
+     "km": 22.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 89.2
+    },
+    "ic": {
+     "name": "서안성IC",
+     "km": 4.4
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 12.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 126
+    }
+   },
+   "score": {
+    "total": 77.2,
+    "ready": 6.7,
+    "headroom": 16.7,
+    "seoul": 13.7,
+    "city": 9.7,
+    "landing": 11,
+    "ic": 5.6,
+    "rail": 3.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -18194,6 +23212,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 22,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 251,
+    "city": {
+     "name": "대구",
+     "km": 90.2
+    },
+    "landing": {
+     "name": "부산",
+     "km": 138.9
+    },
+    "ic": {
+     "name": "영덕IC",
+     "km": 1.3
+    },
+    "rail": {
+     "name": "포항",
+     "km": 34.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 242.3
+    }
+   },
+   "score": {
+    "total": 46.3,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 2.8,
+    "city": 1.2,
+    "landing": 7.6,
+    "ic": 6,
+    "rail": 2,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -18297,6 +23355,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 88,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 164.7,
+    "city": {
+     "name": "대구",
+     "km": 107.3
+    },
+    "landing": {
+     "name": "부산",
+     "km": 188.7
+    },
+    "ic": {
+     "name": "풍기 나들목",
+     "km": 5.8
+    },
+    "rail": {
+     "name": "영주",
+     "km": 4.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 192.7
+    }
+   },
+   "score": {
+    "total": 44.6,
+    "ready": 6.7,
+    "headroom": 16.7,
+    "seoul": 7.8,
+    "city": 0,
+    "landing": 4.2,
+    "ic": 5.2,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -18426,6 +23524,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 21,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 30.7,
+    "city": {
+     "name": "고양",
+     "km": 30
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 152.2
+    },
+    "ic": {
+     "name": "옥정",
+     "km": 1.3
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 25.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 208.6
+    }
+   },
+   "score": {
+    "total": 74.7,
+    "ready": 6.7,
+    "headroom": 18.7,
+    "seoul": 15,
+    "city": 8.8,
+    "landing": 6.7,
+    "ic": 6,
+    "rail": 2.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -18490,6 +23628,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -18554,6 +23700,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -18659,6 +23813,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 27,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 39.3,
+    "city": {
+     "name": "서울",
+     "km": 39.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 160.8
+    },
+    "ic": {
+     "name": "포천",
+     "km": 2
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 32.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 215.6
+    }
+   },
+   "score": {
+    "total": 73.6,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 7.6,
+    "landing": 6.1,
+    "ic": 6,
+    "rail": 2.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -18732,6 +23926,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -18806,6 +24008,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -18921,6 +24131,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 232,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 54.8,
+    "city": {
+     "name": "고양",
+     "km": 48.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 174.6
+    },
+    "ic": {
+     "name": "청산IC",
+     "km": 8
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 50.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 233.4
+    }
+   },
+   "score": {
+    "total": 57.6,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 14.1,
+    "city": 6.4,
+    "landing": 5.1,
+    "ic": 4.6,
+    "rail": 0.7,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -18994,6 +24244,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -19097,6 +24355,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 23,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 198.2,
+    "city": {
+     "name": "대전",
+     "km": 67.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 109.7
+    },
+    "ic": {
+     "name": "남전주",
+     "km": 3
+    },
+    "rail": {
+     "name": "전주",
+     "km": 8.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 40.2
+    }
+   },
+   "score": {
+    "total": 53,
+    "ready": 6.7,
+    "headroom": 16.7,
+    "seoul": 5.9,
+    "city": 4.1,
+    "landing": 9.6,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -19199,6 +24497,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 20,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 46.7,
+    "city": {
+     "name": "고양",
+     "km": 45.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 168.3
+    },
+    "ic": {
+     "name": "신북",
+     "km": 5.2
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 40.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 223.8
+    }
+   },
+   "score": {
+    "total": 70.7,
+    "ready": 6.7,
+    "headroom": 20,
+    "seoul": 14.6,
+    "city": 6.8,
+    "landing": 5.6,
+    "ic": 5.4,
+    "rail": 1.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -19272,6 +24610,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -19345,6 +24691,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -19487,6 +24841,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 134,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 54.6,
+    "city": {
+     "name": "수원",
+     "km": 24.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 70.9
+    },
+    "ic": {
+     "name": "발안IC",
+     "km": 4.4
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 18.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 124.2
+    }
+   },
+   "score": {
+    "total": 74.8,
+    "ready": 3.3,
+    "headroom": 16.7,
+    "seoul": 14.2,
+    "city": 9.5,
+    "landing": 12.2,
+    "ic": 5.6,
+    "rail": 3.3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -19589,6 +24983,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 43,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 40.2,
+    "city": {
+     "name": "수원",
+     "km": 21.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 81.5
+    },
+    "ic": {
+     "name": "송산마도",
+     "km": 3.9
+    },
+    "rail": {
+     "name": "수원",
+     "km": 19.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 141
+    }
+   },
+   "score": {
+    "total": 68.7,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 9.8,
+    "landing": 11.5,
+    "ic": 5.8,
+    "rail": 3.3,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -19662,6 +25096,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -19735,6 +25177,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -19850,6 +25300,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 373,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 200.1,
+    "city": {
+     "name": "대구",
+     "km": 37.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 123.5
+    },
+    "ic": {
+     "name": "송림",
+     "km": 3.2
+    },
+    "rail": {
+     "name": "김천",
+     "km": 20.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 151.3
+    }
+   },
+   "score": {
+    "total": 47.9,
+    "ready": 3.3,
+    "headroom": 13.3,
+    "seoul": 5.8,
+    "city": 7.8,
+    "landing": 8.6,
+    "ic": 5.9,
+    "rail": 3.2,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -19914,6 +25404,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -20060,6 +25558,46 @@
     }
    ],
    "cluster_count": 7,
+   "fit": {
+    "mw": 60,
+    "land_ha": 789,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 48.7,
+    "city": {
+     "name": "수원",
+     "km": 26
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 73
+    },
+    "ic": {
+     "name": "마도",
+     "km": 3.7
+    },
+    "rail": {
+     "name": "수원",
+     "km": 23.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 132.5
+    }
+   },
+   "score": {
+    "total": 74.5,
+    "ready": 3.3,
+    "headroom": 16.7,
+    "seoul": 14.5,
+    "city": 9.2,
+    "landing": 12.1,
+    "ic": 5.8,
+    "rail": 2.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -20175,6 +25713,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 43,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 138.2,
+    "city": {
+     "name": "대전",
+     "km": 79.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 156.9
+    },
+    "ic": {
+     "name": "문경새재IC",
+     "km": 3.9
+    },
+    "rail": {
+     "name": "문경",
+     "km": 2.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 151.6
+    }
+   },
+   "score": {
+    "total": 50,
+    "ready": 3.3,
+    "headroom": 18.7,
+    "seoul": 9.3,
+    "city": 2.6,
+    "landing": 6.3,
+    "ic": 5.8,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -20317,6 +25895,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 501,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 143.8,
+    "city": {
+     "name": "대전",
+     "km": 34.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 123.1
+    },
+    "ic": {
+     "name": "속리산",
+     "km": 3.9
+    },
+    "rail": {
+     "name": "대전",
+     "km": 30.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 104.8
+    }
+   },
+   "score": {
+    "total": 57.4,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 9,
+    "city": 8.2,
+    "landing": 8.7,
+    "ic": 5.8,
+    "rail": 2.4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -20446,6 +26064,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 1127,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 111,
+    "city": {
+     "name": "수원",
+     "km": 86.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 13.3
+    },
+    "ic": {
+     "name": "해미IC",
+     "km": 17.6
+    },
+    "rail": {
+     "name": "천안아산",
+     "km": 66.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 87.2
+    }
+   },
+   "score": {
+    "total": 62.9,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 10.9,
+    "city": 1.7,
+    "landing": 15,
+    "ic": 2,
+    "rail": 0,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -20519,6 +26177,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -20625,6 +26291,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 78,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 206.3,
+    "city": {
+     "name": "대구",
+     "km": 32.2
+    },
+    "landing": {
+     "name": "부산",
+     "km": 117.9
+    },
+    "ic": {
+     "name": "검성",
+     "km": 2.9
+    },
+    "rail": {
+     "name": "김천",
+     "km": 25.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 156.2
+    }
+   },
+   "score": {
+    "total": 61.3,
+    "ready": 3.3,
+    "headroom": 16.3,
+    "seoul": 5.4,
+    "city": 8.5,
+    "landing": 9,
+    "ic": 6,
+    "rail": 2.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -20696,6 +26402,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -20824,6 +26538,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 322,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 165.3,
+    "city": {
+     "name": "대전",
+     "km": 72.7
+    },
+    "landing": {
+     "name": "부산",
+     "km": 158.4
+    },
+    "ic": {
+     "name": "상주IC",
+     "km": 2.5
+    },
+    "rail": {
+     "name": "문경",
+     "km": 32.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 140.5
+    }
+   },
+   "score": {
+    "total": 58.9,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 7.8,
+    "city": 3.4,
+    "landing": 6.2,
+    "ic": 6,
+    "rail": 2.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -20888,6 +26642,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -20950,6 +26712,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21014,6 +26784,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21087,6 +26865,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21189,6 +26975,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 45,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 52.5,
+    "city": {
+     "name": "수원",
+     "km": 22.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 72.8
+    },
+    "ic": {
+     "name": "발안IC",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 18.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 126.2
+    }
+   },
+   "score": {
+    "total": 65.4,
+    "ready": 3.3,
+    "headroom": 16.7,
+    "seoul": 14.3,
+    "city": 9.7,
+    "landing": 12.1,
+    "ic": 6,
+    "rail": 3.3,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -21253,6 +27079,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21332,6 +27166,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21406,6 +27248,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21534,6 +27384,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 95,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 211.3,
+    "city": {
+     "name": "대구",
+     "km": 26.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 110.8
+    },
+    "ic": {
+     "name": "석적IC",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "김천",
+     "km": 20.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 148.8
+    }
+   },
+   "score": {
+    "total": 66.3,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 5.1,
+    "city": 9.2,
+    "landing": 9.5,
+    "ic": 6,
+    "rail": 3.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -21678,6 +27568,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 60,
+    "land_ha": 247,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 50.9,
+    "city": {
+     "name": "수원",
+     "km": 17.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 80.7
+    },
+    "ic": {
+     "name": "양감IC",
+     "km": 1.5
+    },
+    "rail": {
+     "name": "평택지제",
+     "km": 11.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 128.9
+    }
+   },
+   "score": {
+    "total": 72.1,
+    "ready": 3.3,
+    "headroom": 13,
+    "seoul": 14.4,
+    "city": 10,
+    "landing": 11.5,
+    "ic": 6,
+    "rail": 3.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -21751,6 +27681,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -21869,6 +27807,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 861,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 159.9,
+    "city": {
+     "name": "대전",
+     "km": 38
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 78.3
+    },
+    "ic": {
+     "name": "연무",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "논산",
+     "km": 9.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 34.3
+    }
+   },
+   "score": {
+    "total": 70.9,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 8.1,
+    "city": 7.8,
+    "landing": 11.7,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -21933,6 +27911,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -22024,6 +28010,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 10,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 159.9,
+    "city": {
+     "name": "대전",
+     "km": 39.6
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 131.8
+    },
+    "ic": {
+     "name": "영동IC",
+     "km": 2.8
+    },
+    "rail": {
+     "name": "대전",
+     "km": 34.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 104
+    }
+   },
+   "score": {
+    "total": 65,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 8.1,
+    "city": 7.5,
+    "landing": 8.1,
+    "ic": 6,
+    "rail": 2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -22166,6 +28192,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 300,
+    "land_ha": 347,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 165.9,
+    "city": {
+     "name": "대구",
+     "km": 85.8
+    },
+    "landing": {
+     "name": "부산",
+     "km": 170
+    },
+    "ic": {
+     "name": "예천 나들목",
+     "km": 10.2
+    },
+    "rail": {
+     "name": "안동",
+     "km": 22.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 169.6
+    }
+   },
+   "score": {
+    "total": 45.3,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 7.7,
+    "city": 1.8,
+    "landing": 5.5,
+    "ic": 4,
+    "rail": 3,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -22305,6 +28371,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 86,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 47.8,
+    "city": {
+     "name": "수원",
+     "km": 20.4
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 75.5
+    },
+    "ic": {
+     "name": "발안IC",
+     "km": 3.6
+    },
+    "rail": {
+     "name": "수원",
+     "km": 18.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 131.4
+    }
+   },
+   "score": {
+    "total": 78.7,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 14.5,
+    "city": 9.9,
+    "landing": 11.9,
+    "ic": 5.8,
+    "rail": 3.3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -22425,6 +28531,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 55,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 111.9,
+    "city": {
+     "name": "용인",
+     "km": 84.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 167.3
+    },
+    "ic": {
+     "name": "제천 나들목",
+     "km": 1.7
+    },
+    "rail": {
+     "name": "제천",
+     "km": 7.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 180.7
+    }
+   },
+   "score": {
+    "total": 61.7,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 10.9,
+    "city": 1.9,
+    "landing": 5.6,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -22489,6 +28635,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -22632,6 +28786,46 @@
     }
    ],
    "cluster_count": 7,
+   "fit": {
+    "mw": 60,
+    "land_ha": 209,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 289,
+    "city": {
+     "name": "울산",
+     "km": 22.9
+    },
+    "landing": {
+     "name": "부산",
+     "km": 68.9
+    },
+    "ic": {
+     "name": "남경주",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "경주",
+     "km": 14.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 231.8
+    }
+   },
+   "score": {
+    "total": 55.7,
+    "ready": 3.3,
+    "headroom": 10.3,
+    "seoul": 0.6,
+    "city": 9.6,
+    "landing": 12.3,
+    "ic": 6,
+    "rail": 3.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -22775,6 +28969,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 189,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 154.9,
+    "city": {
+     "name": "대전",
+     "km": 78.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 162.9
+    },
+    "ic": {
+     "name": "점촌함창IC",
+     "km": 5.2
+    },
+    "rail": {
+     "name": "문경",
+     "km": 18
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 149
+    }
+   },
+   "score": {
+    "total": 54.8,
+    "ready": 3.3,
+    "headroom": 15.7,
+    "seoul": 8.4,
+    "city": 2.7,
+    "landing": 5.9,
+    "ic": 5.4,
+    "rail": 3.4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -22864,6 +29098,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 67,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 129.4,
+    "city": {
+     "name": "용인",
+     "km": 113.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 206.5
+    },
+    "ic": {
+     "name": "면온IC",
+     "km": 13
+    },
+    "rail": {
+     "name": "평창",
+     "km": 11.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 224.4
+    }
+   },
+   "score": {
+    "total": 43.3,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 9.8,
+    "city": 0,
+    "landing": 3,
+    "ic": 3.3,
+    "rail": 3.9,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -22939,6 +29213,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -23082,6 +29364,46 @@
     }
    ],
    "cluster_count": 5,
+   "fit": {
+    "mw": 60,
+    "land_ha": 385,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 168.6,
+    "city": {
+     "name": "대전",
+     "km": 65.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 153.4
+    },
+    "ic": {
+     "name": "남상주",
+     "km": 2.7
+    },
+    "rail": {
+     "name": "김천",
+     "km": 27
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 131.1
+    }
+   },
+   "score": {
+    "total": 59.1,
+    "ready": 3.3,
+    "headroom": 18.7,
+    "seoul": 7.6,
+    "city": 4.3,
+    "landing": 6.6,
+    "ic": 6,
+    "rail": 2.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -23155,6 +29477,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -23255,6 +29585,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 49,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 47.6,
+    "city": {
+     "name": "수원",
+     "km": 20
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 75.8
+    },
+    "ic": {
+     "name": "발안IC",
+     "km": 3.3
+    },
+    "rail": {
+     "name": "수원",
+     "km": 18.3
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 131.4
+    }
+   },
+   "score": {
+    "total": 79,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 14.6,
+    "city": 10,
+    "landing": 11.9,
+    "ic": 5.9,
+    "rail": 3.3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -23386,6 +29756,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 300,
+    "land_ha": 92,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 159.4,
+    "city": {
+     "name": "대구",
+     "km": 109.5
+    },
+    "landing": {
+     "name": "부산",
+     "km": 191.7
+    },
+    "ic": {
+     "name": "풍기 나들목",
+     "km": 1
+    },
+    "rail": {
+     "name": "풍기",
+     "km": 2.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 189.5
+    }
+   },
+   "score": {
+    "total": 55.4,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 8.1,
+    "city": 0,
+    "landing": 4,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -23459,6 +29869,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -23600,6 +30018,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 729,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 155.7,
+    "city": {
+     "name": "대전",
+     "km": 75
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 160.5
+    },
+    "ic": {
+     "name": "북상주IC",
+     "km": 2.4
+    },
+    "rail": {
+     "name": "문경",
+     "km": 20.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 145.2
+    }
+   },
+   "score": {
+    "total": 60,
+    "ready": 3.3,
+    "headroom": 20,
+    "seoul": 8.3,
+    "city": 3.1,
+    "landing": 6.1,
+    "ic": 6,
+    "rail": 3.2,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -23715,6 +30173,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 25,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 49.8,
+    "city": {
+     "name": "수원",
+     "km": 19.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 76
+    },
+    "ic": {
+     "name": "발안IC",
+     "km": 2
+    },
+    "rail": {
+     "name": "수원",
+     "km": 18
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 128.9
+    }
+   },
+   "score": {
+    "total": 65.7,
+    "ready": 3.3,
+    "headroom": 16.7,
+    "seoul": 14.4,
+    "city": 10,
+    "landing": 11.9,
+    "ic": 6,
+    "rail": 3.4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -23788,6 +30286,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -23903,6 +30409,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 376,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 235.3,
+    "city": {
+     "name": "대구",
+     "km": 18
+    },
+    "landing": {
+     "name": "부산",
+     "km": 86.6
+    },
+    "ic": {
+     "name": "화원옥포",
+     "km": 4.5
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 14.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 153.8
+    }
+   },
+   "score": {
+    "total": 41.8,
+    "ready": 0,
+    "headroom": 7.7,
+    "seoul": 3.7,
+    "city": 10,
+    "landing": 11.1,
+    "ic": 5.6,
+    "rail": 3.7,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -24031,6 +30577,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 67,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 237,
+    "city": {
+     "name": "대구",
+     "km": 13.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 84.7
+    },
+    "ic": {
+     "name": "화원옥포",
+     "km": 0.4
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 10.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 158.1
+    }
+   },
+   "score": {
+    "total": 52.2,
+    "ready": 0,
+    "headroom": 7.3,
+    "seoul": 3.6,
+    "city": 10,
+    "landing": 11.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -24165,6 +30751,46 @@
     }
    ],
    "cluster_count": 4,
+   "fit": {
+    "mw": 60,
+    "land_ha": 91,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 243.6,
+    "city": {
+     "name": "대구",
+     "km": 25.4
+    },
+    "landing": {
+     "name": "부산",
+     "km": 79.2
+    },
+    "ic": {
+     "name": "북현풍하이패스",
+     "km": 2.1
+    },
+    "rail": {
+     "name": "서대구",
+     "km": 23.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 154.4
+    }
+   },
+   "score": {
+    "total": 49.8,
+    "ready": 0,
+    "headroom": 6.7,
+    "seoul": 3.3,
+    "city": 9.3,
+    "landing": 11.6,
+    "ic": 6,
+    "rail": 2.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -24255,6 +30881,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 17,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 44.3,
+    "city": {
+     "name": "수원",
+     "km": 11.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 83.6
+    },
+    "ic": {
+     "name": "정남",
+     "km": 1.7
+    },
+    "rail": {
+     "name": "수원",
+     "km": 11.2
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 134.7
+    }
+   },
+   "score": {
+    "total": 75.3,
+    "ready": 0,
+    "headroom": 19.3,
+    "seoul": 14.8,
+    "city": 10,
+    "landing": 11.3,
+    "ic": 6,
+    "rail": 3.9,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -24372,6 +31038,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 116,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 44.3,
+    "city": {
+     "name": "수원",
+     "km": 11.2
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 84.5
+    },
+    "ic": {
+     "name": "정남",
+     "km": 2.3
+    },
+    "rail": {
+     "name": "동탄",
+     "km": 10
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 135
+    }
+   },
+   "score": {
+    "total": 64.8,
+    "ready": 0,
+    "headroom": 18.7,
+    "seoul": 14.8,
+    "city": 10,
+    "landing": 11.3,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -24475,6 +31181,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 135,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 32.4,
+    "city": {
+     "name": "수원",
+     "km": 6.1
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 92.7
+    },
+    "ic": {
+     "name": "금곡",
+     "km": 1
+    },
+    "rail": {
+     "name": "수원",
+     "km": 3.6
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 146.5
+    }
+   },
+   "score": {
+    "total": 63.7,
+    "ready": 0,
+    "headroom": 8,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.7,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -24577,6 +31323,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 60,
+    "land_ha": 23,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 55.8,
+    "city": {
+     "name": "서울",
+     "km": 55.8
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 172.2
+    },
+    "ic": {
+     "name": "강촌IC",
+     "km": 16.5
+    },
+    "rail": {
+     "name": "양평",
+     "km": 39.5
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 219.6
+    }
+   },
+   "score": {
+    "total": 58.8,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 14.1,
+    "city": 5.5,
+    "landing": 5.3,
+    "ic": 2.3,
+    "rail": 1.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -24650,6 +31436,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -24739,6 +31533,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 13,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 40,
+    "city": {
+     "name": "용인",
+     "km": 4.5
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 106.1
+    },
+    "ic": {
+     "name": "용인IC",
+     "km": 1.1
+    },
+    "rail": {
+     "name": "동탄",
+     "km": 13.1
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 150
+    }
+   },
+   "score": {
+    "total": 70.6,
+    "ready": 0,
+    "headroom": 16,
+    "seoul": 15,
+    "city": 10,
+    "landing": 9.8,
+    "ic": 6,
+    "rail": 3.8,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -24812,6 +31646,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -24928,6 +31770,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 300,
+    "land_ha": 63,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 36.8,
+    "city": {
+     "name": "수원",
+     "km": 4.3
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 90.7
+    },
+    "ic": {
+     "name": "봉담",
+     "km": 3.4
+    },
+    "rail": {
+     "name": "수원",
+     "km": 3.4
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 142.5
+    }
+   },
+   "score": {
+    "total": 75.8,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.9,
+    "ic": 5.9,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -25043,6 +31925,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 23,
+    "land_mw": 60,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 98.5,
+    "city": {
+     "name": "용인",
+     "km": 64.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 139.8
+    },
+    "ic": {
+     "name": "중앙탑IC(하이패스)",
+     "km": 1.5
+    },
+    "rail": {
+     "name": "충주",
+     "km": 7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 154.2
+    }
+   },
+   "score": {
+    "total": 42.2,
+    "ready": 0,
+    "headroom": 8.7,
+    "seoul": 11.6,
+    "city": 4.4,
+    "landing": 7.5,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -25107,6 +32029,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25180,6 +32110,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25244,6 +32182,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25318,6 +32264,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25393,6 +32347,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25496,6 +32458,46 @@
     }
    ],
    "cluster_count": 2,
+   "fit": {
+    "mw": 300,
+    "land_ha": 89,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 38.6,
+    "city": {
+     "name": "수원",
+     "km": 4.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 91.7
+    },
+    "ic": {
+     "name": "태안교차로",
+     "km": 0.5
+    },
+    "rail": {
+     "name": "수원",
+     "km": 5.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 141.6
+    }
+   },
+   "score": {
+    "total": 75.8,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 10,
+    "landing": 10.8,
+    "ic": 6,
+    "rail": 4,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -25569,6 +32571,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25714,6 +32724,46 @@
     }
    ],
    "cluster_count": 9,
+   "fit": {
+    "mw": 300,
+    "land_ha": 354,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 41.3,
+    "city": {
+     "name": "인천",
+     "km": 22.8
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 80.8
+    },
+    "ic": {
+     "name": "송산마도",
+     "km": 5.2
+    },
+    "rail": {
+     "name": "광명",
+     "km": 22.8
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 142.4
+    }
+   },
+   "score": {
+    "total": 74.5,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 14.9,
+    "city": 9.7,
+    "landing": 11.5,
+    "ic": 5.4,
+    "rail": 3,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -25787,6 +32837,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25860,6 +32918,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -25924,6 +32990,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26013,6 +33087,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 300,
+    "land_ha": 45,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 68,
+    "city": {
+     "name": "용인",
+     "km": 45
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 140.7
+    },
+    "ic": {
+     "name": "여주IC",
+     "km": 6.8
+    },
+    "rail": {
+     "name": "서원주",
+     "km": 14.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 171.3
+    }
+   },
+   "score": {
+    "total": 56.4,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 13.4,
+    "city": 6.9,
+    "landing": 7.5,
+    "ic": 5,
+    "rail": 3.6,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -26087,6 +33201,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26160,6 +33282,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26251,6 +33381,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 43,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 52.1,
+    "city": {
+     "name": "용인",
+     "km": 17.9
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 113.5
+    },
+    "ic": {
+     "name": "덕평IC",
+     "km": 2.5
+    },
+    "rail": {
+     "name": "부발",
+     "km": 10.7
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 150.6
+    }
+   },
+   "score": {
+    "total": 50.2,
+    "ready": 0,
+    "headroom": 6.7,
+    "seoul": 14.3,
+    "city": 10,
+    "landing": 9.3,
+    "ic": 6,
+    "rail": 3.9,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -26315,6 +33485,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26404,6 +33582,46 @@
     }
    ],
    "cluster_count": 1,
+   "fit": {
+    "mw": 60,
+    "land_ha": 46,
+    "land_mw": 300,
+    "power_mw": 60
+   },
+   "access": {
+    "seoul_km": 305.5,
+    "city": {
+     "name": "울산",
+     "km": 15.6
+    },
+    "landing": {
+     "name": "부산",
+     "km": 35.6
+    },
+    "ic": {
+     "name": "통도사 하이패스",
+     "km": 8
+    },
+    "rail": {
+     "name": "울산",
+     "km": 10.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 227.5
+    }
+   },
+   "score": {
+    "total": 41.1,
+    "ready": 0,
+    "headroom": 8,
+    "seoul": 0,
+    "city": 10,
+    "landing": 14.6,
+    "ic": 4.6,
+    "rail": 3.9,
+    "zoning": 0
+   },
    "sources": [
     {
      "n": 1,
@@ -26477,6 +33695,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26621,6 +33847,46 @@
     }
    ],
    "cluster_count": 6,
+   "fit": {
+    "mw": 300,
+    "land_ha": 117,
+    "land_mw": 300,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 123.7,
+    "city": {
+     "name": "대전",
+     "km": 77
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 16
+    },
+    "ic": {
+     "name": "광천IC",
+     "km": 3.5
+    },
+    "rail": {
+     "name": "공주",
+     "km": 52.9
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 62.1
+    }
+   },
+   "score": {
+    "total": 64.6,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 10.2,
+    "city": 2.9,
+    "landing": 15,
+    "ic": 5.9,
+    "rail": 0.6,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -26694,6 +33960,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26758,6 +34032,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26826,6 +34108,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": null
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26899,6 +34189,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -26972,6 +34270,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 60
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,
@@ -27088,6 +34394,46 @@
     }
    ],
    "cluster_count": 3,
+   "fit": {
+    "mw": 60,
+    "land_ha": 23,
+    "land_mw": 60,
+    "power_mw": 300
+   },
+   "access": {
+    "seoul_km": 30.1,
+    "city": {
+     "name": "고양",
+     "km": 27.7
+    },
+    "landing": {
+     "name": "태안 신두리",
+     "km": 151.2
+    },
+    "ic": {
+     "name": "회암교차로",
+     "km": 1.8
+    },
+    "rail": {
+     "name": "상봉",
+     "km": 26
+    },
+    "landing_planned": {
+     "name": "군산",
+     "km": 208.6
+    }
+   },
+   "score": {
+    "total": 69.4,
+    "ready": 0,
+    "headroom": 20,
+    "seoul": 15,
+    "city": 9,
+    "landing": 6.7,
+    "ic": 6,
+    "rail": 2.7,
+    "zoning": 10
+   },
    "sources": [
     {
      "n": 1,
@@ -27162,6 +34508,14 @@
    "industrial": [],
    "clusters": [],
    "cluster_count": 0,
+   "fit": {
+    "mw": null,
+    "land_ha": 0,
+    "land_mw": null,
+    "power_mw": 300
+   },
+   "access": null,
+   "score": null,
    "sources": [
     {
      "n": 1,

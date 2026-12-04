@@ -8,13 +8,13 @@
    "value": -2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 120
+   "items": 119
   },
   "market": {
    "value": -8,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 92
+   "items": 90
   },
   "by_group": [
    {
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 11,
+    "ai_tech": 10,
     "ai_tech_orgs": 5,
     "market": 4,
     "market_orgs": 6
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 39
+     "n": 38
     },
     {
      "tag": "투자 회수",
@@ -168,11 +168,11 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "밸류에이션",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "금리·거시",
@@ -180,7 +180,7 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 10
+     "n": 9
     },
     {
      "tag": "자금 조달·신용",
@@ -11761,73 +11761,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "dalio-ray-dalio-is-warning-of-an-ai-bubble-michael-bur",
-   "group": "투자 거장",
-   "org": "Bridgewater 창업자",
-   "person": "Ray Dalio",
-   "kind": "report",
-   "title": "Ray Dalio, AI 거품 경고… Michael Burry의 Nvidia·Palantir 공매도 베팅이 논쟁에 가세",
-   "title_orig": "Ray Dalio Is Warning of an AI Bubble. Michael Burry’s Bets Against Nvidia and Palantir Add to the Debate.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ray-dalio-warning-ai-bubble-143626447.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-04T15:35:00+09:00",
-   "stance": {
-    "ai_tech": -2,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "Dalio는 10월 싱가포르 포브스 글로벌 CEO 콘퍼런스에서 AI 붐을 위험한 단계에 접근한 전형적인 거품이라고 평가했다. 금리가 오르는 가운데 AI 인프라를 빚으로 짓는 것은 지속하기 어렵다고 경고했다. 또한 AI의 사업 잠재력은 인정하면서도 모든 AI 주식이 어떤 가격에도 살 만한 것은 아니라고 했다.",
-   "points": [
-    "Bridgewater Associates 창립자인 Dalio는 10월 싱가포르 포브스 글로벌 CEO 콘퍼런스에서 AI 붐을 위험한 단계에 가까워진 전형적인 거품이라고 표현했다.",
-    "특히 금리가 오르는 상황에서 AI 인프라 구축을 위한 대규모 차입은 이러한 투자를 지속하기 어렵게 만들 수 있다고 경고했다. CoreWeave가 대표적인 사례라고 했다.",
-    "장부상 부(paper wealth)가 많다고 해서 반드시 손에 현금이 있는 것은 아니며, 특히 그 대부분이 비싼 자산에 묶여 있다면 더욱 그렇다고 경고했다. 심리가 바뀌면 매도 압력이 촉발될 수 있다고 했다.",
-    "AI에 실제 사업 잠재력이 있다고 보지만, 기술이 획기적이라고 해서 모든 AI 주식이 어떤 가격에도 살 만하다는 뜻은 아니라고 했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "nbim-nextera-energy-ceo-powering-ai-and-nuclear-s-com",
-   "group": "자산운용",
-   "org": "노르웨이 국부펀드 (NBIM)",
-   "person": "John Ketchum",
-   "kind": "publication",
-   "title": "NextEra Energy CEO: AI에 전력을 공급하고 원전이 돌아오다 | 팟캐스트 | In Good Company",
-   "title_orig": "NextEra Energy CEO: Powering AI and Nuclear's Comeback | Podcast | In Good Company",
-   "url": "https://www.youtube.com/watch?v=be-8EqXml1M",
-   "outlet": "NBIM In Good Company (유튜브)",
-   "published_kst": "2026-11-04T15:00:26+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "전력·공급 제약",
-    "정책·지정학",
-    "투자 회수"
-   ],
-   "summary": "NextEra CEO 케침은 AI 도입과 설비투자 확대로 전력 수요가 2~3년 전 정체 전망에서 20년 내 6배 증가 전망으로 바뀌었다고 말한다. AI 수요 전망이 크게 틀리려면 글로벌 경기침체로 AI 지출이 줄어야 한다고 보며, 장비 확보 제약은 규모의 이점으로 극복한다고 주장한다. 데이터센터 반발은 비용 자체 부담과 지역사회 약속으로 풀 수 있다고 본다.",
-   "points": [
-    "AI 수요로 전력 수요가 최근 24개월 사이 급변했으며 속도가 핵심이라고 본다.",
-    "전력 수요 증가는 데이터센터뿐 아니라 경제 전반에서 나온다고 설명한다.",
-    "수요 전망이 틀리려면 글로벌 경기침체로 AI 지출이 줄어드는 정도의 충격이 필요하다고 본다.",
-    "장비 확보가 업계의 역풍이지만 대량 구매 규모로 이를 경쟁우위로 바꾼다고 주장한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
