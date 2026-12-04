@@ -1,7 +1,25 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-04T20:28:52+09:00",
+ "generated_kst": "2026-12-04T23:22:50+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-snow",
+   "type": "interview",
+   "title": "스노우플레이크 CEO·CFO (UBS Global Technology and AI Conference 2026) : 코어 가속의 동인, 토큰 비용 논쟁, 비트 폭 정상화",
+   "companies": [
+    {
+     "name": "스노우플레이크",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-04T23:22:50+09:00",
+   "revised_kst": "2026-12-04T23:22:50+09:00",
+   "revision": 1,
+   "summary": "전날 밤 발표한 3분기 실적(제품 매출 YoY 45%, 4분기 연속 가속)을 두고 경영진은 성장의 원천이 신제품만이 아니라 코어라고 설명했다. 다만 코어와 AI 제품의 매출 분해 같은 정량 근거는 내놓지 않았다. 신임 CFO의 발언은 최근 5%대였던 가이던스 대비 초과 폭이 회사가 '좋은 비트'로 보는 2% 수준으로 줄어들 가능성을 시사한다.",
+   "path": "reports/ubs-tech-2026-snow.json"
+  },
   {
    "slug": "ubs-tech-2026-sndk",
    "type": "interview",
@@ -11827,7 +11845,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-04T20:16:42+09:00",
+  "updated_kst": "2026-12-04T23:16:52+09:00",
   "path": "street.json"
  },
  "calendar": {

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-04T20:16:42+09:00",
+ "updated_kst": "2026-12-04T23:16:52+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": -2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 118
+   "items": 120
   },
   "market": {
    "value": -8,
    "label": "엇갈림",
    "orgs": 29,
-   "items": 88
+   "items": 90
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 7,
+    "ai_tech": 5,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 24,
     "market_orgs": 7
    },
    {
@@ -112,9 +112,9 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -7,
+    "ai_tech": -9,
     "ai_tech_orgs": 26,
-    "market": 1,
+    "market": -1,
     "market_orgs": 20
    }
   ],
@@ -134,7 +134,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 19
+     "n": 20
     },
     {
      "tag": "금리·거시",
@@ -142,7 +142,7 @@
     },
     {
      "tag": "수요·채택",
-     "n": 7
+     "n": 8
     },
     {
      "tag": "정책·지정학",
@@ -199,6 +199,40 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "goldman-why-ai-capex-will-impact-markets-beyond-tech-in",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Anshul Sehgal",
+   "kind": "publication",
+   "title": "왜 AI 설비투자는 2027년 기술 업종 너머 시장에 영향을 미칠까",
+   "title_orig": "Why AI Capex Will Impact Markets Beyond Tech in 2027",
+   "url": "https://www.youtube.com/watch?v=vX6kbcHSn6g",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-12-04T22:42:30+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "Anshul Sehgal는 AI 설비투자가 미국 성장의 엔진이며 시장은 내년 설비투자를 약 1조 달러로만 반영하고 있다고 본다. 신용 스프레드와 주가가 서로 영향을 주는 재귀적 구조여서 결과가 양극화될 수 있다고 하면서도, 기술 자체는 믿는다며 네오클라우드 매수를 유지한다. 다만 AI 사이클이 정점일 경우에 대비해 장기채 매수를 함께 담을 것을 제안한다.",
+   "points": [
+    "AI 설비투자가 미국 경제 성장의 엔진이며, 이 수치가 연준 정책과 다른 자산 가격을 좌우한다.",
+    "시장은 내년 AI 설비투자를 기대치(1.5조 달러)보다 낮은 약 1조 달러로 반영하고 있다고 추정한다.",
+    "신용 스프레드가 벌어지면 건설 비용이 올라 설비투자가 줄고 이것이 다시 시장에 파급되는 재귀적 구조다.",
+    "기술에 대한 강세 관점은 시장 가격에서 도출된 것이 아니라 믿음이며, 포트폴리오에는 장기채 매수를 짝지어 균형을 맞춘다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "goldman-goldman-vice-chair-why-rate-hikes-won-t-slow-ai",
    "group": "투자은행",
@@ -266,6 +300,43 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bofa-bond-yields-are-flashing-the-warning-that-preced",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "채권 금리가 2008년 폭락과 일본 부동산 붕괴에 앞서 나타난 경고 신호를 보내고 있다고 Bank of America 전략가가 말하다",
+   "title_orig": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+   "url": "https://www.msn.com/en-us/news/other/bond-yields-are-flashing-the-warning-that-preceded-the-2008-crash-and-japan-s-real-estate-bust-says-bank-of-america-strategist/ar-AA2iRrk3",
+   "outlet": "MarketWatch on MSN",
+   "published_kst": "2026-12-04T14:31:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학",
+    "자금 조달·신용"
+   ],
+   "summary": "Hartnett는 10년물 TIPS 실질금리가 3%에 근접한 점을 과거 위기 직전의 경고 신호로 우려한다. 다만 명목 GDP 성장과 정책 개입을 근거로 연착륙을 예상한다. 봄에 금리 서사가 바뀔 때까지 달러 롱과 경기침체 헤지를 유지하다가, 연착륙이 보이면 경기민감주로 갈아탈 계획이다.",
+   "points": [
+    "Bank of America의 한 전략가가 지금 우려하는 점은, 미국 10년물 물가연동국채(TIPS) 수익률이 3%에 근접하고 있다는 것이다. 실질금리 3%는 2008년 글로벌 금융위기를, 4%는 닷컴 버블과 일본 부동산 버블의 붕괴를 촉발했다.",
+    "Hartnett은 주간 \"flow show\" 노트에서, 연준의 17번째 긴축 사이클은 연착륙으로 끝날 것이라고 믿지만, 그래도 금리 서사가 바뀌는 봄까지 기다리는 편이 낫다고 본다고 밝혔다.",
+    "연준이 방향을 바꾸고, 포지셔닝이 더 약세로 기울고, AI 관련 신용 스프레드가 좁아지면 Hartnett도 자신의 투자 방향을 조정할 것이다.",
+    "Hartnett은 당분간 미국 달러 롱과 경기침체 헤지를 유지한다. 연착륙이 시야에 들어오면 방향을 크게 틀어 반도체주, 소비재주, 구리 등 경기민감 자산과 원자재에 다시 집중할 때가 될 것이라고 본다.",
+    "Hartnett 팀이 연착륙을 가장 유력한 결과로 보는 첫 번째 이유는, 미국 명목 GDP가 2020년 이후 연 8% 속도로 성장해 1980년 이후 평균인 6%를 웃돌고 있기 때문이다. 명목 GDP에는 인플레이션 효과가 포함된다.",
+    "Hartnett은 2027년에 민주당이 장악한 의회가 백악관과 타협해, 인공지능에 대한 정책적 안전판을 대가로 보편적 의료보험을 도입하는 합의에 이를 것이라고 예측한다.",
+    "Hartnett에게 분명해 보이는 것 중 하나는, 미국 당국이 중국과의 AI 경쟁에서 미국이 뒤처지지 않도록 필요한 경우 개입하리라는 점이다.",
+    "Hartnett은 연준이 거의 6년째 2% 물가 목표를 달성하지 못했지만, 이를 달성하려고 공격적으로 금리를 올려 주식시장이 5분의 1 하락하도록 두지는 않을 것이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "blackrock-2027-investment-outlook-how-ai-bonds-and-market",
@@ -339,6 +410,30 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "jpmorgan-fortune-500-companies-aren-t-driving-the-ai-boom",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": null,
+   "kind": "report",
+   "title": "포춘 500대 기업이 AI 붐을 이끌고 있지 않다, JPMorgan 경고… 누가 사고 있는지가 적신호",
+   "title_orig": "Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+   "url": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d",
+   "outlet": "MarketWatch",
+   "published_kst": "2026-12-04T12:32:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "쏠림"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "blackrock-ai-investment-supercycle-is-not-over-says-blackr",
