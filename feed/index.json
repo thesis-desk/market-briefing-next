@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-05T17:37:40+09:00",
+ "generated_kst": "2026-12-05T20:25:04+09:00",
  "reports": [
   {
    "slug": "reinvent-2026-day5",
@@ -847,7 +847,7 @@
   {
    "slug": "reinvent-2026",
    "type": "event",
-   "title": "AWS re:Invent 2026 : 추론은 Trainium으로 수직 통합, 공급 부족은 GPU에서 CPU·메모리로 번졌다",
+   "title": "AWS re:Invent 2026 : AWS는 모든 층에서 단가를 스스로 깎고 Bedrock 추론을 자체 칩으로 옮긴다 — 이 선택이 매출로 얼마가 되는지는 닷새 내내 나오지 않았다",
    "companies": [
     {
      "name": "아마존",
@@ -857,9 +857,9 @@
    "event": "AWS re:Invent 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-03T09:08:57+09:00",
-   "revised_kst": "2026-12-03T09:08:57+09:00",
-   "revision": 1,
-   "summary": "AWS는 Bedrock 추론을 Trainium과 자체 모델 Ergo로 수직 통합하고 있다. 엔비디아 증설은 올해 이미 알려진 200만 개를 다시 확인한 데 그쳤다. CPU·메모리가 매진이라 온프렘 구축이 막힌다는 CEO 발언은 데스크의 CAPEX·메모리 가설을 받친다. 다만 회사가 고른 비교 기준과 빠진 수치(Trainium 대 Vera Rubin 비교, CAPEX)는 걸러 들어야 한다.",
+   "revised_kst": "2026-12-05T20:25:04+09:00",
+   "revision": 2,
+   "summary": "닷새를 이어 보면 AWS의 선택은 하나다. 과제당 토큰, 토큰 단가, 질의·스토리지 단가를 모두 스스로 내리고, Bedrock 추론 원가는 자체 칩으로 옮기며, 잠금 효과를 내는 새 층은 무료로 깐다. 아마존에는 중간 강도의 호재로 보지만, 이 선택이 매출로 얼마가 되는지 보여 줄 값은 행사 끝까지 하나도 나오지 않았다. 단가 인하의 부담은 Bedrock 위 프런티어 랩, 특히 앤트로픽이 가장 먼저 진다.",
    "path": "reports/reinvent-2026.json"
   },
   {
@@ -12111,7 +12111,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-05T14:20:13+09:00",
+  "updated_kst": "2026-12-05T20:15:43+09:00",
   "path": "street.json"
  },
  "calendar": {

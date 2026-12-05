@@ -1,8 +1,39 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-05T14:20:13+09:00",
+ "updated_kst": "2026-12-05T20:15:43+09:00",
  "items": [
+  {
+   "id": "doubleline-a-week-when-what-warsh-wants-warsh-gets",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Jeff Mayberry",
+   "kind": "publication",
+   "title": "워시가 원하는 것을 워시가 얻는 한 주",
+   "title_orig": "A Week When What Warsh Wants, Warsh Gets",
+   "url": "https://www.youtube.com/watch?v=lThIof2mUpg",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-05T19:00:10+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시"
+   ],
+   "summary": "화자들은 연준이 선제적 가이던스를 주지 않아 경제지표마다 채권시장 변동성이 커졌다고 본다. ISM 지표는 강하지만 11월 고용은 전반적으로 부진했다고 평가한다. 연준의 추가 금리 인상과 높은 인플레이션 지속을 기본 시나리오로 두되, 위험자산에 대해 뚜렷한 방향성은 제시하지 않는다.",
+   "points": [
+    "연준의 선제적 가이던스가 없어 단기 변동성이 커지고 시장이 지표에 민감하게 반응한다고 본다.",
+    "기본 시나리오는 연준이 금리 인상을 이어가고 인플레이션이 더 오래 높게 유지되는 것이다.",
+    "11월 ISM 제조업 지표는 11개월 연속 확장을 기록해 강한 확장 국면을 보였다.",
+    "11월 비농업 고용은 특정 업종이 아닌 전반적인 부진을 보였다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "ark-cathie-wood-this-could-break-the-market-s-slump",
    "group": "자산운용",
