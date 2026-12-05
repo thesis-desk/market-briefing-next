@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-05T11:27:05+09:00",
+ "updated_kst": "2026-12-05T14:20:13+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 4,
+    "ai_tech": 5,
     "ai_tech_orgs": 7,
-    "market": 22,
+    "market": 23,
     "market_orgs": 7
    },
    {
@@ -112,17 +112,17 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -6,
-    "ai_tech_orgs": 28,
-    "market": 3,
-    "market_orgs": 23
+    "ai_tech": -8,
+    "ai_tech_orgs": 29,
+    "market": 1,
+    "market_orgs": 24
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "자금 조달·신용",
@@ -425,6 +425,48 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "chamath-chamath-palihapitiya-says-credit-markets-not-the",
+   "group": "벤처캐피털",
+   "org": "Social Capital",
+   "person": "Chamath Palihapitiya",
+   "kind": "report",
+   "title": "Chamath Palihapitiya, 주식 랠리가 아니라 신용시장이 여전히 Nvidia의 단일 창업자 리스크를 가격에 반영하고 있다고 말하다",
+   "title_orig": "Chamath Palihapitiya says credit markets—not the stock rally—are still pricing Nvidia's single-founder risk",
+   "url": "https://finance.biggo.com/news/3353a5b140f6d619",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-05T03:08:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "쏠림"
+   ],
+   "summary": "Palihapitiya는 Nvidia 주가는 회복됐지만 신용시장은 창업자 단일 의존 위험을 여전히 반영하고 있다고 주장했다. 협력사들이 우발상황 대비책을 영구적인 헤지로 굳힐 수 있고, 위기 때 신용시장이 경색 직전까지 갔다고 봤다. 한편 AI를 실존적 위협으로 보는 시각은 과장이라고 했다.",
+   "points": [
+    "11월 12일경부터 23일경 사이 신용시장은 주식시장이 아직 인정하지 않았고 되돌려지지도 않은 방향으로 움직였다고 주장했다.",
+    "Nvidia 생태계가 우발상황 대비 계획에 착수했다고 말했다. 이 계획이 다시 선반에 들어갈지, 다변화·위험관리·여러 종류의 실리콘에서 돌아가는 모델 같은 영구적 헤지가 될지가 관건이라고 했다.",
+    "신용시장이 일요일에 경색될 준비가 되어 있었다고 했다. 트럼프 대통령과 밴스 부통령의 개입이 없었다면 다음 월요일은 리먼식 주말이 될 위험이 있었다고 말했다.",
+    "Dell, SK Hynix, Samsung, 위탁생산 업체들을 창업자 없는 세계를 상정해 계획을 세워야 했던 기업으로 꼽았다.",
+    "AI를 실존적 위협으로 보는 틀은 과장이라고 했다. AI는 사이클이 더 빠른 소프트웨어일 뿐이고, 신약 개발에는 AI가 가속할 수 없는 생체 내 연구가 여전히 필요하다고 지적했다.",
+    "P=NP이라고 믿는다고 했다. 실무적 결론으로 암호는 사실상 깨진 것으로 가정하고, 대부분의 사람에게는 숨길 만한 것이 없다고 보았다.",
+    "암호가 무너지면 비트코인이 0이 되느냐는 질문에 분명히 답하지 않았다. 비트코인 가격 움직임은 스마트머니가 '일어날지 여부'가 아니라 '언제'에 무게를 두고 있음을 보여준다고 말하며 이쯤에서 접자고 했다.",
+    "버핏에게서 기억하는 말로, 모두가 결국 죽으며 아무도 보지 않을 때 사람들을 어떻게 대했는지로 기억될 것이라고 전했다."
+   ],
+   "evidence": [
+    {
+     "ko": "암호가 무너지면 비트코인이 0이 되느냐는 질문에 분명히 답하지 않았다. 비트코인 가격 움직임은 스마트머니가 '일어날지 여부'가 아니라 '언제'에 무게를 두고 있음을 보여준다고 말하며 이쯤에서 접자고 했다.",
+     "orig": "\"Bitcoin's price behavior tells you that the smart money is now more on the posture of when, not if. Let's leave it at that.\""
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "deutsche-bank-deutsche-bank-ai-warning-flags-stock-risks",
@@ -12105,41 +12147,6 @@
     "Ramp 팀을 만났으며 믿을 수 없을 만큼 인상적인 회사라고 평가했다. 자신이 American Express라면 우려했을 것이라고 말했다.",
     "초지능은 세계적 경쟁이며 미국이 2등으로 도달하는 것은 원치 않는다고 말했다. 이는 미국에 존재론적 문제라고 봤다.",
     "일자리를 반길 주가 많이 있으며 미국에는 땅도 많다고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "apollo-apollo-s-torsten-slok-says-ai-is-paying-off-for",
-   "group": "PE·대체투자",
-   "org": "Apollo",
-   "person": null,
-   "kind": "report",
-   "title": "Apollo의 Torsten Slok, AI는 S&P 500 전체가 아니라 빅테크에서만 성과를 내고 있다",
-   "title_orig": "Apollo’s Torsten Slok says AI is paying off for Big Tech, not the rest of the S&P 500",
-   "url": "https://cryptobriefing.com/apollo-slok-ai-benefits-big-tech-sp-500",
-   "outlet": "Crypto Briefing",
-   "published_kst": "2026-11-05T13:20:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "쏠림",
-    "수요·채택",
-    "투자 회수"
-   ],
-   "summary": "Slok은 AI가 매그니피슨트 7의 직원당 매출을 끌어올리고 있지만, 나머지 S&P 500 기업(S&P 493)에서는 같은 지표가 거의 움직이지 않았다고 주장한다. 이익률도 Mag 7은 30% 안팎, 나머지는 10% 안팎으로 차이가 크다고 짚었다. 같은 패턴을 6월 분석에서도 지적한 바 있다.",
-   "points": [
-    "Slok은 10월 24일 발표한 노트에서 AI가 매그니피슨트 7의 직원당 매출을 끌어올리고 있다고 주장했다. S&P 500의 나머지 기업에서는 같은 지표가 거의 움직이지 않았다.",
-    "Slok은 S&P 500을 매그니피슨트 7과 나머지 기업의 두 부류로 나누며, 나머지 기업을 'S&P 493'이라고 부른다.",
-    "물가를 반영한 Mag 7의 직원당 매출은 약 78만 달러까지 올랐다. 2023년 초에는 약 56만 5천 달러였다.",
-    "S&P 493의 직원당 매출은 약 52만 5천 달러에 머물러 있다. 이 수준은 2019년 이후 변함없이 유지되고 있다.",
-    "분석 결과에 따르면 Mag 7의 이익률은 30%에 가깝고, 나머지 지수 구성 기업은 약 10%다.",
-    "Slok은 2026년 6월 분석에서도 같은 패턴을 지적했다. 소형주 및 더 넓은 지수와 비교할 때 직원당 매출 상승이 Mag 7에만 한정돼 있다는 내용이다."
    ],
    "judged": {
     "basis": "full_text",

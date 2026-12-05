@@ -1,7 +1,29 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-05T11:30:28+09:00",
+ "generated_kst": "2026-12-05T14:20:13+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-mhzaio4qhlu",
+   "type": "article",
+   "title": "식스시그마 : 젠슨 황은 선서하고 밀수를 인정했지만, 엔비디아의 책임선을 직접 고객까지로 그었다",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": "NVDA"
+    },
+    {
+     "name": "메가스피드",
+     "ticker": null
+    }
+   ],
+   "event": "미 상원 은행위원회 청문회 'Protecting America's AI Advantage: Oversight of U.S. Export Controls'",
+   "event_date": "2026-12-03",
+   "published_kst": "2026-12-05T14:17:24+09:00",
+   "revised_kst": "2026-12-05T14:17:24+09:00",
+   "revision": 1,
+   "summary": "황의 답은 '밀수는 있으나 엔비디아가 직접 파는 단계 아래에서 벌어진다'로 일관됐다. 그 선은 메가스피드 판매 금지 경위와 블랙웰 중국 유입 보도 앞에서 아직 검증되지 않았다. 이 영상만으로는 실적 영향을 따질 수치가 없어 엔비디아에는 중립에서 약한 악재(헤드라인·규제 리스크) 정도로 본다(확신 낮음).",
+   "path": "reports/sixsigma-mhzaio4qhlu.json"
+  },
   {
    "slug": "pimco-pimco-perspectives-a-case-for-peak-inflation",
    "type": "article",
@@ -12071,7 +12093,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-05T11:27:05+09:00",
+  "updated_kst": "2026-12-05T14:20:13+09:00",
   "path": "street.json"
  },
  "calendar": {

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-05T11:27:05+09:00",
+ "updated_kst": "2026-12-05T14:20:13+09:00",
  "items": [
   {
    "id": "ark-cathie-wood-this-could-break-the-market-s-slump",
@@ -229,6 +229,48 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "chamath-chamath-palihapitiya-says-credit-markets-not-the",
+   "group": "벤처캐피털",
+   "org": "Social Capital",
+   "person": "Chamath Palihapitiya",
+   "kind": "report",
+   "title": "Chamath Palihapitiya, 주식 랠리가 아니라 신용시장이 여전히 Nvidia의 단일 창업자 리스크를 가격에 반영하고 있다고 말하다",
+   "title_orig": "Chamath Palihapitiya says credit markets—not the stock rally—are still pricing Nvidia's single-founder risk",
+   "url": "https://finance.biggo.com/news/3353a5b140f6d619",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-05T03:08:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "쏠림"
+   ],
+   "summary": "Palihapitiya는 Nvidia 주가는 회복됐지만 신용시장은 창업자 단일 의존 위험을 여전히 반영하고 있다고 주장했다. 협력사들이 우발상황 대비책을 영구적인 헤지로 굳힐 수 있고, 위기 때 신용시장이 경색 직전까지 갔다고 봤다. 한편 AI를 실존적 위협으로 보는 시각은 과장이라고 했다.",
+   "points": [
+    "11월 12일경부터 23일경 사이 신용시장은 주식시장이 아직 인정하지 않았고 되돌려지지도 않은 방향으로 움직였다고 주장했다.",
+    "Nvidia 생태계가 우발상황 대비 계획에 착수했다고 말했다. 이 계획이 다시 선반에 들어갈지, 다변화·위험관리·여러 종류의 실리콘에서 돌아가는 모델 같은 영구적 헤지가 될지가 관건이라고 했다.",
+    "신용시장이 일요일에 경색될 준비가 되어 있었다고 했다. 트럼프 대통령과 밴스 부통령의 개입이 없었다면 다음 월요일은 리먼식 주말이 될 위험이 있었다고 말했다.",
+    "Dell, SK Hynix, Samsung, 위탁생산 업체들을 창업자 없는 세계를 상정해 계획을 세워야 했던 기업으로 꼽았다.",
+    "AI를 실존적 위협으로 보는 틀은 과장이라고 했다. AI는 사이클이 더 빠른 소프트웨어일 뿐이고, 신약 개발에는 AI가 가속할 수 없는 생체 내 연구가 여전히 필요하다고 지적했다.",
+    "P=NP이라고 믿는다고 했다. 실무적 결론으로 암호는 사실상 깨진 것으로 가정하고, 대부분의 사람에게는 숨길 만한 것이 없다고 보았다.",
+    "암호가 무너지면 비트코인이 0이 되느냐는 질문에 분명히 답하지 않았다. 비트코인 가격 움직임은 스마트머니가 '일어날지 여부'가 아니라 '언제'에 무게를 두고 있음을 보여준다고 말하며 이쯤에서 접자고 했다.",
+    "버핏에게서 기억하는 말로, 모두가 결국 죽으며 아무도 보지 않을 때 사람들을 어떻게 대했는지로 기억될 것이라고 전했다."
+   ],
+   "evidence": [
+    {
+     "ko": "암호가 무너지면 비트코인이 0이 되느냐는 질문에 분명히 답하지 않았다. 비트코인 가격 움직임은 스마트머니가 '일어날지 여부'가 아니라 '언제'에 무게를 두고 있음을 보여준다고 말하며 이쯤에서 접자고 했다.",
+     "orig": "\"Bitcoin's price behavior tells you that the smart money is now more on the posture of when, not if. Let's leave it at that.\""
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "deutsche-bank-deutsche-bank-ai-warning-flags-stock-risks",
