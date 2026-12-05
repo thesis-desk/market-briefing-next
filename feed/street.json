@@ -5,24 +5,24 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -1,
+   "value": 1,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 121
+   "items": 120
   },
   "market": {
-   "value": -7,
+   "value": -8,
    "label": "엇갈림",
-   "orgs": 28,
-   "items": 91
+   "orgs": 27,
+   "items": 90
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 32,
+    "ai_tech": 38,
     "ai_tech_orgs": 9,
-    "market": -25,
-    "market_orgs": 2
+    "market": -50,
+    "market_orgs": 1
    },
    {
     "group": "PE·대체투자",
