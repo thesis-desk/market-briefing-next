@@ -5,10 +5,10 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -2,
+   "value": -1,
    "label": "엇갈림",
-   "orgs": 35,
-   "items": 122
+   "orgs": 34,
+   "items": 121
   },
   "market": {
    "value": -7,
@@ -55,7 +55,7 @@
    {
     "group": "투자 거장",
     "ai_tech": -54,
-    "ai_tech_orgs": 8,
+    "ai_tech_orgs": 7,
     "market": -38,
     "market_orgs": 7
    },
@@ -122,7 +122,7 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 24
     },
     {
      "tag": "자금 조달·신용",
@@ -154,7 +154,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 2
+     "n": 1
     }
    ],
    "optimism": [
@@ -11993,65 +11993,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackstone-blackstone-president-jon-gray-warns-banks-face-a",
-   "group": "PE·대체투자",
-   "org": "Blackstone",
-   "person": null,
-   "kind": "report",
-   "title": "블랙스톤 사장 존 그레이, 은행들의 AI 투자 위험 경고",
-   "title_orig": "Blackstone president Jon Gray warns banks face AI investment risks",
-   "url": "https://www.newsbytesapp.com/news/business/blackstone-president-jon-gray-warns-banks-face-ai-investment-risks/tldr",
-   "outlet": "NewsBytes",
-   "published_kst": "2026-11-05T21:21:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용",
-    "투자 회수"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "ubs-house-view-daily-gridlock-and-diplomatic-hopes-l",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | 의회 견제 구도와 외교 기대가 미국 증시를 끌어올리다",
-   "title_orig": "House View Daily | Gridlock and diplomatic hopes lift US stocks",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261105_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-05T20:42:39+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "수요·채택",
-    "자금 조달·신용",
-    "쏠림",
-    "정책·지정학"
-   ],
-   "summary": "UBS는 실적과 AI 인프라 수요가 견조해 글로벌 주식에 대해 건설적인 입장을 유지한다. 다만 데이터센터 규제 부담, 과잉투자·자금 조달·수익화 우려로 종목 간 차별화가 커질 수 있다고 보고, 개별 종목 쏠림을 줄이고 재무가 강한 플랫폼과 우량 인프라 기업 위주로 분산할 것을 권한다.",
-   "points": [
-    "글로벌 주식에 대한 건설적 시각을 유지하되, 고르지 않은 랠리와 미-이란 협상 불확실성 때문에 분산이 중요하다고 본다.",
-    "중국의 대규모 AI 칩 주문은 AI 컴퓨팅·인프라 수요가 견조하다는 판단과 부합한다고 본다.",
-    "AI 설비투자가 2026년 1조 달러, 2027년 1.4조 달러, 2028년 1.5조 달러로 늘 것으로 전망한다.",
-    "투자자들은 과잉투자·자금 조달·수익화 위험을 더 무겁게 보고 있어 개별 종목 쏠림을 줄이고 우량 기업으로 기울일 것을 권고한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
