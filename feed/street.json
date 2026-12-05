@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-05T08:31:09+09:00",
+ "updated_kst": "2026-12-05T11:27:05+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 1,
+   "value": 0,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 120
+   "items": 123
   },
   "market": {
-   "value": -8,
+   "value": -7,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 87
+   "items": 90
   },
   "by_group": [
    {
@@ -33,16 +33,16 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 13,
+    "ai_tech": 14,
     "ai_tech_orgs": 5,
-    "market": 3,
+    "market": 9,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 7,
+    "ai_tech": 4,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 22,
     "market_orgs": 7
    },
    {
@@ -112,33 +112,33 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -5,
+    "ai_tech": -6,
     "ai_tech_orgs": 28,
-    "market": -1,
-    "market_orgs": 21
+    "market": 3,
+    "market_orgs": 23
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 26
     },
     {
      "tag": "자금 조달·신용",
-     "n": 22
+     "n": 23
     },
     {
      "tag": "밸류에이션",
-     "n": 21
+     "n": 22
     },
     {
      "tag": "쏠림",
-     "n": 18
+     "n": 19
     },
     {
      "tag": "금리·거시",
-     "n": 15
+     "n": 16
     },
     {
      "tag": "수요·채택",
@@ -160,11 +160,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 38
+     "n": 39
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 27
     },
     {
      "tag": "밸류에이션",
@@ -176,14 +176,14 @@
     },
     {
      "tag": "금리·거시",
+     "n": 11
+    },
+    {
+     "tag": "전력·공급 제약",
      "n": 10
     },
     {
      "tag": "자금 조달·신용",
-     "n": 9
-    },
-    {
-     "tag": "전력·공급 제약",
      "n": 9
     },
     {
@@ -199,6 +199,73 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "ark-cathie-wood-this-could-break-the-market-s-slump",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": "Cathie Wood",
+   "kind": "publication",
+   "title": "캐시 우드: 이것이 시장의 부진을 끊을 수 있다 | In The Know",
+   "title_orig": "Cathie Wood: This Could Break The Market's Slump | In The Know",
+   "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
+   "outlet": "ARK Invest (유튜브)",
+   "published_kst": "2026-12-05T10:44:53+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": 1
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "전력·공급 제약",
+    "금리·거시"
+   ],
+   "summary": "캐시 우드는 AI 사이클이 Y2K 이후의 버블 붕괴가 아니라 1995년과 같은 초기 대규모 업그레이드 사이클이라고 주장한다. 사이버 보안 긴급 지출, 생산성 급증, 칩 부족이 AI·하드웨어 투자를 더 키울 것이며 시장은 결국 상방으로 이탈할 것이라고 본다. 다만 단기적으로 시장이 흔들리고 있고 일부 기업은 보안 공격으로 도태될 수 있다고 인정한다.",
+   "points": [
+    "AI 하이프 사이클 후 붕괴라는 우려를 정면으로 부정하며 AI 지출이 아직 초기라고 본다.",
+    "AI 도입 기업과 비도입 기업의 생산성 격차가 실제로 나타나며 AI 지출 확대 여지가 크다고 주장한다.",
+    "AI 시대의 보안 강화 지출이 긴급 지출 성격을 띠어 기술·하드웨어 성장이 예상보다 빠를 것이라고 본다.",
+    "투자자들이 AI 과열 논란에서 벗어나면 시장이 상방으로 이탈할 것이며, 닷컴과 달리 칩 부족은 한동안 지속될 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "pimco-pimco-perspectives-a-case-for-peak-inflation",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Mark P. Sidner, Preml Dawan",
+   "kind": "publication",
+   "title": "PIMCO Perspectives: 인플레이션 정점론",
+   "title_orig": "PIMCO Perspectives: A Case for Peak Inflation",
+   "url": "https://www.youtube.com/watch?v=cZ3U0MSHURU",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-12-05T09:38:58+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학",
+    "전력·공급 제약"
+   ],
+   "summary": "PIMCO는 시장 기반 물가 지표, 에너지 가격 하락, 생산성을 감안한 임금 압력 둔화를 근거로 인플레이션이 변화율 기준 정점에 가까우며 다음 서프라이즈는 하방일 수 있다고 본다. 금리 하락은 금융자산에 우호적이라고 보며, 채권 투자자에게는 2~5년 만기 구간을 선호한다. 에너지 충격 재발, 관세 확대, 데이터센터 투자 가속은 이 논지를 뒤집을 위험으로 제시한다.",
+   "points": [
+    "인플레이션이 변화율 기준 정점 부근이며 다음 서프라이즈는 하방일 수 있다고 주장한다.",
+    "휘발유와 원유 가격이 최근 고점에서 내려와 지속적 인플레이션이라는 기본 시나리오에 의문을 제기한다.",
+    "생산성을 감안하면 임금 상승 압력은 억제되어 있다고 본다.",
+    "채권에서는 단기·중기 만기, 특히 2~5년 구간이 더 유리하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "doubleline-don-t-fear-the-reaper",
    "group": "자산운용",
@@ -358,6 +425,81 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "deutsche-bank-deutsche-bank-ai-warning-flags-stock-risks",
+   "group": "투자은행",
+   "org": "Deutsche Bank",
+   "person": null,
+   "kind": "report",
+   "title": "Deutsche Bank의 AI 경고, 주식 리스크 신호를 짚다",
+   "title_orig": "Deutsche Bank AI Warning Flags Stock Risks",
+   "url": "https://www.remio.ai/post/deutsche-bank-ai-warning-flags-stock-risks",
+   "outlet": "remio.ai",
+   "published_kst": "2026-12-05T02:48:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션"
+   ],
+   "summary": "Deutsche Bank는 과거 19개 기술의 200여 년 사례를 비교해, 5개 시장 경고 신호 중 3개가 AI 관련 주식에서 나타났다고 평가했다. 다만 역사적 패턴을 곧바로 시장 급락 예측으로 받아들여서는 안 된다고 선을 그었고, 임박한 조정을 예견하지도 않았다.",
+   "points": [
+    "Deutsche Bank는 AI 주식에서 세 가지 경고 신호를 확인했다. 다만 임박한 시장 조정(shakeout)을 예견하는 데까지는 나아가지 않았다.",
+    "Deutsche Bank의 리서치는 200년이 넘는 기간에 걸쳐 19개 기술을 다룬다. 이는 AI의 미래가 길다고 해서 주식시장의 이익도 그만큼 오래 지속된다는 보장은 없다는 점을 보여 주는 역사적 비교다.",
+    "Deutsche Bank는 검토한 다섯 가지 시장 경고 신호 중 세 가지가 AI 관련 주식에서 나타나고 있다고 판단했다.",
+    "Deutsche Bank의 애널리스트들은 역사적 패턴을 다가오는 시장 조정의 자동적인 예측으로 받아들이는 것을 경계해야 한다고 단서를 달았다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "bofa-bank-of-america-warns-us-10-year-tips-yield-near",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "Bank of America 경고: 미 10년 TIPS 수익률 3%에 근접, 금융위기 전 신호 재등장",
+   "title_orig": "Bank of America Warns: US 10-Year TIPS Yield Nears 3%, Pre-Financial Crisis Signal Reappears",
+   "url": "https://finance.biggo.com/news/fe22417d-bf90-486c-bf17-077ad0e4b24b",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-05T02:35:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "Hartnett는 미 10년 TIPS 수익률이 3%에 근접해 2008년 금융위기 전 신호가 재현되고 있다며, 주식 투자자들이 경착륙 위험을 충분히 반영하지 않았다고 본다. 연준 긴축이 끝날 때까지 방어적 자세를 권하지만 중기적으로는 연착륙을 예상하며, 낙관 전환 조건 세 가지를 제시했다. BofA 주식 전략가 Subramanian의 S&P 500 목표(7800)는 월가에서 상대적으로 신중하며, BofA 이코노미스트들은 AI 투자 증가와 반전 시나리오의 위험을 모두 짚었다.",
+   "points": [
+    "Hartnett는 미 10년 물가연동국채(TIPS) 수익률이 3%에 근접하고 있으며, 이는 과거 2008년 금융위기와 일본 부동산 버블 붕괴에 앞서 나타난 수준이라고 경고했다. 시장이 2008년 금융위기 전과 비슷한 위험 신호를 보이고 있다는 주장이다.",
+    "Hartnett는 보고서에서 \"태양 아래 새로운 것은 없다\"고 썼다. 그는 채권시장이 종종 주식시장 버블을 찌르는 칼이 되며, 현재의 실질금리 상승 경로가 과거 위기 직전과 매우 유사하다고 본다.",
+    "Hartnett는 과거 70년간 연준이 16번의 긴축 사이클을 거쳤고 그중 12번이 경착륙으로 끝났다고 지적했다. BofA의 경착륙 판단 기준은 신규 실업수당 청구 25만 건 초과, 투자등급 회사채 스프레드 100bp 초과, S&P 500 7,000 하회, 달러지수 급등과 유동성 긴축 동반 등이다.",
+    "Hartnett는 주식 투자자들이 과거 시장 바닥에서 나타난 '항복식' 매도를 아직 보이지 않았다고 본다. 투자자 포지션이 예전만큼 낙관적이지는 않지만, 강력한 역발상 매수 신호가 될 만큼 극단적으로 비관적인 수준에도 이르지 않았다는 것이다.",
+    "Hartnett는 금리 서사가 바뀐 뒤인 내년 봄까지 기다린 후 움직일 것을 권한다. BofA는 글로벌 금리 인상 사이클이 2027년 상반기에 끝나고 인하로 전환될 것으로 예상한다. 강세로 돌아서 경기순응적 포트폴리오로 옮기기 전에 연준 긴축 종료와 과도하게 쏠린 포지션의 완전한 해소라는 두 조건을 확인하고 싶어 하며, 현재는 달러지수에 강세 시각을 유지하고 일부 경기침체 헤지 포지션을 보유하고 있다.",
+    "Hartnett는 이번 연준 금리 인상이 끝난 뒤 미국 경제가 연착륙할 것으로 본다. 근거로 2020년 이후 명목 GDP가 연 약 8% 성장해 1980년 이후 평균 약 6%를 웃돌고, 2027년 민주당이 장악한 의회가 보편적 의료보험과 AI 정책 지원을 맞바꾸는 타협을 할 수 있으며, 미국 당국이 AI 경쟁에서 뒤처지지 않도록 필요시 개입할 것이고, 연준이 6년 가까이 2% 목표를 달성하지 못한 만큼 S&P 500을 끌어내릴 공격적 금리 인상에 의존하지 않을 것이라는 점을 들었다.",
+    "연착륙 전망이 뚜렷해지면 Hartnett는 투자자들이 반도체주(필라델피아 반도체지수), 소비재주, 구리 등 원자재와 같은 경기민감 자산에 다시 집중할 것을 권한다.",
+    "Hartnett는 더 낙관적으로 돌아서게 할 세 가지 조건으로 연준의 금리 인상 사이클 종료, AI 관련 부채 부도 위험의 완화, 인플레이션의 지속적 둔화와 경기침체 회피를 제시했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Hartnett는 보고서에서 \"태양 아래 새로운 것은 없다\"고 썼다. 그는 채권시장이 종종 주식시장 버블을 찌르는 칼이 되며, 현재의 실질금리 상승 경로가 과거 위기 직전과 매우 유사하다고 본다.",
+     "orig": "\"There is nothing new under the sun,\" Hartnett wrote in the report."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "blackrock-blackrock-s-rieder-says-ai-debt-boom-creating-in",
