@@ -1,7 +1,31 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-05T20:25:04+09:00",
+ "generated_kst": "2026-12-06T02:26:32+09:00",
  "reports": [
+  {
+   "slug": "ark-cathie-wood-this-could-break-the-market-s-slump",
+   "type": "article",
+   "title": "ARK Invest : AI가 드러낸 암호 취약성은 Y2K형 공황이 아니라 오래 이어질 업그레이드 사이클의 시작",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Cloudflare",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-06T02:26:32+09:00",
+   "revised_kst": "2026-12-06T02:26:32+09:00",
+   "revision": 1,
+   "summary": "ARK는 AI발 암호 위험 경보를 위기가 아니라 보안 지출과 프런티어 AI 랩 매출을 키울 긴 업그레이드 수요로 본다. 암호자산 생태계가 예상보다 빨리 대응하는 것도 순호재로 해석한다. 다만 위협의 실체가 공개되지 않아 '순호재'라는 판단은 공개 정보로 검증할 수 없다. 영상 후반의 거시 전망(디플레이션, 실질성장 가속, 금·유가 하락, 달러 강세)은 대부분 ARK 자체 가정에 기댄다.",
+   "path": "reports/ark-cathie-wood-this-could-break-the-market-s-slump.json"
+  },
   {
    "slug": "reinvent-2026-day5",
    "type": "event",
@@ -12111,11 +12135,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-05T20:15:43+09:00",
+  "updated_kst": "2026-12-06T02:20:22+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-05T02:17:38+09:00",
+  "updated_kst": "2026-12-06T02:13:10+09:00",
   "path": "calendar.json"
  },
  "watch": {

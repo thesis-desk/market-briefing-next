@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-05T20:15:43+09:00",
+ "updated_kst": "2026-12-06T02:20:22+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 1,
+   "value": 0,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 120
+   "items": 121
   },
   "market": {
    "value": -8,
@@ -19,7 +19,7 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 38,
+    "ai_tech": 35,
     "ai_tech_orgs": 9,
     "market": -50,
     "market_orgs": 1
@@ -112,8 +112,8 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -8,
-    "ai_tech_orgs": 29,
+    "ai_tech": -6,
+    "ai_tech_orgs": 30,
     "market": 0,
     "market_orgs": 24
    }
@@ -160,19 +160,19 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 38
+     "n": 39
     },
     {
      "tag": "투자 회수",
      "n": 26
     },
     {
-     "tag": "밸류에이션",
+     "tag": "경쟁·해자",
      "n": 17
     },
     {
-     "tag": "경쟁·해자",
-     "n": 16
+     "tag": "밸류에이션",
+     "n": 17
     },
     {
      "tag": "금리·거시",
@@ -199,6 +199,38 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "boldstart-what-s-in-ai-infra-vc-527",
+   "group": "벤처캐피털",
+   "org": "Ed Sim (boldstart ventures)",
+   "person": "Ed Sim",
+   "kind": "publication",
+   "title": "AI/인프라/VC에서 뜨는 것 #527",
+   "title_orig": "What’s 🔥 in AI/Infra/VC #527",
+   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-527",
+   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
+   "published_kst": "2026-12-05T23:23:49+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자"
+   ],
+   "summary": "에이전트가 업무 전체를 맡는 방향으로 AI 활용이 빠르게 옮겨 가고 있고, 그 과정에서 사람은 예외 처리를 맡는 병목이 된다고 본다. OpenAI 매출 둔화로 AI 트레이드가 끝났다는 보도는 과장이라는 Gene Munster의 반박에 공감한다. 아마존과 엔비디아의 오픈 웨이트 모델 출시를 환영하며 모델 경쟁과 선택지가 넓어지는 흐름을 긍정적으로 본다.",
+   "points": [
+    "사람이 개별 업무에 AI를 쓰는 단계에서 에이전트 팀이 전체 워크플로를 돌리는 단계로 넘어가고 있다고 본다.",
+    "자동화를 늘릴수록 사람이 처리할 예외가 늘어나 사람이 병목이 된다고 주장한다.",
+    "OpenAI 매출 정체 보도 때문에 AI 트레이드가 끝난 듯 읽히는 것은 과장이라는 반박에 동의한다.",
+    "아마존의 오픈 웨이트 모델 진입이 중국 모델에 맞서는 선택지를 넓히고 생태계를 건강하게 한다고 평가한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 3개 속 글자는 확인하지 못함"
+  },
   {
    "id": "doubleline-a-week-when-what-warsh-wants-warsh-gets",
    "group": "자산운용",
@@ -11926,73 +11958,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "jpmorgan-capital-is-tilting-east-inside-asia-s-ai-gold-ru",
-   "group": "투자은행",
-   "org": "JPMorgan",
-   "person": "Joyce Chang",
-   "kind": "publication",
-   "title": "자본이 동쪽으로 기운다: 아시아 AI 골드러시 내부",
-   "title_orig": "Capital is tilting East: Inside Asia’s AI gold rush",
-   "url": "https://www.youtube.com/watch?v=btB3uRhjaAE",
-   "outlet": "JPMorgan (유튜브)",
-   "published_kst": "2026-11-06T01:30:55+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "전력·공급 제약",
-    "수요·채택"
-   ],
-   "summary": "JP모건 글로벌 리서치 의장 조이스 장은 AI 설비투자가 단기적으로 시장을 계속 끌어올리고 내년에도 크게 늘어날 것으로 본다. 컴퓨팅 수요가 공급을 웃돌아 병목이 2~3년 이어지며 북아시아 하드웨어 업체의 수익성이 가장 강하다고 말한다. 다만 부채시장이 AI 자금 조달 규모를 소화할 수 있을지와 투자 회수에 대한 질문이 늘었다고 짚는다.",
-   "points": [
-    "AI 설비투자 계획이 단기적으로 시장을 계속 끌어올릴 것으로 본다.",
-    "AI 설비투자가 올해 약 9천억 달러에서 1조 5천억 달러 이상으로 늘어날 것으로 전망한다.",
-    "컴퓨팅 수요가 공급을 넘어서고 인프라 병목이 2~3년 더 이어질 것으로 본다.",
-    "올해 초 투자 열기와 달리 이번에는 투자 회수와 생산성 향상에 대한 질문이 늘었다고 전한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "blue-owl-blue-owl-sees-gains-as-election-results-limit-ai",
-   "group": "PE·대체투자",
-   "org": "Blue Owl",
-   "person": null,
-   "kind": "report",
-   "title": "Blue Owl, 선거 결과로 AI 컴퓨팅 공급이 제한되면서 수혜 기대",
-   "title_orig": "Blue Owl Sees Gains as Election Results Limit AI Compute Supply",
-   "url": "https://finance.yahoo.com/technology/ai/articles/blue-owl-sees-gains-election-223227214.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-05T23:32:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 0
-   },
-   "args": [
-    "자금 조달·신용",
-    "전력·공급 제약",
-    "수요·채택",
-    "정책·지정학"
-   ],
-   "summary": "Blue Owl Technology Finance의 Erik Bissonnette는 자본이 희소해지면서 디지털 인프라 대출 스프레드가 당분간 더 벌어질 것이라 보았고, 컴퓨팅 수요는 변함이 없으나 정권 교체 여파로 공급은 더 제약될 수 있다고 말했다. Craig Packer는 매각한 대출이 모두 장부가 이상으로 팔렸다는 점을 들어 사모신용 평가의 신뢰가 높아질 것이라고 했다.",
-   "points": [
-    "스프레드가 앞으로 한동안 계속 확대될 것이라고 본다.",
-    "컴퓨팅 수요에는 변화가 없다. 다만 현재 보이는 변화와 정권 교체에서 비롯될 수 있는 여파를 감안하면 컴퓨팅 공급은 분명 다소 더 어려워질 것으로 본다.",
-    "이번 통화와 개별 대화에서 이 점을 강조하면, 매각된 대출 종목이 모두 OBDC에 있는 만큼 투자자들이 장부가(마크)의 품질에 대해 훨씬 더 높은 신뢰를 갖게 될 것으로 생각한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }

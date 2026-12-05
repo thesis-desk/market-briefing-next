@@ -1,8 +1,40 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-05T20:15:43+09:00",
+ "updated_kst": "2026-12-06T02:20:22+09:00",
  "items": [
+  {
+   "id": "boldstart-what-s-in-ai-infra-vc-527",
+   "group": "벤처캐피털",
+   "org": "Ed Sim (boldstart ventures)",
+   "person": "Ed Sim",
+   "kind": "publication",
+   "title": "AI/인프라/VC에서 뜨는 것 #527",
+   "title_orig": "What’s 🔥 in AI/Infra/VC #527",
+   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-527",
+   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
+   "published_kst": "2026-12-05T23:23:49+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자"
+   ],
+   "summary": "에이전트가 업무 전체를 맡는 방향으로 AI 활용이 빠르게 옮겨 가고 있고, 그 과정에서 사람은 예외 처리를 맡는 병목이 된다고 본다. OpenAI 매출 둔화로 AI 트레이드가 끝났다는 보도는 과장이라는 Gene Munster의 반박에 공감한다. 아마존과 엔비디아의 오픈 웨이트 모델 출시를 환영하며 모델 경쟁과 선택지가 넓어지는 흐름을 긍정적으로 본다.",
+   "points": [
+    "사람이 개별 업무에 AI를 쓰는 단계에서 에이전트 팀이 전체 워크플로를 돌리는 단계로 넘어가고 있다고 본다.",
+    "자동화를 늘릴수록 사람이 처리할 예외가 늘어나 사람이 병목이 된다고 주장한다.",
+    "OpenAI 매출 정체 보도 때문에 AI 트레이드가 끝난 듯 읽히는 것은 과장이라는 반박에 동의한다.",
+    "아마존의 오픈 웨이트 모델 진입이 중국 모델에 맞서는 선택지를 넓히고 생태계를 건강하게 한다고 평가한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 3개 속 글자는 확인하지 못함"
+  },
   {
    "id": "doubleline-a-week-when-what-warsh-wants-warsh-gets",
    "group": "자산운용",
