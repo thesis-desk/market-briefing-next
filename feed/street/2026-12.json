@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-06T02:20:22+09:00",
+ "updated_kst": "2026-12-06T05:15:38+09:00",
  "items": [
   {
    "id": "boldstart-what-s-in-ai-infra-vc-527",
@@ -65,6 +65,43 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bridgewater-bridgewater-china-revamps-playbook-after-october",
+   "group": "PE·대체투자",
+   "org": "Bridgewater Associates",
+   "person": null,
+   "kind": "report",
+   "title": "Bridgewater 중국 법인, 10월 부진 뒤 전략 개편…주식엔 여전히 강세 전망",
+   "title_orig": "Bridgewater China Revamps Playbook After October Slump, Stays Bullish on Stocks",
+   "url": "https://www.briefs.co/news/bridgewater-china-revamps-playbook-after-october-slump-stays",
+   "outlet": "briefs",
+   "published_kst": "2026-12-05T18:30:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "정책·지정학",
+    "금리·거시"
+   ],
+   "summary": "Bridgewater 중국 법인은 10월 올웨더 플러스 펀드가 큰 손실을 냈다고 인정하고, 중국 자산 비중 확대, AI 공급망 쏠림, 주식 매도 압력 오판, 정책 지원 과대평가를 원인으로 들었다. 상품 상대가치 매매와 LLM 기반 정책 분석 등 전략을 보강하겠다고 밝혔다. 밸류에이션 하락, 변하지 않은 펀더멘털, 정책 대응 가능성을 이유로 중국 주식에 대해 여전히 낙관적이라고 했다.",
+   "points": [
+    "Bridgewater 중국 법인의 현지 올웨더 플러스 펀드는 위험을 자산 간에 분산하는 것을 목표로 하는데, 10월에 6.7% 하락했다. 이로써 올해 수익률은 수수료 차감 전 기준 1.7% 하락이 되었다고 월간 서한에서 밝혔다.",
+    "Bridgewater는 부진의 원인으로 중국 자산과 주식 관련 포지션의 비중 확대, 그리고 중국 AI 공급망 쪽으로 더 기운 투자를 꼽았다. 또한 주식 매도 압력을 잘못 판단했고, 최근 정책 조치의 뒷받침을 지나치게 기대했다고 인정했다.",
+    "Bridgewater는 이번 일을 2~3년에 한 번 정도 겪는 드문 결과라고 규정했으며, 10월이 백테스트 결과를 포함한 25년 성과 기록에서 하위 5%에 해당한다고 밝혔다.",
+    "상하이에 기반을 둔 이 법인은 기존 포트폴리오와 더 독립적으로 움직이는 추가 수익원을 개발하고 있다고 밝혔다. 그 한 가지가 상품 상대가치 매매로, 시장 전체의 방향이 아니라 가격 차이에서 수익을 내려는 것이다.",
+    "Bridgewater는 정책 문서와 연설을 검토하는 데 대규모 언어모델을 도입해 정책 변화를 더 충실히 읽어내도록 리서치 과정을 강화하고 있다.",
+    "Bridgewater는 동시다발적 매도는 대개 지속되지 않는다고 지적했다. 장기 하락은 실물경제에 타격을 주고 중앙은행과 정부가 정책을 완화하도록 만들어 결국 가격을 떠받치는 경향이 있기 때문이라는 것이다.",
+    "Bridgewater는 밸류에이션이 몇 달 전보다 낮아졌지만 펀더멘털은 크게 달라지지 않았다고 말했다. 또 최근의 시장 변동이 정책 당국의 더 빠른 대응을 이끌 수 있다고 본다.",
+    "\"위험과 보상을 충분히 따져본 뒤, 우리는 중국 주식 전반에 대해 계속 낙관적입니다.\""
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ark-cathie-wood-this-could-break-the-market-s-slump",

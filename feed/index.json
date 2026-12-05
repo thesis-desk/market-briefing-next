@@ -1,7 +1,55 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-06T02:26:32+09:00",
+ "generated_kst": "2026-12-06T05:20:49+09:00",
  "reports": [
+  {
+   "slug": "boldstart-what-s-in-ai-infra-vc-527",
+   "type": "article",
+   "title": "What's Hot in AI/Infra/VC (Ed Sim) : 에이전트를 늘릴수록 사람이 병목이 된다, 그리고 AWS는 칩부터 모델까지 쥐려 한다",
+   "companies": [
+    {
+     "name": "Amazon",
+     "ticker": "NVDA"
+    },
+    {
+     "name": "Anthropic",
+     "ticker": "IBM"
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "IBM",
+     "ticker": null
+    },
+    {
+     "name": "Cloudflare",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Perplexity",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-06T05:20:49+09:00",
+   "revised_kst": "2026-12-06T05:20:49+09:00",
+   "revision": 1,
+   "summary": "에이전트 자동화가 늘수록 사람의 예외 처리가 병목이 된다는 VC의 현장 관찰에 AWS의 칩·모델·배포 수직 통합, 추론 단가 급락, 낮은 모델 전환 비용, 암호화 위협과 양자 내성 암호 서사를 엮은 주간 큐레이션이다. 방향 신호로는 쓸 만하다. 다만 근거 대부분이 잘린 트윗이나 2~3단계 전언이어서 수치는 1차 자료로 다시 확인해야 하고, 종목 판정은 Amazon(호재, 확신 중간) 외에는 모두 확신이 낮다.",
+   "path": "reports/boldstart-what-s-in-ai-infra-vc-527.json"
+  },
   {
    "slug": "ark-cathie-wood-this-could-break-the-market-s-slump",
    "type": "article",
@@ -12135,7 +12183,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-06T02:20:22+09:00",
+  "updated_kst": "2026-12-06T05:15:38+09:00",
   "path": "street.json"
  },
  "calendar": {

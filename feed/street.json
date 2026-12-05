@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-06T02:20:22+09:00",
+ "updated_kst": "2026-12-06T05:15:38+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -11,10 +11,10 @@
    "items": 121
   },
   "market": {
-   "value": -8,
+   "value": -6,
    "label": "엇갈림",
-   "orgs": 27,
-   "items": 90
+   "orgs": 28,
+   "items": 91
   },
   "by_group": [
    {
@@ -28,8 +28,8 @@
     "group": "PE·대체투자",
     "ai_tech": 0,
     "ai_tech_orgs": 2,
-    "market": 0,
-    "market_orgs": 4
+    "market": 10,
+    "market_orgs": 5
    },
    {
     "group": "자산운용",
@@ -114,8 +114,8 @@
     "week": "2026-11-30",
     "ai_tech": -6,
     "ai_tech_orgs": 30,
-    "market": 0,
-    "market_orgs": 24
+    "market": 2,
+    "market_orgs": 25
    }
   ],
   "args": {
@@ -261,6 +261,43 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bridgewater-bridgewater-china-revamps-playbook-after-october",
+   "group": "PE·대체투자",
+   "org": "Bridgewater Associates",
+   "person": null,
+   "kind": "report",
+   "title": "Bridgewater 중국 법인, 10월 부진 뒤 전략 개편…주식엔 여전히 강세 전망",
+   "title_orig": "Bridgewater China Revamps Playbook After October Slump, Stays Bullish on Stocks",
+   "url": "https://www.briefs.co/news/bridgewater-china-revamps-playbook-after-october-slump-stays",
+   "outlet": "briefs",
+   "published_kst": "2026-12-05T18:30:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "정책·지정학",
+    "금리·거시"
+   ],
+   "summary": "Bridgewater 중국 법인은 10월 올웨더 플러스 펀드가 큰 손실을 냈다고 인정하고, 중국 자산 비중 확대, AI 공급망 쏠림, 주식 매도 압력 오판, 정책 지원 과대평가를 원인으로 들었다. 상품 상대가치 매매와 LLM 기반 정책 분석 등 전략을 보강하겠다고 밝혔다. 밸류에이션 하락, 변하지 않은 펀더멘털, 정책 대응 가능성을 이유로 중국 주식에 대해 여전히 낙관적이라고 했다.",
+   "points": [
+    "Bridgewater 중국 법인의 현지 올웨더 플러스 펀드는 위험을 자산 간에 분산하는 것을 목표로 하는데, 10월에 6.7% 하락했다. 이로써 올해 수익률은 수수료 차감 전 기준 1.7% 하락이 되었다고 월간 서한에서 밝혔다.",
+    "Bridgewater는 부진의 원인으로 중국 자산과 주식 관련 포지션의 비중 확대, 그리고 중국 AI 공급망 쪽으로 더 기운 투자를 꼽았다. 또한 주식 매도 압력을 잘못 판단했고, 최근 정책 조치의 뒷받침을 지나치게 기대했다고 인정했다.",
+    "Bridgewater는 이번 일을 2~3년에 한 번 정도 겪는 드문 결과라고 규정했으며, 10월이 백테스트 결과를 포함한 25년 성과 기록에서 하위 5%에 해당한다고 밝혔다.",
+    "상하이에 기반을 둔 이 법인은 기존 포트폴리오와 더 독립적으로 움직이는 추가 수익원을 개발하고 있다고 밝혔다. 그 한 가지가 상품 상대가치 매매로, 시장 전체의 방향이 아니라 가격 차이에서 수익을 내려는 것이다.",
+    "Bridgewater는 정책 문서와 연설을 검토하는 데 대규모 언어모델을 도입해 정책 변화를 더 충실히 읽어내도록 리서치 과정을 강화하고 있다.",
+    "Bridgewater는 동시다발적 매도는 대개 지속되지 않는다고 지적했다. 장기 하락은 실물경제에 타격을 주고 중앙은행과 정부가 정책을 완화하도록 만들어 결국 가격을 떠받치는 경향이 있기 때문이라는 것이다.",
+    "Bridgewater는 밸류에이션이 몇 달 전보다 낮아졌지만 펀더멘털은 크게 달라지지 않았다고 말했다. 또 최근의 시장 변동이 정책 당국의 더 빠른 대응을 이끌 수 있다고 본다.",
+    "\"위험과 보상을 충분히 따져본 뒤, 우리는 중국 주식 전반에 대해 계속 낙관적입니다.\""
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ark-cathie-wood-this-could-break-the-market-s-slump",
@@ -11877,81 +11914,6 @@
     "새로 선출된 주지사들이 데이터센터 제한이나 모라토리엄을 실행할 가능성이 높다고 본다.",
     "주·지방 차원의 규제가 늘고 하이퍼스케일러의 사업 비용이 높아질 것으로 예상한다.",
     "건설 속도가 느려지면 성장, 물가, 금리에 하방 압력이 될 수 있다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "blue-owl-blue-owl-compute-financing-sees-upside-as-supply",
-   "group": "PE·대체투자",
-   "org": "Blue Owl",
-   "person": null,
-   "kind": "report",
-   "title": "Blue Owl 컴퓨팅 금융은 상승 여력을 보지만 공급은 새로운 압박에 직면",
-   "title_orig": "Blue Owl Compute Financing Sees Upside as Supply Faces New Pressure",
-   "url": "https://www.remio.ai/post/blue-owl-compute-financing-sees-upside-as-supply-faces-new-pressure",
-   "outlet": "remio.ai",
-   "published_kst": "2026-11-06T03:40:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용",
-    "전력·공급 제약",
-    "정책·지정학"
-   ],
-   "summary": "Blue Owl은 자본과 컴퓨팅 공급이 빠듯해질수록 디지털 인프라 대출 조건이 유리해질 것으로 본다. 단기 컴퓨팅 부채와 현금흐름 중심 접근을 택하고 컴퓨팅 비중을 한 자릿수 후반까지 키우려 한다. 한편 중간선거 이후의 정치 환경이 향후 공급 제약 요인이 될 수 있다고 경고했다.",
-   "points": [
-    "Blue Owl은 자본과 컴퓨팅 공급이 빠듯해지면 대출 기회가 개선될 것으로 기대하지만, 선거로 인한 불확실성이 인프라 확장을 위협할 수 있다고 경고한다.",
-    "Blue Owl은 자본이 더 희소해지면 디지털 인프라 대출의 수익성이 좋아질 것으로 기대한다.",
-    "Blue Owl Technology Finance Corp. 사장 Erik Bissonnette는 향후 공급 문제를 미국 중간선거 이후 달라진 정치 환경과 연결지었다.",
-    "이 펀드는 단기 컴퓨팅 부채를 선호하며, 칩의 재판매 가치보다 현금흐름을 중시한다.",
-    "이 펀드의 컴퓨팅 배분은 공정가치 기준 약 2%이며, 한 자릿수 후반까지 늘리는 것을 목표로 한다.",
-    "Bissonnette는 스프레드 확대가 대출자에게 유리하다고 설명했다.",
-    "경영진은 레버리지가 목표 범위의 하단 가까이에 있다고 규정했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "doubleline-ai-highway-to-hell",
-   "group": "자산운용",
-   "org": "DoubleLine Capital",
-   "person": "Ken Shinoda",
-   "kind": "publication",
-   "title": "AI 지옥행 고속도로",
-   "title_orig": "AI Highway to Hell",
-   "url": "https://www.youtube.com/watch?v=1TrIq9buPfk",
-   "outlet": "DoubleLine (유튜브)",
-   "published_kst": "2026-11-06T02:58:29+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "쏠림",
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "화자는 기술주 매도가 과했고 투자 심리가 지나치게 부정적이라며, 중간선거를 지나면 단기 반등이 나올 것으로 보고 저점 매수에 나서겠다고 한다. 다만 AI·데이터센터 관련 채권은 비중을 거의 두지 않았고, 하이일드는 스프레드가 벌어진 구간에서 조금씩 사 모으는 중이라고 밝힌다.",
-   "points": [
-    "모두가 지나치게 부정적이어서 중간선거 이후 회복이 나올 것으로 본다.",
-    "지수 하락은 비중이 큰 소수 종목이 눌러서 생긴 것이며, 나머지 시장은 폭이 개선됐다.",
-    "주식에서는 기술주를 보유하되 채권에서는 AI·데이터센터 관련 비중을 거의 두지 않았고, 스프레드 확대로 이 판단이 맞았다고 본다.",
-    "장기적으로 AI 조정이 끝난 것은 아니지만 단기 회복을 예상하며 저점 매수에 나선다."
-   ],
-   "evidence": [
-    {
-     "ko": "주식에서는 기술주를 보유하되 채권에서는 AI·데이터센터 관련 비중을 거의 두지 않았고, 스프레드 확대로 이 판단이 맞았다고 본다.",
-     "orig": "So we've been very low allocation, almost none in some portfolios to the kind of the psych tech data center related stuff and that's been the right call cuz spreads have widened."
-    }
    ],
    "judged": {
     "basis": "full_text",
