@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-06T08:34:40+09:00",
+ "updated_kst": "2026-12-06T17:29:32+09:00",
  "trend": {
   "updated_kst": "2026-12-05T17:36:14+09:00",
   "rule": {
@@ -29881,7 +29881,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-06T08:34:40+09:00",
+  "updated_kst": "2026-12-06T17:29:32+09:00",
   "as_of": "2026-12-04",
   "sectors": [
    {
@@ -29957,8 +29957,8 @@
      "date": "2026-12-04"
     },
     "HKD": {
-     "rate": 7.8346,
-     "date": "2026-12-06"
+     "rate": 7.8341,
+     "date": "2026-12-04"
     },
     "INR": {
      "rate": 92.25,
@@ -32586,8 +32586,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 157.78072,
-     "upside": 84.8
+     "mean": 157.43767,
+     "upside": 84.4
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -32667,7 +32667,7 @@
      "currency": "HKD"
     },
     "market_cap": 3011140726814.6367,
-    "market_cap_usd": 384338795448,
+    "market_cap_usd": 384363325310,
     "returns": {
      "d1": -2.17,
      "w1": -5,
@@ -32826,8 +32826,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 117.46308,
-     "upside": 88.03
+     "mean": 117.207695,
+     "upside": 87.62
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -32946,8 +32946,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 36.84014,
-     "upside": 46.54
+     "mean": 36.760044,
+     "upside": 46.22
     },
     "next_earnings": {
      "date": "2027-03-04",
@@ -33066,8 +33066,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 113.908775,
-     "upside": 35.7
+     "mean": 113.66112,
+     "upside": 35.41
     },
     "next_earnings": {
      "date": "2027-03-25",
@@ -34680,7 +34680,7 @@
      "currency": "HKD"
     },
     "market_cap": 435400023814.2545,
-    "market_cap_usd": 55573995330,
+    "market_cap_usd": 55577542259,
     "returns": {
      "d1": -4.51,
      "w1": -4.78,
@@ -34800,7 +34800,7 @@
      "currency": "HKD"
     },
     "market_cap": 146565604344,
-    "market_cap_usd": 18707477643,
+    "market_cap_usd": 18708671621,
     "returns": {
      "d1": -2.75,
      "w1": -2.75,
