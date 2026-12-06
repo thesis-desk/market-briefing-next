@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-06T05:15:38+09:00",
+ "updated_kst": "2026-12-07T02:30:12+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -11,10 +11,10 @@
    "items": 118
   },
   "market": {
-   "value": -6,
+   "value": -5,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 89
+   "items": 88
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 4,
+    "ai_tech": 3,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 22,
     "market_orgs": 7
    },
    {
@@ -54,9 +54,9 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -56,
+    "ai_tech": -55,
     "ai_tech_orgs": 7,
-    "market": -37,
+    "market": -35,
     "market_orgs": 7
    },
    {
@@ -114,7 +114,7 @@
     "week": "2026-11-30",
     "ai_tech": -6,
     "ai_tech_orgs": 30,
-    "market": 2,
+    "market": 1,
     "market_orgs": 25
    },
    {
@@ -129,11 +129,11 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 25
     },
     {
      "tag": "자금 조달·신용",
-     "n": 23
+     "n": 22
     },
     {
      "tag": "밸류에이션",
@@ -145,7 +145,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "수요·채택",
@@ -156,12 +156,12 @@
      "n": 5
     },
     {
-     "tag": "전력·공급 제약",
-     "n": 3
+     "tag": "경쟁·해자",
+     "n": 2
     },
     {
-     "tag": "경쟁·해자",
-     "n": 1
+     "tag": "전력·공급 제약",
+     "n": 2
     }
    ],
    "optimism": [
@@ -206,6 +206,30 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "goldman-goldman-sachs-sees-s-p-500-earnings-growth-slowi",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "골드만삭스, AI 위험 고조로 2028년 S&P 500 이익 성장률 11%로 둔화 전망",
+   "title_orig": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount",
+   "url": "https://seekingalpha.com/news/4679784-goldman-sachs-sees-s-and-p-500-earnings-growth-slowing-to-11-percent-in-2028-as-ai-risks",
+   "outlet": "Seeking Alpha",
+   "published_kst": "2026-12-06T15:04:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "투자 회수",
+    "경쟁·해자"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "boldstart-what-s-in-ai-infra-vc-527",
    "group": "벤처캐피털",

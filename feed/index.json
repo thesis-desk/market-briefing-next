@@ -1,7 +1,41 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-06T23:16:39+09:00",
+ "generated_kst": "2026-12-07T02:37:19+09:00",
  "reports": [
+  {
+   "slug": "goldman-why-ai-capex-will-impact-markets-beyond-tech-in",
+   "type": "article",
+   "title": "Goldman Sachs : 2027년 금리·신용·원자재는 AI CapEx 한 숫자에 달렸다. 시장은 1조 달러만 반영하고 있어 AI 롱에 장기채 롱을 짝지운다",
+   "companies": [
+    {
+     "name": "Goldman Sachs",
+     "ticker": null
+    }
+   ],
+   "event": "Goldman Sachs 'The Markets' 에피소드(트레이딩 플로어 대담)",
+   "event_date": "2026-12-02",
+   "published_kst": "2026-12-07T02:37:19+09:00",
+   "revised_kst": "2026-12-07T02:37:19+09:00",
+   "revision": 1,
+   "summary": "Goldman Sachs 트레이딩 데스크는 시장이 내년 AI CapEx를 두 달 전 자기 기대(1.5조 달러)보다 낮은 약 1조 달러로 반영한다고 보면서도 강세 견해를 유지한다. 다만 그 근거를 스스로 '믿음'이라 부르며 AI 둔화 시 연준 완화에 거는 장기채 롱을 헤지로 붙였다. 1조 달러라는 역산치는 검증할 수 없고, AI 둔화와 인플레이션 고착이 겹치는 경우에는 이 짝 거래가 헤지 구실을 하지 못한다.",
+   "path": "reports/goldman-why-ai-capex-will-impact-markets-beyond-tech-in.json"
+  },
+  {
+   "slug": "a16z-sam-altman-on-what-ai-could-make-possible-next",
+   "type": "interview",
+   "title": "Sam Altman 인터뷰 : 사람 대비 AI 지능 상한론, 에이전트 스웜과 컴퓨트, 포스트 양자 암호 전환",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-07T02:22:48+09:00",
+   "revised_kst": "2026-12-07T02:22:48+09:00",
+   "revision": 1,
+   "summary": "스스로 가속주의자라고 말해 온 Altman이 사람 대비 AI 지능 격차와 재귀적 자기개선(RSI)에 업계 공동 상한을 두자고 공개적으로 주장했다. 다만 상한의 구체안과 일정은 아직 없다. 한편 에이전트 스웜을 새 스케일링 축으로 꼽아 컴퓨트 수요 논리는 오히려 강화했으므로, 투자 판단에 쓸 핵심 변수는 상한이 실제로 합의되느냐다.",
+   "path": "reports/a16z-sam-altman-on-what-ai-could-make-possible-next.json"
+  },
   {
    "slug": "sixsigma-30-2000-ai",
    "type": "article",
@@ -12229,11 +12263,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-06T05:15:38+09:00",
+  "updated_kst": "2026-12-07T02:30:12+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-06T02:13:10+09:00",
+  "updated_kst": "2026-12-07T02:23:08+09:00",
   "path": "calendar.json"
  },
  "watch": {
