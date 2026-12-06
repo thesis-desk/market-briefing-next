@@ -107,4 +107,19 @@
         document.addEventListener('click', function (e) { if (!side.contains(e.target)) setOpen(false); });
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
       })();
+      // 주소의 # 이 접어 둔 구획(details) 안을 가리키면 펴고 그 자리로 간다
+      (function () {
+        var openFor = function () {
+          var id = decodeURIComponent(location.hash.slice(1));
+          var el = id && document.getElementById(id);
+          if (!el) return;
+          var moved = false;
+          for (var box = el.closest('details'); box; box = box.parentElement && box.parentElement.closest('details')) {
+            if (!box.open) { box.open = true; moved = true; }
+          }
+          if (moved) el.scrollIntoView();
+        };
+        addEventListener('hashchange', openFor);
+        openFor();
+      })();
     </script></body></html><script type="module">var e=document.getElementById(`sf`);if(e){let t=e=>e.normalize(`NFKC`).toLowerCase(),n=document.getElementById(`sf-q`),r=document.getElementById(`sf-result`),i=Array.from(e.querySelectorAll(`button[data-f]`)),a=Array.from(document.querySelectorAll(`[data-sv]`)),o=Array.from(document.querySelectorAll(`[data-day]`)),s=a.map(e=>t(e.textContent??``)),c=()=>{let e=t(n.value).split(/\s+/).filter(Boolean),c={};for(let e of i)e.getAttribute(`aria-pressed`)===`true`&&(c[e.dataset.f]??=[]).push(e.dataset.v);let l=0;a.forEach((t,n)=>{let r=Object.entries(c).every(([e,n])=>n.includes(t.dataset[e]??``))&&e.every(e=>s[n].includes(e));t.hidden=!r,r&&l++}),o.forEach(e=>{e.hidden=!e.querySelector(`[data-sv]:not([hidden])`)}),r.textContent=e.length||Object.keys(c).length?`${a.length}건 중 ${l}건`:`전체 ${a.length}건`};e.hidden=!1,n.addEventListener(`input`,c),i.forEach(e=>e.addEventListener(`click`,()=>{e.setAttribute(`aria-pressed`,e.getAttribute(`aria-pressed`)===`true`?`false`:`true`),c()})),document.getElementById(`sf-reset`).addEventListener(`click`,()=>{n.value=``,i.forEach(e=>e.setAttribute(`aria-pressed`,`false`)),c(),n.focus()}),c()}</script>

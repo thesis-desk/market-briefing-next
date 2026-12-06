@@ -34,4 +34,19 @@
         document.addEventListener('click', function (e) { if (!side.contains(e.target)) setOpen(false); });
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
       })();
+      // 주소의 # 이 접어 둔 구획(details) 안을 가리키면 펴고 그 자리로 간다
+      (function () {
+        var openFor = function () {
+          var id = decodeURIComponent(location.hash.slice(1));
+          var el = id && document.getElementById(id);
+          if (!el) return;
+          var moved = false;
+          for (var box = el.closest('details'); box; box = box.parentElement && box.parentElement.closest('details')) {
+            if (!box.open) { box.open = true; moved = true; }
+          }
+          if (moved) el.scrollIntoView();
+        };
+        addEventListener('hashchange', openFor);
+        openFor();
+      })();
     </script></body></html><script type="module">var e=document.getElementById(`bf`);if(e){let t=e=>e.normalize(`NFKC`).toLowerCase(),n=document.getElementById(`bf-q`),r=document.getElementById(`bf-result`),i=Array.from(e.querySelectorAll(`button.chip-btn`)),a=Array.from(document.querySelectorAll(`[data-broker]`)),o=Array.from(document.querySelectorAll(`section.bday`)),s=a.map(e=>t(e.textContent??``)),c=a.map(e=>Array.from(e.querySelectorAll(`.b-points li, .b-line, .b-numbers > div`)).map(e=>({el:e,text:t(e.textContent??``)}))),l=(e,t,n)=>{let r=a[e].querySelector(`details.b-more`);if(!r)return;let i=0,o=0,s=c[e].some(e=>t.every(t=>e.text.includes(t)));for(let r of c[e]){let e=n&&t.length>0&&(s?t.every(e=>r.text.includes(e)):t.some(e=>r.text.includes(e)));r.el.classList.toggle(`b-hit`,e),e&&(i++,r.el.parentElement.classList.contains(`b-numbers`)&&o++)}r.classList.toggle(`b-found`,o>0),i&&!r.open?(r.open=!0,r.dataset.auto=`1`):!i&&r.dataset.auto&&(r.open=!1,delete r.dataset.auto)},u=e=>i.filter(t=>t.dataset[e]&&t.getAttribute(`aria-pressed`)===`true`).map(t=>t.dataset[e]),d=()=>{let e=t(n.value).split(/\s+/).filter(Boolean),c=u(`theme`),d=u(`kind`),f=i.some(e=>e.dataset.noted&&e.getAttribute(`aria-pressed`)===`true`),p=0;a.forEach((t,n)=>{let r=(t.dataset.themes??``).split(` `),i=(!c.length||c.some(e=>r.includes(e)))&&(!d.length||d.includes(t.dataset.kind))&&(!f||t.dataset.note===`1`)&&e.every(e=>s[n].includes(e));t.hidden=!i,l(n,e,i),i&&p++}),o.forEach(e=>{e.hidden=!e.querySelector(`[data-broker]:not([hidden])`)}),r.textContent=e.length||c.length||d.length||f?`${a.length}건 중 ${p}건`:`전체 ${a.length}건`};e.hidden=!1,n.addEventListener(`input`,d),i.forEach(e=>e.addEventListener(`click`,()=>{e.setAttribute(`aria-pressed`,e.getAttribute(`aria-pressed`)===`true`?`false`:`true`),d()})),document.getElementById(`bf-reset`).addEventListener(`click`,()=>{n.value=``,i.forEach(e=>e.setAttribute(`aria-pressed`,`false`)),d(),n.focus()}),d()}</script>
