@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-07T02:30:12+09:00",
+ "updated_kst": "2026-12-07T05:15:10+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -1,
+   "value": -2,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 118
+   "items": 119
   },
   "market": {
    "value": -5,
@@ -19,7 +19,7 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 35,
+    "ai_tech": 32,
     "ai_tech_orgs": 9,
     "market": -50,
     "market_orgs": 1
@@ -112,7 +112,7 @@
    },
    {
     "week": "2026-11-30",
-    "ai_tech": -6,
+    "ai_tech": -7,
     "ai_tech_orgs": 30,
     "market": 1,
     "market_orgs": 25
@@ -153,15 +153,15 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 5
+     "n": 6
     },
     {
      "tag": "경쟁·해자",
-     "n": 2
+     "n": 3
     },
     {
      "tag": "전력·공급 제약",
-     "n": 2
+     "n": 3
     }
    ],
    "optimism": [
@@ -206,6 +206,38 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "gavin-baker-gavin-baker-warns-huawei-may-catch-nvidia-in-ai",
+   "group": "벤처캐피털",
+   "org": "Atreides Management",
+   "person": "Gavin Baker",
+   "kind": "report",
+   "title": "Gavin Baker, Huawei가 AI 하드웨어에서 'Nvidia를 따라잡을 수 있다'고 경고… 중국 매출 손실보다 더 큰 위협",
+   "title_orig": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales",
+   "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-06T17:52:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "경쟁·해자",
+    "정책·지정학",
+    "전력·공급 제약"
+   ],
+   "summary": "Gavin Baker는 Huawei가 미국 연구소들이 진정한 RSI에 도달하기 전에 AI 하드웨어에서 Nvidia를 따라잡을 수 있으며, 그렇게 되면 중국이 AI에서 승리할 것이라고 경고했다. 그는 워싱턴의 대중국 강경파가 만든 더 엄격한 수출 규제가 오히려 Huawei의 추격을 앞당기고 있다고 본다. 다만 Huawei가 Nvidia 1GW급 클러스터에 맞먹으려면 약 10GW의 전력이 필요하다는 약점도 짚었으나, 중국에는 여유 전력이 있다고 했다.",
+   "points": [
+    "12월 5일 X에 올린 글에서 Baker는 미국 연구소들이 진정한 RSI(재귀적 자기개선)에 도달하기 전에 Huawei가 AI 하드웨어에서 Nvidia를 따라잡을 가능성이 점점 커 보이며, 그럴 경우 중국이 AI에서 승리할 것이라고 말했다.",
+    "Baker는 워싱턴의 대중국 강경파를 탓하며, 바이든·트럼프 행정부와 젠슨 황이 지지한 과거의 수출 규제는 Huawei를 늦췄지만 더 엄격해진 새 규제는 오히려 Huawei의 추격을 가속하고 있다고 본다.",
+    "12월 4일 X 답글에서 Baker는 Huawei가 Nvidia의 1GW급 클러스터와 대략 맞먹으려면 10GW의 전력이 필요할 수 있다고 인정하면서도, 중국에는 남아도는 기가와트가 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "goldman-goldman-sachs-sees-s-p-500-earnings-growth-slowi",
    "group": "투자은행",
@@ -11577,41 +11609,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "goldman-the-us-midterms-reshaping-the-stock-market",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "Lou Miller",
-   "kind": "publication",
-   "title": "미국 중간선거가 주식시장을 어떻게 재편할 수 있나",
-   "title_orig": "The US Midterms: Reshaping the Stock Market",
-   "url": "https://www.goldmansachs.com/insights/the-markets",
-   "outlet": "Goldman Sachs The Markets",
-   "published_kst": "2026-11-07T03:34:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "자금 조달·신용",
-    "경쟁·해자",
-    "금리·거시"
-   ],
-   "summary": "Lou Miller는 ROI 우려, 오픈소스 경쟁, 자본시장 제약으로 데이터센터 관련주가 고점 대비 크게 빠졌고 멀티플이 6월의 절반 수준이라 밸류에이션은 더 이상 부담이 아니라고 본다. 성장 둔화 국면에서 비싼 전통 방어주(필수소비재)는 방어적이지 않다고 보고, AI를 제외한 S&P 500을 향후 6개월의 안전한 선택으로 제시한다. 연말에는 완만한 산타 랠리를 예상한다.",
-   "points": [
-    "ROI 우려, 오픈소스 경쟁, 자본시장 제약으로 AI 데이터센터 트레이드의 상방 꼬리가 제거되고 멀티플이 크게 낮아졌다.",
-    "데이터센터 멀티플이 6월의 절반 수준이라 밸류에이션은 더 이상 역풍이 아니며 긍정적 촉매도 남아 있다.",
-    "필수소비재 같은 비싼 방어주는 수익률 면에서 매력이 없으므로 퀄리티·FCF 수익률 등 다른 기준으로 방어주를 찾아야 한다.",
-    "AI를 제외한 S&P 500이 둔화되는 성장 환경에서 향후 6개월간 안전한 트레이드다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기관이 회차 페이지에 낸 공식 대본(PDF) 기준. 화자 이름이 대본에 적혀 있음"
   }
  ]
 }
