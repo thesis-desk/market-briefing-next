@@ -11614,40 +11614,6 @@
     "tier": "standard"
    },
    "note": "웹 페이지 본문 기준. 그림 16개 속 글자는 확인하지 못함"
-  },
-  {
-   "id": "ubs-house-view-daily-chip-rout-tests-ai-investment-c",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron (UBS Chief Investment Office)",
-   "kind": "publication",
-   "title": "House View Daily | 반도체 급락이 AI 투자 논리를 시험하다",
-   "title_orig": "House View Daily | Chip rout tests AI investment case",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261106_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-06T22:40:42+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "정책·지정학",
-    "수요·채택",
-    "전력·공급 제약"
-   ],
-   "summary": "UBS는 데이터센터 비용·속도에 대한 불확실성으로 촉발된 반도체·AI 급락이 펀더멘털 악화가 아니라 위험 축소이며 과도했다고 본다. AI 투자 사이클은 유지되고 기업 이익이 견조해 6~12개월 내 주요 지수 상승 여력이 있다고 보면서, 변동성 확대에 대비해 분산과 단일 종목 쏠림 축소를 권고한다.",
-   "points": [
-    "급락은 데이터센터 구축 비용과 속도에 대한 불확실성 때문이며 전망이 갑자기 나빠진 것이 아니라고 본다.",
-    "미국의 제안된 용량이 UBS 가정치를 크게 웃돌아, 규제는 투자 사이클을 꺾기보다 재배치·연장할 것이라고 본다.",
-    "AI 설비투자가 2026년 1조 달러에서 2028년 1.5조 달러로 늘 것으로 전망한다.",
-    "투자자는 지출 약속보다 수익화·가동률·자금 조달 능력의 증거를 요구하는 쪽으로 옮겨가고 있어 기술주 변동성이 이어질 수 있다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
