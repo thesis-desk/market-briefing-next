@@ -1,7 +1,33 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-06T08:34:40+09:00",
+ "generated_kst": "2026-12-06T14:17:15+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-ai-ai-ai",
+   "type": "article",
+   "title": "식스시그마 : 게이츠 \"안전장치 뗀 오픈 모델 사본이 이미 해킹을 키운다, 고능력 모델은 감시되는 플랫폼에서만 쓰게 해야\"",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Hugging Face",
+     "ticker": null
+    }
+   ],
+   "event": "액시오스 AI+ 서밋 샌프란시스코 대담",
+   "event_date": "2026-12-03",
+   "published_kst": "2026-12-06T14:17:15+09:00",
+   "revised_kst": "2026-12-06T14:17:15+09:00",
+   "revision": 1,
+   "summary": "방향성 경고는 설득력이 있지만 핵심 근거(복사된 중국 모델, 국가 해킹 역량의 역전)는 게이츠의 진술뿐이고 사례·모델명·수치가 없다. 정책 신호나 상장 종목에 대한 수치가 없어 종목 판정은 낮은 확신의 방향 가설에 그친다.",
+   "path": "reports/sixsigma-ai-ai-ai.json"
+  },
   {
    "slug": "boldstart-what-s-in-ai-infra-vc-527",
    "type": "article",
