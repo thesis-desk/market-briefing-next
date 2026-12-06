@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-06T17:29:32+09:00",
+ "updated_kst": "2026-12-07T08:32:25+09:00",
  "trend": {
   "updated_kst": "2026-12-05T17:36:14+09:00",
   "rule": {
@@ -12492,7 +12492,7 @@
   "missing": {}
  },
  "macro": {
-  "updated_kst": "2026-12-06T08:28:24+09:00",
+  "updated_kst": "2026-12-07T08:25:54+09:00",
   "groups": [
    {
     "key": "rates",
@@ -13151,17 +13151,17 @@
     "id": "brent",
     "label": "브렌트유",
     "group": "energy",
-    "value": 91.63,
+    "value": 91.29,
     "unit": "달러",
     "decimals": 1,
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "change": "pct",
     "delta": {
-     "d1": -1.41,
-     "w1": -3.99,
-     "m1": -3.16,
-     "m3": -4.83,
-     "ytd": 50.58
+     "d1": -0.37,
+     "w1": -4.35,
+     "m1": -7.15,
+     "m3": -5.18,
+     "ytd": 50.02
     },
     "range_52w": {
      "low": 58.92,
@@ -13219,7 +13219,7 @@
      95.84,
      92.57,
      95.44,
-     91.63
+     91.29
     ],
     "home": true,
     "source": {
@@ -13232,17 +13232,17 @@
     "id": "wti",
     "label": "WTI",
     "group": "energy",
-    "value": 83.15,
+    "value": 82.91,
     "unit": "달러",
     "decimals": 1,
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "change": "pct",
     "delta": {
-     "d1": -1.43,
-     "w1": 0.08,
-     "m1": -5.64,
-     "m3": -9.11,
-     "ytd": 44.81
+     "d1": -0.29,
+     "w1": -0.2,
+     "m1": -8.72,
+     "m3": -9.37,
+     "ytd": 44.39
     },
     "range_52w": {
      "low": 55.27,
@@ -13300,7 +13300,7 @@
      88.56,
      83.98,
      83.08,
-     83.15
+     82.91
     ],
     "home": false,
     "source": {
@@ -13313,17 +13313,17 @@
     "id": "gasoline-futures",
     "label": "휘발유 선물(RBOB)",
     "group": "energy",
-    "value": 2.4644,
+    "value": 2.4588,
     "unit": "달러/갤런",
     "decimals": 2,
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "change": "pct",
     "delta": {
-     "d1": -1.93,
-     "w1": 0.84,
-     "m1": -9.68,
-     "m3": -23.34,
-     "ytd": 44.51
+     "d1": -0.23,
+     "w1": 0.61,
+     "m1": -11.45,
+     "m3": -23.51,
+     "ytd": 44.18
     },
     "range_52w": {
      "low": 1.6809,
@@ -13381,7 +13381,7 @@
      2.6214,
      2.5027,
      2.4439,
-     2.4644
+     2.4588
     ],
     "home": false,
     "source": {
@@ -13394,17 +13394,17 @@
     "id": "diesel-futures",
     "label": "경유 선물(ULSD)",
     "group": "energy",
-    "value": 3.46,
+    "value": 3.4541,
     "unit": "달러/갤런",
     "decimals": 2,
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "change": "pct",
     "delta": {
-     "d1": -3.62,
-     "w1": -6.85,
-     "m1": -17.73,
-     "m3": -23.79,
-     "ytd": 63.16
+     "d1": -0.17,
+     "w1": -7.01,
+     "m1": -20.26,
+     "m3": -23.92,
+     "ytd": 62.88
     },
     "range_52w": {
      "low": 2.0567,
@@ -13462,7 +13462,7 @@
      4.2585,
      3.9216,
      3.7145,
-     3.46
+     3.4541
     ],
     "home": false,
     "source": {
@@ -13475,15 +13475,15 @@
     "id": "crack-321",
     "label": "3-2-1 정제마진",
     "group": "energy",
-    "value": 34.293,
+    "value": 34.294,
     "unit": "달러/배럴",
     "decimals": 1,
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "change": "pt",
     "delta": {
-     "d1": -1.97,
+     "d1": 0,
      "w1": -3.06,
-     "m1": -12.86,
+     "m1": -13.27,
      "m3": -27.8,
      "ytd": 14.27
     },
@@ -13543,7 +13543,7 @@
      44.458,
      40.998,
      37.352,
-     34.293
+     34.294
     ],
     "home": false,
     "source": {
@@ -13663,7 +13663,6 @@
      "high": 4.1666
     },
     "weekly": [
-     2.6964,
      2.6533,
      2.3912,
      2.434,
@@ -13704,7 +13703,6 @@
      "high": 2.8229
     },
     "weekly": [
-     2.599,
      2.6465,
      2.512,
      2.4725,
@@ -13745,7 +13743,6 @@
      "high": 3.7464
     },
     "weekly": [
-     1.6393,
      1.7007,
      3.0168,
      2.8644,
@@ -13786,7 +13783,6 @@
      "high": 3.3539
     },
     "weekly": [
-     3.0254,
      3.1541,
      3.0241,
      2.9575,
@@ -13823,11 +13819,10 @@
      "ytd": 0.39
     },
     "range_52w": {
-     "low": 2.7212,
+     "low": 2.872,
      "high": 3.2611
     },
     "weekly": [
-     2.7212,
      2.872,
      2.938,
      2.9592,
@@ -14073,7 +14068,6 @@
      "high": 21.4
     },
     "weekly": [
-     4.1,
      -1.7,
      16,
      -15.6,
@@ -14116,7 +14110,6 @@
      "high": 3.7265
     },
     "weekly": [
-     3.9326,
      3.7265,
      3.6551,
      3.7006,
@@ -29881,7 +29874,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-06T17:29:32+09:00",
+  "updated_kst": "2026-12-07T08:32:25+09:00",
   "as_of": "2026-12-04",
   "sectors": [
    {
@@ -29985,7 +29978,7 @@
     "ticker": "MSFT",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 450,
      "date": "2026-12-04",
@@ -30194,6 +30187,10 @@
      [
       "2026-12-06",
       20.6
+     ],
+     [
+      "2026-12-07",
+      20.6
      ]
     ],
     "missing": {}
@@ -30204,7 +30201,7 @@
     "ticker": "AMZN",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 254.520004,
      "date": "2026-12-04",
@@ -30413,6 +30410,10 @@
      [
       "2026-12-06",
       23.5
+     ],
+     [
+      "2026-12-07",
+      23.5
      ]
     ],
     "missing": {}
@@ -30423,7 +30424,7 @@
     "ticker": "GOOGL",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 285.390015,
      "date": "2026-12-04",
@@ -30632,6 +30633,10 @@
      [
       "2026-12-06",
       18.7
+     ],
+     [
+      "2026-12-07",
+      18.7
      ]
     ],
     "missing": {}
@@ -30642,7 +30647,7 @@
     "ticker": "META",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 625.700012,
      "date": "2026-12-04",
@@ -30851,6 +30856,10 @@
      [
       "2026-12-06",
       18.7
+     ],
+     [
+      "2026-12-07",
+      18.7
      ]
     ],
     "missing": {}
@@ -30861,7 +30870,7 @@
     "ticker": "AAPL",
     "sector": "staples",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 345.869995,
      "date": "2026-12-04",
@@ -31070,6 +31079,10 @@
      [
       "2026-12-06",
       35.8
+     ],
+     [
+      "2026-12-07",
+      35.8
      ]
     ],
     "missing": {}
@@ -31080,7 +31093,7 @@
     "ticker": "ORCL",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 97.519997,
      "date": "2026-12-04",
@@ -31293,6 +31306,10 @@
      [
       "2026-12-06",
       10.1
+     ],
+     [
+      "2026-12-07",
+      10.1
      ]
     ],
     "missing": {}
@@ -31303,7 +31320,7 @@
     "ticker": "CRWV",
     "sector": "neocloud",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 47.939999,
      "date": "2026-12-04",
@@ -31424,7 +31441,7 @@
     "ticker": "SPCX",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 132.009995,
      "date": "2026-12-04",
@@ -31607,6 +31624,10 @@
      [
       "2026-12-06",
       32.6
+     ],
+     [
+      "2026-12-07",
+      32.6
      ]
     ],
     "missing": {}
@@ -31617,7 +31638,7 @@
     "ticker": "ANT",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 126,
      "date": "2026-12-04",
@@ -31701,6 +31722,10 @@
      [
       "2026-12-06",
       248.3
+     ],
+     [
+      "2026-12-07",
+      248.3
      ]
     ],
     "missing": {
@@ -31713,7 +31738,7 @@
     "ticker": "NBIS",
     "sector": "neocloud",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 101.650002,
      "date": "2026-12-04",
@@ -31834,7 +31859,7 @@
     "ticker": "IREN",
     "sector": "neocloud",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 14.48,
      "date": "2026-12-04",
@@ -31955,7 +31980,7 @@
     "ticker": "DOCN",
     "sector": "neocloud",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 80.879997,
      "date": "2026-12-04",
@@ -32112,6 +32137,10 @@
      [
       "2026-12-06",
       41.6
+     ],
+     [
+      "2026-12-07",
+      41.6
      ]
     ],
     "missing": {}
@@ -32122,7 +32151,7 @@
     "ticker": "9984.T",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 3169,
      "date": "2026-12-04",
@@ -32311,6 +32340,10 @@
      [
       "2026-12-06",
       265.4
+     ],
+     [
+      "2026-12-07",
+      265.4
      ]
     ],
     "missing": {}
@@ -32321,7 +32354,7 @@
     "ticker": "035420.KS",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 162200,
      "date": "2026-12-04",
@@ -32530,6 +32563,10 @@
      [
       "2026-12-06",
       12.5
+     ],
+     [
+      "2026-12-07",
+      12.5
      ]
     ],
     "missing": {}
@@ -32540,7 +32577,7 @@
     "ticker": "BABA",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 85.379997,
      "date": "2026-12-04",
@@ -32586,8 +32623,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 157.43767,
-     "upside": 84.4
+     "mean": 157.78072,
+     "upside": 84.8
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -32660,7 +32697,7 @@
     "ticker": "0700.HK",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 334.399994,
      "date": "2026-12-04",
@@ -32780,7 +32817,7 @@
     "ticker": "BIDU",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 62.470001,
      "date": "2026-12-04",
@@ -32826,8 +32863,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 117.207695,
-     "upside": 87.62
+     "mean": 117.46308,
+     "upside": 88.03
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -32900,7 +32937,7 @@
     "ticker": "JD",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 25.139999,
      "date": "2026-12-04",
@@ -32946,8 +32983,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 36.760044,
-     "upside": 46.22
+     "mean": 36.84014,
+     "upside": 46.54
     },
     "next_earnings": {
      "date": "2027-03-04",
@@ -33020,7 +33057,7 @@
     "ticker": "PDD",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 83.940002,
      "date": "2026-12-04",
@@ -33066,8 +33103,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 113.66112,
-     "upside": 35.41
+     "mean": 113.909164,
+     "upside": 35.7
     },
     "next_earnings": {
      "date": "2027-03-25",
@@ -33140,7 +33177,7 @@
     "ticker": "NVDA",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 138.809998,
      "date": "2026-12-04",
@@ -33341,6 +33378,10 @@
      [
       "2026-12-06",
       8.9
+     ],
+     [
+      "2026-12-07",
+      8.9
      ]
     ],
     "missing": {}
@@ -33351,7 +33392,7 @@
     "ticker": "AMD",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 451.140015,
      "date": "2026-12-04",
@@ -33564,6 +33605,10 @@
      [
       "2026-12-06",
       26.5
+     ],
+     [
+      "2026-12-07",
+      26.5
      ]
     ],
     "missing": {}
@@ -33574,7 +33619,7 @@
     "ticker": "AVGO",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 317.179993,
      "date": "2026-12-04",
@@ -33783,6 +33828,10 @@
      [
       "2026-12-06",
       16.5
+     ],
+     [
+      "2026-12-07",
+      16.5
      ]
     ],
     "missing": {}
@@ -33793,7 +33842,7 @@
     "ticker": "005930.KS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 188800,
      "date": "2026-12-04",
@@ -34006,6 +34055,10 @@
      [
       "2026-12-06",
       2.5
+     ],
+     [
+      "2026-12-07",
+      2.5
      ]
     ],
     "missing": {}
@@ -34016,7 +34069,7 @@
     "ticker": "000660.KS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 1253000,
      "date": "2026-12-04",
@@ -34229,6 +34282,10 @@
      [
       "2026-12-06",
       2.4
+     ],
+     [
+      "2026-12-07",
+      2.4
      ]
     ],
     "missing": {}
@@ -34239,7 +34296,7 @@
     "ticker": "MU",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 727.080017,
      "date": "2026-12-04",
@@ -34444,6 +34501,10 @@
      [
       "2026-12-06",
       4
+     ],
+     [
+      "2026-12-07",
+      4
      ]
     ],
     "missing": {}
@@ -34454,7 +34515,7 @@
     "ticker": "TSM",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 358.410004,
      "date": "2026-12-04",
@@ -34663,6 +34724,10 @@
      [
       "2026-12-06",
       15.6
+     ],
+     [
+      "2026-12-07",
+      15.6
      ]
     ],
     "missing": {}
@@ -34673,7 +34738,7 @@
     "ticker": "0981.HK",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 50.849998,
      "date": "2026-12-04",
@@ -34719,8 +34784,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 90.34751,
-     "upside": 77.67
+     "mean": 90.32814,
+     "upside": 77.64
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -34793,7 +34858,7 @@
     "ticker": "1347.HK",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 76,
      "date": "2026-12-04",
@@ -34839,8 +34904,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 129.57182,
-     "upside": 70.49
+     "mean": 129.54405,
+     "upside": 70.45
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -34913,7 +34978,7 @@
     "ticker": "688825.SS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 39.299999,
      "date": "2026-12-04",
@@ -35053,6 +35118,10 @@
      [
       "2026-12-06",
       8.3
+     ],
+     [
+      "2026-12-07",
+      8.3
      ]
     ],
     "missing": {}
@@ -35063,7 +35132,7 @@
     "ticker": "BE",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 215.509995,
      "date": "2026-12-04",
@@ -35272,6 +35341,10 @@
      [
       "2026-12-06",
       41.2
+     ],
+     [
+      "2026-12-07",
+      41.2
      ]
     ],
     "missing": {}
@@ -35282,7 +35355,7 @@
     "ticker": "VRT",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 191.539993,
      "date": "2026-12-04",
@@ -35491,6 +35564,10 @@
      [
       "2026-12-06",
       19.7
+     ],
+     [
+      "2026-12-07",
+      19.7
      ]
     ],
     "missing": {}
@@ -35501,7 +35578,7 @@
     "ticker": "298040.KS",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 2167000,
      "date": "2026-12-04",
@@ -35706,6 +35783,10 @@
      [
       "2026-12-06",
       18.7
+     ],
+     [
+      "2026-12-07",
+      18.7
      ]
     ],
     "missing": {}
@@ -35716,7 +35797,7 @@
     "ticker": "MRVL",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 151.910004,
      "date": "2026-12-04",
@@ -35921,6 +36002,10 @@
      [
       "2026-12-06",
       19.1
+     ],
+     [
+      "2026-12-07",
+      19.1
      ]
     ],
     "missing": {}
@@ -35931,7 +36016,7 @@
     "ticker": "INTC",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 58.509998,
      "date": "2026-12-04",
@@ -36136,6 +36221,10 @@
      [
       "2026-12-06",
       33.1
+     ],
+     [
+      "2026-12-07",
+      33.1
      ]
     ],
     "missing": {}
@@ -36146,7 +36235,7 @@
     "ticker": "ASML",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 1323.349976,
      "date": "2026-12-04",
@@ -36192,8 +36281,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 2071.855,
-     "upside": 56.56
+     "mean": 2070.958,
+     "upside": 56.49
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -36266,7 +36355,7 @@
     "ticker": "ASM.AS",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 633,
      "date": "2026-12-04",
@@ -36471,6 +36560,10 @@
      [
       "2026-12-06",
       18.7
+     ],
+     [
+      "2026-12-07",
+      18.7
      ]
     ],
     "missing": {}
@@ -36481,7 +36574,7 @@
     "ticker": "KLAC",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 145.649994,
      "date": "2026-12-04",
@@ -36686,6 +36779,10 @@
      [
       "2026-12-06",
       22.9
+     ],
+     [
+      "2026-12-07",
+      22.9
      ]
     ],
     "missing": {}
@@ -36696,7 +36793,7 @@
     "ticker": "AMAT",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 321.600006,
      "date": "2026-12-04",
@@ -36901,6 +36998,10 @@
      [
       "2026-12-06",
       16.2
+     ],
+     [
+      "2026-12-07",
+      16.2
      ]
     ],
     "missing": {}
@@ -36911,7 +37012,7 @@
     "ticker": "8035.T",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 8536,
      "date": "2026-12-04",
@@ -37116,6 +37217,10 @@
      [
       "2026-12-06",
       17.4
+     ],
+     [
+      "2026-12-07",
+      17.4
      ]
     ],
     "missing": {}
@@ -37126,7 +37231,7 @@
     "ticker": "LRCX",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 196.5,
      "date": "2026-12-04",
@@ -37331,6 +37436,10 @@
      [
       "2026-12-06",
       18.2
+     ],
+     [
+      "2026-12-07",
+      18.2
      ]
     ],
     "missing": {}
@@ -37341,7 +37450,7 @@
     "ticker": "285A.T",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 9743,
      "date": "2026-12-04",
@@ -37546,6 +37655,10 @@
      [
       "2026-12-06",
       2.2
+     ],
+     [
+      "2026-12-07",
+      2.2
      ]
     ],
     "missing": {}
@@ -37556,7 +37669,7 @@
     "ticker": "SNDK",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 102.459999,
      "date": "2026-12-04",
@@ -37761,6 +37874,10 @@
      [
       "2026-12-06",
       3.3
+     ],
+     [
+      "2026-12-07",
+      3.3
      ]
     ],
     "missing": {}
@@ -37771,7 +37888,7 @@
     "ticker": "LITE",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 577.869995,
      "date": "2026-12-04",
@@ -37972,6 +38089,10 @@
      [
       "2026-12-06",
       18.3
+     ],
+     [
+      "2026-12-07",
+      18.3
      ]
     ],
     "missing": {}
@@ -37982,7 +38103,7 @@
     "ticker": "009150.KS",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 965000,
      "date": "2026-12-04",
@@ -38187,6 +38308,10 @@
      [
       "2026-12-06",
       19.8
+     ],
+     [
+      "2026-12-07",
+      19.8
      ]
     ],
     "missing": {}
@@ -38197,7 +38322,7 @@
     "ticker": "007660.KS",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 76800,
      "date": "2026-12-04",
@@ -38394,6 +38519,10 @@
      [
       "2026-12-06",
       12.8
+     ],
+     [
+      "2026-12-07",
+      12.8
      ]
     ],
     "missing": {}
@@ -38404,7 +38533,7 @@
     "ticker": "GEV",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 785.169983,
      "date": "2026-12-04",
@@ -38609,6 +38738,10 @@
      [
       "2026-12-06",
       29.5
+     ],
+     [
+      "2026-12-07",
+      29.5
      ]
     ],
     "missing": {}
@@ -38619,7 +38752,7 @@
     "ticker": "PWR",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 654.849976,
      "date": "2026-12-04",
@@ -38824,6 +38957,10 @@
      [
       "2026-12-06",
       30.5
+     ],
+     [
+      "2026-12-07",
+      30.5
      ]
     ],
     "missing": {}
@@ -38834,7 +38971,7 @@
     "ticker": "CCJ",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 66.050003,
      "date": "2026-12-04",
@@ -38880,8 +39017,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 114.14821,
-     "upside": 72.82
+     "mean": 114.20839,
+     "upside": 72.91
     },
     "next_earnings": {
      "date": "2027-02-12",
@@ -38954,7 +39091,7 @@
     "ticker": "CEG",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 248.050003,
      "date": "2026-12-04",
@@ -39159,6 +39296,10 @@
      [
       "2026-12-06",
       18.6
+     ],
+     [
+      "2026-12-07",
+      18.6
      ]
     ],
     "missing": {}
@@ -39169,7 +39310,7 @@
     "ticker": "VST",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 129.050003,
      "date": "2026-12-04",
@@ -39374,6 +39515,10 @@
      [
       "2026-12-06",
       12.6
+     ],
+     [
+      "2026-12-07",
+      12.6
      ]
     ],
     "missing": {}
@@ -39384,7 +39529,7 @@
     "ticker": "TLN",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 380.779999,
      "date": "2026-12-04",
@@ -39589,6 +39734,10 @@
      [
       "2026-12-06",
       12
+     ],
+     [
+      "2026-12-07",
+      12
      ]
     ],
     "missing": {}
@@ -39599,7 +39748,7 @@
     "ticker": "ETN",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 342.779999,
      "date": "2026-12-04",
@@ -39804,6 +39953,10 @@
      [
       "2026-12-06",
       21
+     ],
+     [
+      "2026-12-07",
+      21
      ]
     ],
     "missing": {}
@@ -39814,7 +39967,7 @@
     "ticker": "OKLO",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 19.76,
      "date": "2026-12-04",
@@ -39935,7 +40088,7 @@
     "ticker": "DELL",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 355.170013,
      "date": "2026-12-04",
@@ -40140,6 +40293,10 @@
      [
       "2026-12-06",
       11.7
+     ],
+     [
+      "2026-12-07",
+      11.7
      ]
     ],
     "missing": {}
@@ -40150,7 +40307,7 @@
     "ticker": "HPE",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 46.220001,
      "date": "2026-12-04",
@@ -40355,6 +40512,10 @@
      [
       "2026-12-06",
       8.7
+     ],
+     [
+      "2026-12-07",
+      8.7
      ]
     ],
     "missing": {}
@@ -40365,7 +40526,7 @@
     "ticker": "SMCI",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 24.530001,
      "date": "2026-12-04",
@@ -40570,6 +40731,10 @@
      [
       "2026-12-06",
       3.7
+     ],
+     [
+      "2026-12-07",
+      3.7
      ]
     ],
     "missing": {}
@@ -40580,7 +40745,7 @@
     "ticker": "2382.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 270,
      "date": "2026-12-04",
@@ -40785,6 +40950,10 @@
      [
       "2026-12-06",
       8.6
+     ],
+     [
+      "2026-12-07",
+      8.6
      ]
     ],
     "missing": {}
@@ -40795,7 +40964,7 @@
     "ticker": "2317.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 223,
      "date": "2026-12-04",
@@ -41000,6 +41169,10 @@
      [
       "2026-12-06",
       9.3
+     ],
+     [
+      "2026-12-07",
+      9.3
      ]
     ],
     "missing": {}
@@ -41010,7 +41183,7 @@
     "ticker": "6669.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 1550,
      "date": "2026-12-04",
@@ -41215,6 +41388,10 @@
      [
       "2026-12-06",
       8.1
+     ],
+     [
+      "2026-12-07",
+      8.1
      ]
     ],
     "missing": {}
@@ -41225,7 +41402,7 @@
     "ticker": "3231.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 164,
      "date": "2026-12-04",
@@ -41426,6 +41603,10 @@
      [
       "2026-12-06",
       5.9
+     ],
+     [
+      "2026-12-07",
+      5.9
      ]
     ],
     "missing": {}
@@ -41436,7 +41617,7 @@
     "ticker": "CLS",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 205.100006,
      "date": "2026-12-04",
@@ -41641,6 +41822,10 @@
      [
       "2026-12-06",
       9.8
+     ],
+     [
+      "2026-12-07",
+      9.8
      ]
     ],
     "missing": {}
@@ -41651,7 +41836,7 @@
     "ticker": "CSCO",
     "sector": "server",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 109.459999,
      "date": "2026-12-04",
@@ -41852,6 +42037,10 @@
      [
       "2026-12-06",
       19.3
+     ],
+     [
+      "2026-12-07",
+      19.3
      ]
     ],
     "missing": {}
@@ -41862,7 +42051,7 @@
     "ticker": "ANET",
     "sector": "server",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 196.050003,
      "date": "2026-12-04",
@@ -42063,6 +42252,10 @@
      [
       "2026-12-06",
       33.1
+     ],
+     [
+      "2026-12-07",
+      33.1
      ]
     ],
     "missing": {}
@@ -42073,7 +42266,7 @@
     "ticker": "ACN",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 256.630005,
      "date": "2026-12-04",
@@ -42278,6 +42471,10 @@
      [
       "2026-12-06",
       17.1
+     ],
+     [
+      "2026-12-07",
+      17.1
      ]
     ],
     "missing": {}
@@ -42288,7 +42485,7 @@
     "ticker": "IBM",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 270.609985,
      "date": "2026-12-04",
@@ -42493,6 +42690,10 @@
      [
       "2026-12-06",
       20.5
+     ],
+     [
+      "2026-12-07",
+      20.5
      ]
     ],
     "missing": {}
@@ -42503,7 +42704,7 @@
     "ticker": "CTSH",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 66.019997,
      "date": "2026-12-04",
@@ -42708,6 +42909,10 @@
      [
       "2026-12-06",
       10.6
+     ],
+     [
+      "2026-12-07",
+      10.6
      ]
     ],
     "missing": {}
@@ -42718,7 +42923,7 @@
     "ticker": "CAP.PA",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 127.849998,
      "date": "2026-12-04",
@@ -42923,6 +43128,10 @@
      [
       "2026-12-06",
       11.8
+     ],
+     [
+      "2026-12-07",
+      11.8
      ]
     ],
     "missing": {}
@@ -42933,7 +43142,7 @@
     "ticker": "INFY",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 12.95,
      "date": "2026-12-04",
@@ -43138,6 +43347,10 @@
      [
       "2026-12-06",
       15.6
+     ],
+     [
+      "2026-12-07",
+      15.6
      ]
     ],
     "missing": {}
@@ -43148,7 +43361,7 @@
     "ticker": "TCS.NS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 2546,
      "date": "2026-12-04",
@@ -43353,6 +43566,10 @@
      [
       "2026-12-06",
       16.1
+     ],
+     [
+      "2026-12-07",
+      16.1
      ]
     ],
     "missing": {}
@@ -43363,7 +43580,7 @@
     "ticker": "018260.KS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 238000,
      "date": "2026-12-04",
@@ -43572,6 +43789,10 @@
      [
       "2026-12-06",
       21.3
+     ],
+     [
+      "2026-12-07",
+      21.3
      ]
     ],
     "missing": {}
@@ -43582,7 +43803,7 @@
     "ticker": "181710.KS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 63600,
      "date": "2026-12-04",
@@ -43787,6 +44008,10 @@
      [
       "2026-12-06",
       13.7
+     ],
+     [
+      "2026-12-07",
+      13.7
      ]
     ],
     "missing": {}
@@ -43797,7 +44022,7 @@
     "ticker": "PLTR",
     "sector": "it_services",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 177.919998,
      "date": "2026-12-04",
@@ -43998,6 +44223,10 @@
      [
       "2026-12-06",
       71.1
+     ],
+     [
+      "2026-12-07",
+      71.1
      ]
     ],
     "missing": {}
@@ -44008,7 +44237,7 @@
     "ticker": "APP",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 387.48999,
      "date": "2026-12-04",
@@ -44161,6 +44390,10 @@
      [
       "2026-12-06",
       19
+     ],
+     [
+      "2026-12-07",
+      19
      ]
     ],
     "missing": {}
@@ -44171,7 +44404,7 @@
     "ticker": "SHOP",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 141.669998,
      "date": "2026-12-04",
@@ -44324,6 +44557,10 @@
      [
       "2026-12-06",
       58.5
+     ],
+     [
+      "2026-12-07",
+      58.5
      ]
     ],
     "missing": {}
@@ -44334,7 +44571,7 @@
     "ticker": "U",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 50.02,
      "date": "2026-12-04",
@@ -44487,6 +44724,10 @@
      [
       "2026-12-06",
       19.8
+     ],
+     [
+      "2026-12-07",
+      19.8
      ]
     ],
     "missing": {}
@@ -44497,7 +44738,7 @@
     "ticker": "PINS",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 20.84,
      "date": "2026-12-04",
@@ -44650,6 +44891,10 @@
      [
       "2026-12-06",
       9.3
+     ],
+     [
+      "2026-12-07",
+      9.3
      ]
     ],
     "missing": {}
@@ -44660,7 +44905,7 @@
     "ticker": "DUOL",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 161.300003,
      "date": "2026-12-04",
@@ -44813,6 +45058,10 @@
      [
       "2026-12-06",
       21.1
+     ],
+     [
+      "2026-12-07",
+      21.1
      ]
     ],
     "missing": {}
@@ -44823,7 +45072,7 @@
     "ticker": "KLAR",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 14.22,
      "date": "2026-12-04",
@@ -44976,6 +45225,10 @@
      [
       "2026-12-06",
       31.8
+     ],
+     [
+      "2026-12-07",
+      31.8
      ]
     ],
     "missing": {}
@@ -44986,7 +45239,7 @@
     "ticker": "UPST",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 17.014999,
      "date": "2026-12-04",
@@ -45139,6 +45392,10 @@
      [
       "2026-12-06",
       6
+     ],
+     [
+      "2026-12-07",
+      6
      ]
     ],
     "missing": {}
@@ -45149,7 +45406,7 @@
     "ticker": "SPOT",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 630.52002,
      "date": "2026-12-04",
@@ -45195,8 +45452,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 635.54486,
-     "upside": 0.8
+     "mean": 635.2009,
+     "upside": 0.74
     },
     "next_earnings": {
      "date": "2027-02-09",
@@ -45269,7 +45526,7 @@
     "ticker": "CHRW",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 147.100006,
      "date": "2026-12-04",
@@ -45422,6 +45679,10 @@
      [
       "2026-12-06",
       19.9
+     ],
+     [
+      "2026-12-07",
+      19.9
      ]
     ],
     "missing": {}
@@ -45432,7 +45693,7 @@
     "ticker": "JPM",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 317.850006,
      "date": "2026-12-04",
@@ -45585,6 +45846,10 @@
      [
       "2026-12-06",
       12.4
+     ],
+     [
+      "2026-12-07",
+      12.4
      ]
     ],
     "missing": {}
@@ -45595,7 +45860,7 @@
     "ticker": "259960.KS",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 193900,
      "date": "2026-12-04",
@@ -45724,6 +45989,10 @@
      [
       "2026-12-06",
       9.1
+     ],
+     [
+      "2026-12-07",
+      9.1
      ]
     ],
     "missing": {}
@@ -45734,7 +46003,7 @@
     "ticker": "017670.KS",
     "sector": "telecom",
     "watch": false,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 70200,
      "date": "2026-12-04",
@@ -45943,6 +46212,10 @@
      [
       "2026-12-06",
       10.6
+     ],
+     [
+      "2026-12-07",
+      10.6
      ]
     ],
     "missing": {}
@@ -45953,7 +46226,7 @@
     "ticker": "2454.TW",
     "sector": "extra",
     "watch": true,
-    "snapshot_date": "2026-12-06",
+    "snapshot_date": "2026-12-07",
     "price": {
      "close": 3850,
      "date": "2026-12-04",
@@ -46153,6 +46426,10 @@
      ],
      [
       "2026-12-06",
+      25.8
+     ],
+     [
+      "2026-12-07",
       25.8
      ]
     ],
