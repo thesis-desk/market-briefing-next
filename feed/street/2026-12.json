@@ -1,8 +1,41 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-08T02:33:33+09:00",
+ "updated_kst": "2026-12-08T05:19:03+09:00",
  "items": [
+  {
+   "id": "goldman-hyperscalers-offer-defensive-play-goldman-sachs",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "publication",
+   "title": "Goldman Sachs, 하이퍼스케일러는 방어적 투자처 제공",
+   "title_orig": "Hyperscalers Offer Defensive Play, Goldman Sachs Says",
+   "url": "https://www.youtube.com/watch?v=yVCB1oTVuQ0",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-08T03:49:37+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "올해 지역·섹터·팩터 분산 테마가 잘 맞았다고 보며, 빅테크 주가가 디레이팅되어 성장주에 다시 가치가 생기고 있다고 말한다. 하이퍼스케일러는 재무구조가 튼튼하고 밸류에이션이 매력적이어서 상대적으로 방어적이라고 본다. 다만 이들이 투자를 줄이면 데이터센터·칩·메모리 등 생태계 전반에 연쇄 충격이 간다고 지적한다.",
+   "points": [
+    "빅테크 디레이팅으로 성장주에 다시 투자 기회가 생기고 있다.",
+    "하이퍼스케일러는 밸류에이션이 미국 시장 평균 수준으로 내려와 상대적으로 방어적이고 매력적이다.",
+    "하이퍼스케일러는 재무구조가 강해 지출을 줄이면 현금흐름을 쉽게 흑자로 되돌릴 수 있다.",
+    "하이퍼스케일러가 지출을 줄이면 AI 생태계 전체에 연쇄 효과가 나타난다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "jpmorgan-2027-market-outlook-resilient-markets-evolving-r",
    "group": "투자은행",

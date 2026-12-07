@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-08T02:33:33+09:00",
+ "updated_kst": "2026-12-08T05:19:03+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 0,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 123
+   "items": 124
   },
   "market": {
    "value": -2,
@@ -119,7 +119,7 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": 0,
+    "ai_tech": 3,
     "ai_tech_orgs": 10,
     "market": 43,
     "market_orgs": 7
@@ -167,15 +167,15 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 38
+     "n": 39
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 27
     },
     {
      "tag": "밸류에이션",
-     "n": 19
+     "n": 20
     },
     {
      "tag": "경쟁·해자",
@@ -206,6 +206,39 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "goldman-hyperscalers-offer-defensive-play-goldman-sachs",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "publication",
+   "title": "Goldman Sachs, 하이퍼스케일러는 방어적 투자처 제공",
+   "title_orig": "Hyperscalers Offer Defensive Play, Goldman Sachs Says",
+   "url": "https://www.youtube.com/watch?v=yVCB1oTVuQ0",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-08T03:49:37+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "올해 지역·섹터·팩터 분산 테마가 잘 맞았다고 보며, 빅테크 주가가 디레이팅되어 성장주에 다시 가치가 생기고 있다고 말한다. 하이퍼스케일러는 재무구조가 튼튼하고 밸류에이션이 매력적이어서 상대적으로 방어적이라고 본다. 다만 이들이 투자를 줄이면 데이터센터·칩·메모리 등 생태계 전반에 연쇄 충격이 간다고 지적한다.",
+   "points": [
+    "빅테크 디레이팅으로 성장주에 다시 투자 기회가 생기고 있다.",
+    "하이퍼스케일러는 밸류에이션이 미국 시장 평균 수준으로 내려와 상대적으로 방어적이고 매력적이다.",
+    "하이퍼스케일러는 재무구조가 강해 지출을 줄이면 현금흐름을 쉽게 흑자로 되돌릴 수 있다.",
+    "하이퍼스케일러가 지출을 줄이면 AI 생태계 전체에 연쇄 효과가 나타난다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "jpmorgan-2027-market-outlook-resilient-markets-evolving-r",
    "group": "투자은행",
@@ -11759,49 +11792,6 @@
     "신임 주지사들이 이런 프로젝트를 승인하기 전에 더 구체적인 경제적 혜택을 요구할 것으로 예상하며, 이로 인해 새 데이터센터 건설 속도가 느려질 수 있고 AI 업계 내 승자와 패자가 크게 달라질 수 있다고 본다.",
     "컴퓨팅을 실제로 만들어낼 수 있는 자산의 양이 제한되면 선두 AI 기업들이 더 많은 비용을 내야 할 것이라고 말했다.",
     "구글 같은 하이퍼스케일러가 곧 가동될 컴퓨팅 용량을 외부 고객에게 내놓지 않고 Gemini에 더 투입하면, Gemini가 파운데이션 모델들 대비 품질 면에서 따라잡을 수 있게 된다고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "bofa-bofa-tells-tech-investors-to-buy-bonds-not-stock",
-   "group": "투자은행",
-   "org": "Bank of America",
-   "person": null,
-   "kind": "report",
-   "title": "BofA, 중간선거 충격 이후 기술 투자자에게 주식 대신 채권 매수 권고",
-   "title_orig": "BofA Tells Tech Investors to Buy Bonds, Not Stocks, After Midterm Shakeout",
-   "url": "https://finance.biggo.com/news/11f909ea-7c50-492e-8f1c-4184885518e1",
-   "outlet": "finance.biggo",
-   "published_kst": "2026-11-08T03:05:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "쏠림",
-    "투자 회수",
-    "금리·거시",
-    "정책·지정학"
-   ],
-   "summary": "BofA의 마이클 하트넷 최고투자전략가는 선거 이후 기술주보다 기술 기업 채권을 선호한다고 밝혔다. 소비재 필수소비재 우위, 소형주 선호, 'AI 주식 쏠림의 정점' 가능성을 제기했고, 데이터센터 지출 전망(2028년까지 2조 1천억 달러)이 지나치게 낙관적인지 의문을 제기했다. 10년물 금리 4.5% 미만, 유가 80달러 미만이면 기술주가 회복할 길이 있다고 봤으나 AI 호황이 끝난다고는 보지 않는다.",
-   "points": [
-    "BofA의 최고투자전략가 마이클 하트넷은 선거 이후 리서치에서 이제 '기술주보다 기술 채권'을 선호한다고 말했다.",
-    "BofA는 에너지 업종(XLE)보다 필수소비재(XLP)를 선호하고, 지수 수익률을 지배해 온 초대형주보다 소형주를 선호한다.",
-    "전략가들은 'AI 주식 집중도의 정점(peak AI equity concentration)' 가능성을 제기했다. S&P 500에서 비중이 과도하게 큰 소수 기업이 더는 이 테마를 보유하는 가장 안전한 방법이 아닐 수 있다는 경고다.",
-    "BofA는 텍사스가 2028년까지 아직 착공하지 않은 미국 내 계획 데이터센터 용량의 약 30%를 차지한다고 추정한다.",
-    "BofA는 2028년까지 전 세계 데이터센터 지출이 2조 1천억 달러에 이를 것이라는 자체 전망이 지나치게 낙관적인지 의문을 제기하고 있다.",
-    "하트넷은 지켜볼 세 가지 신호로 중앙은행의 금리 인상 중단, 10년물 국채 수익률 4.5% 미만 하락, 유가 배럴당 80달러 미만 하락을 짚었다.",
-    "BofA의 메시지는 선거가 AI 트레이드가 가격에 반영하지 않았던 규제 변수를 끌어들였다는 것이다. 세금과 더 엄격한 기업 규제가 기업 이익을 짓누르고 확장 비용을 높일 것으로 예상하지만, AI 호황이 끝난다고는 보지 않으며 금리 전망이 분명해질 때까지 투자자들이 기술주에서 일부 자금을 옮길 것으로 예상한다."
-   ],
-   "evidence": [
-    {
-     "ko": "전략가들은 'AI 주식 집중도의 정점(peak AI equity concentration)' 가능성을 제기했다. S&P 500에서 비중이 과도하게 큰 소수 기업이 더는 이 테마를 보유하는 가장 안전한 방법이 아닐 수 있다는 경고다.",
-     "orig": "Strategists also raised the prospect of \"peak AI equity concentration,\" a warning that the handful of companies carrying outsized weight in the S&P 500 may no longer be the safest way to own the theme."
-    }
    ],
    "judged": {
     "basis": "full_text",

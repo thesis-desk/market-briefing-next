@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-08T02:34:56+09:00",
+ "generated_kst": "2026-12-08T05:19:03+09:00",
  "reports": [
+  {
+   "slug": "anthropic-social-science-rct",
+   "type": "article",
+   "title": "Anthropic : 코딩 에이전트를 쥐여 주면 사회과학자는 쓰기 시작하고 돈도 내지만, 6개월 안에 논문이 늘거나 좋아지지는 않았다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-08T05:16:39+09:00",
+   "revised_kst": "2026-12-08T05:16:39+09:00",
+   "revision": 1,
+   "summary": "Claude Code 2개월 무료 제공은 AI 사용, 유료 전환(31% 대 14%), 착수 프로젝트 수(+14%)를 끌어올렸다. 그러나 6개월 동안 제출·공개 논문 수와 LLM 채점 품질에는 대조군과 차이가 없었다. 소프트웨어 밖 지식노동에서 코딩 에이전트는 도입과 과금으로는 이어지지만, 생산성 개선은 접근권이 아니라 업무 흐름의 재설계에 달려 있다는 것이 이 글의 핵심 신호다.",
+   "path": "reports/anthropic-social-science-rct.json"
+  },
   {
    "slug": "20vc-why-no-good-engineer-wants-to-work-at-meta-the-elon",
    "type": "interview",
@@ -12423,7 +12439,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-08T02:33:33+09:00",
+  "updated_kst": "2026-12-08T05:19:03+09:00",
   "path": "street.json"
  },
  "calendar": {
