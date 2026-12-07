@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-07T05:15:10+09:00",
+ "updated_kst": "2026-12-07T11:22:55+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": -2,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 118
+   "items": 119
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 86
+   "items": 88
   },
   "by_group": [
    {
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 3,
     "ai_tech_orgs": 7,
-    "market": 22,
+    "market": 23,
     "market_orgs": 7
    },
    {
@@ -119,10 +119,10 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": null,
-    "ai_tech_orgs": 0,
-    "market": null,
-    "market_orgs": 0
+    "ai_tech": 50,
+    "ai_tech_orgs": 1,
+    "market": 75,
+    "market_orgs": 2
    }
   ],
   "args": {
@@ -174,16 +174,16 @@
      "n": 25
     },
     {
+     "tag": "밸류에이션",
+     "n": 18
+    },
+    {
      "tag": "경쟁·해자",
      "n": 17
     },
     {
-     "tag": "밸류에이션",
-     "n": 17
-    },
-    {
      "tag": "금리·거시",
-     "n": 11
+     "n": 12
     },
     {
      "tag": "전력·공급 제약",
@@ -206,6 +206,63 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "morgan-stanley-morgan-stanley-s-wilson-says-the-low-is-in-his-3",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "Morgan Stanley의 Wilson, \"저점은 지났다\": 그의 3단계 매수 신호와 회의론자의 시각",
+   "title_orig": "Morgan Stanley's Wilson says the low is in: his 3-step buy signal, and a skeptic's view",
+   "url": "https://investinglive.com/stocks/morgan-stanley-s-wilson-says-the-low-is-in-his-3-step-buy-signal-and-a-skeptic-s-view",
+   "outlet": "investinglive",
+   "published_kst": "2026-12-07T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 2
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "summary": "Wilson은 6월에 시작된 미국 증시 조정이 끝났다고 보고, 투매·재테스트·확인의 3단계 신호가 완성됐다고 주장했다. 11월 저점에서 시장이 2027년 이익 6% 감소를 반영했지만 Morgan Stanley는 약 14% 증가를 전망하므로 상승 여력이 있다고 본다. 우량 경기민감주, 반도체, 일부 AI 인프라를 선호하며 연준을 주된 위험으로 꼽으면서도 연준의 우호적 신호를 기다리지 않고 매수하겠다는 입장이다.",
+   "points": [
+    "Morgan Stanley의 최고투자책임자(CIO) 겸 미국 주식 수석 전략가인 Mike Wilson은 지난주 고객들에게 6월에 시작된 주식시장 조정이 끝났다고 말했다.",
+    "Wilson은 S&P 500이 11월 20일 약 6,910에 마감해 Morgan Stanley가 위험자산을 더 공격적으로 늘릴 수준으로 제시한 7,100~7,300 구간 아래로 내려간 그 매도세를, 자신이 기다려 온 기회라고 불렀다.",
+    "지수는 11월 저점을 빠르게 다시 찾았지만 거래량은 더 적고 하락 모멘텀도 약했다. Wilson은 이를 매도자들이 탄약이 바닥나고 있다는 신호로 읽는다.",
+    "Wilson은 11월 저점에서 시장이 2027년 이익이 약 6% 감소할 것을 반영하고 있었다고 추정한다.",
+    "Morgan Stanley는 그 반대를 예상한다. 주당순이익이 2026년 369달러에서 2027년 420달러로 약 14% 늘 것이라는 전망이다.",
+    "Morgan Stanley의 S&P 500 2027년 말 목표치는 8,700이다.",
+    "Wilson이 선호하는 투자 방식은 산업재 중심의 우량 경기민감주와 반도체, 일부 AI 인프라 종목이다.",
+    "Wilson은 연준이 이번 전망의 주된 위험이라고 말했지만, 매수하기 전에 정책 당국의 더 우호적인 메시지를 기다리지는 않겠다고 했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "ark-time-to-buy-the-bitcoin-dip-cathie-wood-sees-sig",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": null,
+   "kind": "report",
+   "title": "비트코인 하락을 사야 할까? 캐시 우드, 바닥 신호 포착",
+   "title_orig": "Time to Buy the Bitcoin Dip? Cathie Wood Sees Signs of a Bottom",
+   "url": "https://www.tipranks.com/news/article/time-to-buy-the-bitcoin-dip-cathie-wood-sees-signs-of-a-bottom",
+   "outlet": "TipRanks",
+   "published_kst": "2026-12-07T00:35:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "gavin-baker-gavin-baker-warns-huawei-may-catch-nvidia-in-ai",
    "group": "벤처캐피털",
