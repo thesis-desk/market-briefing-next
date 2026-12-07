@@ -1,7 +1,47 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-08T05:19:03+09:00",
+ "generated_kst": "2026-12-08T08:51:26+09:00",
  "reports": [
+  {
+   "slug": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says",
+   "type": "article",
+   "title": "모건스탠리 Caron : 2027년 AI 투자는 계약으로 받쳐지지만, 2028년 이후 속도가 느려지면 GDP에 부담이다",
+   "companies": [
+    {
+     "name": "Morgan Stanley",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-08T08:25:33+09:00",
+   "revised_kst": "2026-12-08T08:25:33+09:00",
+   "revision": 1,
+   "summary": "Caron은 2027년을 낙관하지만, 그 근거는 이미 계약된 AI 지출과 잠재성장률을 웃도는 경기다. 2028년 이후의 투자 속도와 정책은 열린 문제로 남겨 둔다. 그래서 AI 주식에서 큰 한 방을 노리기보다 듀레이션을 중립으로 돌린 균형 포트폴리오를 권한다. 핵심 수치의 출처가 밝혀지지 않았고 채권 낙관이 화자의 운용 방향과 겹친다는 점을 감안해 읽어야 한다.",
+   "path": "reports/morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says.json"
+  },
+  {
+   "slug": "together-kimi-k3-1-pro-api",
+   "type": "article",
+   "title": "Together AI : Kimi K3.1 Pro는 전작보다 요율이 3분의 1 낮고 1M 문맥·캐싱·LoRA 학습까지 한 곳에서 된다",
+   "companies": [
+    {
+     "name": "Together AI",
+     "ticker": null
+    },
+    {
+     "name": "Moonshot AI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-08T08:17:31+09:00",
+   "revised_kst": "2026-12-08T08:17:31+09:00",
+   "revision": 1,
+   "summary": "Together AI는 Moonshot AI의 오픈웨이트 모델 Kimi K3.1 Pro를 전작 Kimi K3보다 요율이 3분의 1 낮게 서빙하고, 캐싱·1M 문맥·도구 호출이 작동한다는 것을 자체 측정으로 보였다. 반면 Kimi K3.1 Pro의 학습 자원 시간당 요금은 밝히지 않았고, 학습한 어댑터는 고객이 2.8T 파라미터 기본 가중치를 직접 올려 서빙해야 한다. 추론 판매 쪽은 확인됐지만, 학습에서 배포로 이어지는 고리는 아직 비어 있다고 본다.",
+   "path": "reports/together-kimi-k3-1-pro-api.json"
+  },
   {
    "slug": "anthropic-social-science-rct",
    "type": "article",
@@ -12439,7 +12479,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-08T05:19:03+09:00",
+  "updated_kst": "2026-12-08T08:20:12+09:00",
   "path": "street.json"
  },
  "calendar": {
@@ -12447,15 +12487,15 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-08T02:34:56+09:00",
+  "updated_kst": "2026-12-08T08:51:26+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-08T02:34:56+09:00",
+  "updated_kst": "2026-12-08T08:51:26+09:00",
   "path": "market.json"
  },
  "prices": {
-  "updated_kst": "2026-12-07T17:29:50+09:00",
+  "updated_kst": "2026-12-08T08:48:42+09:00",
   "path": "prices.json"
  },
  "datasets": [

@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-08T05:19:03+09:00",
+ "updated_kst": "2026-12-08T08:20:12+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 0,
+   "value": -1,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 124
+   "items": 123
   },
   "market": {
-   "value": -2,
+   "value": -1,
    "label": "엇갈림",
    "orgs": 27,
    "items": 88
@@ -33,16 +33,16 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 13,
+    "ai_tech": 9,
     "ai_tech_orgs": 5,
-    "market": 8,
+    "market": 11,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
     "ai_tech": 3,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 24,
     "market_orgs": 7
    },
    {
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -51,
+    "ai_tech": -54,
     "ai_tech_orgs": 6,
     "market": -31,
     "market_orgs": 6
@@ -119,9 +119,9 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": 3,
-    "ai_tech_orgs": 10,
-    "market": 43,
+    "ai_tech": -5,
+    "ai_tech_orgs": 11,
+    "market": 39,
     "market_orgs": 7
    }
   ],
@@ -129,11 +129,11 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 27
+     "n": 28
     },
     {
      "tag": "자금 조달·신용",
-     "n": 23
+     "n": 24
     },
     {
      "tag": "밸류에이션",
@@ -153,7 +153,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 7
+     "n": 8
     },
     {
      "tag": "경쟁·해자",
@@ -167,7 +167,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 39
+     "n": 38
     },
     {
      "tag": "투자 회수",
@@ -179,18 +179,18 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "금리·거시",
      "n": 13
     },
     {
-     "tag": "전력·공급 제약",
-     "n": 10
+     "tag": "자금 조달·신용",
+     "n": 9
     },
     {
-     "tag": "자금 조달·신용",
+     "tag": "전력·공급 제약",
      "n": 9
     },
     {
@@ -206,6 +206,45 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says-morg",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Caron",
+   "kind": "publication",
+   "title": "모건스탠리 캐런: AI 설비투자 둔화는 미국 GDP에 부담이 될 수 있다",
+   "title_orig": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
+   "url": "https://www.youtube.com/watch?v=_aOYTo1a3jI",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-08T07:27:09+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "정책·지정학",
+    "금리·거시"
+   ],
+   "summary": "AI 설비투자 트레이드는 끝나지 않았고 2027년 지출도 계약상 확정돼 있지만, 투자 속도가 둔화되면 GDP에 부담이 되고 2028~29년에는 정책 불확실성이 커진다고 본다. 2027년은 경기침체 없이 성장과 이익 증가가 좋고 채권도 괜찮다고 보며, 한 방향 베팅보다 균형 잡힌 포트폴리오를 강조한다.",
+   "points": [
+    "AI 설비투자 인프라 트레이드는 끝나지 않았고 그것이 미래라고 본다.",
+    "투자 회수 속도와 투자 속도가 관건이며, 투자가 느려지면 GDP에 부담이 될 수 있다.",
+    "2027년 지출 상당 부분은 계약상 확정돼 있어 내년 가시성은 높다고 본다.",
+    "하이퍼스케일러 급등 같은 한 방향 베팅 대신 균형 잡힌 포트폴리오 구성을 주문한다."
+   ],
+   "evidence": [
+    {
+     "ko": "하이퍼스케일러 급등 같은 한 방향 베팅 대신 균형 잡힌 포트폴리오 구성을 주문한다.",
+     "orig": "I think what's happening is we've got a, you know, base hits, block and tackle portfolio construction, balance that portfolio and give take what the market's giving you."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "goldman-hyperscalers-offer-defensive-play-goldman-sachs",
    "group": "투자은행",
@@ -272,6 +311,47 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "carlyle-carlyle-credit-head-warns-hyperscalers-could-wri",
+   "group": "PE·대체투자",
+   "org": "Carlyle",
+   "person": null,
+   "kind": "report",
+   "title": "Carlyle 신용 부문 대표, 하이퍼스케일러가 데이터센터 약정에서 빠져나갈 수 있다고 경고",
+   "title_orig": "Carlyle credit head warns hyperscalers could wriggle out of data center commitments",
+   "url": "https://finance.yahoo.com/technology/articles/carlyle-credit-head-warns-hyperscalers-224817934.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-07T23:48:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "정책·지정학"
+   ],
+   "summary": "Carlyle 신용·보험 부문 책임자 Mark Jenkins는 빅테크가 현금이 부족해지면 AI 지출 약정에서 빠져나갈 방법을 찾을 수 있다고 경고했다. 데이터센터 건설 자금이 특수목적법인(SPV)과 모기업의 '일종의 보증'에 의존하는데, 방대한 계약서가 대출자의 상환 청구권을 제한할 수 있다고 지적했다. 시장에서는 오라클을 대용 헤지 수단으로 쓰고 있다고 말했다.",
+   "points": [
+    "기술 기업들은 모기업의 '일종의 보증'과 소규모 지분만 가진 특수목적법인(SPV)을 통해 데이터센터 건설 자금을 점점 더 많이 조달하고 있다.",
+    "이런 SPV를 규율하는 문서는 500~600쪽에 달하는 경우가 많고, 보증을 제공하는 회사에 대한 대출자의 상환 청구권을 제한할 수 있는 조항이 담겨 있다.",
+    "AI 매출이 기대에 못 미치고 현금이 바닥나는 스트레스 상황에서는 하이퍼스케일러가 변호사를 동원해 계획대로 진행되지 않는 프로젝트의 지출을 줄일 방법을 찾을 수 있다.",
+    "하이퍼스케일러의 입장에서, 진행 중인 프로젝트 10개 중 서너 개가 결실을 맺지 못할 것 같으면 그 보증에서 벗어날 방법을 찾아낼 것이라고 말했다.",
+    "경력 초기 독립 발전사업자의 발전 붐 시기에 비슷한 조항을 우회하는 금융 구조를 짜는 일로 보수를 받았으며, 오늘날에는 AI 도구 덕분에 이런 작업이 더 쉬울 것이라고 덧붙였다.",
+    "모두가 오라클을 대용 헤지 수단으로 쓰고 있다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "모두가 오라클을 대용 헤지 수단으로 쓰고 있다고 말했다.",
+     "orig": "\"Everybody's using Oracle as a proxy hedge,\" Jenkins said."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ubs-house-view-daily-ai-concerns-weigh-on-stocks",
@@ -11757,41 +11837,6 @@
     "자사주 매입과 인수합병이 시장에서 주식을 줄여 온 힘을, IPO·추가 증資·매각 제한 해제로 시장에 나오는 주식과 견주어 추적하고 있으며, 그 균형이 투자자에게 점점 불리해지고 있다고 본다.",
     "SpaceX의 막대한 기업가치와 Anthropic·OpenAI의 예상 상장이 셈법을 바꾸고 있으며, 투자자 자금을 구하는 기업이 늘면 높은 주가를 유지하기 어려워질 수 있다.",
     "현재 시장을 1999년에 비유하며, AI로 수혜를 보는 기업과 뒤처지는 기업 사이에 간극이 있다고 설명했다. 또한 2026년 말에는 강한 마감 여지가 있다고 보았다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "chamath-chamath-palihapitiya-warns-ai-data-center-slowdo",
-   "group": "벤처캐피털",
-   "org": "Social Capital",
-   "person": "Chamath Palihapitiya",
-   "kind": "report",
-   "title": "Chamath Palihapitiya, AI 데이터센터 둔화가 Anthropic과 OpenAI에 '불균형적' 타격이 될 수 있다고 경고",
-   "title_orig": "Chamath Palihapitiya Warns AI Data Center Slowdown Could Be A ‘Disproportionate’ Blow To Anthropic And OpenAI",
-   "url": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-warns-ai-data-073321951.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-08T08:34:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "전력·공급 제약",
-    "경쟁·해자",
-    "정책·지정학",
-    "투자 회수"
-   ],
-   "summary": "Palihapitiya는 데이터센터에 대한 지역사회와 신임 주지사들의 반발이 새 데이터센터 건설 속도를 늦출 수 있다고 본다. 컴퓨팅 용량 공급이 제약되면 자체 인프라가 없는 네오클라우드와 OpenAI·Anthropic 같은 모델 개발사가 불균형적으로 타격을 입고, 하이퍼스케일러와 구글 Gemini가 상대적으로 유리해질 것이라고 주장했다.",
-   "points": [
-    "애리조나주 코치스 카운티의 공청회에서 SpaceX 직원들이 6기가와트 규모 데이터센터 계획을 설명했지만 청중의 반응은 압도적으로 적대적이었고, 그는 이를 두고 \"그들이 짓밟히고 있었다\"고 말했다. 그는 데이터센터 반대가 더 넓은 경제적 불평등과 강력한 기술 기업에 대한 반감과 맞물린 감정적 사안이 되었다고 주장했다.",
-    "가장 강력한 7~8개 기업이 3,000억~5,000억 달러가 아니라 300억~500억 달러를 투자해 3,450억~5,000억 달러의 매출을 내려는데 과연 세금 감면이 필요한지 의문을 제기했다.",
-    "신임 주지사들이 이런 프로젝트를 승인하기 전에 더 구체적인 경제적 혜택을 요구할 것으로 예상하며, 이로 인해 새 데이터센터 건설 속도가 느려질 수 있고 AI 업계 내 승자와 패자가 크게 달라질 수 있다고 본다.",
-    "컴퓨팅을 실제로 만들어낼 수 있는 자산의 양이 제한되면 선두 AI 기업들이 더 많은 비용을 내야 할 것이라고 말했다.",
-    "구글 같은 하이퍼스케일러가 곧 가동될 컴퓨팅 용량을 외부 고객에게 내놓지 않고 Gemini에 더 투입하면, Gemini가 파운데이션 모델들 대비 품질 면에서 따라잡을 수 있게 된다고 말했다."
    ],
    "judged": {
     "basis": "full_text",
