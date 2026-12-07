@@ -8,13 +8,13 @@
    "value": -2,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 119
+   "items": 118
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 88
+   "items": 86
   },
   "by_group": [
    {
@@ -129,7 +129,7 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 24
     },
     {
      "tag": "자금 조달·신용",
@@ -137,7 +137,7 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 22
+     "n": 21
     },
     {
      "tag": "쏠림",
@@ -149,7 +149,7 @@
     },
     {
      "tag": "수요·채택",
-     "n": 9
+     "n": 8
     },
     {
      "tag": "정책·지정학",
@@ -11433,73 +11433,6 @@
     "미국의 'let it rip(내버려 두는)' AI 접근은 이 기술의 생산성 잠재력과 국가안보상 요구에는 부합한다.",
     "그러나 이 접근은 안전과 확산(diffusion)뿐 아니라 사회를 함께 끌고 가는 데에서도 부족했다. 그 결과 중간선거에서 드러난 반발은 실제 우려, 정보 실패, 행동과학적 역학이 불러온 것이다.",
     "그렇다고 대안이 급제동을 거는 것은 아니며, 두 극단 사이에서 접점을 찾는 것이다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ark-cathie-wood-did-the-market-overreact-to-the-elec",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": "Cathie Wood",
-   "kind": "publication",
-   "title": "캐시 우드: 시장이 선거에 과잉 반응했나? | In The Know",
-   "title_orig": "Cathie Wood: Did The Market Overreact To The Election? | In The Know",
-   "url": "https://www.youtube.com/watch?v=Pk3XgEYGBWQ",
-   "outlet": "ARK Invest (유튜브)",
-   "published_kst": "2026-11-07T10:46:05+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수",
-    "자금 조달·신용",
-    "정책·지정학"
-   ],
-   "summary": "캐시 우드는 중간선거 직후의 시장 급락이 과민 반응이라고 보고, 이번 AI 혁명은 닷컴 버블과 다르며 성장이 이제 막 시작됐다고 주장한다. 데이터센터 반발은 지역 사회와 소통하면 풀 수 있는 문제이고, 전력·칩 부족이 오히려 효율을 높여 사이클을 더 건강하게 만든다고 본다. 하이일드·은행 CDS에서 시스템 위기 신호는 없으며 경제는 예상보다 강하다고 평가한다.",
-   "points": [
-    "이번 AI 혁명은 닷컴 버블과 다른 실체가 있는 기술 혁명이라고 주장한다.",
-    "전력·칩·데이터센터 부족이 효율을 강제해 AI 사이클이 더 오래가고 건강해진다고 본다.",
-    "선거 이후 하이퍼스케일러 CDS가 소폭 개선돼 최악은 지났을 가능성이 있다고 본다.",
-    "은행 CDS에 큰 변화가 없어 최근 시장 급락이 시스템 위험을 뜻하지 않는다고 판단한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "imf-imf-warns-ai-investment-slowdown-could-cut-us-gd",
-   "group": "중앙은행·국제기구",
-   "org": "IMF",
-   "person": null,
-   "kind": "report",
-   "title": "IMF, AI 투자 둔화 시 2028년까지 미국 GDP 1.8% 감소 가능 경고… 연준 금리 결정 복잡해져",
-   "title_orig": "IMF Warns AI Investment Slowdown Could Cut US GDP 1.8% by 2028, Complicating Fed Rate Decisions",
-   "url": "https://coinpaper.com/38484/imf-warns-ai-investment-slowdown-could-cut-us-gdp-1-8-by-2028-complicating-fed-rate-decisions",
-   "outlet": "coinpaper.com",
-   "published_kst": "2026-11-07T09:53:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "Georgieva는 AI 투자가 경제 성장의 주요 동력이지만, 기대에 못 미치는 수익과 레버리지, 집중된 시장 노출이 금융 시스템 전반으로 손실을 전이시킬 수 있다고 경고했다. 정책 당국이 금리를 정할 때 AI 주도 성장의 약화도 고려해야 한다고 밝혔다. AI 투자 호황이 중동 석유 공급 충격의 부정적 영향을 일부 상쇄하는 동시에 금융 안정 우려도 키우고 있다고 말했다.",
-   "points": [
-    "11월 6일 워싱턴에서 Georgieva 총재는 정책 당국이 금리를 설정할 때 AI 주도 성장의 약화를 고려해야 할 것이라고 말했다.",
-    "Georgieva 총재는 10월 IMF 평가에서 AI 투자를 경제 확장의 주요 원천으로 설명하면서도, 기대에 못 미치는 수익과 레버리지, 집중된 시장 노출이 금융 시스템 전반으로 손실을 전이시킬 수 있다고 경고했다.",
-    "Georgieva 총재는 AI 투자 호황이 일부 경제권에서 중동 석유 공급 충격의 부정적 영향을 상쇄하도록 돕는 동시에 금융 안정 우려에도 기여하고 있다고 말했다."
    ],
    "judged": {
     "basis": "full_text",
