@@ -1,8 +1,67 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-07T14:19:53+09:00",
+ "updated_kst": "2026-12-07T20:22:05+09:00",
  "items": [
+  {
+   "id": "goldman-goldman-says-fed-pivot-not-ai-is-cheapest-path-t",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "Goldman, 2027년 주식 상승을 위한 가장 손쉬운 경로는 AI가 아니라 연준의 정책 전환이라고 밝혀",
+   "title_orig": "Goldman says Fed pivot, not AI, is cheapest path to 2027 upside for stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-says-fed-pivot-not-104508356.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-07T11:45:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션",
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Goldman Sachs의 Andrea Ferrario는 밸류에이션이 이미 낮아졌고 이익 성장도 견조해 2027년 주식에 대해 기본적으로 낙관적이라고 밝혔다. 추가 상승 요인으로 비둘기파적 연준 전환, AI 설비투자 기대 회복, 특정 시장의 이익 상회를 꼽았고, 이 중 연준 전환은 AI 낙관론 회복 없이도 주식을 지지할 수 있다고 봤다. AI 설비투자와 금리 부담이 2026년 시장을 지배했고 AI 설비투자와 자금 조달에 대한 낙관은 약해졌다고 진단했다.",
+   "points": [
+    "2027년 기본 시나리오에서 주식에 대해 건설적인 입장을 유지한다. 밸류에이션이 이미 하향 조정(de-rating)되었고 이익 성장도 여전히 건전하기 때문이며, 이번 노트에서는 선별적인 주식 상승 베팅을 찾고 있다.",
+    "기본 시나리오를 넘어서는 추가 상승 요인으로 세 가지, 즉 비둘기파적 연준 정책 전환, AI 설비투자에 대한 열기 회복, 특정 시장에서의 선별적인 이익 상회를 제시했다.",
+    "비둘기파적 연준 전환은 AI 낙관론이 되살아나지 않아도 주식을 지지할 수 있다.",
+    "2026년은 AI 설비투자와 금리 부담이 시장을 지배했다. 4분기 초부터 시장은 긴축적인 금융 여건이 성장에 주는 부담을 더 크게 가격에 반영해 왔고, AI 설비투자(와 자금 조달)에 대한 낙관론은 약해졌다.",
+    "이익 성장이 정점에 이르면 2027년에는 수익률이 낮아지고 주식 변동성이 높아질 가능성이 있지만, 올해의 밸류에이션 하향 조정이 출발점을 개선해 준다.",
+    "선진국 시장 외에는 중국을 이익 성장이 더 빨라 선별적 포지션을 뒷받침할 수 있는 지역으로 지목했으며, 특히 다른 주요 시장에서 이익 모멘텀이 둔화되는 점을 배경으로 들었다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "vanguard-vanguard-says-your-401-k-s-ai-hedge-isn-t-where",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": null,
+   "kind": "report",
+   "title": "뱅가드: 401(k)의 AI 헤지는 예상한 곳에 있지 않다",
+   "title_orig": "Vanguard says your 401(k)’s AI hedge isn’t where you’d expect",
+   "url": "https://www.thestreet.com/investing/vanguard-says-your-401ks-ai-hedge-isnt-where-youd-expect",
+   "outlet": "TheStreet",
+   "published_kst": "2026-12-07T11:03:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "쏠림"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "ackman-bill-ackman-calls-a-bull-run-to-end-2026-the-num",
    "group": "투자 거장",

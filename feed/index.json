@@ -1,7 +1,39 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-07T17:31:53+09:00",
+ "generated_kst": "2026-12-07T20:22:05+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-12",
+   "type": "article",
+   "title": "식스시그마 : 버핏도 크게 맞힌 건 12번뿐, 확실한 기회에 몰아서 사고 팔지 않으면 시장을 이긴다",
+   "companies": [
+    {
+     "name": "파브라이 펀드",
+     "ticker": null
+    },
+    {
+     "name": "버크셔 해서웨이",
+     "ticker": null
+    },
+    {
+     "name": "월마트",
+     "ticker": null
+    },
+    {
+     "name": "코카콜라",
+     "ticker": null
+    },
+    {
+     "name": "레이사스",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-07T20:18:52+09:00",
+   "revised_kst": "2026-12-07T20:18:52+09:00",
+   "revision": 1,
+   "summary": "방법론의 뼈대(소수의 확신에 집중, 팔지 않기, 회사의 지난 기록 읽기)는 채널이 인용한 버핏 문헌과 맞지만, 화자의 수치는 기억에 의존해 여러 곳이 공시와 다르고 ‘그 순간 안다’와 ‘12번’은 사후 서사다. 종목 호재·악재 판정은 근거가 없고, 현재 포지션인 레이사스만 중립(확신 낮음)으로 본다.",
+   "path": "reports/sixsigma-12.json"
+  },
   {
    "slug": "sixsigma-tsmc-5",
    "type": "article",
@@ -12309,7 +12341,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-07T14:19:53+09:00",
+  "updated_kst": "2026-12-07T20:22:05+09:00",
   "path": "street.json"
  },
  "calendar": {
