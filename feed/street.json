@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-07T20:22:05+09:00",
+ "updated_kst": "2026-12-07T23:17:39+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 1,
+   "value": 0,
    "label": "엇갈림",
-   "orgs": 33,
-   "items": 117
+   "orgs": 34,
+   "items": 121
   },
   "market": {
-   "value": -3,
+   "value": -2,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 86
+   "items": 87
   },
   "by_group": [
    {
@@ -26,8 +26,8 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 0,
-    "ai_tech_orgs": 2,
+    "ai_tech": -17,
+    "ai_tech_orgs": 3,
     "market": 10,
     "market_orgs": 5
    },
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 2,
+    "ai_tech": 1,
     "ai_tech_orgs": 7,
     "market": 24,
     "market_orgs": 7
@@ -54,16 +54,16 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -54,
+    "ai_tech": -55,
     "ai_tech_orgs": 6,
     "market": -31,
     "market_orgs": 6
    },
    {
     "group": "중앙은행·국제기구",
-    "ai_tech": -33,
+    "ai_tech": -25,
     "ai_tech_orgs": 3,
-    "market": -50,
+    "market": -37,
     "market_orgs": 2
    }
   ],
@@ -119,20 +119,24 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": 13,
-    "ai_tech_orgs": 4,
-    "market": 63,
-    "market_orgs": 4
+    "ai_tech": -12,
+    "ai_tech_orgs": 8,
+    "market": 50,
+    "market_orgs": 5
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 26
     },
     {
      "tag": "자금 조달·신용",
+     "n": 22
+    },
+    {
+     "tag": "밸류에이션",
      "n": 20
     },
     {
@@ -140,20 +144,16 @@
      "n": 19
     },
     {
-     "tag": "밸류에이션",
-     "n": 19
-    },
-    {
      "tag": "금리·거시",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "수요·채택",
-     "n": 8
+     "n": 10
     },
     {
      "tag": "정책·지정학",
-     "n": 6
+     "n": 7
     },
     {
      "tag": "경쟁·해자",
@@ -206,6 +206,148 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "jpmorgan-jpmorgan-cuts-ge-vernova-rating-as-ai-capex-outl",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": null,
+   "kind": "report",
+   "title": "JP모건, AI 설비투자 전망 불확실에 GE Vernova 투자의견 하향",
+   "title_orig": "JPMorgan cuts GE Vernova rating as AI capex outlook clouds power demand",
+   "url": "https://tradersunion.com/news/stocks/show/4593935-jpmorgan-ge-vernova-ai-capex-power-demand",
+   "outlet": "tradersunion",
+   "published_kst": "2026-12-07T14:10:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "el-erian-top-economist-mohamed-el-erian-warns-nvidia-s-ai",
+   "group": "투자 거장",
+   "org": "Mohamed El-Erian",
+   "person": null,
+   "kind": "report",
+   "title": "저명 이코노미스트 Mohamed El-Erian, 제출 지연 이후 Nvidia의 'AI 중앙은행' 지위가 '불편한 질문'을 낳는다고 경고",
+   "title_orig": "Top economist Mohamed El-Erian warns Nvidia's 'AI central bank' status raises 'uncomfortable questions' after filing delay",
+   "url": "https://www.msn.com/en-us/news/other/top-economist-mohamed-el-erian-warns-nvidias-ai-central-bank-status-raises-uncomfortable-questions-after-filing-delay/ar-AA2j2dH8",
+   "outlet": "Benzinga on MSN",
+   "published_kst": "2026-12-07T13:59:25+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "정책·지정학"
+   ],
+   "summary": "El-Erian은 Nvidia의 10-Q 제출 지연과 과거 감사보고서 신뢰 불가 경고가 'AI의 중앙은행'이라는 위상에 비춰 밸류에이션, 투자 성장, 자금 공급에 대한 불편한 질문을 던진다고 주장했다. 불안한 기술 서사가 워싱턴의 정치·안보 환경, 상충하는 데이터와 만나면 변동성은 불가피하다고 보았다. AI는 80/20의 명제로 큰 위험이 따르므로 위험 관리가 필요하다고 했다.",
+   "points": [
+    "Nvidia가 '내부통제의 중대한 취약점'을 이유로 분기보고서 제출 지연을 발표했다.",
+    "Nvidia의 대차대조표와 부외 약정 때문에 'AI의 중앙은행'이라는 꼬리표가 붙었는데, 감사 비신뢰 통지는 밸류에이션, 투자 성장, 자금 공급에 관한 불편한 질문을 제기한다.",
+    "이번 제출 지연은 Jensen Huang CEO의 워싱턴 의회 출석 이후에 나왔으며, 그 청문회들은 이후 더 많은 청문회가 이어질 씨앗을 뿌렸을 뿐이다.",
+    "양당 의원들은 공급망 불안정에 대한 깊은 우려를 드러냈고, 중국에 대한 첨단 기술 수출의 새로운 제한을 포함해 더 나은 안전장치가 필요하다고 강조했다.",
+    "워싱턴의 정치적 연극이 '회계 충격'과 '순환 금융'이라 불리는 상호의존적 자금 조달에 대한 우려를 키웠다.",
+    "불안한 기술 서사가 워싱턴의 정치·국가안보 구도, 상충하는 데이터와 만나면 변동성은 필연이다.",
+    "경제 결과를 예측하려면 경제 논리만큼이나 국가안보, 국내 정치, 지정학에도 시간을 써야 한다.",
+    "인공지능은 '막대한 위험'이 따르는 '80/20 명제'이며, 80은 풀어놓고 20은 위험 관리를 해야 한다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "인공지능은 '막대한 위험'이 따르는 '80/20 명제'이며, 80은 풀어놓고 20은 위험 관리를 해야 한다고 말했다.",
+     "orig": "Calling artificial intelligence an “80/20 proposition” carrying “massive risks,” he added, “You unleash the 80, you risk manage the 20.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "apollo-apollo-s-slok-says-inflation-has-peaked-and-a-fe",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "Apollo의 Slok, 인플레이션은 정점을 지났으며 연준의 금리 인상은 \"큰 실수\"가 될 것이라고 말해",
+   "title_orig": "Apollo’s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a “Big Mistake”",
+   "url": "https://247wallst.com/investing/2026/12/07/apollos-slok-says-inflation-has-peaked-and-a-fed-rate-hike-would-be-a-big-mistake",
+   "outlet": "24/7 Wall St.",
+   "published_kst": "2026-12-07T13:38:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "Slok는 인플레이션이 정점을 지났다고 보고, 12월 FOMC의 금리 인상은 2011년 ECB와 같은 큰 실수가 될 것이라고 주장했다. 그는 AI 설비투자 둔화, 하이퍼스케일러 신용 스프레드 확대, 자본수익률 하락을 근거로 AI 트레이드가 되돌려지고 소비도 둔화할 것이라고 봤다. 금리는 더 오래 높게 유지되겠지만 지금보다 오르지는 않을 것이며, 1월 FOMC까지 기다리자고 했다.",
+   "points": [
+    "연방공개시장위원회(FOMC)가 2011년 ECB의 결정과 매우 비슷한 큰 실수를 저지르려 하고 있다고 Apollo의 일일 코멘터리에 썼다.",
+    "금요일 고용보고서 이후, 다음 주에 연준이 금리를 올려야 한다는 점이 더 이상 분명하지 않다고 덧붙였다.",
+    "\"인플레이션은 정점을 지났다\"는 항목 아래에서 시장 및 설문 기반 인플레이션 기대의 하락과 강한 달러를 근거로 들었다.",
+    "\"추가 설비를 구축하는 투자가 곧 둔화할 것\"이라는 항목 아래에서 AI 설비투자 둔화, 하이퍼스케일러 신용 스프레드 확대, 2027년 AI 지출 규제 가능성, 하이퍼스케일러의 자본수익률 하락을 근거로 제시했다.",
+    "AI 트레이드가 반전되면서 부정적 자산효과 때문에 소비 지출이 곧 둔화할 것으로 예상한다.",
+    "\"AI의 정점은 2026년이었다\"고 썼고, 금리는 더 오래 높은 수준을 유지하겠지만 지금보다 더 오르지는 않을 것이라고 덧붙였다.",
+    "1월 FOMC 회의까지 한 달 더 기다려 보자고 제안했다.",
+    "케빈 워시가 다음 회의에 대해 포워드 가이던스를 주지 않은 것은 영리한 판단이라고 평가했다. 지난 몇 주 사이 사실관계가 크게 바뀌었기 때문이라는 이유다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "bis-ai-market-selloff-healthy-development-central-ba",
+   "group": "중앙은행·국제기구",
+   "org": "BIS",
+   "person": null,
+   "kind": "report",
+   "title": "AI 시장 매도는 '건전한 현상', 중앙은행 협의체 BIS 밝혀",
+   "title_orig": "AI market selloff 'healthy development', central bank body BIS says",
+   "url": "https://www.aol.com/articles/ai-market-selloff-healthy-development-121551000.html",
+   "outlet": "AOL",
+   "published_kst": "2026-12-07T13:19:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "BIS는 최근 AI 시장의 대규모 매도를 과열 이후 투자자들이 기업을 더 가려보게 된 '건전한 현상'으로 평가했고, 무질서한 매도의 징후는 없다고 했다. 다만 하이퍼스케일러와 반도체 기업의 부채 의존이 커지며 CDS 스프레드가 벌어졌고, 이들의 채권 발행이 장기적으로 정부와 투자 자금을 놓고 경쟁할 수 있다고 짚었다. 지금까지 국채 금리에 미친 영향은 매우 제한적이지만 앞으로도 그럴 것이라고 단정할 수 없다고 했다.",
+   "points": [
+    "BIS는 최근 수조 달러 규모의 AI 시장 매도를 '건전한 현상'으로 봐야 한다고 월요일에 밝혔다. 다만 하이퍼스케일러와 반도체 기업의 커지는 부채 수요가 결국 투자자 자금을 두고 정부와 경쟁할 수 있다고 했다.",
+    "BIS는 시장의 '과열' 국면 이후 투자자들이 AI 붐의 중심에 있는 기업들을 점점 더 가려서 보게 된 점을 긍정적으로 평가했다.",
+    "엘렌 레이 BIS 통화경제국장은 시장이 생태계 내 현금흐름과 개별 기업의 다양한 특성에 더 주목하고 있으며, 이를 건전한 현상으로 본다고 분기 보고서와 함께 말했다.",
+    "레이는 무질서한 시장 매도의 징후는 보이지 않는다고 덧붙였다.",
+    "BIS는 일부 하이퍼스케일러와 반도체 기업, 특히 현금흐름이 약하고 부채 의존이 커지는 기업의 CDS 스프레드가 확대됐다고 짚었다. 보고서는 중간값 기준 AI 하이퍼스케일러가 약 36bp, 주로 반도체인 기타 AI 기업이 약 64bp 올랐고 비AI 기술기업과 기타 기업은 거의 변하지 않았다고 했으며, 재평가가 AI 투자 붐에 가장 직접 노출된 기업에 집중됐다고 밝혔다.",
+    "BIS는 올해 하이퍼스케일러의 장기채 발행이 2023년의 8배 규모에 이를 전망이고 달러 외 통화 차입도 늘고 있다고 지적했다. 그래도 전체 규모는 2026년 기준 미국 국채 발행의 3.2%, 유로존의 1.4%로 정부채 공급에 비해 작다고 했다.",
+    "레이는 지금까지 확인한 바로는 AI 채권 발행이 국채·투자등급 회사채 금리에 미친 영향이 매우 제한적이었다고 말했다. 다만 정부와 AI 기업의 차입 수요가 계속 늘고 있어 이 관계가 앞으로도 유지된다고 가정해서는 안 된다고 경고했다.",
+    "레이는 결과를 완전히 외삽할 수 없다고 말했다. 앞으로 발행될 금액은 정부 쪽과 AI 생태계 쪽 모두 지금과 달라질 것이라고 했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "goldman-goldman-says-fed-pivot-not-ai-is-cheapest-path-t",
    "group": "투자은행",
@@ -11534,39 +11676,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "boldstart-what-s-in-ai-infra-vc-523",
-   "group": "벤처캐피털",
-   "org": "Ed Sim (boldstart ventures)",
-   "person": "Ed Sim",
-   "kind": "publication",
-   "title": "AI/인프라/VC에서 뜨거운 것 #523",
-   "title_orig": "What’s 🔥 in AI/Infra/VC #523",
-   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-523",
-   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
-   "published_kst": "2026-11-07T22:26:11+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "자금 조달·신용",
-    "쏠림",
-    "밸류에이션"
-   ],
-   "summary": "공개 시장이 AI와 설비 확대에 대한 전면적 위험 선호에서 중립으로 돌아섰고, CoreWeave 무담보채 금리 급등과 나스닥 급락이 위험 재평가를 보여준다고 본다. 최상위 AI 기업에 자금이 쏠려 후기 투자 심사가 길어지고 가격 조정도 나오지만, 이를 일시적 조정으로 보며 AI의 장기 전망에는 여전히 낙관적이다.",
-   "points": [
-    "CoreWeave 무담보채 금리가 6월 10% 미만에서 15~16%로 올라, 투자자들이 AI 관련 부채에 훨씬 높은 수익률을 요구한다.",
-    "OpenAI와 Anthropic 등 소수 기업이 상반기 스타트업 투자금의 대부분을 흡수해 자금이 극심하게 쏠려 있다.",
-    "현재의 위험 재평가는 일시적 조정일 수 있지만, 이를 전제로 자금 조달 계획을 세우면 안 된다고 본다.",
-    "AI 사이클은 아직 초기 단계이지만, 앞으로는 자금이 무작정 몰리지 않고 더 치밀한 계획이 필요해진다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "웹 페이지 본문 기준. 그림 6개 속 글자는 확인하지 못함"
   }
  ]
 }
