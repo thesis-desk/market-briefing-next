@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-07T20:42:26+09:00",
+ "updated_kst": "2026-12-08T02:34:56+09:00",
  "unit": "십억 달러",
  "quarters": [
   {
@@ -208,7 +208,7 @@
      },
      "next_earnings": {
       "date": "2027-01-28",
-      "confirmed": true,
+      "confirmed": false,
       "period": null
      },
      "signal": {
@@ -342,7 +342,7 @@
      },
      "next_earnings": {
       "date": "2027-02-04",
-      "confirmed": true,
+      "confirmed": false,
       "period": null
      },
      "signal": {
