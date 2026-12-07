@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-07T20:22:05+09:00",
+ "generated_kst": "2026-12-07T20:48:32+09:00",
  "reports": [
+  {
+   "slug": "youtube-aws",
+   "type": "article",
+   "title": "메이커 에반 : 에이전트에게 컴퓨터를 빌려주는 샌드박스 시장이 AWS 상시 서버를 밀어내며 급성장 중",
+   "companies": [
+    {
+     "name": "Daytona",
+     "ticker": null
+    },
+    {
+     "name": "E2B",
+     "ticker": null
+    },
+    {
+     "name": "Modal",
+     "ticker": null
+    },
+    {
+     "name": "Vercel",
+     "ticker": null
+    },
+    {
+     "name": "Cloudflare",
+     "ticker": null
+    },
+    {
+     "name": "Amazon Web Services",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-07T20:48:32+09:00",
+   "revised_kst": "2026-12-07T20:48:32+09:00",
+   "revision": 1,
+   "summary": "에이전트 샌드박스 수요가 빠르게 크고 있다는 주장은 여러 회사의 발표 숫자가 같은 방향을 가리켜 어느 정도 믿을 만하다. 다만 영상의 비용 비교가 보여 주는 것은 'AWS 대 신생 업체'의 차이가 아니라 '상시 서버 대 사용량 과금'의 차이다. 상장사 가운데 직접 노출된 곳은 Cloudflare 정도이고 시장 규모가 아직 작아 실적에 미치는 영향은 제한적이라고 본다.",
+   "path": "reports/youtube-aws.json"
+  },
   {
    "slug": "sixsigma-12",
    "type": "article",
@@ -12349,11 +12385,11 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-07T17:31:53+09:00",
+  "updated_kst": "2026-12-07T20:42:26+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-07T17:31:53+09:00",
+  "updated_kst": "2026-12-07T20:42:26+09:00",
   "path": "market.json"
  },
  "prices": {
