@@ -1,7 +1,53 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-07T11:22:55+09:00",
+ "generated_kst": "2026-12-07T14:19:53+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-tsmc-5",
+   "type": "article",
+   "title": "식스시그마 : TSMC 애리조나 5공장 착공식에서 고객은 웨이퍼를 더 달라 했고, TSMC는 장비 회사 탓을 했다",
+   "companies": [
+    {
+     "name": "TSMC",
+     "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    },
+    {
+     "name": "Broadcom",
+     "ticker": null
+    },
+    {
+     "name": "Qualcomm",
+     "ticker": null
+    },
+    {
+     "name": "Apple",
+     "ticker": null
+    },
+    {
+     "name": "ASML",
+     "ticker": null
+    },
+    {
+     "name": "Applied Materials",
+     "ticker": null
+    },
+    {
+     "name": "Lam Research",
+     "ticker": null
+    }
+   ],
+   "event": "TSMC 애리조나 5공장 착공식",
+   "event_date": "2026-12-04",
+   "published_kst": "2026-12-07T14:15:50+09:00",
+   "revised_kst": "2026-12-07T14:15:50+09:00",
+   "revision": 1,
+   "summary": "착공식 무대에서 AMD·브로드컴은 웨이퍼 추가 배정을 공개 요청했고 TSMC는 병목을 장비 공급으로 돌렸다. 공급 부족의 원인이 TSMC의 증설 의지가 아니라 장비 인도 속도라는 것인데, 이는 TSMC 쪽 설명이라 장비 업체 입장은 확인되지 않았다. 다만 수요 둔화 우려와는 반대 신호이고, 공급 제약이 장비 업체의 인도 능력으로 옮겨 갔다는 점이 새롭다.",
+   "path": "reports/sixsigma-tsmc-5.json"
+  },
   {
    "slug": "goldman-why-ai-capex-will-impact-markets-beyond-tech-in",
    "type": "article",
@@ -12263,7 +12309,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-07T11:22:55+09:00",
+  "updated_kst": "2026-12-07T14:19:53+09:00",
   "path": "street.json"
  },
  "calendar": {

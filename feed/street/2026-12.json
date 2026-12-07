@@ -1,8 +1,82 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-07T11:22:55+09:00",
+ "updated_kst": "2026-12-07T14:19:53+09:00",
  "items": [
+  {
+   "id": "ackman-bill-ackman-calls-a-bull-run-to-end-2026-the-num",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "report",
+   "title": "Bill Ackman, 2026년 말 강세장 예고…숫자도 그를 뒷받침할 수 있다",
+   "title_orig": "Bill Ackman Calls a Bull Run to End 2026; the Numbers May Back Him",
+   "url": "https://www.thedailyupside.com/finance/markets/bill-ackman-calls-a-bull-run-to-end-2026-the-numbers-may-back-him",
+   "outlet": "The Daily Upside",
+   "published_kst": "2026-12-07T01:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "Ackman은 연준 회의 이후 시장이 2026년 말까지 강세(bull run)로 마감할 것으로 전망했다. 물가 압력 완화 신호와 강한 실적, 낮아진 주가 수준 때문에 디레버리징했던 헤지펀드가 다시 시장에 들어올 것이라고 봤다. 다만 단기 시장 예측은 바보짓이라며 재미삼아 내놓은 전망이라고 덧붙였다.",
+   "points": [
+    "Pershing Square 창업자인 Ackman은 이번 주 수요일 연방준비제도 정책회의 이후 시장이 2026년을 강세장(bull run)으로 마무리할 것이라는 견해를 내세웠다.",
+    "Ackman은 다른 거의 모든 사람과 마찬가지로 연준이 수요일에 기준금리를 25bp 인상할 것으로 예상한다.",
+    "그는 연방공개시장위원회 회의 후 기자회견에서 Kevin Warsh 연준 의장이 매파적인 분위기를 풍기지는 않을 것으로 예상한다.",
+    "Ackman은 휘발유 가격 하락과 금융 여건 긴축을 물가 압력이 약해지고 있다고 믿을 근거로 들었고, Warsh의 발언이 시장에 매수를 시작해도 좋다는 '전면 안전' 신호를 줄 것으로 기대한다.",
+    "Ackman은 주식의 매력이 최근 실적 시즌에서 나온다고 말했다. 실적은 AI·반도체 거래가 급락하는 와중에도 강하게 유지됐다.",
+    "그는 더 싸진 주식이 '매도해 왔고 대규모로 디레버리징한' 헤지펀드들이 다시 시장에 뛰어들도록 유인할 것이라고 주장했다.",
+    "연말 전망에 대해 Ackman은 단기 주식시장 예측은 헛수고이지만 재미삼아 바보가 되어 보자고 썼다."
+   ],
+   "evidence": [
+    {
+     "ko": "연말 전망에 대해 Ackman은 단기 주식시장 예측은 헛수고이지만 재미삼아 바보가 되어 보자고 썼다.",
+     "orig": "“Short-term stock market prognostication is a fool’s errand, but for fun, let’s be a fool,”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "chamath-chamath-palihapitiya-bets-against-crypto-as-ai-a",
+   "group": "벤처캐피털",
+   "org": "Social Capital",
+   "person": "Chamath Palihapitiya",
+   "kind": "report",
+   "title": "Chamath Palihapitiya, AI가 발전하는 가운데 암호화폐에 베팅 — Burry는 NVDA 불안을 지적하며 비트코인은 1,000달러의 가치도 없다고 말해",
+   "title_orig": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/chamath-palihapitiya-bets-against-crypto-031032817.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-07T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "경쟁·해자",
+    "수요·채택"
+   ],
+   "summary": "Palihapitiya는 AI가 수학 능력을 키울수록 현행 암호화 방식이 무너질 것이라며 'AI 롱 + 암호학 롱 + 암호화폐 숏'을 가장 성과가 좋은 페어 트레이드로 꼽았다. 주가는 최근 실적 대비로는 AI의 지속적 생산성 향상을 기대하는 듯하지만 물가조정 10년 평균 이익 대비로는 비싸 보인다고 했다. 가장 중요한 일은 AI 기업을 처음부터 새로 만드는 것이라고 주장했다.",
+   "points": [
+    "현재 가장 성과가 좋은 페어 트레이드는 AI 롱 + 암호학(cryptography) 롱 + 암호화폐 숏이다. 이 트레이드는 현재의 암호화 방식이 무너져 우리가 아는 프라이버시와 보안이 훼손될 것이라는 뜻이다.",
+    "주가는 AI에 대해 두 가지 다른 이야기를 한다. 최근 실적 대비로는 밸류에이션이 투자자들이 AI가 지속적인 생산성 향상을 가져다줄 것으로 기대함을 시사하지만, 물가조정 10년 평균 이익 대비로는 주식이 더 비싸 보인다.",
+    "가장 중요한 자리는 AI 기업을 첫 원칙(first principles)부터 만드는 것이다.",
+    "스타트업은 수백 개의 강력한 AI 경쟁자를 마주할 수 있지만, 움직임이 느린 수백만 개 기업의 고객을 빼앗아 올 수도 있다. 고객이 그렇게 빠르게 옮겨갈 수 있다면, 기존 기업이 몇 년치의 안정적 현금흐름보다 훨씬 더 가치가 있는지 의문이라고 했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "morgan-stanley-morgan-stanley-s-wilson-says-the-low-is-in-his-3",
    "group": "투자은행",
