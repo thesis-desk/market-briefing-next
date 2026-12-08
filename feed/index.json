@@ -1,7 +1,74 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-09T03:16:47+09:00",
+ "generated_kst": "2026-12-09T05:35:06+09:00",
  "reports": [
+  {
+   "slug": "wells-fargo-tmt-2026-anet",
+   "type": "interview",
+   "title": "아리스타 CFO (Wells Fargo TMT Summit 2026) : 공급이 받치는 2027 가이던스, 스케일어크로스와 스케일업",
+   "companies": [
+    {
+     "name": "아리스타",
+     "ticker": null
+    }
+   ],
+   "event": "Wells Fargo TMT Summit 2026",
+   "event_date": "2026-12-08",
+   "published_kst": "2026-12-09T05:35:06+09:00",
+   "revised_kst": "2026-12-09T05:35:06+09:00",
+   "revision": 1,
+   "summary": "아리스타는 2027 가이던스를 이미 확보한 부품으로 받치고 있고, 성장은 가격이 아니라 수요에서 나온다고 설명했다. 2027년 숫자 밖에 있는 상방은 스케일업과 하반기 추가 공급이다. 다만 가장 복잡한 AI 구축이나 의미 있는 스케일업 수주가 이연으로 가면 보통 최소 18개월의 인수 기준이 붙으므로, 그 몫이 매출에 잡히는 시점은 2028년 이후로 밀릴 가능성이 높다.",
+   "path": "reports/wells-fargo-tmt-2026-anet.json"
+  },
+  {
+   "slug": "nvidia-dev-scale-coding-agents-with-amazon-ergo-on-nvidia",
+   "type": "article",
+   "title": "NVIDIA 기술 블로그 : Amazon Ergo를 Vera Rubin NVL72에서 돌리면 높은 대화형 속도에서 GB300 NVL72 대비 GPU당 처리량 최대 10배",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-09T05:24:44+09:00",
+   "revised_kst": "2026-12-09T05:24:44+09:00",
+   "revision": 1,
+   "summary": "Amazon의 공개 가중치 코딩 모델 Ergo를 출시일부터 NVIDIA 스택 전반에서 지원한다는 점은 확인된다. 반면 핵심 수치인 '10배·6배'는 사용자당 토큰 속도가 높은 구간에서만 나오는 조건부 값이다. 최대 처리량끼리 비교하면 격차는 약 1.5배이고, 달러당 토큰의 비용 가정은 본문에 없다. NVIDIA에는 약한 호재로 보지만 확신은 낮다.",
+   "path": "reports/nvidia-dev-scale-coding-agents-with-amazon-ergo-on-nvidia.json"
+  },
+  {
+   "slug": "semianalysis-yt-ep-046-amazon-built-an-sram-chip-to-sell",
+   "type": "interview",
+   "title": "SemiAnalysis(Jordan Nanos·Myron Xie·Clara Ee) 대담 : 아마존의 SRAM 디코드 칩 Trainium3SR과 Trainium4의 NPO 스케일업",
+   "companies": [
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Cerebras",
+     "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    }
+   ],
+   "event": "AWS re:Invent 2026",
+   "published_kst": "2026-12-09T05:21:03+09:00",
+   "revised_kst": "2026-12-09T05:21:03+09:00",
+   "revision": 1,
+   "summary": "AWS는 Trainium3 랙을 그대로 쓰는 공랭 SRAM 디코드 칩 Trainium3SR로 빠른 토큰 시장에 들어왔다. Trainium4는 NPO로 1,152칩 스케일업을 구성한다. 다만 진행자와 Myron Xie도 빠른 토큰에 큰 웃돈을 낼 수요에는 회의적이고 출하는 2027년이다. 그래서 당장의 의미는 Trainium3SR 매출보다 NVIDIA·Cerebras·AMD에 대한 가격 압박과 Annapurna의 외부 판매 쪽이 크다고 본다.",
+   "path": "reports/semianalysis-yt-ep-046-amazon-built-an-sram-chip-to-sell.json"
+  },
   {
    "slug": "ubs-tech-2026-infra-2",
    "type": "event",
@@ -12723,7 +12790,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-09T02:26:07+09:00",
+  "updated_kst": "2026-12-09T05:27:23+09:00",
   "path": "street.json"
  },
  "calendar": {
