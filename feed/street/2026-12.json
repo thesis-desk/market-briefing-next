@@ -1,8 +1,74 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-09T05:27:23+09:00",
+ "updated_kst": "2026-12-09T08:17:32+09:00",
  "items": [
+  {
+   "id": "blackrock-watch-cnbc-s-full-interview-with-blackrock-cfo-m",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Martin Small",
+   "kind": "publication",
+   "title": "CNBC의 블랙록 CFO 마틴 스몰 인터뷰 전체 영상",
+   "title_orig": "Watch CNBC's full interview with BlackRock CFO Martin Small",
+   "url": "https://www.youtube.com/watch?v=Per-DoaGibQ",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-09T07:37:44+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "전력·공급 제약",
+    "정책·지정학"
+   ],
+   "summary": "블랙록 CFO는 AI 투자 사이클이 정점에 한참 못 미쳤다고 보며, AI 시대를 뒷받침할 자본 수요가 엄청날 것이라고 말한다. 다만 지역사회가 비용을 떠안지 않도록 경제성을 맞추고 에너지·전력망 투자를 늘려야 한다는 조건을 단다. 민간 자본이 충분해 정부와 협력할 수 있다고 본다.",
+   "points": [
+    "AI 투자는 정점과 거리가 멀고 전력을 대기 위한 자본 수요가 막대할 것이라고 주장한다.",
+    "AI를 커리어에서 본 가장 변혁적인 투자 기회로 평가하지만 경제성을 제대로 맞춰야 한다는 단서를 단다.",
+    "에너지와 전력망 투자가 필요하며 지역 전기요금 납부자를 보호해야 한다고 말한다.",
+    "정부와 협력해 AI 인프라에 투입할 민간 자본이 충분하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-asia-s-16-trillion-investment-boom",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Chetan Ahya",
+   "kind": "publication",
+   "title": "아시아의 16조 달러 투자 붐",
+   "title_orig": "Asia’s $16 Trillion Investment Boom",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-09T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "정책·지정학",
+    "금리·거시"
+   ],
+   "summary": "아시아가 한 세대 만에 가장 중요한 산업 투자 사이클에 들어섰으며, 연간 설비투자가 2025년 약 11조 달러에서 2030년 16조 달러로 늘 것이라고 본다. AI 관련 비중은 증가분의 약 20%에 그치고 산업 투자가 거의 절반을 차지하며, 구조적 요인과 건전한 기업 재무가 지속을 뒷받침한다고 주장한다. 다만 투자 수익률 저하, 유가·금리 상승과 AI 투자 둔화, 관세 장벽을 위험으로 꼽고 자본지출 연관 섹터와 은행을 선호한다.",
+   "points": [
+    "아시아의 연간 설비투자가 2025년 약 11조 달러에서 2030년 16조 달러로 약 5조 달러 늘어날 것으로 전망한다.",
+    "AI와 관련 부문은 추가 투자 증가분의 약 20%에 불과하며, 산업 투자가 거의 절반을 차지한다.",
+    "투자 붐의 동력은 구조적 요인이어서 경기 순환 역풍에 덜 취약하고, 기업 재무도 건전하다고 본다.",
+    "유가·금리 상승과 AI 투자의 의미 있는 둔화가 겹치면 투자 사이클이 위축될 수 있다고 경고한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "pimco-the-credit-market-lens-how-stressed-are-the-weak",
    "group": "자산운용",
@@ -69,6 +135,29 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "el-erian-fed-s-rate-path-may-be-too-hawkish-given-tech-ri",
+   "group": "투자 거장",
+   "org": "Mohamed El-Erian",
+   "person": null,
+   "kind": "report",
+   "title": "알리안츠 모하메드 엘-에리언: 기술주 리스크를 감안하면 연준의 금리 경로가 너무 매파적일 수 있다",
+   "title_orig": "Fed's rate path may be too hawkish given tech risks, says Allianz’ Mohamed El-Erian",
+   "url": "https://www.cnbc.com/video/2026/12/08/feds-rate-path-may-be-too-hawkish-given-tech-risks-says-allianza-mohamed-el-erian.html",
+   "outlet": "CNBC",
+   "published_kst": "2026-12-08T21:51:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "ubs-house-view-daily-is-health-care-more-than-a-vola",
