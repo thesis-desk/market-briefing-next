@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-08T08:20:12+09:00",
+ "updated_kst": "2026-12-08T11:19:02+09:00",
  "items": [
   {
    "id": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says-morg",
@@ -108,6 +108,29 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-morgan-stanley-sends-blunt-warning-to-investors",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "모건스탠리, Fed의 방향 전환을 기다리며 현금을 보유한 투자자에게 날카로운 경고",
+   "title_orig": "Morgan Stanley sends blunt warning to investors waiting on Fed",
+   "url": "https://www.thestreet.com/fed/morgan-stanley-mike-wilson-warns-investors-waiting-for-federal-reserve",
+   "outlet": "TheStreet",
+   "published_kst": "2026-12-08T01:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "carlyle-carlyle-credit-head-warns-hyperscalers-could-wri",
