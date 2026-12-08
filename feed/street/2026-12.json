@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-08T11:19:02+09:00",
+ "updated_kst": "2026-12-08T14:19:44+09:00",
  "items": [
   {
    "id": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says-morg",
@@ -110,6 +110,44 @@
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
+   "id": "blackrock-blackrock-upgrades-u-s-stocks-as-ai-focus-shifts",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock, AI 초점이 구축 기업에서 도입 기업으로 이동하자 미국 주식 비중 상향",
+   "title_orig": "BlackRock Upgrades U.S. Stocks as AI Focus Shifts From Builders to Adopters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-upgrades-u-stocks-ai-031213698.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-08T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "자금 조달·신용"
+   ],
+   "summary": "BlackRock은 조정으로 S&P 500과 나스닥의 밸류에이션이 5·10년 평균 아래로 내려왔다며 2027년 미국 주식 비중을 확대(overweight)로 올렸다. AI 투자 기회가 인프라 공급업체에서 AI 도입 기업으로 옮겨가고 있다고 보되, 도입이 새로운 매출로 이어지는 증거를 확인해야 한다고 했다. Larry Fink는 컴퓨팅 거품론을 부정하며 수요가 공급보다 빠르게 늘고 있다고 주장했다.",
+   "points": [
+    "BlackRock Investment Institute 책임자 Jean Boivin은 2027년 미국 경제 성장률이 2.5% 이상이던 속도에서 약 2%로 둔화할 것으로 회사가 예상한다고 말했다. 그는 AI 인프라 투자 증가 속도의 둔화, 고금리의 영향, 여전히 긴축적인 통화정책을 근거로 들었다.",
+    "글로벌 최고투자전략가 Wei Li는 7주 전 중립으로 하향한 뒤 이번에 미국 주식을 다시 비중 확대로 올렸다고 밝혔다. 하향 이후 시장 조정과 레버리지 포지션 청산으로 S&P 500과 나스닥의 선행 밸류에이션 배수가 5년·10년 평균 아래로 내려왔다고 설명했다.",
+    "Wei Li는 초기 AI 도입 기업들이 더 강한 펀더멘털 특성을 보이기 시작했다고 말했다.",
+    "Wei Li는 투자자들에게 AI 도입이 빌드아웃에 자금을 대고 공급하는 기업들의 수요를 만들어내는 데 그치지 않고 실제로 새로운 매출을 만들어내고 있다는 증거가 필요하다고 말했다. 또한 BlackRock이 설비투자 계획과 기술 기업 신용 스프레드를 지켜보고 있다고 덧붙였다.",
+    "펀더멘털 주식 부문 글로벌 CIO Carrie King는 변동성이 장기 투자자에게 기회를 만들어냈다고 말했다. 그는 금융과 헬스케어를 AI 도입의 수혜가 기대되는 섹터로 꼽았고, AI 외 분산 수단으로 퀄리티 주식, 인도, 경기소비재를 언급했다.",
+    "포트폴리오 리서치 책임자 Vivek Paul은 보호 역할을 해줄 수 있는 자산이 AI 공급업체의 손실을 일관되게 상쇄하지 못해 분산투자가 더 어려워졌다고 말했다. 그는 AI 도입이 확산되면 수익원이 더 다양해질 수 있고, AI 설비투자 우려가 완화돼 금리 상승 압력이 줄면 국채가 더 구체적인 헤지 수단이 될 수 있다고 했다.",
+    "회장 겸 CEO Larry Fink는 별도 대담에서 컴퓨팅 용량이 거품이라는 생각을 일축하며 수요가 공급보다 빠르게 늘고 있다고 말했다. 컴퓨팅을 더 저렴하게 만들려면 더 많은 반도체 파운드리와 전력원, 개선된 전력망이 필요하다고 했다.",
+    "Larry Fink는 AI 빌드아웃에 필요한 미국의 자본 수요를 7조~9조 달러로 추정했다. 미국과 그 밖의 지역에서 빌드아웃을 위한 자금 조달이 계속 가능하다면 세계 경제가 상방으로 서프라이즈를 줄 수 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
    "id": "morgan-stanley-morgan-stanley-sends-blunt-warning-to-investors",
    "group": "투자은행",
    "org": "Morgan Stanley",
@@ -207,6 +245,39 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-michael-burry-still-sees-trouble-ahead-for-nvidi",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Jensen Huang의 복귀에도 Michael Burry는 여전히 엔비디아 주식 앞날에 문제가 있다고 본다",
+   "title_orig": "Michael Burry Still Sees Trouble Ahead for Nvidia Stock Despite Jensen Huang's Return",
+   "url": "https://financebuzz.com/news/michael-burry-nvidia-stock-trouble",
+   "outlet": "FinanceBuzz",
+   "published_kst": "2026-12-07T18:28:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [],
+   "summary": "Michael Burry는 Jensen Huang이 CEO로 복귀하며 엔비디아 주가가 급등했지만, 그 반등이 자신이 보는 이 종목의 위험을 바꾸지 못한다고 밝혔다. 엔비디아 공매도 논리가 여전히 유효하고 완전한 힘을 유지하고 있으며, 애초에 Huang의 퇴진에 의존한 적이 없다고 주장했다.",
+   "points": [
+    "Burry는 Huang의 CEO 복귀로 엔비디아 주가가 반등했지만, 그 반등은 자신이 이 종목에서 보는 위험을 전혀 바꾸지 못한다고 말했다.",
+    "Burry는 자신의 공매도 논리가 \"여전히 유효하며, 여전히 완전한 힘을 유지하고 있다\"고 썼고, 이 논리는 Huang의 퇴진에 의존한 적이 없다고 했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Burry는 자신의 공매도 논리가 \"여전히 유효하며, 여전히 완전한 힘을 유지하고 있다\"고 썼고, 이 논리는 Huang의 퇴진에 의존한 적이 없다고 했다.",
+     "orig": "Burry wrote that his short thesis \"is still valid, still has legs at full strength\" and that it never depended on Huang's departure."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "jpmorgan-jpmorgan-cuts-ge-vernova-rating-as-ai-capex-outl",

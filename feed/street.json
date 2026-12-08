@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-08T11:19:02+09:00",
+ "updated_kst": "2026-12-08T14:19:44+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -1,
+   "value": -3,
    "label": "엇갈림",
-   "orgs": 34,
-   "items": 120
+   "orgs": 33,
+   "items": 117
   },
   "market": {
-   "value": 1,
+   "value": 0,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 87
+   "items": 85
   },
   "by_group": [
    {
@@ -33,30 +33,23 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 9,
+    "ai_tech": 10,
     "ai_tech_orgs": 5,
     "market": 19,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 2,
+    "ai_tech": 0,
     "ai_tech_orgs": 7,
-    "market": 24,
+    "market": 18,
     "market_orgs": 7
-   },
-   {
-    "group": "컨설팅",
-    "ai_tech": 50,
-    "ai_tech_orgs": 1,
-    "market": null,
-    "market_orgs": 0
    },
    {
     "group": "투자 거장",
     "ai_tech": -54,
     "ai_tech_orgs": 6,
-    "market": -31,
+    "market": -30,
     "market_orgs": 6
    },
    {
@@ -119,17 +112,17 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": -5,
-    "ai_tech_orgs": 11,
-    "market": 38,
-    "market_orgs": 7
+    "ai_tech": -4,
+    "ai_tech_orgs": 13,
+    "market": 40,
+    "market_orgs": 8
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 27
     },
     {
      "tag": "자금 조달·신용",
@@ -137,11 +130,11 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 20
+     "n": 18
     },
     {
      "tag": "쏠림",
-     "n": 19
+     "n": 18
     },
     {
      "tag": "금리·거시",
@@ -167,11 +160,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 36
+     "n": 35
     },
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 24
     },
     {
      "tag": "밸류에이션",
@@ -183,11 +176,11 @@
     },
     {
      "tag": "금리·거시",
-     "n": 13
+     "n": 12
     },
     {
      "tag": "자금 조달·신용",
-     "n": 9
+     "n": 10
     },
     {
      "tag": "전력·공급 제약",
@@ -313,6 +306,44 @@
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
+   "id": "blackrock-blackrock-upgrades-u-s-stocks-as-ai-focus-shifts",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock, AI 초점이 구축 기업에서 도입 기업으로 이동하자 미국 주식 비중 상향",
+   "title_orig": "BlackRock Upgrades U.S. Stocks as AI Focus Shifts From Builders to Adopters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-upgrades-u-stocks-ai-031213698.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-08T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "자금 조달·신용"
+   ],
+   "summary": "BlackRock은 조정으로 S&P 500과 나스닥의 밸류에이션이 5·10년 평균 아래로 내려왔다며 2027년 미국 주식 비중을 확대(overweight)로 올렸다. AI 투자 기회가 인프라 공급업체에서 AI 도입 기업으로 옮겨가고 있다고 보되, 도입이 새로운 매출로 이어지는 증거를 확인해야 한다고 했다. Larry Fink는 컴퓨팅 거품론을 부정하며 수요가 공급보다 빠르게 늘고 있다고 주장했다.",
+   "points": [
+    "BlackRock Investment Institute 책임자 Jean Boivin은 2027년 미국 경제 성장률이 2.5% 이상이던 속도에서 약 2%로 둔화할 것으로 회사가 예상한다고 말했다. 그는 AI 인프라 투자 증가 속도의 둔화, 고금리의 영향, 여전히 긴축적인 통화정책을 근거로 들었다.",
+    "글로벌 최고투자전략가 Wei Li는 7주 전 중립으로 하향한 뒤 이번에 미국 주식을 다시 비중 확대로 올렸다고 밝혔다. 하향 이후 시장 조정과 레버리지 포지션 청산으로 S&P 500과 나스닥의 선행 밸류에이션 배수가 5년·10년 평균 아래로 내려왔다고 설명했다.",
+    "Wei Li는 초기 AI 도입 기업들이 더 강한 펀더멘털 특성을 보이기 시작했다고 말했다.",
+    "Wei Li는 투자자들에게 AI 도입이 빌드아웃에 자금을 대고 공급하는 기업들의 수요를 만들어내는 데 그치지 않고 실제로 새로운 매출을 만들어내고 있다는 증거가 필요하다고 말했다. 또한 BlackRock이 설비투자 계획과 기술 기업 신용 스프레드를 지켜보고 있다고 덧붙였다.",
+    "펀더멘털 주식 부문 글로벌 CIO Carrie King는 변동성이 장기 투자자에게 기회를 만들어냈다고 말했다. 그는 금융과 헬스케어를 AI 도입의 수혜가 기대되는 섹터로 꼽았고, AI 외 분산 수단으로 퀄리티 주식, 인도, 경기소비재를 언급했다.",
+    "포트폴리오 리서치 책임자 Vivek Paul은 보호 역할을 해줄 수 있는 자산이 AI 공급업체의 손실을 일관되게 상쇄하지 못해 분산투자가 더 어려워졌다고 말했다. 그는 AI 도입이 확산되면 수익원이 더 다양해질 수 있고, AI 설비투자 우려가 완화돼 금리 상승 압력이 줄면 국채가 더 구체적인 헤지 수단이 될 수 있다고 했다.",
+    "회장 겸 CEO Larry Fink는 별도 대담에서 컴퓨팅 용량이 거품이라는 생각을 일축하며 수요가 공급보다 빠르게 늘고 있다고 말했다. 컴퓨팅을 더 저렴하게 만들려면 더 많은 반도체 파운드리와 전력원, 개선된 전력망이 필요하다고 했다.",
+    "Larry Fink는 AI 빌드아웃에 필요한 미국의 자본 수요를 7조~9조 달러로 추정했다. 미국과 그 밖의 지역에서 빌드아웃을 위한 자금 조달이 계속 가능하다면 세계 경제가 상방으로 서프라이즈를 줄 수 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
    "id": "morgan-stanley-morgan-stanley-sends-blunt-warning-to-investors",
    "group": "투자은행",
    "org": "Morgan Stanley",
@@ -410,6 +441,39 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-michael-burry-still-sees-trouble-ahead-for-nvidi",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Jensen Huang의 복귀에도 Michael Burry는 여전히 엔비디아 주식 앞날에 문제가 있다고 본다",
+   "title_orig": "Michael Burry Still Sees Trouble Ahead for Nvidia Stock Despite Jensen Huang's Return",
+   "url": "https://financebuzz.com/news/michael-burry-nvidia-stock-trouble",
+   "outlet": "FinanceBuzz",
+   "published_kst": "2026-12-07T18:28:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [],
+   "summary": "Michael Burry는 Jensen Huang이 CEO로 복귀하며 엔비디아 주가가 급등했지만, 그 반등이 자신이 보는 이 종목의 위험을 바꾸지 못한다고 밝혔다. 엔비디아 공매도 논리가 여전히 유효하고 완전한 힘을 유지하고 있으며, 애초에 Huang의 퇴진에 의존한 적이 없다고 주장했다.",
+   "points": [
+    "Burry는 Huang의 CEO 복귀로 엔비디아 주가가 반등했지만, 그 반등은 자신이 이 종목에서 보는 위험을 전혀 바꾸지 못한다고 말했다.",
+    "Burry는 자신의 공매도 논리가 \"여전히 유효하며, 여전히 완전한 힘을 유지하고 있다\"고 썼고, 이 논리는 Huang의 퇴진에 의존한 적이 없다고 했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Burry는 자신의 공매도 논리가 \"여전히 유효하며, 여전히 완전한 힘을 유지하고 있다\"고 썼고, 이 논리는 Huang의 퇴진에 의존한 적이 없다고 했다.",
+     "orig": "Burry wrote that his short thesis \"is still valid, still has legs at full strength\" and that it never depended on Huang's departure."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "jpmorgan-jpmorgan-cuts-ge-vernova-rating-as-ai-capex-outl",
@@ -11796,76 +11860,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "burry-morgan-stanley-says-300-michael-burry-says-overv",
-   "group": "투자 거장",
-   "org": "Michael Burry",
-   "person": null,
-   "kind": "report",
-   "title": "Morgan Stanley는 300달러, Michael Burry는 고평가라고 말한다. SpaceX 주식에 대해 누가 옳은가",
-   "title_orig": "Morgan Stanley Says $300. Michael Burry Says Overvalued. Here's Who Is Right About SpaceX Stock.",
-   "url": "https://www.fool.com/investing/2026/11/08/morgan-stanley-michael-burry-spacex-stock",
-   "outlet": "The Motley Fool",
-   "published_kst": "2026-11-08T14:30:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "쏠림"
-   ],
-   "summary": "Burry는 SpaceX의 S-1(IPO 투자설명서)에서 시가총액 1조 달러는커녕 2조 달러를 정당화할 근거도 찾을 수 없다고 경고했다. 상장 후 시가총액이 2.8조 달러까지 오른 상황에서도 매출이 200억 달러에 못 미치는 기업이라며, 추가 상승은 기대감과 기술적 요인에 따른 것일 뿐이라고 보았다.",
-   "points": [
-    "S-1(IPO 투자설명서)의 어디에도 SpaceX가 1조 달러, 하물며 2조 달러의 가치가 있다고 시사하는 내용은 없다.",
-    "시가총액이 2.8조 달러인 시점에서 SpaceX는 본질적으로 작은 우주 기업, 틈새 통신사, 골치 아픈 소셜미디어 회사, 그리고 코어위브를 가볍게 만든 형태에 불과하며 총매출은 200억 달러에 못 미친다. 이후의 상승은 과열된 기대감과 기술적 요인에 따른 것일 것이다."
-   ],
-   "evidence": [
-    {
-     "ko": "시가총액이 2.8조 달러인 시점에서 SpaceX는 본질적으로 작은 우주 기업, 틈새 통신사, 골치 아픈 소셜미디어 회사, 그리고 코어위브를 가볍게 만든 형태에 불과하며 총매출은 200억 달러에 못 미친다. 이후의 상승은 과열된 기대감과 기술적 요인에 따른 것일 것이다.",
-     "orig": "\"At $2.8 TRILLION market cap, SpaceX, which is fundamentally a small space company, a niche telecom, a bedeviled social media company, and a Coreweave-light, has less than $20 billion in total revenue,\" he highlighted. \"Any move up will be on hype and technicals.\""
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "tudor-jones-billionaire-paul-tudor-jones-warns-2027-could-be",
-   "group": "투자 거장",
-   "org": "Paul Tudor Jones",
-   "person": null,
-   "kind": "report",
-   "title": "억만장자 Paul Tudor Jones, AI와 IPO 물량이 시장에 쏟아지면서 2027년이 주식에 힘든 해가 될 수 있다고 경고... 지금 노후 자금을 지켜라",
-   "title_orig": "Billionaire Paul Tudor Jones warns 2027 could be a tough year for stocks as AI and IPO supply floods the market. Protect your nest egg now",
-   "url": "https://www.msn.com/en-us/money/top-stocks/billionaire-paul-tudor-jones-warns-2027-could-be-a-tough-year-for-stocks-as-ai-and-ipo-supply-floods-the-market-protect-your-nest-egg-now/ar-AA2h0lic",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-08T14:05:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "쏠림",
-    "투자 회수"
-   ],
-   "summary": "Paul Tudor Jones는 AI 투자 자금 조달을 위한 증資와 대형 IPO로 주식 공급이 늘어 2027년 주식시장이 매우 어려울 것이라고 보았다. 현재 시장을 1999년에 비교하면서도 2026년 말까지는 강한 마무리 여지가 있다고 보았고, 2027년에는 하루 종일 매도(숏) 포지션을 취하겠다고 밝혔다.",
-   "points": [
-    "2027년은 주식시장에 정말로 매우 어려운 해가 될 것이다.",
-    "2027년 한 해 내내 숏(매도) 포지션을 취하겠다.",
-    "자사주 매입과 인수합병이 시장에서 주식을 줄여 온 힘을, IPO·추가 증資·매각 제한 해제로 시장에 나오는 주식과 견주어 추적하고 있으며, 그 균형이 투자자에게 점점 불리해지고 있다고 본다.",
-    "SpaceX의 막대한 기업가치와 Anthropic·OpenAI의 예상 상장이 셈법을 바꾸고 있으며, 투자자 자금을 구하는 기업이 늘면 높은 주가를 유지하기 어려워질 수 있다.",
-    "현재 시장을 1999년에 비유하며, AI로 수혜를 보는 기업과 뒤처지는 기업 사이에 간극이 있다고 설명했다. 또한 2026년 말에는 강한 마감 여지가 있다고 보았다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }

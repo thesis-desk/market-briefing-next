@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-08T11:44:44+09:00",
+ "generated_kst": "2026-12-08T14:32:01+09:00",
  "reports": [
+  {
+   "slug": "ubs-tech-2026-mdb",
+   "type": "interview",
+   "title": "몽고DB 경영진 (UBS Global Technology and AI Conference 2026) : Atlas 29% 유지와 신규 고객 둔화, AEO·Firebolt로 넓히는 성장 경로",
+   "companies": [
+    {
+     "name": "몽고DB",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-08T14:32:01+09:00",
+   "revised_kst": "2026-12-08T14:32:01+09:00",
+   "revision": 1,
+   "summary": "경영진은 Atlas 성장(2Q·3Q 29%)을 엔터프라이즈 상향 영업의 결과로 설명하고 장기 모델을 그대로 유지했다. 신규 고객 둔화는 고객 획득 경로가 검색(SEO)에서 에이전트의 답변(AEO)으로 바뀐 탓으로 진단했지만 언제 해결될지는 말하지 않았다. Firebolt 인수로 시작한 실시간 분석, 다른 NoSQL에서 넘어오는 이전 수요는 아직 수치 없이 방향만 제시한 단계다.",
+   "path": "reports/ubs-tech-2026-mdb.json"
+  },
+  {
+   "slug": "ubs-tech-2026-app",
+   "type": "interview",
+   "title": "앱러빈 CEO·CFO (UBS Global Technology and AI Conference 2026) : 새 추천 모델 아키텍처와 컴퓨트 투자, 소비자 광고·CTV로의 확장",
+   "companies": [
+    {
+     "name": "앱러빈",
+     "ticker": null
+    }
+   ],
+   "event": "UBS Global Technology and AI Conference 2026",
+   "event_date": "2026-12-01",
+   "published_kst": "2026-12-08T14:26:10+09:00",
+   "revised_kst": "2026-12-08T14:26:10+09:00",
+   "revision": 1,
+   "summary": "성장의 원천은 엔지니어링이 만드는 모델 리프트이고, 경영진은 그 리프트가 분기마다 고르지 않다고 스스로 못 박았다. 새 아키텍처는 컴퓨트를 늘려 스케일링 법칙을 쓰는 방향이고 회사는 마진이 아닌 FCF로 관리한다. 따라서 2027년 앱러빈의 관건은 컴퓨트 증가분이 매출 리프트로 회수되는 속도와 소비자 부문의 광고주 밀도(인수 포함)를 얼마나 빨리 끌어올리는가다. 소비자 매출 규모와 컴퓨트 비용 규모는 이번 대담에서 공개되지 않았다.",
+   "path": "reports/ubs-tech-2026-app.json"
+  },
   {
    "slug": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says",
    "type": "article",
@@ -12479,7 +12515,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-08T11:19:02+09:00",
+  "updated_kst": "2026-12-08T14:19:44+09:00",
   "path": "street.json"
  },
  "calendar": {
