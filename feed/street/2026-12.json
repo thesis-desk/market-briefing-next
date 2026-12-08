@@ -1,8 +1,40 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-08T14:19:44+09:00",
+ "updated_kst": "2026-12-08T20:16:31+09:00",
  "items": [
+  {
+   "id": "ackman-billionaire-investor-bill-ackman-just-called-dov",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "report",
+   "title": "억만장자 투자자 Bill Ackman, 연준 의장 Kevin Warsh에 대해 '비둘기파' 전망… 올해 말 S&P 500에 의미하는 바",
+   "title_orig": "Billionaire investor Bill Ackman just called dove on Fed Chair Kevin Warsh. Here's what this could mean for the S&P 500 as this year comes to a close.",
+   "url": "https://www.msn.com/en-us/money/top-stocks/billionaire-investor-bill-ackman-just-called-dove-on-fed-chair-kevin-warsh-here-s-what-this-could-mean-for-the-s-p-500-as-this-year-comes-to-a-close/ar-AA2j6mqM",
+   "outlet": "The Motley Fool on MSN",
+   "published_kst": "2026-12-08T11:30:02+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "Ackman은 11월 22일 연준이 12월 9일 회의에서 또 한 번 실수를 하려 한다며 금융여건이 급격히 긴축됐다고 주장했다. 이후 12월 9일 25bp 인상은 예상하되 워시 의장이 휘발유 가격 하락과 긴축된 금융여건 덕에 더 비둘기파적인 어조를 보일 것이라고 전망했다. 헤지펀드가 레버리지를 줄여 매수 여력이 있어 2026년 말 주식 강세장이 올 것으로 봤다.",
+   "points": [
+    "Ackman은 11월 22일, 연준이 12월 9일 회의에서 '또 한 번의 실수를 저지르려 하고 있다'고 썼다. 그의 논거는 금융여건이 급격히 긴축됐다는 것이었다.",
+    "Ackman은 연준의 2% 인플레이션 목표가 잘못됐다고 보며, 지정학적 긴장, 군비 지출 증가, 탈세계화, 관세, AI 인프라 구축을 감안하면 3%가 더 현실적이라고 말했다. 추가 인상은 경제를 침체로 몰아넣을 수 있다고 경고했다.",
+    "Ackman은 12월 9일 25bp 인상은 여전히 예상하지만, 휘발유 가격 하락과 긴축된 금융여건이 물가 압력을 낮추므로 워시 의장이 이후 더 비둘기파적인 어조를 택할 것이라고 본다.",
+    "Ackman은 X에 \"워시가 전면 안심 신호를 보내면 펀드들이 매수자가 될 것\"이라고 썼고, 주식이 2026년을 마무리하는 강세장에 놓여 있다고 덧붙였다. 헤지펀드가 레버리지를 줄여 연준 회의가 끝나면 매수할 여력이 있다고 주장했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says-morg",
    "group": "투자은행",
