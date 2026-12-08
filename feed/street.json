@@ -8,7 +8,7 @@
    "value": -1,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 121
+   "items": 120
   },
   "market": {
    "value": 1,
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 3,
+    "ai_tech": 2,
     "ai_tech_orgs": 7,
     "market": 24,
     "market_orgs": 7
@@ -167,15 +167,15 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 37
+     "n": 36
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "밸류에이션",
-     "n": 20
+     "n": 19
     },
     {
      "tag": "경쟁·해자",
