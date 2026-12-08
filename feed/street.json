@@ -14,7 +14,7 @@
    "value": 0,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 85
+   "items": 84
   },
   "by_group": [
    {
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 0,
     "ai_tech_orgs": 7,
-    "market": 18,
+    "market": 21,
     "market_orgs": 7
    },
    {
@@ -11829,37 +11829,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "jpmorgan-rebuilding-resilience-in-america-s-pharmaceutica",
-   "group": "투자은행",
-   "org": "JPMorgan",
-   "person": "Alex Gorsky",
-   "kind": "publication",
-   "title": "미국 제약 공급망의 회복력 재건",
-   "title_orig": "Rebuilding resilience in America’s pharmaceutical supply chain",
-   "url": "https://www.youtube.com/watch?v=tUxOvSYQGIE",
-   "outlet": "JPMorgan (유튜브)",
-   "published_kst": "2026-11-08T15:14:31+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택"
-   ],
-   "summary": "전 J&J CEO 알렉스 고르스키는 미국 제네릭 의약품 대부분이 해외 조달에 의존하는 점을 병목으로 보고, 비축·타국 협력·국내 생산을 함께 추진해야 한다고 말한다. AI는 신약 개발 등에서 혁명적 영향을 줄 것이라고 보지만, 초기에는 기술·경제성·제도 마찰로 더디다가 일단 자리 잡으면 훨씬 빨라질 것이라고 단서를 단다.",
-   "points": [
-    "미국에서 쓰이는 제네릭 의약품 대부분의 원료와 제품이 여전히 해외에서 조달되며, 이것이 핵심 병목이다.",
-    "AI가 신약 개발 등 헬스케어 전반에 혁명적 영향을 줄 것이라고 본다.",
-    "큰 기술 변곡점은 초기에 마찰로 더디지만 자리 잡으면 더 빠르게 가속된다고 본다.",
-    "AI가 신약 후보 물질 탐색 기간을 크게 줄여 줄 것으로 기대한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
