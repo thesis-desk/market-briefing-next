@@ -8,13 +8,13 @@
    "value": -1,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 122
+   "items": 121
   },
   "market": {
-   "value": -1,
+   "value": 1,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 88
+   "items": 87
   },
   "by_group": [
    {
@@ -35,7 +35,7 @@
     "group": "자산운용",
     "ai_tech": 9,
     "ai_tech_orgs": 5,
-    "market": 11,
+    "market": 19,
     "market_orgs": 6
    },
    {
@@ -145,7 +145,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "수요·채택",

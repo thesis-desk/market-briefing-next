@@ -459,6 +459,9 @@
  "companies": [{"id": "micron", "name": "마이크론", "currency": "USD", "note": "…", "source": {…}, "end": "2026-09-03",
                 "inventory": 0, "days": 0, "finished": 0, "wip": 0, "finished_days": 0, "delta": {"inventory_q1": 0, "days_q1": 0, "finished_days_q1": 0, …},
                 "quarters": [{"start": "…", "end": "…", "inventory": 0, "cogs": 0, "days": 0, "finished": 0, "wip": 0, "finished_days": 0}]}],
+ "buyers": [{"id": "adata", "name": "ADATA", "group": "모듈", "currency": "TWD", "basis": "재고 전체", "note": "…", "source": {…}, "end": "2026-09-30",
+             "raw": 0, "cogs": 0, "days": 0, "delta": {"raw_q1": 0, "raw_y1": 0, "days_q1": 0, "days_y1": 0},
+             "quarters": [{"start": "…", "end": "…", "raw": 0, "cogs": 0, "days": 0}]}],
  "revenue": {"source": {…}, "unit": "천 대만달러", "month": "2026-10",
              "items": [{"id": "nanya", "name": "난야", "code": "2408", "market": "sii", "group": "제조", "month": "…", "revenue": 0,
                         "mom_pct": 0, "yoy_pct": 0, "yoy_3m_pct": 0, "remark": "…", "remark_ko": "…", "monthly": [["2023-11", 0]]}]},
@@ -469,7 +472,7 @@
 }
 ```
 
-- 무엇이 무엇인가: 지수·수출액·중량·현물가·고정거래가·월간 시세·재고 금액·매출은 원천이 준 사실이다. 변화율(`delta`·`_pct`)·kg 당 단가(`unit_value`)·재고율(`ratio`)·재고 순환(`gap`)·재고일수(`days`·`finished_days`)는 그 값으로 낸 계산이다. `tenday` 의 `yoy`·`mom` 과 `revenue` 의 `remark` 는 원천이 낸 값·글 그대로이고, `remark_ko` 는 그 번역(AI)이다. `weeks.records` 는 텔레그램 글의 문장을 옮긴 원문이고 원천마다 재고를 세는 범위가 달라 서로 바로 견주지 않는다.
+- 무엇이 무엇인가: 지수·수출액·중량·현물가·고정거래가·월간 시세·재고 금액·매출은 원천이 준 사실이다. 변화율(`delta`·`_pct`)·kg 당 단가(`unit_value`)·재고율(`ratio`)·재고 순환(`gap`)·재고일수(`days`·`finished_days`)는 그 값으로 낸 계산이다. `buyers` 는 메모리를 사서 쓰는 회사의 원재료 재고(미국은 공시의 원재료 항목, 대만은 재고 전체)이고, 다른 부품이 섞여 회사끼리 수준을 견주지 않는다(`cogs`·`days` 가 `null` 이면 매출원가가 공시 데이터에 없는 분기). `tenday` 의 `yoy`·`mom` 과 `revenue` 의 `remark` 는 원천이 낸 값·글 그대로이고, `remark_ko` 는 그 번역(AI)이다. `weeks.records` 는 텔레그램 글의 문장을 옮긴 원문이고 원천마다 재고를 세는 범위가 달라 서로 바로 견주지 않는다.
 - 달마다의 목록은 오래된 달부터다. `index.items[].monthly` 는 `[달, 지수]`, `exports.items[].monthly` 는 `[달, 수출액(달러), 순중량(kg)]`, `inventory.monthly` 는 `[달, 출하 증가율, 재고 증가율, 생산 증가율, 재고 순환, 재고율]`(전년 동월 대비 %, 재고 순환 = 출하 − 재고 증가율), `revenue.items[].monthly` 는 `[달, 매출]` 이다. 받지 못한 달의 값은 `null`.
 - `index` 는 한국은행 수출물가지수(달러 기준, 2020=100), `exports` 는 관세청 품목별 수출입실적이다. `unit_value` 는 수출액 ÷ 순중량(kg 당 달러)이라 제품 구성이 바뀌어도 움직인다.
 - `tenday` 는 수출 10일 잠정치다. `period`: `d10`(1~10일) | `d20`(1~20일) | `full`(월 전체). 값은 그 기간까지의 누적이고 `values` 의 키가 `items[].id` 다. 글이 없던 기간은 빠져 있다.
