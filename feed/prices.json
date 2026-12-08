@@ -38863,9 +38863,9 @@
      "unspecified": "보유자 밝히지 않음"
     }
    },
-   "date": "2026-10-30",
+   "date": "2026-12-08",
    "latest": [
-    "196be39692",
+    "14ec54c9f3",
     "fb48870983",
     "86960f1472",
     "59d2c6acce",
@@ -38880,6 +38880,26 @@
     "7af2def655"
    ],
    "records": [
+    {
+     "id": "14ec54c9f3",
+     "date": "2026-12-08",
+     "url": "https://t.me/aethersemiconductor/27556",
+     "copies": 1,
+     "product": "dram",
+     "holder": "supplier",
+     "low": 2,
+     "high": 3,
+     "unit": "week",
+     "normal_low": 10,
+     "normal_high": 12,
+     "period": null,
+     "phase": null,
+     "outlook": false,
+     "attributed_to": [],
+     "quote": "DRAM 제조사 재고는 2~3주로 2018년 다운턴 당시 10~12주보다 훨씬 적고",
+     "weeks_low": 2,
+     "weeks_high": 3
+    },
     {
      "id": "f270edf0fd",
      "date": "2026-10-30",

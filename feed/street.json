@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-08T23:24:11+09:00",
+ "updated_kst": "2026-12-09T02:26:07+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -5,
+   "value": -7,
    "label": "엇갈림",
-   "orgs": 34,
+   "orgs": 33,
    "items": 117
   },
   "market": {
-   "value": -1,
+   "value": -3,
    "label": "엇갈림",
-   "orgs": 27,
+   "orgs": 26,
    "items": 85
   },
   "by_group": [
@@ -26,16 +26,16 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -17,
-    "ai_tech_orgs": 3,
-    "market": 10,
-    "market_orgs": 5
+    "ai_tech": -50,
+    "ai_tech_orgs": 2,
+    "market": 0,
+    "market_orgs": 4
    },
    {
     "group": "자산운용",
     "ai_tech": 10,
     "ai_tech_orgs": 5,
-    "market": 20,
+    "market": 16,
     "market_orgs": 6
    },
    {
@@ -112,10 +112,10 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": -8,
+    "ai_tech": -10,
     "ai_tech_orgs": 14,
-    "market": 18,
-    "market_orgs": 10
+    "market": 15,
+    "market_orgs": 11
    }
   ],
   "args": {
@@ -160,23 +160,23 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 35
+     "n": 34
     },
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 23
     },
     {
      "tag": "밸류에이션",
      "n": 18
     },
     {
-     "tag": "경쟁·해자",
-     "n": 15
+     "tag": "금리·거시",
+     "n": 14
     },
     {
-     "tag": "금리·거시",
-     "n": 13
+     "tag": "경쟁·해자",
+     "n": 14
     },
     {
      "tag": "자금 조달·신용",
@@ -199,6 +199,39 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "pimco-the-credit-market-lens-how-stressed-are-the-weak",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Lafi Kurui",
+   "kind": "publication",
+   "title": "신용시장 렌즈: 가장 약한 신용시장은 얼마나 스트레스를 받고 있나?",
+   "title_orig": "The Credit Market Lens: How Stressed Are the Weakest Credit Markets?",
+   "url": "https://www.youtube.com/watch?v=HJXdj0Igx4I",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-12-09T01:01:53+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "PIMCO는 트리플C 등 최하위 신용에서 후반 사이클 신호가 뚜렷하지만 부실이 특정 업종에 집중돼 있어, 경기침체 같은 거시 충격이 없으면 광범위한 부도 사이클로 번지지 않을 것으로 본다. 하이일드 채권은 BB·담보채 비중이 높아 견조한 반면, 레버리지 론은 품질·변동금리·소프트웨어 쏠림(AI 교란 위험)으로 더 주의가 필요하다고 평가한다.",
+   "points": [
+    "침체나 이에 준하는 거시 충격이 없다면 최하위 신용의 약세는 광범위한 부도 사이클로 번지지 않고 국지적으로 머물 가능성이 크다.",
+    "하이일드 시장은 BB 등급과 담보채 비중이 기록적으로 높아 과거 사이클보다 더 높은 품질과 선순위 성격을 띠며, 침체 시에도 손실이 과거 정점에는 못 미칠 것으로 본다.",
+    "트리플C 차입자는 재융자 비용 급등에 직면해 있지만 만기 장벽 규모가 작아 시장 전체에 타격을 주기에는 아직 충분히 크지 않다.",
+    "레버리지 론은 품질 저하, 높은 레버리지, 변동금리 노출, 소프트웨어 쏠림으로 하이일드 채권보다 더 취약해 신중함이 필요하다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-a-new-cyclical-bull-market-just-started-in-novem",
    "group": "투자은행",
@@ -232,6 +265,39 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ubs-house-view-daily-is-health-care-more-than-a-vola",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Aaron Kreischer",
+   "kind": "publication",
+   "title": "House View Daily | 헬스케어는 변동성 완충재 그 이상인가?",
+   "title_orig": "House View Daily | Is health care more than a volatility buffer?",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261208_HV-Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-12-08T20:25:28+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "쏠림",
+    "수요·채택"
+   ],
+   "summary": "UBS CIO는 기술주 변동성 속에 헬스케어가 방어적 대안으로 부상해 사상 최고치를 기록했다고 보며, 실적 개선과 고령화 수요로 추가 상승 여지가 있어 '매력적' 의견을 유지한다. 다만 밸류에이션 부담과 실적 쏠림으로 선별이 필요하고, 미국 주식은 중립이라 반등 시 기술주 쏠림을 줄이고 헬스케어·산업재로 분산하라고 권고한다.",
+   "points": [
+    "기술주 변동성 속에서 헬스케어가 방어적 투자처로 선호되며 크게 올랐고 밸류에이션도 높아졌다.",
+    "헬스케어 업종의 실적 성장이 2026년 4%에서 2027년 18%로 가속될 것으로 전망되나 일부 대형주에 집중되어 있다.",
+    "헬스케어 수요는 AI 투자 사이클에 덜 의존하지만, AI 트레이드가 부활하면 헬스케어 수요가 약해질 수 있다.",
+    "미국 주식을 중립으로 평가하며, 반등 시 기술주 과도한 쏠림을 줄이고 헬스케어·산업재로 분산할 것을 권고한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "burry-the-market-is-pretty-extreme-today-says-michael",
@@ -340,6 +406,39 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "morgan-stanley-the-fed-s-final-pitch-before-a-market-rally",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Mike Wilson",
+   "kind": "publication",
+   "title": "시장 랠리 전 연준의 마지막 관문인가?",
+   "title_orig": "The Fed’s Final Pitch Before a Market Rally?",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-08T08:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "Mike Wilson은 금융여건 긴축과 조정으로 시장이 이미 연준의 일을 상당 부분 해냈으므로 이번 12월 FOMC가 조정의 마지막 고비라고 본다. 심리·포지셔닝·밸류에이션이 바닥 신호를 보였고 유동성도 2018년보다 양호하다며, 반도체와 AI 인프라·전력·데이터센터 관련 우량주를 중심으로 반등을 예상하고 연준발 약세는 매수 기회라고 주장한다.",
+   "points": [
+    "장기금리 상승, 달러 강세, 신용스프레드 확대 등으로 시장이 이미 연준의 긴축 역할을 상당 부분 수행했다.",
+    "심리·포지셔닝·밸류에이션이 저점 수준에 도달했고 저점 재시험도 성공적이어서 6월부터의 조정이 끝났다고 본다.",
+    "연준 대차대조표 확대와 상설 레포 창구 등으로 2018년 12월과 달리 유동성 완충 장치가 더 많다.",
+    "반도체를 6월 이후 처음으로 긍정적으로 보며 AI 인프라·전력·데이터센터 관련 우량주의 반등이 이어질 것으로 예상한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "morgan-stanley-ai-capex-slowdown-could-drag-on-us-gdp-says-morg",
@@ -11977,37 +12076,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "sacks-david-sacks-warns-the-ai-data-center-pipeline-co",
-   "group": "벤처캐피털",
-   "org": "Craft Ventures",
-   "person": "David Sacks",
-   "kind": "report",
-   "title": "David Sacks, AI 데이터센터 파이프라인이 말라붙을 수 있다고 경고… 걸린 것은 무엇인가",
-   "title_orig": "David Sacks Warns the AI Data Center Pipeline Could Dry Up. Here’s What’s at Stake",
-   "url": "https://247wallst.com/investing/2026/11/08/david-sacks-warns-the-ai-data-center-pipeline-could-dry-up-heres-whats-at-stake",
-   "outlet": "24/7 Wall St.",
-   "published_kst": "2026-11-09T01:07:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "정책·지정학",
-    "투자 회수"
-   ],
-   "summary": "Sacks는 데이터센터 인허가를 둘러싼 불확실성 때문에 대규모 투자 결정이 어려워져 2028년경이면 데이터센터 파이프라인이 닫히거나 크게 줄어들 것이라고 전망했다. 공사 도중 노조 파업이나 지역 단체에 의해 중단 명령을 받을 위험이 가장 크다고 보았고, 주요 데이터센터 주 주지사들이 사실상 모라토리엄을 선호한다고 주장했다.",
-   "points": [
-    "불확실한 여건에서는 누구도 500억 달러 규모의 투자를 할 수 없다. 2028년이 되면 데이터센터 파이프라인은 닫히거나 크게 줄어들 것이라고 본다.",
-    "가장 큰 위험은 착공한 뒤 공사 도중에 노조 파업이나 지역 단체에 의해 중단 명령(enjoined)을 받는 상황이라고 Sacks는 말했다.",
-    "Sacks에 따르면 데이터센터가 가장 많은 주들의 주지사는 일정 조건이 충족될 때까지 사실상 모라토리엄을 선호한다는 뜻을 내비치고 있다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
