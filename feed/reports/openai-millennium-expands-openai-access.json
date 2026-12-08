@@ -1,0 +1,157 @@
+{
+ "schema": 1,
+ "slug": "openai-millennium-expands-openai-access",
+ "type": "article",
+ "title": "OpenAI : 글로벌 대체투자 회사 Millennium, 다년 계약으로 ChatGPT·Codex·전문인력 접근을 넓힌다",
+ "summary": "금액·기간·좌석 수가 하나도 없는 짧은 고객 발표다. 글로벌 대체투자 회사가 다년 계약을 맺고 Codex까지 범위를 넓혔다는 정성적 신호 외에는 실적 추정에 쓸 정보가 없다. 원문을 직접 읽을 가치는 낮다.",
+ "companies": [
+  {
+   "name": "OpenAI",
+   "ticker": null
+  },
+  {
+   "name": "Millennium",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-08T23:17:17+09:00",
+ "revised_kst": "2026-12-08T23:17:17+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "OpenAI — Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "date": "2026-12-08",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "OpenAI 공식 블로그의 고객 발표 전문(본문 4문단). 계약 금액·기간·대상 인원 등 수치는 없다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "OpenAI가 전하려는 메시지는 이것이다. 일찍 도입한 글로벌 대체투자 회사가 다년 계약으로 사용 범위를 넓혔고, 금융권에서 OpenAI 도입이 빨라지고 있다. 고객사 Millennium의 발언은 원문에 없고, 회사가 직접 쓴 홍보성 발표다."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "다년 계약으로 ChatGPT·Codex·OpenAI 전문인력까지 범위를 넓혔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Millennium(글로벌 대체투자 회사)이 OpenAI와 다년(multiyear) 계약을 맺었다. 계약 범위는 ChatGPT, Codex, OpenAI 전문인력(expertise)에 대한 접근 확대다.",
+      "계약 기간·금액·대상 인원·좌석 수는 공개되지 않았다."
+     ],
+     "src": 1,
+     "loc": "본문 1문단"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Millennium은 OpenAI 모델을 일찍 도입했다. 이후 투자·기술·운영 팀이 OpenAI와 함께 리서치·분석을 비롯한 복잡한 업무에 모델을 적용해 왔다.",
+      "확대 계약은 직원에게 선도적인 상용 AI 도구를 제공한다는 Millennium의 방침을 이어 가는 것이라고 설명한다.",
+      "계약에 따라 OpenAI의 applied AI 엔지니어가 Millennium의 기술·사업 리더와 계속 협업한다. 협업 목적은 OpenAI 제품과 모델이 더 큰 효과를 낼 영역을 찾는 것이다."
+     ],
+     "src": 1,
+     "loc": "본문 2~3문단"
+    },
+    {
+     "kind": "quote",
+     "speaker": "OpenAI",
+     "text": "이번 계약은 금융기관·은행·헤지펀드 사이에서 GPT‑6 Astra, GPT‑6.2 Sol 같은 OpenAI 모델의 도입이 빨라지는 가운데 나왔다.",
+     "orig": "The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.",
+     "src": 1,
+     "loc": "본문 1문단"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "근거는 회사 자신의 서술뿐이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "'도입 가속'을 뒷받침하는 수치(고객 수, 매출, 사용량)가 원문에 없다. 독자가 검증할 수 있는 근거는 계약 사실 자체와 고객사 이름 나열뿐이다.",
+      "Millennium 쪽 인용이나 확인 발언이 없다. 따라서 '리서치·분석에 적용해 왔다'는 서술도 OpenAI의 설명이다. 고객이 직접 밝힌 사용 성과는 아니다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "글에 이름이 나온 기업",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "원문은 Millennium 외에 OpenAI가 함께 일하는 금융기관으로 JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank를 든다(\"and more\"로 끝나는 예시 나열).",
+     "src": 1,
+     "loc": "본문 4문단"
+    },
+    {
+     "kind": "view",
+     "text": "이 기업들은 OpenAI의 고객으로만 언급된다. 각 사의 사용 규모나 계약 조건은 나오지 않으므로 이 글로 이들의 실적·비용 영향을 판단할 근거는 없다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "글쓴이는 판매자 자신이다. 기업용 매출과 금융권 레퍼런스를 쌓는 것이 OpenAI의 직접 이해관계이고, 글은 그 홍보 맥락에서 쓰였다.",
+      "'다년'이 몇 년인지, 지출 약정이 있는지, 사용량 기반인지 좌석 기반인지 알 수 없다. 반복 매출로서의 질을 평가할 수 없다.",
+      "주목할 실질 정보는 두 가지다. 계약 범위에 Codex가 명시됐고, OpenAI applied AI 엔지니어가 Millennium의 기술·사업 리더와 계속 협업한다는 내용이 확대 계약에 들어갔다. 범용 챗 도구 배포를 넘어 개발 업무와 맞춤 적용까지 가는 형태로 보인다. 대신 OpenAI 입장에서는 인력이 드는 서비스형 영업이라는 뜻이기도 하다(추정).",
+      "빠진 반대 근거도 있다. 경쟁 모델과 병행해 쓰는지, 내부 자체 도구와의 관계는 어떤지 언급이 없다. 원문의 '선도적인 상용 AI 도구'라는 복수형 표현을 보면 OpenAI 단독 공급이 아닐 가능성도 있다(확신 낮음)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "투자자 관점의 정리",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "확인된 것: 글로벌 대체투자 회사 Millennium이 다년 계약으로 OpenAI 사용 범위를 넓혔다. 이 고객은 이탈하지 않고 확장했다. 금융권 레퍼런스가 하나 더 쌓였다는 정성적 신호다. 확신 중간.",
+      "새로 나온 것: 이 계약 범위에 Codex가 명시됐다. applied AI 엔지니어 협업은 기존 협업을 이어 가는 것이라 새 내용은 아니지만, 확대 계약 조건에 포함됐다. 계약 한 건뿐이어서, OpenAI의 기업 영업 전반이 '제품+전문인력' 묶음으로 간다고 일반화하기는 이르다. 확신 낮음.",
+      "답해지지 않은 것: 계약 금액·기간·좌석 수, 사용량, 다른 모델과의 병행 여부. 이 셋이 없어 OpenAI의 기업 매출 추정이나 밸류에이션 전제에 반영할 숫자는 없다.",
+      "종목 판정: 원문에 OpenAI·Millennium의 상장 여부나 티커 정보가 없어 상장 종목에 연결할 근거가 없다. 글에 나온 JPMorgan Chase·Morgan Stanley·Evercore·Synchrony·Customers Bank는 고객으로 이름만 나와 판정 근거가 없다. 클라우드·반도체 공급사 등 다른 상장사에 대한 근거도 원문에 없다. 따라서 판정하지 않는다.",
+      "다음에 확인할 것: 금융권 계약의 금액·약정 형태가 공개되는지, 그리고 Codex 좌석이 기업 매출에서 별도로 드러나는지. 이 둘이 나와야 '금융권 도입 가속'이라는 주장을 숫자로 평가할 수 있다."
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-08T23:16:24+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-08T23:17:17+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토에서 세 가지를 고쳤다. 원문에 없는 '대형 멀티매니저 헤지펀드' 규정을 제목·요약·주장 한 줄·결론에서 원문 표현인 '글로벌 대체투자 회사'로 바꿨고, applied AI 엔지니어 협업에서 근거 없는 '상주형'·'데이터'를 빼고 기존 협업의 연장으로 고쳤으며, 근거 없던 '비상장' 단정을 원문에 상장 정보가 없다는 서술로 바꿨다. 이번 확인에서 고친 곳은 모두 원문과 맞고 다른 절과도 어긋나지 않았으며, 수정으로 생긴 새 오류는 없었다.",
+  "history": []
+ }
+}

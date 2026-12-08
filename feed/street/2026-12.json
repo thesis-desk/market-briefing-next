@@ -1,8 +1,118 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-08T20:16:31+09:00",
+ "updated_kst": "2026-12-08T23:24:11+09:00",
  "items": [
+  {
+   "id": "morgan-stanley-a-new-cyclical-bull-market-just-started-in-novem",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Mike Wilson",
+   "kind": "publication",
+   "title": "모건스탠리 마이크 윌슨: 11월에 새로운 순환적 강세장이 시작됐다",
+   "title_orig": "A new cyclical bull market just started in November, says Morgan Stanley's Mike Wilson",
+   "url": "https://www.youtube.com/watch?v=_beAgbuBwFQ",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-08T22:01:21+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 2
+   },
+   "args": [
+    "투자 회수",
+    "금리·거시",
+    "수요·채택",
+    "쏠림"
+   ],
+   "summary": "윌슨은 11월에 새로운 순환적 강세장이 시작됐다고 보며, 연준의 매파 발언이 정점이라 연말~2027년 초 강한 상승을 예상한다. AI 설비투자 기대는 여름에 과열됐다가 재조정됐을 뿐 붕괴하지 않으며, AI 외 기업 이익도 양호하다고 본다. 내년 S&P500 목표는 8700이고 6200은 AI 붕괴와 경기침체가 겹치는 꼬리 위험이다.",
+   "points": [
+    "연준의 매파 기조가 정점이라 금리 변화율 측면에서 연말~2027년 초 강한 상승이 가능하다고 본다.",
+    "AI 설비투자 기대는 여름에 통제 불능이었으나 식었고, 내년에 완전히 붕괴하지는 않을 것이라고 본다.",
+    "AI가 무너져도 문제라는 시각을 부인하며, AI 외 부문의 이익이 양호해 시장이 확산되고 있다고 말한다.",
+    "새로운 순환적 강세장이 11월에 시작됐고 현재는 기존 강세장 안의 조정이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-the-market-is-pretty-extreme-today-says-michael",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "마이클 버리 \"오늘 시장은 상당히 극단적\"… 그의 모델은 한 달간 29% 급락한 뒤에도 NVIDIA를 52달러 부근으로 평가. NVIDIA에 10만 달러를 가진 65세에게 의미하는 것",
+   "title_orig": "‘The Market Is Pretty Extreme Today,’ Says Michael Burry. His Model Values NVIDIA Near $52 After a 29% One-Month Plunge. Here’s What It Means for a 65-Year-Old With ...",
+   "url": "https://247wallst.com/investing/2026/12/08/the-market-is-pretty-extreme-today-says-michael-burry-his-model-values-nvidia-near-52-after-a-29-one-month-plunge-heres-what-it-means-for-a-65-year-old-with-100000-in-nvidia",
+   "outlet": "24/7 Wall St.",
+   "published_kst": "2026-12-08T15:13:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수"
+   ],
+   "summary": "Burry는 12월 7일 Substack 글에서 시장이 지금 상당히 극단적이라고 보았고, 자신의 피크 사이클 모델에서 NVIDIA의 IV15를 52달러로 산출했다. 64개 종목을 재계산해도 확실한 가치주가 거의 없고, 데이터센터 지출이 끝없이 이어진다면 하이퍼스케일러의 내재가치는 터무니없이 낮다고 주장했다.",
+   "points": [
+    "Burry는 12월 7일 Substack 글에서 \"오늘 시장은 상당히 극단적이다\"라고 썼고, 그의 피크 사이클 모델은 NVIDIA의 IV15를 52달러로 산출한다.",
+    "Burry의 모델에서 52달러는 초고성장 둔화와 마진 축소라는 그의 가정 아래, 신규 매수자가 연 15% 수익 기준을 충족하려면 주가가 있어야 할 수준이다.",
+    "Burry는 64개 종목 전체의 IV15를 다시 계산한 뒤 기준선 아래에서 거래되는 종목이 거의 없다고 보았다. 그는 \"시장 전반은 Mag 7보다 부진했지만 절대적인 의미에서 미국 시장은 정말 깊은 가치주가 쏟아지는 상태가 아니며, 그와는 거리가 멀다\"고 썼다.",
+    "Burry는 10월의 오류로 성장 지출에 대한 자본 비용이 빠지거나 바뀌어 이전 IV15 수치가 부풀려졌다고 밝혔고, 이 비용을 복원하자 하이퍼스케일러가 가장 크게 타격을 입었다.",
+    "Burry는 \"데이터센터에 끝없이 지출하는 것이 앞으로의 경로라면 하이퍼스케일러의 내재가치는 터무니없이 낮다. 시장은 현재 밸류에이션으로, 하이퍼스케일러가 이 지출 광풍을 비교적 곧 끝낼 것이라고 말하고 있다\"고 밝혔다.",
+    "Burry의 모델에서 Microsoft는 수정된 IV15인 194달러의 2.32배에 거래된다.",
+    "Burry의 계산상 Oracle은 더 약해 보이며, 서버 감가상각 4년을 적용하면 IV15가 마이너스가 된다."
+   ],
+   "evidence": [
+    {
+     "ko": "Burry는 64개 종목 전체의 IV15를 다시 계산한 뒤 기준선 아래에서 거래되는 종목이 거의 없다고 보았다. 그는 \"시장 전반은 Mag 7보다 부진했지만 절대적인 의미에서 미국 시장은 정말 깊은 가치주가 쏟아지는 상태가 아니며, 그와는 거리가 멀다\"고 썼다.",
+     "orig": "“The broader market has underperformed the Mag 7 but in an absolute sense the US market is not raining truly deep value, and it is not close,”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "tudor-jones-billionaire-paul-tudor-jones-warns-2027-could-be-3",
+   "group": "투자 거장",
+   "org": "Paul Tudor Jones",
+   "person": null,
+   "kind": "report",
+   "title": "억만장자 Paul Tudor Jones, AI와 IPO 물량이 시장에 쏟아지면서 2027년이 주식에 힘든 해가 될 수 있다고 경고. 지금 노후 자금을 지켜라",
+   "title_orig": "Billionaire Paul Tudor Jones warns 2027 could be a tough year for stocks as AI and IPO supply floods the market. Protect your nest egg now",
+   "url": "https://www.msn.com/en-us/news/other/billionaire-paul-tudor-jones-warns-2027-could-be-a-tough-year-for-stocks-as-ai-and-ipo-supply-floods-the-market-protect-your-nest-egg-now/ar-AA2j6KPn",
+   "outlet": "Moneywise on MSN",
+   "published_kst": "2026-12-08T14:05:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -2
+   },
+   "args": [
+    "자금 조달·신용",
+    "밸류에이션"
+   ],
+   "summary": "Paul Tudor Jones는 2027년이 주식시장에 매우 어려운 해가 될 것이라며 연중 내내 매도(숏) 포지션을 취하겠다고 밝혔다. AI 설비투자를 위한 자금 조달과 대형 IPO로 주식 공급이 늘어 수급이 투자자에게 불리해진다고 보며, 현재 시장을 1999년에 비교했다. 다만 2026년은 강하게 마무리될 여지가 있다고 본다.",
+   "points": [
+    "2027년은 주식시장에 정말, 정말 도전적인 해가 될 것이다.",
+    "그의 우려는 수요와 공급에서 나온다. 기업들이 AI 설비 확충 자금을 조달하고 대형 기업들이 상장하면서, 더 많은 주식이 투자자의 돈을 놓고 경쟁하게 될 것이라고 본다.",
+    "나는 1년 내내 숏(매도) 포지션을 취할 것이다.",
+    "IPO, 추가 공모, 매도 제한 해제로 시장에 나오는 주식을 자사주 매입·인수로 시장에서 사라지는 주식과 견주어 추적하며, 그 균형이 투자자에게 점점 덜 우호적으로 변하고 있다고 믿는다.",
+    "SpaceX의 막대한 기업가치와 Anthropic, OpenAI의 예상되는 상장이 수급 계산을 바꾸고 있다고 말했다.",
+    "현재 시장을 1999년에 비유하며, AI의 혜택을 받는 기업과 뒤처지는 기업 사이의 격차를 설명했다.",
+    "2026년이 강하게 마무리될 여지도 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "ackman-billionaire-investor-bill-ackman-just-called-dov",
    "group": "투자 거장",
@@ -73,6 +183,43 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bis-ai-borrowing-could-raise-costs-for-weaker-govern",
+   "group": "중앙은행·국제기구",
+   "org": "BIS",
+   "person": null,
+   "kind": "report",
+   "title": "AI 차입이 재정 취약 정부의 비용을 높일 수 있다고 BIS 경고",
+   "title_orig": "AI borrowing could raise costs for weaker governments, BIS warns",
+   "url": "https://pressinsider.com/business/ai-borrowing-could-raise-costs-for-weaker-governments-bis-warns",
+   "outlet": "pressinsider",
+   "published_kst": "2026-12-08T06:20:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "BIS는 하이퍼스케일러의 AI 인프라 채권 발행이 지금까지는 장기 국채 금리에 미미한 상승 압력만 주었지만, 공급이 매수 여력보다 빨리 늘면 재정이 취약한 정부의 조달 비용이 오를 수 있다고 봤다. AI 관련 미국 주식 하락은 질서 있었으나 신용시장은 AI 기업을 선별하고 있다고 평가했다.",
+   "points": [
+    "하이퍼스케일러로 불리는 대형 클라우드 기업들이 2026년에 약 1,700억 달러의 채권을 발행했으며 대부분 달러 표시였다. 이들의 장기 발행액은 2023년 수준의 거의 8배에 달한다.",
+    "지금까지 이러한 발행은 장기 국채 금리에 미미한 상승 압력만 가했다. 그러나 공급이 투자자의 매수 능력이나 의향보다 빠르게 늘면 상황이 달라질 수 있다.",
+    "올해 하이퍼스케일러의 차입 규모는 미국 국채 발행액의 3.2%, 유로 지역 발행액의 1.4%에 해당해 정부 발행에 비하면 아직 작다.",
+    "대형 클라우드 업체가 달러 채권 발행 규모를 두 배로 늘렸을 때 발행일에 30년 만기 미국 국채와 투자등급 회사채 금리는 약 2bp 상승했고, 그 효과는 곧 사라졌다.",
+    "BIS는 경쟁적인 자금 확보가 심해질 경우 재정 취약성을 이유로 일부 정부가 더 큰 영향을 받을 수 있다고 짚었다.",
+    "보고서는 에너지 가격 상승과 호르무즈 해협 주변의 혼란이 인플레이션 우려를 되살렸고, 트레이더들이 주요국의 긴축적 통화정책을 반영했다는 등 금리 상승의 다른 요인도 지적했다.",
+    "보고서는 10월 초 고점 대비 14% 넘게 하락한 AI 관련 미국 주식의 매도세를 질서 있는 것으로 평가했다.",
+    "6월 1일부터 10월 21일까지 다른 AI 기업(주로 칩 제조업체)의 부도 보험 비용 중앙값은 약 64bp 올라 하이퍼스케일러의 약 36bp, AI 외 기술기업의 약 8bp보다 크게 올랐다. 또한 별도의 BIS 보고서는 외화 부채 비중이 높은 AI 기업일수록 투자자가 부도 보험에 더 큰 프리미엄을 요구했다고 밝혔다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "goldman-hyperscalers-offer-defensive-play-goldman-sachs",

@@ -1,7 +1,66 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-08T20:16:31+09:00",
+ "generated_kst": "2026-12-08T23:24:11+09:00",
  "reports": [
+  {
+   "slug": "azure-from-sovereign-datacenters-to-the-factory-floor-azure",
+   "type": "article",
+   "title": "Microsoft Azure 블로그 : AI를 클라우드 밖 주권·단절 환경과 공장까지 Azure Local로 내린다",
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": null
+    }
+   ],
+   "event": "Microsoft Ignite 2026",
+   "published_kst": "2026-12-08T23:20:42+09:00",
+   "revised_kst": "2026-12-08T23:20:42+09:00",
+   "revision": 1,
+   "summary": "Ignite 2026에서 Azure Local을 중심으로 발표한 제품 묶음을 Microsoft가 직접 정리한 홍보 글이다. 매출·고객 수·가격 같은 수치는 없고 출시 단계 목록과 정성적 고객 사례만 있어 실적 영향은 가늠할 수 없다. 눈여겨볼 새 요소는 연결형 배포를 재배포 없이 단절 운영으로 바꾸는 기능 하나 정도다.",
+   "path": "reports/azure-from-sovereign-datacenters-to-the-factory-floor-azure.json"
+  },
+  {
+   "slug": "openai-millennium-expands-openai-access",
+   "type": "article",
+   "title": "OpenAI : 글로벌 대체투자 회사 Millennium, 다년 계약으로 ChatGPT·Codex·전문인력 접근을 넓힌다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Millennium",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-08T23:17:17+09:00",
+   "revised_kst": "2026-12-08T23:17:17+09:00",
+   "revision": 1,
+   "summary": "금액·기간·좌석 수가 하나도 없는 짧은 고객 발표다. 글로벌 대체투자 회사가 다년 계약을 맺고 Codex까지 범위를 넓혔다는 정성적 신호 외에는 실적 추정에 쓸 정보가 없다. 원문을 직접 읽을 가치는 낮다.",
+   "path": "reports/openai-millennium-expands-openai-access.json"
+  },
+  {
+   "slug": "sixsigma-a16z-ai",
+   "type": "article",
+   "title": "식스시그마 : 가속주의자 올트먼이 AI 지능에 공통 상한을 두자고 말한 이유는 자사 최신 모델의 능력 예측이 틀리기 시작했기 때문",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "a16z",
+     "ticker": null
+    }
+   ],
+   "event": "a16z 대담(샘 올트먼)",
+   "event_date": "2026-12-06",
+   "published_kst": "2026-12-08T23:15:44+09:00",
+   "revised_kst": "2026-12-08T23:15:44+09:00",
+   "revision": 1,
+   "summary": "올트먼의 상한 제안은 규제 회피용 수사라기보다 '예측 가능성 상실'에서 나온 것으로 읽힌다. 투자 관점에서는 상한 논의 자체보다 퍼플렉시티 기반 상한이 구체안으로 나오는지와, 예측 불가 환경에서 장기 보유 전제가 흔들리는지가 핵심이다. 영상 요약이어서 확신은 중간 이하다.",
+   "path": "reports/sixsigma-a16z-ai.json"
+  },
   {
    "slug": "ubs-tech-2026-mdb",
    "type": "interview",
@@ -12515,7 +12574,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-08T20:16:31+09:00",
+  "updated_kst": "2026-12-08T23:24:11+09:00",
   "path": "street.json"
  },
  "calendar": {
