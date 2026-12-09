@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -6,
+   "value": -5,
    "label": "엇갈림",
    "orgs": 33,
-   "items": 116
+   "items": 115
   },
   "market": {
    "value": -3,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 83
+   "items": 82
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 4,
+    "ai_tech": 5,
     "ai_tech_orgs": 7,
-    "market": 24,
+    "market": 25,
     "market_orgs": 7
    },
    {
@@ -122,23 +122,23 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 27
-    },
-    {
-     "tag": "투자 회수",
      "n": 26
     },
     {
-     "tag": "밸류에이션",
-     "n": 18
+     "tag": "투자 회수",
+     "n": 25
     },
     {
-     "tag": "쏠림",
+     "tag": "밸류에이션",
      "n": 17
     },
     {
+     "tag": "쏠림",
+     "n": 16
+    },
+    {
      "tag": "금리·거시",
-     "n": 14
+     "n": 13
     },
     {
      "tag": "수요·채택",
@@ -11970,107 +11970,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "goldman-goldman-ceo-solomon-says-ai-financing-remains-st",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": null,
-   "kind": "report",
-   "title": "Goldman CEO 솔로몬, 시장 불안에도 AI 금융 수요는 여전히 강하다고 말해",
-   "title_orig": "Goldman CEO Solomon says AI financing remains strong despite market jitters",
-   "url": "https://www.cnbc.com/2026/11/09/goldman-ceo-ai-financing-market.html",
-   "outlet": "CNBC",
-   "published_kst": "2026-11-09T19:14:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "수요·채택",
-    "정책·지정학"
-   ],
-   "summary": "솔로몬은 AI 인프라 투자와 관련 기술에 대한 자금 수요가 여전히 강하고 최근 몇 주간 골드만이 AI 자본시장 거래에서 매우 활발했다고 말했다. 정치 환경 변화로 조정과 등락이 있지만 AI가 생산성을 높일 장기 경로를 굳게 믿는다고 했다. 시장 환경은 여전히 꽤 건설적이며, 데이터센터는 미국 경제에 필수적이라고 주장했다.",
-   "points": [
-    "골드만삭스는 최근 몇 주간 AI 자본시장 거래에서 '매우 활발'했으며, 이런 흐름이 계속될 것으로 기대한다.",
-    "AI 인프라 구축과 AI 성장을 둘러싼 기술에 대한 투자 수요는 여전히 매우 강하다.",
-    "정치 환경의 변화 등이 재조정과 등락을 만들고 있고 일부는 이미 나타나고 있지만, 경제에서 생산성을 끌어올릴 AI의 힘이 가진 장기 궤적을 여전히 깊이 믿는다.",
-    "Anthropic IPO가 추진될 경우 어떻게 전개될지는 두고 봐야 한다며 자세한 언급은 거절했다. 다만 시장 환경은 여전히 꽤 건설적이라고 말했다.",
-    "수요가 있는 한 컴퓨팅 인프라가 자연스럽게 미국 밖으로 가게 될 텐데, 그런 일은 분명히 원하지 않는다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "vanguard-vanguard-and-fidelity-see-us-stock-returns-falli",
-   "group": "자산운용",
-   "org": "Vanguard",
-   "person": null,
-   "kind": "report",
-   "title": "Vanguard와 Fidelity, 마이클 버리의 경고 속에 미국 주식 수익률 50% 이상 하락 전망",
-   "title_orig": "Vanguard and Fidelity see US stock returns falling by 50% amid Michael Burry warning",
-   "url": "https://mx.ibtimes.com/vanguard-fidelity-us-stock-returns-3966",
-   "outlet": "International Business Times",
-   "published_kst": "2026-11-09T19:09:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션",
-    "금리·거시"
-   ],
-   "summary": "Vanguard는 향후 10년간 미국 주식의 연평균 수익률을 4.8~6.8%로 전망했다. 이는 지난 10년간 S&P 500의 연평균 약 15.2%보다 크게 낮은 수준으로, 과거 같은 높은 수익을 되풀이하기는 어려울 것이라는 신중한 전망이다.",
-   "points": [
-    "Vanguard는 향후 10년간 미국 주식이 연평균 4.8%에서 6.8% 사이의 수익률을 낼 것으로 전망한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "boe-bank-of-england-s-bailey-sees-early-signs-of-an",
-   "group": "중앙은행·국제기구",
-   "org": "영란은행",
-   "person": null,
-   "kind": "report",
-   "title": "영란은행 베일리 총재, AI에 따른 긍정적 공급 충격의 초기 신호 포착",
-   "title_orig": "Bank of England’s Bailey sees early signs of an AI-driven positive supply shock",
-   "url": "https://cryptobriefing.com/bailey-ai-positive-supply-shock-uk",
-   "outlet": "Crypto Briefing",
-   "published_kst": "2026-11-09T18:59:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "밸류에이션",
-    "금리·거시"
-   ],
-   "summary": "베일리 총재는 AI 투자가 긍정적 공급 충격을 만들어 내고 있다는 초기 신호가 보이며 영국 경제의 회복력에 기여했다고 봤다. 동시에 AI 수익이 기대에 못 미치거나 늦어지면 자산 가치가 급격히 조정될 수 있다며 'AI 자산 가격 거품'의 금융안정 위험을 경고했다.",
-   "points": [
-    "베일리 총재는 AI 투자가 긍정적 공급 충격을 만들어 내고 있다는 초기 신호가 보인다고 말했다.",
-    "베일리 총재는 지정학적 사건과 에너지 가격 변동이 반대 방향으로 계속 압력을 주는 가운데에도 AI 지출이 영국 경제가 회복력을 보인 이유의 일부라고 주장했다.",
-    "베일리 총재에 따르면 그 강세는 비즈니스 서비스 부문에서 가장 뚜렷하게 나타나고 있다.",
-    "영란은행의 2026년 11월 통화정책보고서에 따르면 AI 관련 활동이 2026년 초 이후 영국 GDP 성장의 거의 5분의 1을 차지했다.",
-    "AI와 디지털 기술이 생산성에 기여한 연간 효과는 지난 3년간 0.5%로 미미한 수준이었으나, 베일리 총재는 향후 3년간 연 0.9%까지 오를 수 있다고 예상했다.",
-    "베일리 총재는 같은 연설에서 자신이 'AI 자산 가격 거품'이라 부른 것과 관련된 금융안정 위험을 짚었다.",
-    "투자자들이 AI에서 기대하는 수익이 기대보다 약하거나 예상보다 늦게 나타나면 자산 가치가 급격히 조정될 수 있다고 우려했다.",
-    "베일리 총재는 AI를 차세대 범용 기술로 여러 차례 규정해 왔다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
