@@ -1,7 +1,52 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-09T08:34:34+09:00",
+ "generated_kst": "2026-12-09T10:18:23+09:00",
  "reports": [
+  {
+   "slug": "openrouter-state-of-ai-2026",
+   "type": "article",
+   "title": "OpenRouter : 에이전트가 토큰을 1년에 25배로 늘렸지만 지출은 9배에 그쳤고, 단가 하락은 가격 인하가 아니라 캐시와 오픈웨이트 쏠림에서 나왔다",
+   "companies": [
+    {
+     "name": "OpenRouter",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "DeepSeek",
+     "ticker": null
+    },
+    {
+     "name": "Moonshot AI",
+     "ticker": null
+    },
+    {
+     "name": "Z.ai",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "event": "State of AI 2026 발간",
+   "published_kst": "2026-12-09T10:18:23+09:00",
+   "revised_kst": "2026-12-09T10:18:23+09:00",
+   "revision": 1,
+   "summary": "OpenRouter의 1년치 실측은 토큰 수가 더는 수요의 척도가 아님을 보여 준다. 유료 토큰 39배 가운데 캐시 재독이 126배이고 새로 계산한 토큰은 9배, 지출은 7.6배다. 오픈웨이트는 토큰의 78%를 갖고도 지출은 7월 말부터 23~32%에 묶여 있고, 10월 초부터 7주째 늘지 않은 것은 클로즈드 모델 지출이다. 프론티어 랩에는 가격 결정력의 확인과 점유율 경고가 함께 들어 있는 자료다.",
+   "path": "reports/openrouter-state-of-ai-2026.json"
+  },
   {
    "slug": "wells-fargo-tmt-2026-anet",
    "type": "interview",

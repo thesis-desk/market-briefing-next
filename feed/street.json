@@ -12199,38 +12199,6 @@
     "basis": "headline_only",
     "tier": "light"
    }
-  },
-  {
-   "id": "theory-when-does-the-us-become-a-net-importer-of-tokens",
-   "group": "벤처캐피털",
-   "org": "Tomasz Tunguz (Theory Ventures)",
-   "person": "Tomasz Tunguz",
-   "kind": "publication",
-   "title": "미국은 언제 토큰 순수입국이 되나?",
-   "title_orig": "When Does the US Become a Net Importer of Tokens?",
-   "url": "https://tomtunguz.com/when-does-the-us-become-a-net-importer-of-tokens",
-   "outlet": "Tomasz Tunguz",
-   "published_kst": "2026-11-09T09:00:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "전력·공급 제약",
-    "정책·지정학"
-   ],
-   "summary": "AI 수요가 공급을 앞지르고 미국 내 데이터센터 건설이 둔화되어, 미국이 2028~2030년 사이 토큰 순수입국이 될 것이라고 주장한다. GPU 대여 가격이 급등해도 수요가 꺾이지 않았다고 보며, 앞으로 데이터센터의 규모·전력·입지에 대한 제약이 업계를 재편할 것이라고 본다.",
-   "points": [
-    "AI 수요가 공급을 앞지르고 국내 데이터센터 건설이 둔화되어 미국이 곧 토큰 소비량이 생산량을 넘어서게 된다.",
-    "GPU 대여 가격이 크게 올랐는데도 수요는 가격에 거의 반응하지 않았다.",
-    "희소성 가격으로 수요를 억제하는 것은 시장의 기본 현실에 어긋나며, 생산비가 낮아지면 수요는 훨씬 커질 것이다.",
-    "데이터센터의 수량·규모·전력 소비·입지에 대한 앞으로의 제한이 스타트업 생태계를 재편할 것이다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
