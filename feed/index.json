@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-09T11:01:39+09:00",
+ "generated_kst": "2026-12-09T11:25:03+09:00",
  "reports": [
   {
    "slug": "openrouter-state-of-ai-2026",
@@ -42,8 +42,8 @@
    ],
    "event": "State of AI 2026 발간",
    "published_kst": "2026-12-09T10:18:23+09:00",
-   "revised_kst": "2026-12-09T11:01:39+09:00",
-   "revision": 4,
+   "revised_kst": "2026-12-09T11:25:03+09:00",
+   "revision": 5,
    "summary": "OpenRouter의 1년치 실측은 토큰 수가 더는 수요의 척도가 아님을 보여 준다. 유료 토큰 39배 가운데 캐시 재독이 126배이고 새로 계산한 토큰은 9배, 지출은 7.6배다. 오픈웨이트는 토큰의 78%를 갖고도 지출은 7월 말부터 23~32%에 묶여 있고, 10월 초부터 7주째 늘지 않은 것은 클로즈드 모델 지출이다. 프론티어 랩에는 가격 결정력의 확인과 점유율 경고가 함께 들어 있는 자료다.",
    "path": "reports/openrouter-state-of-ai-2026.json"
   },
@@ -12835,7 +12835,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-09T08:17:32+09:00",
+  "updated_kst": "2026-12-09T11:19:26+09:00",
   "path": "street.json"
  },
  "calendar": {

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-09T08:17:32+09:00",
+ "updated_kst": "2026-12-09T11:19:26+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 33,
-   "items": 118
+   "items": 119
   },
   "market": {
    "value": -3,
@@ -264,6 +264,38 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "morgan-stanley-michael-mauboussin-of-morgan-stanley-talks-ai-ag",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Michael Mauboussin",
+   "kind": "publication",
+   "title": "Morgan Stanley의 Michael Mauboussin, AI 에이전트가 슈퍼 예측가 수준의 정확도에 근접했다고 말하다",
+   "title_orig": "Michael Mauboussin, of Morgan Stanley, Talks AI Agents Nearing Superforecaster Accuracy |...",
+   "url": "https://www.youtube.com/watch?v=bfYAr6OvBYs",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-09T03:17:56+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션"
+   ],
+   "summary": "Mauboussin은 AI 설비투자로 잉여현금흐름이 마이너스가 되는 것이 투자수익률이 충분하면 오히려 바람직할 수 있다고 본다. 컨센서스 전망 기준으로 증분자본수익률은 하락 후 2027~29년에 회복되는 것으로 나타나며, 시장은 이를 받아들이는 듯하다고 말한다. 다만 컨센서스를 믿을 수 있는지는 단서를 달았다.",
+   "points": [
+    "투자수익률이 충분하다면 일정 기간의 마이너스 잉여현금흐름은 괜찮고 오히려 바람직할 수 있다.",
+    "대형 하이퍼스케일러는 지출 변동폭이 컸지만 필요하면 투자를 줄일 수 있다.",
+    "컨센서스 수치를 믿는다면 증분자본수익률은 하락한 뒤 2027~29년에 다시 회복된다.",
+    "시장은 컨센서스대로 AI 투자 수익이 괜찮을 수 있다고 믿고 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "pimco-the-credit-market-lens-how-stressed-are-the-weak",
@@ -12176,29 +12208,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-the-market-s-correction-is-entering-its-final-ph",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "모건스탠리 수석 전략가: 시장 조정은 마지막 국면에 들어섰지만 저점 매수는 기다려야",
-   "title_orig": "The market’s correction is entering its final phase — but wait before buying the dip, says Morgan Stanley chief strategist",
-   "url": "https://www.marketwatch.com/story/the-markets-correction-is-entering-its-final-phase-but-wait-before-buying-the-dip-says-morgan-stanley-chief-strategist-2c1be13e",
-   "outlet": "MarketWatch",
-   "published_kst": "2026-11-09T11:26:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
