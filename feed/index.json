@@ -1,7 +1,81 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-10T02:49:36+09:00",
+ "generated_kst": "2026-12-10T05:50:22+09:00",
  "reports": [
+  {
+   "slug": "barclays-tech-2026-amd",
+   "type": "interview",
+   "title": "AMD Jean Hu·Matt Ramsay (Barclays Global Technology Conference 2026) : 공급이 정하는 2027 성장, 서버 CPU의 ASP 전환과 워런트 희석",
+   "companies": [
+    {
+     "name": "AMD",
+     "ticker": null
+    }
+   ],
+   "event": "Barclays Global Technology Conference 2026",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T05:50:22+09:00",
+   "revised_kst": "2026-12-10T05:50:22+09:00",
+   "revision": 1,
+   "summary": "AMD는 2028년 인프라 우려에 “달라진 것 없다”고 답하며 2027년 매출 80% 초과 성장과 데이터센터 두 배 초과 성장을 다시 확인했다. 다만 성장의 상한은 수요가 아니라 웨이퍼·메모리 공급이라고 스스로 밝혔다. 이번 대담에서 새로 정리된 것은 두 가지다. 서버 CPU 성장의 동력이 유닛에서 코어 수 기반 ASP로 옮겨 간다는 점, 그리고 OpenAI·Meta 워런트의 희석이 EPS 목표에 이미 모두 반영됐다는 점이다.",
+   "path": "reports/barclays-tech-2026-amd.json"
+  },
+  {
+   "slug": "wells-fargo-tmt-2026-spcx",
+   "type": "interview",
+   "title": "스페이스X CFO 브렛 존슨 (Wells Fargo TMT Summit 2026) : Starship 완전 재사용과 10GW 컴퓨트 증설",
+   "companies": [
+    {
+     "name": "스페이스X",
+     "ticker": null
+    }
+   ],
+   "event": "Wells Fargo TMT Summit 2026",
+   "event_date": "2026-12-08",
+   "published_kst": "2026-12-10T05:37:06+09:00",
+   "revised_kst": "2026-12-10T05:37:06+09:00",
+   "revision": 1,
+   "summary": "상장 6개월째 CFO는 수치 약속을 바꾸지 않았다. 2027년 상반기 Starship 하드웨어 재비행, 2027년 말 발사 타워 5기, 2027년 컴퓨트 10GW 순증(기준 불명)과 이를 받칠 20GW 전력 가시성이 그 약속이다. 컴퓨트 수요는 강하고, 가격은 제시 범위($30~50/W)를 웃돌며, 투자 회수기간은 1년 미만이라고 했다. 다만 가격 단위, 내부·외부 배분 비율, 조달 구조, 궤도 컴퓨트의 원가 근거는 하나도 숫자로 나오지 않았다. 이 대담은 실행 일정을 재확인한 자리이고, 추정을 바꿀 새 정보는 적다.",
+   "path": "reports/wells-fargo-tmt-2026-spcx.json"
+  },
+  {
+   "slug": "fed-federal-reserve-chairman-warsh-speaks-after-fed",
+   "type": "article",
+   "title": "미 연준(워시 의장) : 인플레이션이 목표로 향한다는 확신이 들 때까지 긴축을 이어 간다. 금융여건은 일부 구간만 조였고 전체로는 아직 타이트하지 않다",
+   "companies": [
+    {
+     "name": "미 연준(Federal Reserve)",
+     "ticker": null
+    }
+   ],
+   "event": "FOMC 정례회의 후 의장 기자회견",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T05:30:21+09:00",
+   "revised_kst": "2026-12-10T05:30:21+09:00",
+   "revision": 1,
+   "summary": "워시 체제의 두 번째 금리 인상(이번 0.25%p, 4.00~4.25%)이다. 점도표 중간값은 내년 말 4.6%로, 25bp 인상이 약 두 번 더 있다는 뜻이다. 의장은 시장 전체가 아니라 저신용 차입자, 특히 데이터센터 건설 쪽의 신용 경색을 긴축이 작동한다는 증거로 들었다. 부채로 인프라를 짓는 하위 신용 사업자에게 부담이 가장 크게 쌓이는 구도로 읽힌다.",
+   "path": "reports/fed-federal-reserve-chairman-warsh-speaks-after-fed.json"
+  },
+  {
+   "slug": "big-technology-aws-ceo-open-source-ai-debate-competing-with",
+   "type": "interview",
+   "title": "매트 가먼(AWS CEO) 인터뷰 : 공급의 몇 배인 컴퓨트 수요와 무너지는 엔비디아 소프트웨어 해자",
+   "companies": [
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-10T05:20:52+09:00",
+   "revised_kst": "2026-12-10T05:20:52+09:00",
+   "revision": 1,
+   "summary": "가먼은 AI 컴퓨트 수요가 공급의 몇 배(2~4배로 짐작하되 정확한 배수는 모른다고 했다)이고, 업계가 이제 자본에도 묶여 있다고 말했다. 또 PyTorch 코드 한 줄 전환과 Trainium 3 벤치마크를 들어 엔비디아의 소프트웨어 장벽이 사라지고 있다고 주장했다. 아마존에는 수요 측 호재로 읽힌다. 다만 성장 가운데 Anthropic·OpenAI 관련 매출이 얼마인지, 투자를 계속할 자본 여력은 어느 정도인지에는 숫자로 답하지 않아 확인이 남는다.",
+   "path": "reports/big-technology-aws-ceo-open-source-ai-debate-competing-with.json"
+  },
   {
    "slug": "gtc-dc-2026-software",
    "type": "event",
@@ -12925,7 +12999,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-10T02:21:43+09:00",
+  "updated_kst": "2026-12-10T05:25:01+09:00",
   "path": "street.json"
  },
  "calendar": {

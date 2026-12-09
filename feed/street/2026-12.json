@@ -1,8 +1,108 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-10T02:21:43+09:00",
+ "updated_kst": "2026-12-10T05:25:01+09:00",
  "items": [
+  {
+   "id": "fed-federal-reserve-chairman-warsh-speaks-after-fed",
+   "group": "중앙은행·국제기구",
+   "org": "미 연준",
+   "person": "케빈 워시",
+   "kind": "publication",
+   "title": "워시 연준 의장, 연준의 0.25%p 금리 인상 후 기자회견 — 2026년 12월 9일",
+   "title_orig": "Federal Reserve Chairman Warsh speaks after Fed raised interest rates a quarter point —12/9/26",
+   "url": "https://www.youtube.com/watch?v=j6YrvfvcQQM",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-10T05:11:15+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "워시 의장은 경제가 강하고 AI 중심의 설비투자가 놀라운 속도로 늘고 있으며 생산성 상승이 장기 잠재성장률을 높였다고 본다. 한편 인플레이션이 여전히 높아 금리를 0.25%p 올렸고, 금융여건은 일부 기업·부문에서만 크게 긴축되었을 뿐 전체로는 긴축적이지 않다고 평가한다. 데이터센터 등 신용이 낮은 부문의 자금 조달은 어려워졌고 일부에서는 투자 규모가 매출로 정당화될지 시장이 묻고 있다고 짚는다.",
+   "points": [
+    "기업 설비투자가 놀라운 속도로 늘고 있으며 기술 부문이 가장 큰 동력이다.",
+    "일부 시장 참가자는 투자 규모가 기대 매출로 정당화될지, 그리고 언제 그렇게 될지를 묻고 있다.",
+    "금융여건은 일부 기업·부문에서 크게 긴축되었지만 전체로는 긴축적이라 말하기 어렵다.",
+    "데이터센터 구축 등 신용이 낮은 부문 일부에서만 조건이 빡빡하고 나머지는 양호하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "pimco-fighting-a-ghost-how-memory-shapes-market-expect",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Anastasia Bukaya, Carla Schroeder",
+   "kind": "publication",
+   "title": "유령과 싸우는 걸까? 기억이 시장 기대를 형성하는 방식",
+   "title_orig": "Fighting a Ghost? How Memory Shapes Market Expectations",
+   "url": "https://www.youtube.com/watch?v=AnkqXSp6Uw8",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-12-10T04:49:22+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "PIMCO는 최근 국채 금리 상승으로 2022년 채권 매도 사태의 기억이 투자자 기대를 과도하게 좌우할 수 있다고 본다. 현재는 금리 수준이 훨씬 높아 소득 완충이 크고 통화정책 경로와 밸류에이션도 달라, 단일 선례에 의존하지 말고 1994·1999·2018년 등 여러 국면으로 시나리오를 점검하라고 권한다.",
+   "points": [
+    "최근 국채 금리가 급등해 2022년 채권 매도 사태의 기억이 되살아나고 있다.",
+    "현재의 출발점은 2022년과 크게 달라, 금리가 높아 추가 상승에 대한 소득 완충이 더 크다.",
+    "가장 떠올리기 쉬운 선례가 가장 큰 비중을 둘 만한 선례는 아닐 수 있다.",
+    "2022년 외에 1994년, 1999년, 2018년 등 여러 국면을 비교해 가정을 스트레스 테스트해야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackstone-blackstone-coo-jon-gray-on-ai-backlash-if-the-da",
+   "group": "PE·대체투자",
+   "org": "Blackstone",
+   "person": "Jon Gray",
+   "kind": "publication",
+   "title": "Blackstone COO Jon Gray, AI 반발에 대해: 데이터센터 구축이 더 오래 걸려도 괜찮다",
+   "title_orig": "Blackstone COO Jon Gray on AI backlash: If the data center buildout takes longer, it's okay",
+   "url": "https://www.youtube.com/watch?v=qZYlrqgtADk",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-10T04:38:54+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "자금 조달·신용",
+    "전력·공급 제약",
+    "정책·지정학"
+   ],
+   "summary": "Blackstone COO Jon Gray는 AI가 초기 단계의 변혁적 기술이며 Nvidia 관련 악재와 정치적 반발로 일시적 둔화는 있어도 투자 흐름은 이어진다고 본다. 데이터센터는 장기 계약 기반으로 규율 있게 투자하며, 구축이 더 오래 걸려도 투기적 거품을 피할 수 있어 괜찮다고 주장한다.",
+   "points": [
+    "AI는 아직 초기 단계의 변혁적 기술이며 Nvidia 이슈가 일부를 늦출 수는 있어도 흐름은 깊이 이어진다.",
+    "포트폴리오 기업들의 AI 모델 지출이 전년 대비 14배로 늘어 실제 수요가 확인된다.",
+    "데이터센터는 대형 기업과의 장기 계약이 있을 때만 투자하는 규율 있는 방식이며, 정치적 반발은 속도를 늦추되 우량 사업자에게는 기회가 된다.",
+    "구축이 더 오래 걸려도 투기적 거품을 피할 수 있다면 오히려 바람직하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "bofa-this-is-a-market-that-is-tough-to-trade-says-bof",
    "group": "투자은행",
@@ -34,6 +134,27 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "dimon-jamie-dimon-blames-jpmorgan-outage-on-upgrade-mi",
+   "group": "투자 거장",
+   "org": "JPMorgan CEO",
+   "person": "Jamie Dimon",
+   "kind": "report",
+   "title": "Jamie Dimon, JPMorgan 장애 원인을 소프트웨어 업그레이드 실수로 지목…서두른 AI 보안 변경이 오류를 10배 늘릴 수 있다고 경고",
+   "title_orig": "Jamie Dimon blames JPMorgan outage on upgrade mistake, warns AI security rush could bring 10 times more errors",
+   "url": "https://cryptobriefing.com/jamie-dimon-jpmorgan-outage-ai-errors",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-12-09T19:35:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "chamath-chamath-palihapitiya-is-betting-arizona-becomes",
