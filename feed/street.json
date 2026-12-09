@@ -8,13 +8,13 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 33,
-   "items": 119
+   "items": 117
   },
   "market": {
    "value": -3,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 84
+   "items": 83
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 3,
+    "ai_tech": 4,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 24,
     "market_orgs": 7
    },
    {
@@ -122,7 +122,7 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 29
+     "n": 27
     },
     {
      "tag": "자금 조달·신용",
@@ -130,15 +130,15 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 20
+     "n": 19
     },
     {
      "tag": "쏠림",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "금리·거시",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "수요·채택",
@@ -12065,38 +12065,6 @@
     "베일리 총재는 같은 연설에서 자신이 'AI 자산 가격 거품'이라 부른 것과 관련된 금융안정 위험을 짚었다.",
     "투자자들이 AI에서 기대하는 수익이 기대보다 약하거나 예상보다 늦게 나타나면 자산 가치가 급격히 조정될 수 있다고 우려했다.",
     "베일리 총재는 AI를 차세대 범용 기술로 여러 차례 규정해 왔다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "dimon-worse-than-people-expect-jamie-dimon-s-credit-cr",
-   "group": "투자 거장",
-   "org": "JPMorgan CEO",
-   "person": "Jamie Dimon",
-   "kind": "report",
-   "title": "사람들이 예상하는 것보다 나쁘다: Jamie Dimon의 신용 위기 경고가 경종을 울린다 — 닥치기 전에 가계 재정을 침체에 대비하는 법",
-   "title_orig": "Worse than people expect: Jamie Dimon’s credit crisis warning is raising alarms — how to recession-proof your finances before it hits",
-   "url": "https://www.msn.com/en-us/money/other/worse-than-people-expect-jamie-dimon-s-credit-crisis-warning-is-raising-alarms-how-to-google-proof-your-finances-before-it-hits/ar-AA2h4oKB",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-09T14:35:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "Dimon은 실적 콜에서 경기침체를 예측하는 것은 아니라면서도 JPMorgan은 경기침체와 스태그플레이션에 대비해야 한다고 말했다. 스태그플레이션, 장기 고금리, 신용 스프레드 확대가 겹치면 차환하는 레버리지 기업에 큰 부담이 된다고 보았다. 주주서한에서는 신용 사이클이 오면 레버리지 대출 전반의 손실이 예상보다 클 것이며 사모대출은 투명성이 낮다고 밝혔다.",
-   "points": [
-    "Dimon은 다음 신용 사이클이 오면 레버리지 대출의 손실이 시나리오 대비 \"사람들이 예상하는 것보다 나쁠\" 것이라고 거듭 경고해 왔다.",
-    "Dimon은 주주서한에서, 언젠가 올 신용 사이클이 닥치면 레버리지 대출 전반의 손실이 예상보다 높을 것이라고 밝혔다.",
-    "Dimon은 사모대출은 투명성이 높지 않아, 사람들이 실제 손실이 아니라 예측에 근거해 매도하게 될 것이라고 말했다.",
-    "Dimon은 경기침체가 오면 어느 업종이 가장 크게 타격받을지 예측하기 어렵다고 말했다."
    ],
    "judged": {
     "basis": "full_text",
