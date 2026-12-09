@@ -1,7 +1,27 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-09T17:32:36+09:00",
+ "generated_kst": "2026-12-09T23:17:58+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-ai-gtc",
+   "type": "article",
+   "title": "식스시그마 : 주민 반발이 커져도 토큰 수요가 가파르게 늘어 데이터센터 건설은 늦어지지 않는다(엔비디아 AI 팩토리 총괄 인터뷰)",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA"
+    },
+    {
+     "name": "Crusoe",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-09T23:14:30+09:00",
+   "revised_kst": "2026-12-09T23:14:30+09:00",
+   "revision": 1,
+   "summary": "엔비디아 임원은 반발 때문에 주민 설명에 드는 시간은 크게 늘었지만 건설이 늦어지지는 않는다고 답했다. 근거는 비선형으로 늘어나는 토큰 수요와 지역 맞춤 설계(전력 반환, 폐쇄루프 수냉, 전력 스무딩)다. 다만 수치는 엔비디아 쪽 사례 자료이고 건설 지연 여부를 검증할 객관 지표는 영상에 없어, 방향은 수긍되나 확신은 중간 정도다.",
+   "path": "reports/sixsigma-ai-gtc.json"
+  },
   {
    "slug": "openrouter-state-of-ai-2026",
    "type": "article",
@@ -12835,7 +12855,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-09T14:16:57+09:00",
+  "updated_kst": "2026-12-09T23:17:58+09:00",
   "path": "street.json"
  },
  "calendar": {

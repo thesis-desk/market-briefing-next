@@ -1,48 +1,48 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-09T14:16:57+09:00",
+ "updated_kst": "2026-12-09T23:17:58+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -5,
+   "value": -3,
    "label": "엇갈림",
    "orgs": 33,
-   "items": 115
+   "items": 116
   },
   "market": {
    "value": -3,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 82
+   "items": 83
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 31,
+    "ai_tech": 33,
     "ai_tech_orgs": 9,
     "market": -50,
     "market_orgs": 1
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -50,
+    "ai_tech": -25,
     "ai_tech_orgs": 2,
     "market": 0,
     "market_orgs": 4
    },
    {
     "group": "자산운용",
-    "ai_tech": 11,
+    "ai_tech": 10,
     "ai_tech_orgs": 5,
     "market": 16,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 5,
+    "ai_tech": 9,
     "ai_tech_orgs": 7,
-    "market": 25,
+    "market": 21,
     "market_orgs": 7
    },
    {
@@ -112,29 +112,29 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": -4,
-    "ai_tech_orgs": 15,
-    "market": 10,
-    "market_orgs": 12
+    "ai_tech": 2,
+    "ai_tech_orgs": 16,
+    "market": 9,
+    "market_orgs": 13
    }
   ],
   "args": {
    "caution": [
     {
-     "tag": "자금 조달·신용",
-     "n": 26
-    },
-    {
      "tag": "투자 회수",
      "n": 25
     },
     {
-     "tag": "밸류에이션",
-     "n": 17
+     "tag": "자금 조달·신용",
+     "n": 25
     },
     {
      "tag": "쏠림",
-     "n": 16
+     "n": 17
+    },
+    {
+     "tag": "밸류에이션",
+     "n": 17
     },
     {
      "tag": "금리·거시",
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 35
+     "n": 36
     },
     {
      "tag": "투자 회수",
@@ -168,7 +168,7 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 17
+     "n": 16
     },
     {
      "tag": "금리·거시",
@@ -179,12 +179,12 @@
      "n": 15
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 10
+     "tag": "전력·공급 제약",
+     "n": 12
     },
     {
-     "tag": "전력·공급 제약",
-     "n": 10
+     "tag": "자금 조달·신용",
+     "n": 11
     },
     {
      "tag": "정책·지정학",
@@ -199,6 +199,117 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "vanguard-vanguard-research-says-these-3-risks-are-the-big",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": null,
+   "kind": "report",
+   "title": "Vanguard 리서치: AI 주식에 가장 큰 위협이 되는 3가지 위험, 그리고 자금을 지키는 한 가지 방법",
+   "title_orig": "Vanguard Research Says: These 3 Risks Are the Biggest Threats to AI Stocks. Here's 1 Way to Protect Your Money.",
+   "url": "https://www.fool.com/investing/2026/12/09/vanguard-research-says-these-3-risks-are-the-biggest-threats-to-ai-stocks-here-s-1-way-to-protect-your-money",
+   "outlet": "The Motley Fool",
+   "published_kst": "2026-12-09T13:52:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "Vanguard는 미국 주식시장의 39%가 AI 복합체에 노출돼 있다고 분석했다. AI 설비투자가 역대 최대 투자 사이클이 되고 있지만, 그 투자를 정당화할 매출과 생산성 향상을 만들어내는 일이 가장 어려운 과제일 수 있다고 봤다. 대안으로 글로벌 분산, 특히 선진 해외 시장을 제시했다.",
+   "points": [
+    "Vanguard의 리서치에 따르면 미국 주식시장의 39%가, Vanguard가 'AI complex'라 부르는 AI 산업을 구축하고 공급하는 기업군에 노출돼 있다. 이보다 AI 노출도가 높은 곳은 40%인 신흥시장 주식뿐이다.",
+    "AI 설비투자는 미국 역사상 가장 큰 투자 사이클이 될 전망이다. 그러나 가장 어려운 부분은 앞에 놓여 있을 수 있는데, AI 인프라를 구축하는 단계에서 그 투자를 정당화할 만큼의 매출과 생산성 향상을 만들어내는 단계로 넘어가는 일이다.",
+    "Vanguard 분석은 특정 종목이나 ETF를 추천하지 않았지만, 하나의 전략으로 '글로벌 분산'을, 특히 '선진 해외 시장'을 권고했다.",
+    "Vanguard 리서치는 선진 해외 시장의 예인 일본과 유럽이 미국 주식시장보다 'AI complex'에 대한 노출이 훨씬 적다는 것을 확인했다.",
+    "Vanguard의 금융시장 전망은 향후 10~30년간 해외 주식이 미국 주식을 앞지를 것임을 시사한다."
+   ],
+   "evidence": [
+    {
+     "ko": "Vanguard의 리서치에 따르면 미국 주식시장의 39%가, Vanguard가 'AI complex'라 부르는 AI 산업을 구축하고 공급하는 기업군에 노출돼 있다. 이보다 AI 노출도가 높은 곳은 40%인 신흥시장 주식뿐이다.",
+     "orig": "The company's research says 39% of the U.S. stock market is exposed to what Vanguard calls the \"AI complex\" of companies that are involved in building and supplying the AI industry."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "citi-ai-stocks-crash-citi-cuts-2027-kospi-target-by-2",
+   "group": "투자은행",
+   "org": "Citi",
+   "person": null,
+   "kind": "report",
+   "title": "AI 주식 폭락: Citi, 2027년 KOSPI 목표를 25% 낮춘 7,500으로 하향",
+   "title_orig": "AI stocks crash: Citi cuts 2027 KOSPI target by 25% to 7,500",
+   "url": "https://www.msn.com/en-in/money/top-stocks/ai-stocks-crash-citi-cuts-2027-kospi-target-by-25-to-7-500/ar-AA2jbyf5",
+   "outlet": "Newspoint on MSN",
+   "published_kst": "2026-12-09T13:07:50+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "전력·공급 제약",
+    "수요·채택"
+   ],
+   "summary": "Citi는 2027년 말 KOSPI 목표를 10,000에서 7,500으로 25% 낮췄다. 이유는 2027년 이후 기업 이익의 지속성과 AI 투자 속도에 대한 불확실성이다. 다만 새 목표도 약 41~42%의 상승 여력을 뜻한다고 했다. 메모리 반도체를 최선호로 유지했고, AI 자금 조달과 빅테크 설비투자 삭감 등에 대한 시장의 우려는 과도하다고 보았다.",
+   "points": [
+    "Citigroup 전략가들은 2027년 말 KOSPI 목표를 10,000에서 7,500으로 25% 크게 낮춘 주된 이유로 2027년과 그 이후 기업 이익의 지속성을 둘러싼 불확실성 확대를 꼽았다. 글로벌 기관투자자들이 하이퍼스케일 클라우드 설비투자와 AI 인프라 지출이 지금의 가파른 속도를 유지할 수 있는지 의문을 품고 있다는 점도 배경으로 들었다.",
+    "25%를 낮춘 뒤에도 Citi의 수정 목표 7,500은 현재의 부진한 수준에서 약 41~42%의 상승 여력을 뜻한다. 이 수준은 주가순자산비율(PBR) 약 1.4배, 향후 이익 기준 주가수익비율(PER) 약 5.1배에 해당한다.",
+    "Citigroup 전략가들은 한국의 반도체 수출이 2026년 약 210% 급증한 뒤 2027년에도 36% 늘어날 것으로 여전히 전망된다고 언급했다.",
+    "투자자들은 더 완만해진 이익 경로와 2027년 2월 한국은행의 0.25%포인트 기준금리 인상(3.50%)이 예상되는 점을 반영해 주식을 재평가하고 있다고 Citigroup 전략가들은 설명했다.",
+    "Citi 애널리스트들은 최근 메모리 반도체 현물 가격이 하락했어도 반도체 업사이클이 끝났다는 신호는 아니라고 보았다. 지속되는 공급 제약과 구조적으로 높아진 데이터센터 수요가 여전히 탄탄한 이익을 뒷받침한다는 것이다. Citi는 다른 한국 업종보다 메모리 반도체 제조사를 계속 우선시한다.",
+    "애널리스트들은 AI 프로젝트 자금 조달, 하이퍼스케일러의 설비투자 삭감, 지정학적 마찰, 고객이 저사양 메모리 칩으로 옮겨 가는 문제에 대한 최근 시장의 우려가 과도해 보인다고 덧붙였다.",
+    "단기 변동성이 가라앉으면 펀더멘털이 강한 한국 반도체 기업들이 의미 있게 반등할 여지가 있다고 Citi 애널리스트들은 보았다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "apollo-apollo-says-appetite-high-for-investment-grade-d",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "Apollo, 투자적격 데이터센터에 대한 수요 높다고 밝혀",
+   "title_orig": "Apollo Says Appetite High for Investment-Grade Data Centers",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/apollo-says-appetite-high-for-investment-grade-data-centers",
+   "outlet": "Energy Connects",
+   "published_kst": "2026-12-09T12:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "수요·채택",
+    "전력·공급 제약"
+   ],
+   "summary": "Apollo의 인프라 글로벌 책임자 Olivia Wassenaar는 데이터센터 금융 수요가 둔화되지 않았고 우량 대형 프로젝트로의 쏠림이 나타난다고 밝혔다. 투자적격 기회가 충분해 기준을 낮출 필요가 없으며, 데이터센터 개발이 둔화돼도 전력 수요는 강하다고 보았다. CEO Marc Rowan은 보험·은퇴 자본이 최대 8조 달러의 AI 자금 조달을 뒷받침할 것이라고 말했다.",
+   "points": [
+    "Apollo의 글로벌 인프라 책임자 Olivia Wassenaar는 Apollo가 데이터센터 금융 수요에서 둔화를 보지 못했다고 말했다.",
+    "Wassenaar는 이런 시장에서 흔히 그렇듯 지금도 우량 자산으로의 진정한 쏠림(flight to quality)이 나타나고 있다고 말했다. 규모가 크고 자본이 탄탄한 프로젝트에 계속 관심이 모인다고 언급했다.",
+    "Wassenaar는 Apollo가 칩 금융과 더 넓은 데이터센터 개발이라는 두 분야에서 활동해 왔으며, 특히 '전력 쪽'에 초점을 둔다고 말했다. 투자적격 기회가 충분히 많아 Apollo가 그 기준에서 벗어날 필요가 없었다고 했다.",
+    "Wassenaar는 데이터센터 개발이 둔화되더라도 만물의 전기화, 제조업의 자국 회귀, 데이터센터 구축 자체에 힘입어 전 세계적으로 전력에 대한 '게걸스러운 수요'가 여전히 있을 것이라고 말했다. Apollo는 여유 용량이 있고 추가 건설 능력이 있는 대형 발전사업자에 특히 집중해 왔다고 했다.",
+    "Wassenaar는 미국 중간선거 이후에도 Apollo가 둔화를 보지 못했다고 덧붙였다.",
+    "데이터센터 신규 건설에 대한 지역사회 반대와 관련해, Wassenaar는 이해관계자와 조기에 소통하는 것이 중요하며 이것이 법적 분쟁을 사전에 막을 수 있는 잠재적 해법이라고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "blackrock-watch-cnbc-s-full-interview-with-blackrock-cfo-m",
    "group": "자산운용",
@@ -11894,76 +12005,6 @@
     "설비투자 둔화는 시장에 큰 영향을 줄 수 있지만 자본 경쟁을 완화하고 채권 금리를 낮출 수도 있다.",
     "설비투자 규모와 속도의 불확실성 때문에 미국 주식은 중립으로, 미국 국채는 상향 조정했다.",
     "AI 투자가 정부 차입, 에너지, 국방과 자금을 놓고 경쟁하며 금융 비용이 오르는 중에도 하이퍼스케일러는 많이 지출하고 있다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "damodaran-the-ai-trade-deconstructed-ai-builders-ai-suppli",
-   "group": "투자 거장",
-   "org": "NYU Stern",
-   "person": "Aswath Damodaran",
-   "kind": "publication",
-   "title": "AI 거래 해체: AI 빌더, AI 공급업체, AI 제품 기업",
-   "title_orig": "The AI Trade Deconstructed: AI Builders, AI Suppliers and AI Product firms!",
-   "url": "https://aswathdamodaran.blogspot.com/2026/11/the-ai-trade-deconstructed-ai-builders.html",
-   "outlet": "Aswath Damodaran (Musings on Markets)",
-   "published_kst": "2026-11-09T22:37:55+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "투자 회수",
-    "밸류에이션",
-    "정책·지정학",
-    "수요·채택"
-   ],
-   "summary": "AI 기업을 공급업체·빌더·제품 기업으로 나누어, 사업이 구체화될수록 이해관계와 주가가 갈라질 것이라고 주장한다. AI는 과잉투자와 과대평가를 겪었고 조정이 올 것이라고 보지만, 이를 일괄적인 '거품' 판정으로 단정하지 말고 조정기에 선별 투자 기회를 찾으라고 권한다.",
-   "points": [
-    "AI는 빌더의 과잉투자, LLM 기업의 컴퓨팅 과잉 약정, 시장의 과대평가를 낳았을 가능성이 매우 높다고 본다.",
-    "AI 제품·서비스의 현재 매출은 지금까지의 투자 규모에 비해 매우 작다고 지적한다.",
-    "선거 결과 같은 사건은 AI 공급업체에 빌더보다 더 부정적으로 작용해, 그룹별 차별화가 나타나고 있다고 본다.",
-    "위기 때는 시장이 AI 기업을 무차별적으로 매도하므로, 부당하게 하락한 종목을 살 기회가 생긴다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
-  },
-  {
-   "id": "blackrock-3-1-episode-27-rick-rieder",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": "Rick Rieder",
-   "kind": "publication",
-   "title": "3+1 27화: 릭 리더",
-   "title_orig": "3+1 Episode 27: Rick Rieder",
-   "url": "https://www.youtube.com/watch?v=5Hwcue61QHw",
-   "outlet": "BlackRock (유튜브)",
-   "published_kst": "2026-11-09T22:00:16+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "금리·거시"
-   ],
-   "summary": "릭 리더는 현재 성장 추정치가 7%를 크게 웃돌지만 고용과 임금은 따라오지 못한다고 말한다. AI가 이끄는 부문과 금리에 민감한 부문이 갈라져 있어 정책 도구도 달라져야 한다고 본다. 투자자에게는 균형을 권하며, 안정성과 품질을 갖춘 7% 안팎의 소득 수익률이 장기 주식 기대수익과 크게 다르지 않다고 본다.",
-   "points": [
-    "현재 성장률 나우캐스트가 7%를 크게 웃돌며 매우 높은 수준이다.",
-    "AI가 이끄는 부문은 호조지만 금리에 민감한 부문은 어려움을 겪는 양극화된 경제다.",
-    "장기 주식 기대수익이 현재 채권 소득 수익률보다 크게 높지 않다고 본다.",
-    "안정성과 품질을 갖춘 7% 수익률은 매력적이라며 소득 자산 비중을 통한 균형을 권한다."
-   ],
-   "evidence": [
-    {
-     "ko": "안정성과 품질을 갖춘 7% 수익률은 매력적이라며 소득 자산 비중을 통한 균형을 권한다.",
-     "orig": "If I can get a seven with stability and quality, that's a lucky seven if you ask me."
-    }
    ],
    "judged": {
     "basis": "full_text",
