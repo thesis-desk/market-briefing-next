@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-09T11:19:26+09:00",
+ "updated_kst": "2026-12-09T14:16:57+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -14,7 +14,7 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 85
+   "items": 84
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 2,
+    "ai_tech": 3,
     "ai_tech_orgs": 7,
-    "market": 22,
+    "market": 23,
     "market_orgs": 7
    },
    {
@@ -134,11 +134,11 @@
     },
     {
      "tag": "쏠림",
-     "n": 19
+     "n": 18
     },
     {
      "tag": "금리·거시",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "수요·채택",
@@ -154,7 +154,7 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 3
+     "n": 2
     }
    ],
    "optimism": [
@@ -296,6 +296,29 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-michael-burry-s-176-billion-ai-warning",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "마이클 버리의 1,760억 달러 AI 경고 — MSN, Amazon S3",
+   "title_orig": "Michael Burry's $176 billion AI warning",
+   "url": "https://www.msn.com/en-us/money/general/michael-burry-s-176-billion-ai-warning/vi-AA2j9B5H",
+   "outlet": "Amazon S3 on MSN",
+   "published_kst": "2026-12-09T01:23:28+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "pimco-the-credit-market-lens-how-stressed-are-the-weak",
@@ -12074,134 +12097,6 @@
     "Dimon은 주주서한에서, 언젠가 올 신용 사이클이 닥치면 레버리지 대출 전반의 손실이 예상보다 높을 것이라고 밝혔다.",
     "Dimon은 사모대출은 투명성이 높지 않아, 사람들이 실제 손실이 아니라 예측에 근거해 매도하게 될 것이라고 말했다.",
     "Dimon은 경기침체가 오면 어느 업종이 가장 크게 타격받을지 예측하기 어렵다고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "citi-citigroup-downgrades-us-equities-to-neutral-on-a",
-   "group": "투자은행",
-   "org": "Citi",
-   "person": null,
-   "kind": "report",
-   "title": "씨티그룹, AI 우려로 미국 주식 투자의견을 '중립'으로 하향",
-   "title_orig": "Citigroup downgrades US equities to 'neutral' on AI concerns",
-   "url": "https://www.reuters.com/business/citigroup-downgrades-us-equities-neutral-ai-concerns-2026-11-09",
-   "outlet": "Reuters",
-   "published_kst": "2026-11-09T14:06:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": 0
-   },
-   "args": [
-    "쏠림"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "el-erian-el-erian-says-us-midterm-winners-face-market-tes",
-   "group": "투자 거장",
-   "org": "Mohamed El-Erian",
-   "person": null,
-   "kind": "report",
-   "title": "El-Erian, 미국 중간선거 승자가 시장의 시험대에 오른다고 말해 — AI 억제를 경계하고 재정 건전성을 촉구",
-   "title_orig": "El-Erian Says US Midterm Winners Face Market Test — Warns Against Stifling AI, Urges Fiscal Discipline",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/el-erian-says-us-midterm-122429803.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-09T13:25:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 0
-   },
-   "args": [
-    "정책·지정학",
-    "금리·거시",
-    "수요·채택"
-   ],
-   "summary": "엘에리언은 중간선거에서 승리한 민주당이 성장과 물가 부담 완화를 뒷받침하되 장기적인 금융시장 불안을 키우지 않아야 한다고 주장했다. 연준 독립성 압박과 변덕스러운 관세 같은 정책을 자제하고, 데이터센터를 금지하기보다 AI 개발과 확산을 안전하게 지원해야 한다고 했다. 재정 지속 가능성과 정책 예측 가능성도 과제로 꼽았다.",
-   "points": [
-    "민주당은 중간선거에서 압승한 뒤, 경제 성장과 생활비 부담 완화를 뒷받침하면서도 장기적인 금융시장 불안에 기여하지 않아야 하는 과제를 안고 있다.",
-    "미국 경제는 주식시장 성과에 민감하다. 4년간의 강세장은 부유한 가구의 소비 여력을 키웠고, 기업의 투자·고용 계획 자금 조달을 도왔으며, 글로벌 자본을 끌어들였다.",
-    "최근 AI 주식이 약세를 보였지만, 많은 투자자는 이 조정을 주식시장에서 완전히 빠져나올 이유가 아니라 '로테이션 트레이드'의 매수 기회로 보는 데 편안해하는 것으로 보인다.",
-    "민주당이 중간선거 승리 후 해야 할 네 가지 우선순위 중 첫째는 연준 독립성에 대한 압박과 변덕스러운 관세 사용처럼 투자자를 불안하게 한 행정부 정책을 억제하는 것이다.",
-    "AI가 경제적 복지와 국가안보에 기여할 잠재력이 크므로 경제 전반에서 AI 개발과 도입을 지원하는 것이 중요하다.",
-    "데이터센터를 금지하기보다 안전하게 개발하고, 기술 기업과 더 긴밀히 협력해 일자리를 대체하지 않고 노동자의 역량을 높이는 AI 활용을 장려해야 한다.",
-    "AI 안전을 위한 표준·규제·거버넌스를 세우는 데 민관 협력이 중요하다.",
-    "재정 지속 가능성도 우선순위다. 구조적인 예산 취약성이 지출을 압박하고 재량을 갉아먹어 재정정책이 성장을 덜 뒷받침하게 만든다. 값싼 의료 접근성을 넓히려면 충분한 수입 확보나 다른 부문의 지출 삭감이 병행되어야 한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ark-cathie-wood-says-ai-slowdown-could-strengthen-th",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": null,
-   "kind": "report",
-   "title": "캐시 우드, 3조 달러 미국 증시 급락 이후 AI 둔화가 오히려 붐을 강화할 수 있다고 말해",
-   "title_orig": "Cathie Wood Says AI Slowdown Could Strengthen the Boom After $3T US Stock Market Sell-off",
-   "url": "https://www.ibtimes.co.uk/cathie-wood-says-ai-slowdown-could-strengthen-boom-after-3t-us-stock-market-sell-off-1831050",
-   "outlet": "International Business Times UK",
-   "published_kst": "2026-11-09T13:04:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "전력·공급 제약",
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "캐시 우드는 전력·칩 등 자원 부족으로 AI 인프라 투자가 둔화되면 기업들이 더 신중하게 지출하게 되어 AI 붐이 끝나기보다 더 오래, 건강하게 이어질 수 있다고 주장했다. 크레딧 디폴트 스왑 스프레드 개선을 투자자 기대 변화의 신호로 해석했고, AI 생산성 향상과 미국 경제 성장세에 대해서도 낙관적으로 봤다.",
-   "points": [
-    "전력, 칩 등 자원의 부족이 기술 기업들로 하여금 더 신중하게 지출하도록 만들 수 있다고 주장했다. AI 붐을 끝내기보다는 그 압력이 붐을 연장시킬 수 있다고 본다.",
-    "제약이 낭비를 막을 수 있다고 주장했다. 효율성을 일찍 도입하면 기술 혁명이 '더 오래 지속되고 훨씬 더 건강해질' 수 있다고 말했으며, 이를 닷컴 버블 당시의 과잉 투자와 그에 이은 기술 산업 일부의 붕괴와 대비했다.",
-    "크레딧 디폴트 스왑 스프레드를 투자자 기대가 변하고 있다는 한 가지 신호로 짚었다.",
-    "대형 기술 기업과 연계된 스프레드가 선거 이후 소폭 개선됐다고 말했다. 그는 투자자들이 대규모 컴퓨팅 네트워크를 구축하는 기업들의 지출 속도가 더 절제될 것으로 예상한 것이라고 해석했다.",
-    "AI의 생산성 향상이 근로자와 기업 모두에게 이득이 될 것으로 예상한다. 그의 견해로는 기업들이 절감분을 임금 인상, 이익률 강화, 추가 투자에 쓰고 가격을 낮출 수도 있다.",
-    "미국 경제가 '대부분의 사람들이 인식하는 것보다 훨씬 더 강한 성장 궤도'에 있다고 주장했다.",
-    "주택 시장은 여전히 약하지만 결국 회복될 것으로 예상한다. 또한 더 저렴해진 AI, 생산성 향상, 낮은 유가가 인플레이션 압력을 완화할 것으로 보며, 이 조합을 'win-win situation'이라고 표현했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "khosla-vinod-khosla-is-betting-ai-will-kill-the-static",
-   "group": "벤처캐피털",
-   "org": "Khosla Ventures",
-   "person": null,
-   "kind": "report",
-   "title": "Vinod Khosla, AI가 정적 웹사이트를 없앨 것에 베팅하다",
-   "title_orig": "Vinod Khosla is betting AI will kill the static website",
-   "url": "https://www.businessinsider.com/khosla-doubles-down-on-coframe-to-build-a-living-internet-2026-11",
-   "outlet": "Insider",
-   "published_kst": "2026-11-09T13:00:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택"
-   ],
-   "summary": "Vinod Khosla는 AI가 극단적 맞춤화를 가능하게 해 세상이 바뀌었다고 보고, 방문자마다 다른 페이지를 보여주는 웹사이트가 좋은 아이디어라고 주장했다. 아마존 쇼핑 경험이 15년간 나빠졌다고 지적하며 모든 페이지에 코드를 따로 짜는 방식은 너무 비싸고 느리다고 말했다.",
-   "points": [
-    "AI가 극단적인 맞춤화를 가능하게 했기 때문에 세상이 바뀌었다.",
-    "아마존의 쇼핑 경험은 지난 15년간 점점 더 나빠졌는데, 회사가 각 사용자에게 가장 관련성 높은 것을 보여주기보다 자신들이 팔고 싶은 것을 밀어붙이기 때문이다.",
-    "대안은 제시되는 모든 페이지마다 코드를 작성하는 것이지만, 그것은 너무 비싸고 너무 느리다.",
-    "사용자마다 맞춤화된 페이지를 제공한다는 발상은 정말 좋은 아이디어다."
    ],
    "judged": {
     "basis": "full_text",

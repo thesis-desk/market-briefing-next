@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-09T11:19:26+09:00",
+ "updated_kst": "2026-12-09T14:16:57+09:00",
  "items": [
   {
    "id": "blackrock-watch-cnbc-s-full-interview-with-blackrock-cfo-m",
@@ -100,6 +100,29 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-michael-burry-s-176-billion-ai-warning",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "마이클 버리의 1,760억 달러 AI 경고 — MSN, Amazon S3",
+   "title_orig": "Michael Burry's $176 billion AI warning",
+   "url": "https://www.msn.com/en-us/money/general/michael-burry-s-176-billion-ai-warning/vi-AA2j9B5H",
+   "outlet": "Amazon S3 on MSN",
+   "published_kst": "2026-12-09T01:23:28+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "pimco-the-credit-market-lens-how-stressed-are-the-weak",
