@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-10T05:25:01+09:00",
+ "updated_kst": "2026-12-10T08:36:23+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -2,
+   "value": -3,
    "label": "엇갈림",
-   "orgs": 35,
-   "items": 118
+   "orgs": 36,
+   "items": 120
   },
   "market": {
    "value": -4,
    "label": "엇갈림",
-   "orgs": 27,
-   "items": 84
+   "orgs": 28,
+   "items": 87
   },
   "by_group": [
    {
@@ -26,30 +26,30 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 0,
-    "ai_tech_orgs": 3,
+    "ai_tech": -4,
+    "ai_tech_orgs": 4,
     "market": 0,
-    "market_orgs": 4
+    "market_orgs": 5
    },
    {
     "group": "자산운용",
-    "ai_tech": 10,
+    "ai_tech": 12,
     "ai_tech_orgs": 5,
-    "market": 14,
+    "market": 15,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 8,
+    "ai_tech": 7,
     "ai_tech_orgs": 7,
-    "market": 21,
+    "market": 20,
     "market_orgs": 7
    },
    {
     "group": "투자 거장",
     "ai_tech": -53,
     "ai_tech_orgs": 8,
-    "market": -36,
+    "market": -38,
     "market_orgs": 6
    },
    {
@@ -112,33 +112,33 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": 2,
-    "ai_tech_orgs": 20,
-    "market": 8,
-    "market_orgs": 15
+    "ai_tech": 1,
+    "ai_tech_orgs": 21,
+    "market": 1,
+    "market_orgs": 17
    }
   ],
   "args": {
    "caution": [
     {
+     "tag": "자금 조달·신용",
+     "n": 26
+    },
+    {
      "tag": "투자 회수",
      "n": 25
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 25
+     "tag": "쏠림",
+     "n": 18
     },
     {
      "tag": "밸류에이션",
      "n": 18
     },
     {
-     "tag": "쏠림",
-     "n": 17
-    },
-    {
      "tag": "금리·거시",
-     "n": 12
+     "n": 13
     },
     {
      "tag": "수요·채택",
@@ -154,7 +154,7 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 2
+     "n": 3
     }
    ],
    "optimism": [
@@ -199,6 +199,104 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "gundlach-doesn-t-look-like-the-fed-got-things-back-on-tra",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "publication",
+   "title": "연준이 상황을 정상 궤도로 되돌린 것 같지 않다고 DoubleLine의 Jeffrey Gundlach가 말하다",
+   "title_orig": "Doesn't look like the Fed got things back on track, says DoubleLine's Jeffrey Gundlach",
+   "url": "https://www.youtube.com/watch?v=Um6bTG8kMj0",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-10T07:50:20+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "Gundlach는 연준이 금리를 인상하고 내년 추가 인상을 예고하면서도 PCE 전망을 높인 모순된 상황을 지적하며, 이번 회의를 매우 매파적이라고 평가한다. 저등급 대출·하이일드의 CCC 스프레드가 크게 벌어지고 만기 도래 대출의 재융자 불능이 부도 증가로 이어져 고전적인 신용 사이클이 시작되고 있다고 본다. 인플레이션을 잡으려면 경제를 둔화시키고 무언가를 깨뜨려야 한다고 말한다.",
+   "points": [
+    "연준이 25bp 인상과 2027년 추가 인상을 예고하면서도 PCE 전망을 높인 것은 이상한 조합이며, 매우 매파적인 회의였다고 본다.",
+    "투자등급 지수는 소폭 확대에 그치지만 내부에서는 CCC 등급을 중심으로 신용 악화의 전형적 신호가 나타나고 있다.",
+    "CCC 등급 은행대출 스프레드가 약 1500bp에 달해 만기 도래 대출의 재융자 불능, 즉 부도가 크게 늘 것으로 본다.",
+    "연준이 금융여건 긴축이 필요하다고 말하는 가운데 고전적인 신용 사이클의 초입이 나타나고 있다고 진단한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "apollo-apollo-s-slok-calls-fed-rate-hike-a-mistake",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": "Torsten Slok",
+   "kind": "publication",
+   "title": "Apollo의 Slok, 연준 금리 인상은 실수라고 평가",
+   "title_orig": "Apollo's Slok Calls Fed Rate Hike a Mistake",
+   "url": "https://www.youtube.com/watch?v=lI9ylClDzZ8",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-10T06:07:37+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "전력·공급 제약",
+    "쏠림"
+   ],
+   "summary": "Slok는 연준의 금리 인상이 실수였다고 본다. 데이터센터 투자가 내년에 둔화할 위험이 커졌는데도 연준이 하이퍼스케일러 스프레드와 엔비디아 문제를 보지 않는다고 지적한다. 미국 성장의 상당 부분이 AI 투자에서 나오므로 약간의 둔화에도 성장 하방 위험이 커진다고 주장한다.",
+   "points": [
+    "인플레이션 압력이 완화되는 중이고 데이터센터 투자도 둔화할 전망이어서 이번 금리 인상은 실수였다고 본다.",
+    "데이터센터·설비투자 확대가 내년에 여러 이유로 둔화할 수 있다고 본다.",
+    "GDP 성장의 1%포인트 넘는 부분이 AI에서 나오므로 데이터센터 둔화의 위험이 과소평가되고 있다고 주장한다.",
+    "엔비디아의 금융 약정 규모가 미국 GDP의 약 2%에 달해, 이 한 기업의 투자 축소가 경기 위험 요인이 된다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-why-the-market-can-outrun-the-economy",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Sarah Wolfe",
+   "kind": "publication",
+   "title": "시장이 경제를 앞지를 수 있는 이유",
+   "title_orig": "Why the Market Can Outrun the Economy",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-10T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "시장과 경제는 속도가 다를 수 있지만, 과거 마진 확대를 이끈 저금리·세계화·감세 효과는 약해지고 있다고 본다. 컨센서스 이익 전망은 매출이 명목 GDP보다 훨씬 빨리 늘어야 가능하며, AI 지출에 힘입은 가격 결정력은 지속성이 가장 낮다고 본다. 이에 향후 수익률은 연 6% 안팎에 그칠 수 있다고 전망한다.",
+   "points": [
+    "S&P 500에서 기술 관련 업종의 비중이 시가총액에서는 약 40%지만 GDP에서는 4.6%에 그쳐, 지수가 실물경제와 다르다고 본다.",
+    "컨센서스 이익 전망을 달성하려면 매출이 명목 GDP 성장률의 약 두 배로 늘어야 한다고 지적한다.",
+    "AI 지출에 힘입은 가격 결정력은 마진 개선 요인 중 지속성이 가장 낮고 공급이 따라오면 약해질 것으로 본다.",
+    "성장과 마진이 기대에 못 미치면 향후 수익률은 명목 성장률에 가까운 연 6% 수준일 수 있다고 예시한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "fed-federal-reserve-chairman-warsh-speaks-after-fed",
    "group": "중앙은행·국제기구",
@@ -300,6 +398,29 @@
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
+   "id": "kkr-2027-markets-face-stairs-not-an-escalator-says-k",
+   "group": "PE·대체투자",
+   "org": "KKR",
+   "person": null,
+   "kind": "report",
+   "title": "2027년 시장은 에스컬레이터가 아니라 계단식으로 간다, KKR의 헨리 맥비",
+   "title_orig": "2027 markets face stairs, not an escalator, says KKR's Henry McVey",
+   "url": "https://www.msn.com/en-us/money/economy/2027-markets-face-stairs-not-an-escalator-says-kkr-s-henry-mcvey/vi-AA2je5z8",
+   "outlet": "CNBC on MSN",
+   "published_kst": "2026-12-09T23:31:04+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
    "id": "bofa-this-is-a-market-that-is-tough-to-trade-says-bof",
    "group": "투자은행",
    "org": "Bank of America",
@@ -330,6 +451,40 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "gundlach-doubleline-s-gundlach-warns-of-classic-signs-of",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "report",
+   "title": "DoubleLine의 Gundlach, 연준이 추가 금리 인상을 시사하는 가운데 '전형적인 신용 악화 신호' 경고",
+   "title_orig": "DoubleLine’s Gundlach warns of classic signs of credit deterioration as Fed points to more rate hikes ahead",
+   "url": "https://www.msn.com/en-us/money/general/doubleline-s-gundlach-warns-of-classic-signs-of-credit-deterioration-as-fed-points-to-more-rate-hikes-ahead/ar-AA2jdAt5",
+   "outlet": "CNBC on MSN",
+   "published_kst": "2026-12-09T21:57:44+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -2
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Gundlach는 은행 대출 스프레드가 1,000bp를 훌쩍 넘게 벌어지는 등 '전형적인 신용 악화 신호'가 나타난다고 경고했다. 연준의 이번 회의를 매우 매파적이라고 평가했으며, 고금리와 미국의 재정적자 관리 방식 때문에 위험 자산의 급락을 우려한다고 밝혔다. 대비책으로 포트폴리오의 약 9%를 금에 두고 있으며 S&P 500 동일가중 지수를 투자 대상으로 꼽았다.",
+   "points": [
+    "은행 대출 시장에서 '전형적인 신용 악화 신호'가 보인다고 말했다.",
+    "은행 대출 스프레드가 '눈에 띄게 확대'되어 1,000bp를 훌쩍 넘는 수준으로 벌어지고 있다고 말했다. 이 대출 중 상당수가 향후 몇 년 안에 만기가 도래하기 때문에 문제라고 지적했다.",
+    "이 대출들의 스프레드가 너무 높아서 차환 불가능성이 크게 늘어날 것이라고 말했다.",
+    "연준의 2026년 마지막 회의를 두고 '최근 기억나는 회의 중 가장 매파적인 회의 가운데 하나'라고 평가했다.",
+    "잠재적 혼란에 대비할 영역으로 금을 꼽았으며, 포트폴리오의 약 9%를 금으로 보유하고 있다고 밝혔다. 금리 상승과 미국의 정부 적자 관리 방식 때문에 위험 자산의 가파른 하락을 우려한다고 했다.",
+    "S&P 500 동일가중 지수를 투자할 만한 영역으로 언급했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "dimon-jamie-dimon-blames-jpmorgan-outage-on-upgrade-mi",
@@ -452,6 +607,37 @@
     "Citi 애널리스트들은 최근 메모리 반도체 현물 가격이 하락했어도 반도체 업사이클이 끝났다는 신호는 아니라고 보았다. 지속되는 공급 제약과 구조적으로 높아진 데이터센터 수요가 여전히 탄탄한 이익을 뒷받침한다는 것이다. Citi는 다른 한국 업종보다 메모리 반도체 제조사를 계속 우선시한다.",
     "애널리스트들은 AI 프로젝트 자금 조달, 하이퍼스케일러의 설비투자 삭감, 지정학적 마찰, 고객이 저사양 메모리 칩으로 옮겨 가는 문제에 대한 최근 시장의 우려가 과도해 보인다고 덧붙였다.",
     "단기 변동성이 가라앉으면 펀더멘털이 강한 한국 반도체 기업들이 의미 있게 반등할 여지가 있다고 Citi 애널리스트들은 보았다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "brookfield-brookfield-and-apollo-say-ai-s-biggest-problem-i",
+   "group": "PE·대체투자",
+   "org": "Brookfield",
+   "person": null,
+   "kind": "report",
+   "title": "Brookfield와 Apollo, AI의 가장 큰 문제는 칩이 아니라 전력이라고 말해",
+   "title_orig": "Brookfield And Apollo Say AI's Biggest Problem Isn't Chips — It's Electricity",
+   "url": "https://finance.yahoo.com/technology/ai/articles/brookfield-apollo-ais-biggest-problem-220018470.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-09T13:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "전력·공급 제약",
+    "수요·채택"
+   ],
+   "summary": "Brookfield의 Hadley Peer Marshall은 전력 확보가 AI 인프라 확장의 가장 큰 제약 중 하나라고 밝혔다. 전력 병목이 공급, 수요, 개발 일정에 영향을 주며, 수요가 둔화되더라도 개발업자들이 현재 충족하지 못하는 투자 기회는 충분히 남을 것이라고 말했다.",
+   "points": [
+    "Brookfield의 CFO 겸 인프라 매니징 파트너 Hadley Peer Marshall은 런던에서 열린 Bloomberg의 Women, Money & Power 콘퍼런스에서 전력 확보 가능성을 업계가 직면한 가장 큰 제약 중 하나로 꼽았다.",
+    "전력이 정말 병목이라고 말하며, 전력이 공급, 수요, 개발 일정에 영향을 미친다고 지적했다.",
+    "수요가 둔화되더라도 개발업자들이 현재 충족하지 못하는 투자 기회는 충분히 남을 것이라고 덧붙였다."
    ],
    "judged": {
     "basis": "full_text",
@@ -12060,39 +12246,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-a-stock-market-bottom-in-sight",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": "Mike Wilson",
-   "kind": "publication",
-   "title": "주식시장 바닥이 보인다",
-   "title_orig": "A Stock Market Bottom in Sight",
-   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
-   "outlet": "Morgan Stanley Thoughts on the Market",
-   "published_kst": "2026-11-10T06:30:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "수요·채택",
-    "금리·거시"
-   ],
-   "summary": "윌슨은 이번 조정이 시작보다 끝에 가까우며 중간선거 등 악재가 이미 가격에 상당 부분 반영됐다고 본다. 한 번 더 저점을 시험할 수 있어도 약세를 이용해 우량 경기민감주와 AI 도입 수혜주를 늘리라고 권한다. AI 도입은 2027년까지 가장 확신하는 주제지만 반도체 등 설비투자 수혜주는 선별적으로 접근한다.",
-   "points": [
-    "이번 조정은 시작보다 끝에 가까우며 S&P 500이 지지 구간에 접근했고 반도체는 고점 대비 크게 하락했다.",
-    "데이터센터 투자 부담은 관리 가능한 수준이며 위험이 이미 밸류에이션에 상당 부분 반영됐다.",
-    "AI 도입 사례가 늘면서 비용 절감과 매출 창출이 측정되고 있어 AI 도입은 확신이 가장 높은 주제다.",
-    "완벽한 저점을 기다리지 말고 향후 몇 주간의 약세를 이용해 위험자산을 늘리라고 권한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }

@@ -1,7 +1,89 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-10T05:50:22+09:00",
+ "generated_kst": "2026-12-10T08:46:58+09:00",
  "reports": [
+  {
+   "slug": "wells-fargo-tmt-2026-semis",
+   "type": "event",
+   "title": "Wells Fargo TMT Summit 2026 (반도체·부품) : 2027년 수요는 넘치고, 관건은 인텔의 웨이퍼·기판과 장비사의 서비스 인력이다",
+   "companies": [
+    {
+     "name": "인텔",
+     "ticker": null
+    },
+    {
+     "name": "KLA",
+     "ticker": null
+    },
+    {
+     "name": "어플라이드 머티어리얼즈",
+     "ticker": null
+    },
+    {
+     "name": "케이던스",
+     "ticker": null
+    }
+   ],
+   "event": "Wells Fargo TMT Summit 2026 (반도체·부품)",
+   "event_date": "2026-12-08",
+   "published_kst": "2026-12-10T08:46:58+09:00",
+   "revised_kst": "2026-12-10T08:46:58+09:00",
+   "revision": 1,
+   "summary": "장비 2사와 인텔이 함께 말한 것은 2027년 수요가 아니라 공급 쪽 과제다. 2027년 WFE $200B 이상 전망은 연말에도 유지됐다. 서버 CPU는 Intel 3 웨이퍼와 기판이 인텔의 몫을 정하고, 장비사는 팹 램프를 받칠 서비스 인력 확보를 최대 과제로 꼽았다. 수혜는 공정 제어·서비스 비중이 큰 KLA와 설계 수요를 받는 케이던스가 가장 분명하다. 인텔은 데이터센터 공급 확대와 PC 조정·PBS 마진 희석이 맞서 중립이다.",
+   "path": "reports/wells-fargo-tmt-2026-semis.json"
+  },
+  {
+   "slug": "broadcom-4q26-earnings",
+   "type": "earnings",
+   "title": "Broadcom 4Q26 실적발표 : FY27 AI 1,250억 달러로 상향, 잔존가치보증 FY27 말 약 500억 달러 예고",
+   "companies": [
+    {
+     "name": "Broadcom",
+     "ticker": "AVGO"
+    }
+   ],
+   "event": "4Q26 실적 발표",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T08:32:43+09:00",
+   "revised_kst": "2026-12-10T08:32:43+09:00",
+   "revision": 1,
+   "summary": "연결 매출 354억 달러가 가이던스(348억 달러)와 발표 전 컨센서스를 넘었고, AI 반도체는 223억 달러로 가이던스 217억 달러를 웃돌았습니다. FY27 AI 전망은 1,150억 달러에서 1,250억 달러로 올라갔고, 매출총이익률이 73%로 내려가는 동안에도 영업이익률 66%대를 지켰습니다. 반면 두 고객에 대한 잔존가치보증 노출이 15억 달러에서 FY27 말 약 500억 달러로 커진다고 밝혔습니다(제3자 전사본 기준, 검증 필요). 고객의 자금 조달 위험을 Broadcom이 떠안는 규모가 처음으로 숫자로 드러난 분기입니다.",
+   "path": "reports/broadcom-4q26-earnings.json"
+  },
+  {
+   "slug": "google-ai-google-ai-ultra-eligible-coding-agents",
+   "type": "article",
+   "title": "Google AI 블로그 : Ultra 구독을 서드파티 코딩 에이전트 7곳에 30일간 열어 Gemini 4의 사용처를 넓힌다",
+   "companies": [
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "event": "Google AI Ultra 서드파티 코딩 에이전트 파일럿 출시",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T08:20:51+09:00",
+   "revised_kst": "2026-12-10T08:20:51+09:00",
+   "revision": 1,
+   "summary": "Google은 개인 Ultra 구독자가 외부 코딩 에이전트에서 별도 월 한도로 Gemini 4를 쓰게 하는 30일 파일럿을 열었다. 상업용 코드는 유료 API로 보내고 한도를 넘는 사용은 API 키로 넘기는 설계여서, 구독 개방보다는 API 유입 경로와 Gemini 4 노출을 늘리는 성격이 강하다. 한도 크기와 가격이 공개되지 않아 재무 영향은 판단할 수 없다.",
+   "path": "reports/google-ai-google-ai-ultra-eligible-coding-agents.json"
+  },
+  {
+   "slug": "openai-how-much-water-and-electricity-does-ai-use",
+   "type": "article",
+   "title": "OpenAI : ChatGPT·Codex 질의 하나에 드는 전기·물은 작고, 빠르게 줄고 있다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-10T08:18:52+09:00",
+   "revised_kst": "2026-12-10T08:18:52+09:00",
+   "revision": 1,
+   "summary": "OpenAI가 2026년 7월 실제 요청과 데이터센터 기록으로 질의당 전기·물·배출을 처음 공개했다. 발전용 물까지 넣은 첫 업계 수치라는 점은 새롭다. 다만 질의당 값이 작고 줄어든다는 것만 보여 줄 뿐, 투자 판단에 필요한 총량·학습·API·건설은 빠져 있어 데이터센터 수요 전망을 바꿀 자료는 아니다.",
+   "path": "reports/openai-how-much-water-and-electricity-does-ai-use.json"
+  },
   {
    "slug": "barclays-tech-2026-amd",
    "type": "interview",
@@ -12999,11 +13081,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-10T05:25:01+09:00",
+  "updated_kst": "2026-12-10T08:36:23+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-10T02:13:59+09:00",
+  "updated_kst": "2026-12-10T08:21:11+09:00",
   "path": "calendar.json"
  },
  "watch": {
