@@ -1,8 +1,71 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-09T23:17:58+09:00",
+ "updated_kst": "2026-12-10T02:21:43+09:00",
  "items": [
+  {
+   "id": "bofa-this-is-a-market-that-is-tough-to-trade-says-bof",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": "Savita Subramanian",
+   "kind": "publication",
+   "title": "BofA의 Subramanian, \"매매하기 어려운 시장\"",
+   "title_orig": "This Is a Market That Is Tough to Trade, Says BofA’s Subramanian",
+   "url": "https://www.youtube.com/watch?v=V-4xRpkgQvU",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-09T23:22:23+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Savita Subramanian은 이익 마진 가시성 약화와 AI 투자 사이클의 지속성에 대한 의문을 이유로 지수 차원의 추가 상승 여력이 크지 않다고 본다. 연말 S&P 500 목표치는 7,400으로 두면서 시장은 매매하기 어렵다고 말한다. 다만 지수 안에는 많이 하락한 흥미로운 기회가 있다고 본다.",
+   "points": [
+    "이익 마진 가시성 약화와 AI 투자 사이클의 지속성 의문, 높은 기대와 안도감이 지수의 하방 위험을 키운다고 본다.",
+    "지금은 매매하기 어려운 시장이며 지수 차원에서는 추가 상승 여력이 크지 않다고 말한다.",
+    "지수 내부에는 많이 하락해 눈여겨볼 만한 기회가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "chamath-chamath-palihapitiya-is-betting-arizona-becomes",
+   "group": "벤처캐피털",
+   "org": "Social Capital",
+   "person": "Chamath Palihapitiya",
+   "kind": "report",
+   "title": "Chamath Palihapitiya, 애리조나가 차세대 AI 데이터센터 거점이 될 것에 베팅",
+   "title_orig": "Chamath Palihapitiya is betting Arizona becomes the next AI data center hotspot",
+   "url": "https://cryptobriefing.com/chamath-palihapitiya-arizona-ai-data-center",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-12-09T17:34:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "전력·공급 제약",
+    "투자 회수"
+   ],
+   "summary": "Palihapitiya는 이미 전력을 확보한 '에너지화된 토지'의 가치가 폭발적으로 오를 것이라고 예측했다. AI 확장의 병목은 칩이 아니라 전력일 수 있다는 논리로 애리조나 Hassayampa Ranch 등 데이터센터 부지에 베팅하고 있다.",
+   "points": [
+    "2026년 8월, Palihapitiya는 이미 전력 접근권을 확보한 토지, 즉 '에너지화된 토지(energized land)'의 가치가 폭발적으로 오를 것이라고 예측했다. 데이터센터에 대한 대중의 반발이 커지는 상황에서도 이런 전망을 내놓았다.",
+    "그는 더 넓은 포트폴리오도 언급했다. 그의 그룹은 2029년까지 가동을 목표로 하는 여러 프로젝트에 걸쳐 약 6GW에 가까운 전력 용량을 보유하고 있으며, Hassayampa는 그 핵심 자산으로 자리매김하고 있다.",
+    "Palihapitiya 논거의 핵심은 AI 확장을 가로막는 구속적 제약이 칩이 아니라 전력이 될 수 있다는 것이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "vanguard-vanguard-research-says-these-3-risks-are-the-big",
    "group": "자산운용",

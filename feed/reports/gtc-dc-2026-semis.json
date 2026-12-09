@@ -1,0 +1,756 @@
+{
+ "schema": 1,
+ "slug": "gtc-dc-2026-semis",
+ "type": "event",
+ "title": "GTC 워싱턴 D.C. 2026 (반도체) : 엔비디아는 세레브라스의 디코드 칩을 들이고 조율 층을 판다, 미국 증설의 병목은 팹이 아니라 전력과 인력",
+ "summary": "반도체 관점에서 이번 행사에서 판단을 바꿀 만한 발표는 세레브라스와의 분리형 추론 협력이었다. 세레브라스 디코드 칩과 묶는 클러스터에서도 엔비디아는 프리필 GPU와 조율 소프트웨어 Dynamo를 공급한다. 미국 생산 확대 발표의 투자·고용 수치는 공급사별 계획을 엮은 것이다. 공급사들은 증설의 병목이 전력과 인력이라고 직접 말했다. 수출 통제는 칩 추적 기능(보도)이라는 설계 비용으로 들어오기 시작했다.",
+ "companies": [
+  {
+   "name": "엔비디아",
+   "ticker": null
+  }
+ ],
+ "event": "NVIDIA GTC Washington, D.C. 2026 (반도체)",
+ "event_date": "2026-11-30",
+ "prev_slug": null,
+ "published_kst": "2026-12-10T02:35:56+09:00",
+ "revised_kst": "2026-12-10T02:35:56+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "NVIDIA Newsroom — NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 2,
+   "title": "NVIDIA Newsroom — NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 3,
+   "title": "NVIDIA Newsroom — American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+   "date": "2026-12-08",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 4,
+   "title": "NVIDIA Newsroom — America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 5,
+   "title": "NVIDIA Newsroom — NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 6,
+   "title": "ServeTheHome — Cerebras and NVIDIA Collaborate on Disaggregated Inference Systems for Low-Latency AI",
+   "url": "https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 7,
+   "title": "Tom's Hardware — Nvidia VP who had affair with Jensen Huang on leave, report claims",
+   "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 8,
+   "title": "Yahoo Finance — Nvidia CEO live updates: Jensen Huang arrives at GTC amid new subpoena news",
+   "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 9,
+   "title": "CNN — Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
+   "url": "https://www.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 10,
+   "title": "BollywoodShaadis — Jensen Huang Admits Nvidia Chips Reached China Affer Years Of Denial, Makes Surprise GTC Appearance",
+   "url": "https://www.bollywoodshaadis.com/articles/jensen-huang-gtc-appearance--87233",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 11,
+   "title": "NBC News — Jensen Huang makes surprise appearance at D.C. conference as lawmakers grill Nvidia’s top lawyer",
+   "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 12,
+   "title": "tradingkey — Informe diario del mercado de TradingKey: El Nasdaq sube un 1.31% mientras la GTC de Nvidia impulsa las acciones de chips; Buff",
+   "url": "https://www.tradingkey.com/es/analysis/stocks/us-stocks/262330504-market-recap-nasdaq-nvidia-gtc-warren-buffett-dies-tradingkey",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 13,
+   "title": "New York Post — Jensen Huang surprises Nvidia’s GTC conference in DC after grueling 12-hour testimony on Chinese ‘spy’ scandal",
+   "url": "https://nypost.com/2026/12/02/us-news/jensen-huang-surprises-nvidias-gtc-conference-in-dc-after-grueling-12-hour-testimony-on-chinese-spy-scandal",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 14,
+   "title": "finance.biggo — Nvidia's Groq 3 LPX Chips Cut Quantum Qubit Needs by Over 20%",
+   "url": "https://finance.biggo.com/news/58805447-b165-4832-a745-004ab017830a",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 15,
+   "title": "Insider — Nvidia takes Trump's AI rebrand to the stage in Washington as Jensen Huang faces Congress",
+   "url": "https://www.businessinsider.com/nvidia-ian-buck-trump-ai-rebrand-superintelligence-2026-12",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도. 구독자 전용 기사이며 공개된 앞부분만 받음"
+  },
+  {
+   "n": 16,
+   "title": "tradingkey — Today’s Market Recap: Nasdaq Rises 1.31% as Nvidia GTC Boosts Chip Stocks; Buffett Dies at 96",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262330499-market-recap-nasdaq-nvidia-gtc-warren-buffett-dies-tradingkey",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 17,
+   "title": "AI타임스 — 젠슨 황, GTC 깜짝 등장에 관객 환호...\"2주간 엔비디아가 그리웠다\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218044",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 18,
+   "title": "Crypto Briefing — Nvidia CEO Jensen Huang set to appear at GTC conference in Washington",
+   "url": "https://cryptobriefing.com/nvidia-jensen-huang-gtc-washington",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 19,
+   "title": "Hindustan Times on MSN — Jensen Huang could skip Nvidia's GTC DC events partially coinciding with his congressional hearing",
+   "url": "https://www.msn.com/en-in/technology/tech-companies/jensen-huang-could-skip-nvidia-s-gtc-dc-events-partially-coinciding-with-his-congressional-hearing/ar-AA2iyL7u",
+   "date": "2026-11-30",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 20,
+   "title": "텔레그램 메리츠 Tech 김선우, 양승수, 김동관 — Meritz Overnight Tech 2026. 11. 30 (월)",
+   "url": "https://t.me/merITz_tech/19706",
+   "date": "2026-11-30",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 21,
+   "title": "텔레그램 대신증권 리서치 — 12월 증시 전망 및 투자전략 조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향,",
+   "url": "https://t.me/dsrsc/10734",
+   "date": "2026-11-30",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 22,
+   "title": "텔레그램 루팡 — SK하이닉스 GTC 2026: 메모리 중심으로 패러다임 전환",
+   "url": "https://t.me/bornlupin/21382",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료. GTC 워싱턴 D.C. 세션인지 원문으로 확인되지 않음"
+  },
+  {
+   "n": 23,
+   "title": "텔레그램 Fund Easy — 워싱턴의 AI 파티가 끝났다... 엔비디아 GTC 워싱턴 행사, 규제 칼날 앞에 선다",
+   "url": "https://t.me/fundeasy_choi/8871",
+   "date": "2026-11-30",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 24,
+   "title": "텔레그램 🗽엄브렐라(Umbrella Research) 리서치+ 유튭 옆집부자형 since 2020 — Tech(Overweight) | 다올투자증권 Tech 남대종/김연미",
+   "url": "https://t.me/umbrellaresearch/43806",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 25,
+   "title": "데스크 투자 가설 (이 사이트의 가설 탭)",
+   "url": "https://thesis-desk.github.io/market-briefing-next/theses/",
+   "access": "public",
+   "kind": "desk",
+   "read": "요약만",
+   "note": "사실의 근거가 아니라 견줄 기준"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "핵심",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "이번 행사로 바뀌는 판단은 두 가지다. 첫째, 엔비디아는 디코드를 남의 칩이 맡는 구성을 받아들였다. 세레브라스와 묶는 클러스터에서 엔비디아는 프리필 GPU와 조율 소프트웨어(Dynamo)를 공급한다. 둘째, 미국 공급망 증설에서 시점을 정하는 것은 칩 공장이 아니라 전력과 인력이다."
+    },
+    {
+     "kind": "view",
+     "items": [
+      "세레브라스가 AMD에 더해 엔비디아와도 손잡았다 — 디코드를 세레브라스 칩이 맡아도 엔비디아는 프리필 GPU와 Dynamo 조율 층을 판다(확신 중간)",
+      "미국 반도체 증설의 병목은 팹이 아니라 전력과 인력이다 — 공급사가 팹 2~3년 대 발전·송전 8~10년의 격차를 직접 말했다(확신 중간)",
+      "수출 통제가 칩과 조직의 비용으로 들어오기 시작했다 — 칩 추적 기능은 내놓았지만 Megaspeed 판매 규모는 밝히지 않았다(확신 중간~낮음)",
+      "메모리 수요처가 HBM 밖으로 넓어진다는 해석은 행사 자료로는 아직 얇다 — 같은 시기 DRAM 현물가는 한 달 1.6% 내렸다(확신 낮음)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "세레브라스가 AMD에 더해 엔비디아와도 손잡았다 — 디코드를 세레브라스 칩이 맡아도 엔비디아는 프리필 GPU와 Dynamo 조율 층을 판다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "지금까지 GPU 3사는 디코드 전용 프로세서 파트너를 하나씩 두었다: 엔비디아는 Groq 인력·기술 인수(acquihire), AMD는 세레브라스, 인텔은 삼바노바. 세레브라스는 2026년 7월 AMD Instinct MI455X와 짝을 이루는 협력을 발표한 바 있다.",
+      "이번 협력은 세레브라스가 주도한다. 첫 단계로 GB300 NVL72 랙과 CS-3 시스템을 묶은 레퍼런스 설계를 이미 마련했고, 이를 세레브라스 클라우드와 고객 데이터센터에 설치하고 있다.",
+      "2027년에는 Vera Rubin NVL72와 CS-4·CS-5(차세대 WSE를 쓰는 첫 제품)를 묶는 레퍼런스 설계를 확정한다. 다만 이 설계로 실제 하드웨어를 배치할지는 발표에 확인되지 않았다.",
+      "두 프로세서 사이의 추론 작업 조율·오케스트레이션은 엔비디아 Dynamo가 맡는다. 칩 사이의 KV 캐시 전송에는 세레브라스의 KVPortal을 엔비디아 하드웨어 위에서 돌린다.",
+      "더 먼 단계로 세레브라스는 엔비디아 MGX 랙 아키텍처와 NVLink Fusion 채택을 검토하고 있다. 매체는 이를 약속이나 로드맵이 아니라 탐색 단계로 평가했다.",
+      "매체의 평가: WSE는 디코드에 강하지만 프리필에 필요한 메모리 대역폭이 없다. GPU는 배치를 크게 하면 디코드도 혼자 처리할 수 있으므로, 분리형 구조가 더 절실한 쪽은 세레브라스다."
+     ],
+     "src": 6,
+     "loc": "Cerebras + NVIDIA = Fast Disaggregated Inference"
+    },
+    {
+     "kind": "fact",
+     "text": "같은 행사에서 엔비디아는 Groq 3 LPX를 양자 오류 정정용으로 소개했다. 원래 AI 추론용으로 개발한 칩이고, MGX 랙 위에 올라가 NVQLink로 다른 가속 시스템과 연결된다.",
+     "src": 14,
+     "loc": "Key Elements"
+    },
+    {
+     "kind": "fact",
+     "text": "보도에 따르면 아마존은 행사와 별개로 추론에 최적화한 Trainium3SR을 공개했다. 자사 Ergo 모델로 시험한 구성에서 표준 구성보다 출력 속도가 5배 가까이 빨랐다고 밝혔다(아마존 측정).",
+     "src": 16
+    },
+    {
+     "kind": "view",
+     "text": "왜 그런가. 엔비디아는 Groq 기반의 자체 디코드 경로를 갖고 있다. 그러면서도 그 경로의 경쟁자인 세레브라스에 프리필 GPU를 팔고 Dynamo를 조율 소프트웨어로 공급한다. 이 클러스터에서 추론 작업의 스케줄링은 엔비디아 Dynamo가 맡는다. 칩 사이 KV 캐시 전송은 세레브라스 KVPortal이 엔비디아 하드웨어 위에서 맡는다. 다올투자증권 채널도 Dynamo를 통해 타사 반도체를 쓰는 인프라에 엔비디아의 운영 소프트웨어와 네트워크를 공급할 수 있다고 읽었다. 세레브라스가 MGX·NVLink Fusion까지 받아들이면 세레브라스 칩이 엔비디아의 랙·인터커넥트 경제권 안으로 들어온다. 다만 AMD·인텔과 짝을 이룬 분리형 클러스터에서도 Dynamo가 쓰이는지는 원문에 없다. 엔비디아가 조율 층을 쥔다는 판단은 엔비디아 GPU를 쓰는 클러스터에 한정된다.\n\n무엇이 달라지나. 'GPU 3사가 디코드 파트너를 하나씩 나눠 가졌다'는 구도가 깨졌다. 디코드 전용 칩 회사가 GPU 회사 여럿과 동시에 거래하기 시작했다. 크기는 가늠할 수 없다. 대수·가격·고객 이름이 하나도 공개되지 않았다. 시점은 GB300 세대가 지금, Vera Rubin 세대가 2027년이다. 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가. 엔비디아는 디코드 시장 일부를 내주는 대신 프리필 GPU 판매와 소프트웨어 장악력을 얻는다. 저지연 추론이 커질수록 손해가 줄어드는 구조다. 세레브라스는 가장 큰 GPU 설치 기반에 접근할 수 있게 된다. AMD는 세레브라스와의 사실상 단독 관계를 잃는다. 다만 MI455X 협력이 취소됐다는 내용은 원문에 없으므로, 잃은 것은 계약이 아니라 독점성이다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우. 첫째, 발표가 얇다. 세레브라스가 주도한 발표이고 물량 약속이 없으며, 2027년 배치도 확정되지 않았다. 둘째, MGX·NVLink Fusion은 검토 단계다. 셋째, 아마존 Trainium3SR처럼 하이퍼스케일러가 추론 전용 칩을 직접 키우면 Dynamo가 오케스트레이션 표준이 된다는 전제가 약해진다. 넷째, 협력 내용은 매체 정리(s6)에 의존한다. 두 회사의 공동 보도자료 원문은 읽지 못했다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "미국 반도체 증설의 병목은 팹이 아니라 전력과 인력이다 — 공급사가 팹 2~3년 대 발전·송전 8~10년의 격차를 직접 말했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "quote",
+     "speaker": "Kevin Kan",
+     "role": "앰코 수석부사장",
+     "text": "반도체 웨이퍼 팹이나 패키징 팹은 짓는 데 2~3년 걸리니 해결하기 쉽다. 그런데 발전과 송전을 늘리는 데는 8~10년이 걸린다. 그 격차를 좁혀야 한다.",
+     "orig": "It’s easy to solve a semiconductor manufacturing wafer fab or packaging fab that takes us two to three years to build. But to have more power generation, more power transmission, you’re talking about eight to 10 years. That gap needs to close.",
+     "src": 3,
+     "loc": "12월 2일 재산업화 패널"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "마이크론(Jessica McBroom, 공급망 정책 디렉터)은 팹 성공의 첫째 조건으로 저렴하고 풍부한 에너지를 꼽았다. 이어 가장 큰 조각은 사람이라며, 미국반도체산업협회(SIA) 추산으로 2030년까지 근로자가 6만 7,000명 부족하다고 말했다(원문 표기는 'Broom').",
+      "마이크론은 최대 6개 메모리 팹에 2,500억 달러 넘게 투자하고 미국 일자리 9만 개 이상을 만든다고 발표해 왔다.",
+      "코닝(John McGirr)은 현재 전체 노동력 가운데 제조업 종사자가 10% 미만이라고 했다. 로봇과 자동화가 도와도 순수하게 사람이 더 필요하다고 말했다."
+     ],
+     "src": 3,
+     "loc": "12월 2일 재산업화 패널"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "엔비디아는 미국에서 파트너와 함께 최대 5,000억 달러 규모의 컴퓨팅 인프라를 생산할 계획이다. 2026년 미국 데이터센터 투자 전망이 제조 일자리 30만 개 이상을 떠받칠 수 있다고 밝혔다. 5,000억 달러에는 기간이 없다.",
+      "보도자료가 엮은 공급사별 수치: 마이크론 2,500억 달러 이상, TI 600억 달러 이상(텍사스·유타 7개 팹, 일자리 6만 개 이상), TSMC 애리조나 첫 3개 팹 직접 고용 6,000명, 앰코 피오리아 패키징 캠퍼스 2단계 3,500명 이상. 이 가운데 마이크론만 '발표해 왔다(has announced)'로 적혀 기존 계획임이 드러난다. 나머지가 새 투자인지는 밝히지 않았다.",
+      "엔비디아는 전력·냉각과 랙 설치·배선을 다루는 데이터센터 자격 2종을 새로 냈다. IBEW Local 26과 함께 첫해 숙련 전기기사 약 6,000명과 견습생 약 2,400명을 교육하는 시범 사업을 한다."
+     ],
+     "src": 1,
+     "loc": "Supporting American Manufacturing Jobs / Preparing Americans"
+    },
+    {
+     "kind": "fact",
+     "text": "마이크론의 2,500억 달러는 2035년까지의 미국 메모리 제조·R&D 투자다.",
+     "src": 4,
+     "loc": "Expanding American Manufacturing Jobs"
+    },
+    {
+     "kind": "fact",
+     "text": "미국에는 채워지지 않은 제조업 일자리가 380만 개, 건설 일자리가 30만 개 있다.",
+     "src": 5,
+     "loc": "Bringing Computing’s Gains to the Factory Floor"
+    },
+    {
+     "kind": "view",
+     "text": "왜 그런가. 반도체 공급망 행사에서 엔비디아가 새로 시작한다고 밝힌 것은 투자 약속이 아니라 데이터센터 자격증과 전기기사 교육이었다. 투자·고용 수치는 공급사별 계획을 엮은 것이다. 패널에서 제약을 말한 공급사 셋(앰코·마이크론·코닝) 가운데 앰코·마이크론은 에너지를, 마이크론·코닝은 사람을 꼽았다. 마이크론의 투자 기간은 2035년까지이고, 발전·송전 증설에는 8~10년이 걸린다. 그렇다면 미국 메모리 팹의 가동 시점은 장비보다 전력 연결 일정에 묶일 가능성이 크다.\n\n무엇이 달라지나. '미국 증설'은 칩 공급이 늘어나는 이야기보다 전력·인력 확보 일정의 이야기로 읽어야 한다. 크기는 원문이 수치로 주지 않는다. 지연 기간이나 영향받는 팹 수가 없다. 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가. 전력망·전력기기 쪽은 수요의 시계가 길어지는 근거를 하나 더 얻는다. 다만 수주 수치가 아니라 정성적 발언이다. 마이크론·TI·TSMC 애리조나는 미국 팹의 가동 시점이 늦어질 위험을 진다. 엔비디아는 미국 생산 비중을 키우는 일정이 공급사의 전력·인력 확보에 달리게 된다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우. 패널은 엔비디아 행사에 나온 엔비디아 공급사들이다. 전력·인력 문제를 정책 지원 요구로 말했을 수 있다. 일자리 수치는 '떠받칠 수 있다'·'만들 것' 같은 전망이 섞여 있어 실제 채용과 다르다. 팹이 전력 때문에 늦어졌다는 구체 사례는 원문에 없다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "수출 통제가 칩과 조직의 비용으로 들어오기 시작했다 — 칩 추적 기능은 내놓았지만 Megaspeed 판매 규모는 밝히지 않았다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "보도에 따르면 엔비디아는 행사 첫날인 11월 30일(월) 칩에 추적 기능을 넣겠다고 발표했다. 수출 보안을 맡을 고위 직책 셋(최고컴플라이언스책임자, 최고보안책임자, 글로벌 정보·국가안보 부사장)도 새로 만들어 CEO에게 직접 보고하게 한다고 발표했다.",
+     "src": 19,
+     "loc": "Nvidia beefs up export security"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Jim Himes",
+     "role": "하원 정보위원회 민주당 간사",
+     "text": "칩의 위치를 추적할 수 있는 기술의 시대에 그렇게 복잡할 리가 없다.",
+     "src": 11
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "위원회 요약에 따르면 황 CEO는 Megaspeed에 판 AI 칩의 수량, 그 매출, 회사가 한 실사 내용을 기억하지 못한다고 답했다. 수출 통제 준수와 고객 실사는 법무총괄 Tim Teter의 책임이라고 했다.",
+      "황 CEO는 칩 밀수 보도를 봤다며 '복잡한 문제'라고 했다. 2025년의 '칩 전용(diversion) 증거가 없다'는 공개 발언에서 물러선 것이다.",
+      "같은 매체는 엔비디아가 내부 블랙리스트에도 불구하고 Megaspeed에 8억 달러어치 첨단 하드웨어를 보냈다는 보도를 관련 기사 제목으로 실었다."
+     ],
+     "src": 13
+    },
+    {
+     "kind": "fact",
+     "text": "보도에 따르면 Megaspeed와 관련 회사들은 2년 동안 약 48억 달러어치의 엔비디아 칩을 샀다.",
+     "src": 10
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "엔비디아는 칩 밀수 수사에서 법무부 소환장을 증인 자격으로 받았다고 보도됐다.",
+      "11월 20일 저점부터 12월 1일 종가까지 엔비디아 시가총액은 약 7,500억 달러, 필라델피아 반도체지수 구성 종목 합계는 2조 달러 넘게 늘었다(TSMC·마이크론·브로드컴 주도).",
+      "12월 2일에는 의회 조사가 이어지면서 엔비디아가 내렸고 AMD·Arm·마이크론도 따라 내렸다."
+     ],
+     "src": 8
+    },
+    {
+     "kind": "fact",
+     "text": "WSJ를 옮긴 채널은 칩 수출 통제가 국방수권법 같은 입법으로 들어가는지를 투자자 확인 포인트로 꼽았다.",
+     "src": 23
+    },
+    {
+     "kind": "view",
+     "text": "왜 그런가. 칩 추적 기능은 수출 통제 준수를 판매 뒤의 실사에서 칩 설계로 옮기는 조치다. 하원 정보위 간사는 칩 위치를 추적할 수 있는 시대에 추적이 그렇게 복잡할 리 없다고 지적했다. 이를 보면 이 기능은 앞으로 회사의 선택이라기보다 요구 조건이 될 가능성이 있다. 반면 시장이 알고 싶어 하는 값, 즉 Megaspeed 경로로 나간 물량과 매출은 회사가 밝히지 않았다. 보도된 값(2년 48억 달러, 블랙리스트 뒤 8억 달러)만 떠다닌다.\n\n무엇이 달라지나. 수출 통제 위험이 구체화됐다. '규정이 바뀔 수 있다'는 위험에서 '이미 판 물량을 다시 따지고, 앞으로 팔 칩에 기능과 조직을 덧붙이는' 위험이 됐다. 크기는 가늠할 수 없다. 추적 기능의 원가와 적용 시점이 공개되지 않았다. 확신은 중간에서 낮음 사이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가. 엔비디아에는 정책 위험 프리미엄이다. 행사 발표가 아니라 워싱턴 일정이 12월 2일 반도체 주가를 끌어내렸다. 같은 규제가 다른 미국 가속기 회사에도 적용될지는 원문에 근거가 없어 판정하지 않는다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우. 추적 기능과 Megaspeed 수치의 근거가 모두 언론 보도다. 기업 자료로는 확인되지 않았다. 대통령이 황 CEO의 복귀를 공개적으로 지지했다는 보도(s16)처럼 행정부의 태도가 통제 강화를 누그러뜨릴 수 있다. 통제의 입법화는 채널이 전한 확인 포인트일 뿐 발의된 법안이 원문에 없다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "메모리 수요처가 HBM 밖으로 넓어진다는 해석은 행사 자료로는 아직 얇다 — 같은 시기 DRAM 현물가는 한 달 1.6% 내렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "다올투자증권 채널의 정리: GDDR7을 단 Vera RTX PRO Server를 공개했고 2027년 상반기에 공급할 예정이다. SpaceX의 Kyber Galaxy는 Rubin GPU 72개와 Vera CPU 36개를 연결한다.",
+      "같은 채널의 해석: 기업용 AI 확대는 GDDR7·서버 메모리·스토리지 수요에, Physical AI는 LPDDR5X·HBM3e·SSD 수요에 긍정적이다. 2027년 신규 시스템 공급이 메모리 업황에 긍정적이라고 판단했다."
+     ],
+     "src": 24
+    },
+    {
+     "kind": "fact",
+     "text": "SK하이닉스 GTC 발표를 옮긴 채널의 정리: 에이전틱 AI에서 KV 캐시가 급증해 GPU·HBM 중심 구조에서 DRAM·CXL 메모리·SSD를 쓰는 분리형 메모리 구조로 가야 한다. 이 발표가 워싱턴 행사에서 나온 것인지는 원문에 없다.",
+     "src": 22
+    },
+    {
+     "kind": "fact",
+     "text": "채널이 전한 메모리 현물가(11월 30일 자료): DDR4 8Gb는 1주 -0.35%, 1개월 -1.63%. DDR5 16Gb는 1주 -0.55%, 1개월 -1.63%. NAND MLC 64Gb는 1주 +0.91%, 1개월 +4.33%.",
+     "src": 20
+    },
+    {
+     "kind": "view",
+     "text": "왜 그런가. 이번 원문 가운데 엔비디아의 보도자료·블로그는 메모리 사양을 하나도 공개하지 않는다. 'HBM 밖으로 수요처가 넓어진다'는 해석은 증권사 채널의 정리와, 행사 연관이 확인되지 않는 SK하이닉스 자료에 기대고 있다. 분리형 추론(t1)에서도 프리필은 HBM을 단 GPU가 맡는다. 같은 시기 DDR4·DDR5 현물가는 한 달에 1.6%씩 내렸다.\n\n무엇이 달라지나. 메모리 쪽에서 이 행사를 호재로 읽을 근거는 아직 약하다. 현물가는 계약가가 아니고 하락 폭도 작아서 업황 판단을 바꿀 값은 아니다. 확신은 낮다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가. SK하이닉스·삼성전자·마이크론 모두 이번 행사로 새로 생긴 수요 근거는 없다. 주가로도 행사의 효과는 가려지지 않는다. GTC가 반도체주를 끌어올렸다는 보도(s16)가 있고, 양자 발표 뒤 엔비디아가 장전 5% 가까이 올랐다는 보도(s14)도 있다. 반면 12월 2일에는 의회 조사가 이어지며 마이크론도 엔비디아를 따라 내렸다(s8). 메모리주는 제품 발표보다 엔비디아를 둘러싼 기대와 정책 위험을 함께 탔다고 보는 편이 맞다(확신 낮음)."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우. 원천이 막힌 17건에 메모리 사양을 담은 엔비디아 발표가 들어 있을 수 있다. Vera RTX PRO Server와 Kyber Galaxy의 사양은 기업 자료로 확인하지 못했다. 현물가는 소매 성격이라 계약가와 반대로 움직일 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "데스크 가설에 미치는 영향",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "가설",
+      "영향",
+      "근거가 된 시사점",
+      "까닭"
+     ],
+     "rows": [
+      [
+       "엔비디아 외 가속기 비중 확대 지속",
+       "엇갈림",
+       "t1",
+       "디코드 전용 칩 회사가 여러 GPU 회사와 거래하면서 비엔비디아 실리콘의 쓰임은 넓어진다. 그러나 세레브라스가 AMD에 더해 엔비디아를 들였고, 운영 층은 Dynamo가 맡는다. 프론티어 랩 계약 점유율에 관한 정보는 원문에 없다(확신 낮음)."
+      ],
+      [
+       "북미 전력망 수주, AI 투자 논쟁과 별개로 견조",
+       "약하게 강화",
+       "t2",
+       "공급사가 발전·송전 8~10년 격차를 직접 말했다. 수주·가이던스 수치가 아니라 정성적 발언이다(확신 낮음)."
+      ],
+      [
+       "메모리 계약가 상승, 2028년 수급 전망까지 꺾이지 않음",
+       "엇갈림",
+       "t4",
+       "수요처가 넓어진다는 증권사 해석과 DRAM 현물가 한 달 -1.6%가 함께 나왔다. 현물가는 계약가가 아니어서 가설을 깨는 신호로 보지 않는다(확신 낮음)."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "종목 판정",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "종목",
+      "판정",
+      "강도",
+      "근거가 된 시사점",
+      "판정을 바꾸는 조건"
+     ],
+     "rows": [
+      [
+       "엔비디아",
+       "중립",
+       "—",
+       "t1(+), t3(−)",
+       "Megaspeed 경로 물량이 공개돼 보도된 값(2년 48억 달러)보다 크거나 수출 통제가 입법으로 들어가면 악재. 세레브라스의 Vera Rubin 세대 배치와 NVLink Fusion 채택이 확정되면 호재. 11/20~12/1 시가총액 약 7,500억 달러 반등으로 기대가 일부 반영됐다(확신 중간)."
+      ],
+      [
+       "세레브라스",
+       "호재",
+       "중간",
+       "t1",
+       "2027년 Vera Rubin NVL72+CS-4/CS-5 레퍼런스의 실제 배치와 고객 이름이 나오면 강화. 물량 없이 레퍼런스 설계에 그치면 중립(확신 중간)."
+      ],
+      [
+       "AMD",
+       "악재",
+       "약함",
+       "t1",
+       "세레브라스-MI455X 협력의 배치 규모가 유지·확대됐다고 확인되면 중립(확신 낮음)."
+      ],
+      [
+       "마이크론",
+       "중립",
+       "—",
+       "t2, t4",
+       "미국 팹 가동 일정이 전력 연결 때문에 늦어진다는 발표가 나오면 악재. 행사 관련 새 메모리 수요 사양이 기업 자료로 확인되면 호재(확신 낮음)."
+      ],
+      [
+       "SK하이닉스·삼성전자",
+       "중립",
+       "—",
+       "t4",
+       "Vera RTX PRO Server의 GDDR7, 로봇용 LPDDR5X 같은 사양을 엔비디아가 공식 확인하면 약한 호재(확신 낮음)."
+      ],
+      [
+       "TSMC·앰코",
+       "중립",
+       "—",
+       "t2",
+       "보도자료의 고용·투자 수치는 새 투자인지 밝히지 않아 새 근거가 되지 않는다. 애리조나 가동이 전력·인력 때문에 늦어진다는 발표가 나오면 악재(확신 낮음)."
+      ],
+      [
+       "전력기기(GE 버노바 등)",
+       "호재",
+       "약함",
+       "t2",
+       "공급사 발언 말고 수주·가이던스 근거가 원문에 없다. 다음 실적에서 북미 수주가 꺾이면 무효(확신 낮음)."
+      ]
+     ]
+    },
+    {
+     "kind": "view",
+     "items": [
+      "12월 3일 상원 은행위원회 공개 청문회와 12월 1일 비공개 조사 녹취록(목요일 공개 예정): Megaspeed 판매 수량·매출이 나오는지, 칩 추적 기능의 적용 시점·범위가 밝혀지는지. 수치가 보도된 48억 달러를 넘으면 t3 확신을 올린다.",
+      "러트닉 상무장관의 재조정된 청문회(원래 12월 10일 예정)와 국방수권법 등 수출 통제 입법 여부. 법안이 나오면 엔비디아 판정을 악재로 바꾼다.",
+      "세레브라스의 Vera Rubin NVL72+CS-4/CS-5 배치 확정, MGX·NVLink Fusion 채택 결정, AMD-세레브라스 MI455X 배치 규모. 셋 중 둘이 엔비디아 쪽으로 나오면 t1 확신을 높음으로 올린다.",
+      "2027년 3월 GTC 본행사(s19가 언급): Vera RTX PRO Server·Kyber Galaxy의 메모리 구성을 기업 자료로 확인.",
+      "12월 마이크론 실적(s21이 일정 언급)과 다음 분기 DRAM 계약가: 현물가 하락이 계약가로 번지는지."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "발표 목록",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "head": [
+      "기업",
+      "발표",
+      "핵심 사양·수치",
+      "시점"
+     ],
+     "rows": [
+      [
+       "엔비디아·세레브라스",
+       "분리형 추론 협력(세레브라스 주도)",
+       "GB300 NVL72+CS-3 레퍼런스 설계 → Vera Rubin NVL72+CS-4/CS-5. Dynamo 오케스트레이션, KVPortal. MGX·NVLink Fusion 검토",
+       "현재 / 2027년"
+      ],
+      [
+       "폭스콘",
+       "DSX POD 컨테이너 생산(휴스턴)",
+       "Vera Rubin 인프라를 통합·시험해 출하. 준비된 부지에서 최단 14일에 배치",
+       "2027년 초"
+      ],
+      [
+       "엔비디아와 공급망",
+       "미국 생산 확대",
+       "최대 5,000억 달러 컴퓨팅 인프라. 제조 일자리 30만 개 이상(2026년 데이터센터 투자 전망 기준)",
+       "기간 미공시"
+      ],
+      [
+       "마이크론",
+       "미국 메모리 제조·R&D 투자",
+       "2,500억 달러 이상(아이다호·뉴욕·버지니아, 최대 6개 팹), 일자리 9만 개 이상",
+       "2035년까지"
+      ],
+      [
+       "TI",
+       "미국 반도체 공장 투자",
+       "600억 달러 이상, 텍사스·유타 7개 팹, 일자리 6만 개 이상",
+       "미공시"
+      ],
+      [
+       "TSMC",
+       "애리조나 첫 3개 팹",
+       "직접 제조 일자리 6,000개",
+       "미공시"
+      ],
+      [
+       "앰코",
+       "피오리아 첨단 패키징 캠퍼스",
+       "2단계에 걸쳐 3,500명 이상",
+       "미공시"
+      ],
+      [
+       "코닝·루멘텀",
+       "광부품 공장",
+       "코닝 신규 3개 공장 3,000명 이상, 루멘텀 그린즈버러 400명 이상",
+       "미공시"
+      ],
+      [
+       "위스트론",
+       "포트워스 시스템 공장",
+       "7억 달러 공장, 일자리 500개 이상",
+       "가동 중"
+      ],
+      [
+       "SLB·크루소",
+       "모듈형 인프라·전력기기 공장",
+       "SLB 슈리브포트 약 1,800명. 크루소 브라이턴 2억 달러 공장 200명 이상, 털사(중압 개폐기 등) 300명 이상",
+       "미공시"
+      ],
+      [
+       "엔비디아",
+       "Groq 3 LPX 양자 오류 정정",
+       "디코딩 정확도 최대 5배, 약 14배 빠름, 물리 큐비트 20% 이상 절감(회사 연구 결과). 상용 주문 미공시",
+       "미공시"
+      ],
+      [
+       "Infleqtion",
+       "Sqale 중성원자 양자컴퓨터 설치",
+       "엔비디아 가속 양자 연구센터에서 NVQLink로 GB200 NVL72와 연결",
+       "미공시"
+      ],
+      [
+       "엔비디아",
+       "cuPlasma(CUDA-X 핵융합 라이브러리)",
+       "2D 단일 GPU 최대 60배. 3D 22억 셀 4개월 → 4일여(30배, Rubin GPU 60개 대 CPU 시스템 60대). 확장 효율 최대 95%",
+       "미공시"
+      ],
+      [
+       "엔비디아",
+       "로봇용 칩·모델",
+       "IGX Thor TÜV 라인란트 안전 인증. GR00T 2(시연 5회 뒤 성공률 95%). Alpamayo 2 Edge",
+       "현재"
+      ],
+      [
+       "엔비디아·Agile Robots",
+       "Agile ONE SN 연구용 휴머노이드",
+       "—",
+       "2027년 초"
+      ],
+      [
+       "엔비디아·SpaceX",
+       "Kyber Galaxy 궤도 AI 슈퍼컴퓨터",
+       "Rubin GPU 72개+Vera CPU 36개(채널 전언)",
+       "내년부터 궤도 배치(보도)"
+      ],
+      [
+       "엔비디아",
+       "Vera RTX PRO Server",
+       "GDDR7 탑재(채널 전언)",
+       "2027년 상반기(채널 전언)"
+      ],
+      [
+       "엔비디아",
+       "수출 보안 강화",
+       "칩 추적 기능, CEO 직속 보안 직책 3개(보도)",
+       "11월 30일 발표"
+      ],
+      [
+       "엔비디아",
+       "데이터센터 인력 교육",
+       "자격 2종 신설. IBEW Local 26 첫해 전기기사 약 6,000명·견습생 약 2,400명",
+       "시범 사업"
+      ],
+      [
+       "엔비디아·노스이스턴대",
+       "Colosseum 2.0 6G 테스트베드",
+       "첫 3년 최대 3,000명 연구자",
+       "계획"
+      ]
+     ],
+     "note": "행별 출처: 세레브라스 s6 / 폭스콘·생산 확대·마이크론·TI·TSMC·앰코·코닝·루멘텀·위스트론·SLB·크루소·인력 교육·Colosseum s1(마이크론 기간·위스트론 금액·크루소 금액은 s4, 마이크론 팹 수는 s3) / Groq 3 LPX·Infleqtion s14 / cuPlasma s2 / 로봇 s5 / Kyber Galaxy s17(사양 s24) / Vera RTX PRO Server s24 / 수출 보안 s19",
+     "src": 1
+    },
+    {
+     "kind": "view",
+     "text": "이 리포트가 읽지 못한 것. 원천이 막아 본문을 받지 못한 글이 17건 있다. 엔비디아 공식 발표 전체 목록과 세레브라스·엔비디아 공동 보도자료 원문이 이 안에 있을 수 있다. 황 CEO의 기조연설은 취소됐고, 대신 이언 벅 부사장이 신제품을 발표한 세션은 전사본 없이 보도로만 확인했다. Insider 기사(s15)는 구독자 전용이라 공개된 앞부분만 읽었다. 'Ian Buck: America’s SI Infrastructure…', 'Gilad Shainer: The Network Connects Racks…' 같은 세션 블로그는 원문에 들지 않았다. SK하이닉스 자료(s22)는 워싱턴 행사의 세션인지 확인되지 않는다. 경영진 사생활·지배구조 논란은 반도체 편의 범위가 아니어서 다루지 않았다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-10T02:32:47+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-10T02:35:56+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토에서 반드시 고칠 것으로 지적한 네 가지를 고쳤다. KV 캐시 전송 주체(세레브라스 KVPortal)를 바로잡았고, 엔비디아가 조율 층을 쥔다는 주장을 엔비디아 GPU와 묶는 클러스터로 좁혔다. 공급사 수치를 '보도자료가 엮은 계획'으로 고쳤으며(기존 발표로 명시된 것은 마이크론뿐), 칩 추적 기능은 보도임을 밝혔다. 이번 확인에서 고친 곳을 원문(s1·s3·s4·s6·s8·s14·s16·s19)과 대조했고, 제목·요약·핵심·판정에서 같은 주장이 어긋나지 않음을 확인했다.",
+  "history": []
+ }
+}

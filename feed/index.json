@@ -1,7 +1,77 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-09T23:17:58+09:00",
+ "generated_kst": "2026-12-10T02:49:36+09:00",
  "reports": [
+  {
+   "slug": "gtc-dc-2026-software",
+   "type": "event",
+   "title": "GTC 워싱턴 D.C. 2026 (클라우드·소프트웨어) : 에이전트 연산은 GPU 밖으로 번지고, 엔비디아는 토큰당 과금 바깥의 길을 열었다",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": null
+    }
+   ],
+   "event": "NVIDIA GTC Washington, D.C. 2026 (클라우드·소프트웨어)",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-10T02:49:36+09:00",
+   "revised_kst": "2026-12-10T02:49:36+09:00",
+   "revision": 1,
+   "summary": "이번 행사에서 엔비디아는 에이전트 한 건을 처리하는 데 드는 연산을 CPU·도구 서버·저지연 보안 판정·모델 서빙의 네 갈래로 나눴고, 갈래마다 자사 랙을 붙였다. 동시에 오픈모델·사후 학습·자가 보유 용량으로 토큰 비용을 낮추는 경로를 서버 업체와 함께 밀었다. 다만 크기를 가늠할 가격·주문 수치는 하나도 나오지 않았다. 확인된 것은 방향까지이고 금액은 비어 있다.",
+   "path": "reports/gtc-dc-2026-software.json"
+  },
+  {
+   "slug": "gtc-dc-2026-infra",
+   "type": "event",
+   "title": "GTC DC 2026 (서버·데이터센터) : 병목은 GPU에서 전력과 운전자본으로 — 엔비디아는 ‘같은 전력에서 더 많은 토큰’을 팔았다",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": null
+    }
+   ],
+   "event": "NVIDIA GTC Washington, D.C. 2026 (서버·데이터센터)",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-10T02:43:14+09:00",
+   "revised_kst": "2026-12-10T02:43:14+09:00",
+   "revision": 1,
+   "summary": "이번 GTC 워싱턴의 데이터센터 발표는 GPU를 더 파는 이야기가 아니었다. 전력·냉각·배치 속도의 효율을 파는 이야기였고, 엔비디아도 자기 데이터센터에서 전력이 없어 GPU를 놀렸다고 인정했다. 같은 주에 보도된 랙 단가 상승과 수출 재심사 지연은 그 부담이 서버 공급사와 네오클라우드의 운전자본으로 넘어가고 있음을 시사한다. 다만 이 부분의 근거는 텔레그램 2차 자료뿐이다.",
+   "path": "reports/gtc-dc-2026-infra.json"
+  },
+  {
+   "slug": "gtc-dc-2026-semis",
+   "type": "event",
+   "title": "GTC 워싱턴 D.C. 2026 (반도체) : 엔비디아는 세레브라스의 디코드 칩을 들이고 조율 층을 판다, 미국 증설의 병목은 팹이 아니라 전력과 인력",
+   "companies": [
+    {
+     "name": "엔비디아",
+     "ticker": null
+    }
+   ],
+   "event": "NVIDIA GTC Washington, D.C. 2026 (반도체)",
+   "event_date": "2026-11-30",
+   "published_kst": "2026-12-10T02:35:56+09:00",
+   "revised_kst": "2026-12-10T02:35:56+09:00",
+   "revision": 1,
+   "summary": "반도체 관점에서 이번 행사에서 판단을 바꿀 만한 발표는 세레브라스와의 분리형 추론 협력이었다. 세레브라스 디코드 칩과 묶는 클러스터에서도 엔비디아는 프리필 GPU와 조율 소프트웨어 Dynamo를 공급한다. 미국 생산 확대 발표의 투자·고용 수치는 공급사별 계획을 엮은 것이다. 공급사들은 증설의 병목이 전력과 인력이라고 직접 말했다. 수출 통제는 칩 추적 기능(보도)이라는 설계 비용으로 들어오기 시작했다.",
+   "path": "reports/gtc-dc-2026-semis.json"
+  },
+  {
+   "slug": "pimco-the-credit-market-lens-how-stressed-are-the-weak",
+   "type": "article",
+   "title": "PIMCO : 최하위 크레딧의 스트레스는 실재하지만 좁다 — 침체가 없으면 광범위한 디폴트로 번지지 않는다",
+   "companies": [
+    {
+     "name": "PIMCO",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-10T02:25:19+09:00",
+   "revised_kst": "2026-12-10T02:25:19+09:00",
+   "revision": 1,
+   "summary": "PIMCO는 CCC 등급과 통신·미디어에 몰린 부실을 후기 사이클 신호로 인정하면서도, 침체라는 촉매가 없다는 조건을 달고 HY 전반의 디폴트 사이클 가능성을 낮게 본다. HY 쪽 근거는 공개 지수 데이터로 검증할 수 있어 설득력이 있다. 반면 더 위험하다고 지목한 레버리지론과 소프트웨어 편중에는 수치가 없어, IT 투자자에게 가장 중요한 부분이 가장 덜 입증돼 있다.",
+   "path": "reports/pimco-the-credit-market-lens-how-stressed-are-the-weak.json"
+  },
   {
    "slug": "sixsigma-ai-gtc",
    "type": "article",
@@ -12855,11 +12925,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-09T23:17:58+09:00",
+  "updated_kst": "2026-12-10T02:21:43+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-09T02:18:18+09:00",
+  "updated_kst": "2026-12-10T02:13:59+09:00",
   "path": "calendar.json"
  },
  "watch": {
