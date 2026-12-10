@@ -8,13 +8,13 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 118
+   "items": 117
   },
   "market": {
    "value": -3,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 85
+   "items": 84
   },
   "by_group": [
    {
@@ -122,11 +122,11 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "쏠림",
@@ -138,7 +138,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 13
+     "n": 12
     },
     {
      "tag": "수요·채택",
@@ -146,7 +146,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 7
+     "n": 6
     },
     {
      "tag": "경쟁·해자",
@@ -11708,46 +11708,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "pimco-the-credit-market-lens-where-to-seek-diversifica",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": null,
-   "kind": "publication",
-   "title": "신용시장 렌즈: AI 투자 테마에서 분산투자처를 어디서 찾을까",
-   "title_orig": "The Credit Market Lens: Where to Seek Diversification From the AI Investment Theme",
-   "url": "https://www.youtube.com/watch?v=7XLNDli_H1g",
-   "outlet": "PIMCO (유튜브)",
-   "published_kst": "2026-11-11T06:52:31+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용",
-    "쏠림",
-    "수요·채택",
-    "정책·지정학"
-   ],
-   "summary": "PIMCO는 미국 중간선거 결과로 데이터센터 건설과 AI 관련 채권 발행 속도는 늦어질 수 있어도, AI 투자의 최종 규모와 자금 조달 수요는 크게 줄지 않는다고 본다. 특히 장기 투자등급 채권에서 AI 차입자의 쏠림이 커서, 정부기관 MBS·비정부기관 주거용 MBS·신흥국 채권으로 분산해야 한다고 주장한다.",
-   "points": [
-    "선거 이후 데이터센터 규제로 AI 관련 발행 속도는 늦어질 수 있지만 최종 규모는 바뀌지 않을 가능성이 크다.",
-    "컴퓨팅 수요가 강해 AI 구축의 최종 규모는 용량 확보가 늦어져도 크게 달라지지 않는다고 본다.",
-    "미국 투자등급 장기물 공급에서 AI 관련 차입자의 비중이 이미 매우 크다.",
-    "신흥국 채권은 AI 테마와 다른 위험 구성을 가져 분산 수단이 된다고 본다."
-   ],
-   "evidence": [
-    {
-     "ko": "선거 이후 데이터센터 규제로 AI 관련 발행 속도는 늦어질 수 있지만 최종 규모는 바뀌지 않을 가능성이 크다.",
-     "orig": "These restrictions could slow the pace of data center construction and with it the near-term pace of AI related issuance, but they are more likely to change the journey than the destination."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
