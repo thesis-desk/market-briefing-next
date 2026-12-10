@@ -1,7 +1,49 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-10T08:46:58+09:00",
+ "generated_kst": "2026-12-10T08:55:47+09:00",
  "reports": [
+  {
+   "slug": "wells-fargo-tmt-2026-infra",
+   "type": "event",
+   "title": "Wells Fargo TMT Summit 2026 (클라우드·서버·전력) : 부품 부족은 2028년까지 간다, 그 사이 제약은 임대료와 네트워크 장비 매출로 돌아온다",
+   "companies": [
+    {
+     "name": "아리스타",
+     "ticker": null
+    },
+    {
+     "name": "디지털 리얼티",
+     "ticker": null
+    },
+    {
+     "name": "마이크로소프트",
+     "ticker": null
+    },
+    {
+     "name": "스페이스X",
+     "ticker": null
+    },
+    {
+     "name": "시스코",
+     "ticker": null
+    },
+    {
+     "name": "에버퓨어(옛 퓨어스토리지)",
+     "ticker": null
+    },
+    {
+     "name": "에퀴닉스",
+     "ticker": null
+    }
+   ],
+   "event": "Wells Fargo TMT Summit 2026 (클라우드·서버·전력)",
+   "event_date": "2026-12-08",
+   "published_kst": "2026-12-10T08:55:47+09:00",
+   "revised_kst": "2026-12-10T08:55:47+09:00",
+   "revision": 1,
+   "summary": "아리스타(팹 증설 효과)와 에퀴닉스(메모리)가 공급이 풀리는 시점을 2028년으로 잡았고, 2027년 안에 풀린다고 말한 곳은 없었다. 인허가·전력 제약도 수요를 줄이지 않았고, 이미 땅·전력·부품을 확보한 쪽의 가격 결정력과 데이터센터 간 연결 수요를 키우고 있다. 판정은 디지털 리얼티·에퀴닉스·아리스타·시스코에 호재이고, 신용이 약한 네오클라우드에는 조건이 나빠지는 쪽이다.",
+   "path": "reports/wells-fargo-tmt-2026-infra.json"
+  },
   {
    "slug": "wells-fargo-tmt-2026-semis",
    "type": "event",
