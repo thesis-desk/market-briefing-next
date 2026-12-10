@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-10T17:27:08+09:00",
+ "updated_kst": "2026-12-11T02:12:42+09:00",
  "trend": {
   "updated_kst": "2026-12-10T17:25:25+09:00",
   "rule": {
@@ -29879,7 +29879,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-10T17:27:08+09:00",
+  "updated_kst": "2026-12-11T02:12:42+09:00",
   "as_of": "2026-12-10",
   "sectors": [
    {
@@ -33831,11 +33831,7 @@
      "mean": 507.42957,
      "upside": 60.39
     },
-    "next_earnings": {
-     "date": "2026-12-10",
-     "confirmed": true,
-     "period": "4Q26"
-    },
+    "next_earnings": null,
     "report": "broadcom-4q26-earnings",
     "weekly": [
      340.36,

@@ -8,13 +8,13 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 120
+   "items": 118
   },
   "market": {
-   "value": -4,
+   "value": -3,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 87
+   "items": 85
   },
   "by_group": [
    {
@@ -33,23 +33,23 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 9,
+    "ai_tech": 8,
     "ai_tech_orgs": 5,
     "market": 9,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 7,
+    "ai_tech": 8,
     "ai_tech_orgs": 7,
-    "market": 20,
+    "market": 21,
     "market_orgs": 7
    },
    {
     "group": "투자 거장",
     "ai_tech": -53,
     "ai_tech_orgs": 8,
-    "market": -38,
+    "market": -34,
     "market_orgs": 6
    },
    {
@@ -130,7 +130,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "밸류에이션",
@@ -142,11 +142,11 @@
     },
     {
      "tag": "수요·채택",
-     "n": 11
+     "n": 10
     },
     {
      "tag": "정책·지정학",
-     "n": 8
+     "n": 7
     },
     {
      "tag": "경쟁·해자",
@@ -154,13 +154,13 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 3
+     "n": 2
     }
    ],
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 38
+     "n": 37
     },
     {
      "tag": "투자 회수",
@@ -171,15 +171,15 @@
      "n": 16
     },
     {
+     "tag": "전력·공급 제약",
+     "n": 14
+    },
+    {
      "tag": "경쟁·해자",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "밸류에이션",
-     "n": 15
-    },
-    {
-     "tag": "전력·공급 제약",
      "n": 14
     },
     {
@@ -11815,45 +11815,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "hussman-the-free-money-bubble",
-   "group": "자산운용",
-   "org": "Hussman Funds",
-   "person": "John P. Hussman",
-   "kind": "publication",
-   "title": "공짜 돈 거품",
-   "title_orig": "The Free Money Bubble",
-   "url": "https://www.hussmanfunds.com/comment/mc261110",
-   "outlet": "Hussman Market Comment",
-   "published_kst": "2026-11-11T01:51:51+09:00",
-   "stance": {
-    "ai_tech": -2,
-    "market": -2
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "허스먼은 미국 주식시장이 투기적 거품의 후기(또는 이미 꺾인 단계)에 있으며 전체 사이클 기준 약 70%까지 하락할 수 있다고 본다. 거품은 제로금리, 팬데믹 재정적자, AI 설비투자라는 세 가지 '공짜 돈'에 기대어 왔고, 현재 기업이익도 AI 투자 급증에 의존한다고 주장한다. 다만 단기적으로는 안전장치를 둔 채 일시적으로 건설적 기조를 취할 수 있다고 한다.",
-   "points": [
-    "미국 주식시장은 투기적 거품 후기 단계이며 최대 70% 하락 가능성이 있다고 본다.",
-    "현재 기업이익 급증은 AI 투자 급증에 직접 연결되어 있고 그에 의존한다.",
-    "거품은 제로금리, 팬데믹 적자, AI 투자라는 '공짜 돈' 세 기둥 위에 서 있으며 미래 현금흐름과 확실히 연결되지 않는다고 주장한다.",
-    "현재 밸류에이션은 향후 10년 기대수익이 크게 실망스러울 수준이며 장기 하락 위험이 약 55~70%라고 본다."
-   ],
-   "evidence": [
-    {
-     "ko": "거품은 제로금리, 팬데믹 적자, AI 투자라는 '공짜 돈' 세 기둥 위에 서 있으며 미래 현금흐름과 확실히 연결되지 않는다고 주장한다.",
-     "orig": "It’s easy to mistake the sound of money being spent with the sound of wealth being created."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
