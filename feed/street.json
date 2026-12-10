@@ -8,13 +8,13 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 121
+   "items": 120
   },
   "market": {
    "value": -4,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 88
+   "items": 87
   },
   "by_group": [
    {
@@ -11854,116 +11854,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "burry-michael-burry-won-t-touch-anthropic-s-1-4-trilli",
-   "group": "투자 거장",
-   "org": "Michael Burry",
-   "person": null,
-   "kind": "report",
-   "title": "Michael Burry, 위험한 AI 지출 도박을 경고하며 Anthropic의 1.4조 달러 IPO에 손대지 않겠다고 밝혀",
-   "title_orig": "Michael Burry Won't Touch Anthropic's $1.4 Trillion IPO as He Warns of a Dangerous AI Spending Gamble",
-   "url": "https://www.ibtimes.co.uk/michael-burry-anthropic-ipo-investment-plans-1831469",
-   "outlet": "International Business Times UK",
-   "published_kst": "2026-11-10T22:55:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "자금 조달·신용"
-   ],
-   "summary": "Burry는 Anthropic 상장 전 지분을 사지 않을 계획이며 한동안 주주가 될 것으로 보지 않는다고 밝혔다. 그는 회사가 낙관론을 전제로 가격이 매겨졌을 뿐 아니라 그 낙관론에 존재 전체를 걸고 있다고 비판했다. 또한 최소구매·테이크오어페이 조건 때문에 컴퓨팅이 필요 없는 시기에도 대금을 내야 할 수 있다고 지적했다.",
-   "points": [
-    "나는 Anthropic 지분을 추진할 계획이 없으며, 가까운 시일 안에 주주가 될 것으로 예상하지 않는다.",
-    "이 회사는 낙관론을 전제로 가격이 매겨져 있을 뿐 아니라, 그 낙관론에 회사의 존재 전체를 걸고 있다.",
-    "장기 컴퓨팅 계약의 최소구매 및 테이크오어페이 조건 때문에 Anthropic이 컴퓨팅이 필요하지 않은 시점에도 대금을 지불하게 될 수 있다."
-   ],
-   "evidence": [
-    {
-     "ko": "이 회사는 낙관론을 전제로 가격이 매겨져 있을 뿐 아니라, 그 낙관론에 회사의 존재 전체를 걸고 있다.",
-     "orig": "'Not only is the company priced for optimism, it is betting its entire existence on that optimism.'"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackstone-ari-emanuel-on-the-future-of-entertainment-in-th",
-   "group": "PE·대체투자",
-   "org": "Blackstone",
-   "person": "Ari Emanuel",
-   "kind": "publication",
-   "title": "Ari Emanuel이 말하는 AI 시대 엔터테인먼트의 미래",
-   "title_orig": "Ari Emanuel on the Future of Entertainment in the Age of AI",
-   "url": "https://www.blackstone.com/insights/article/ari-emanuel-on-the-future-of-entertainment-in-the-age-of-ai",
-   "outlet": "Blackstone Insights",
-   "published_kst": "2026-11-10T22:19:51+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "금리·거시",
-    "투자 회수",
-    "수요·채택"
-   ],
-   "summary": "Blackstone CFO Michael Chae는 기업 이익 호황과 금리 하락으로 시장 기반이 강하다고 보며 조심스럽게 낙관한다. AI 생산성 호황은 아직 오지 않았다고 보지만, 설비투자 확대의 지속성에는 불확실성을 인정한다. 게스트 Ari Emanuel은 AI가 엔터테인먼트에 순긍정이며 라이브 이벤트는 대체되지 않는다고 말한다.",
-   "points": [
-    "S&P 500 이익 증가율이 5년 만에 최고가 될 만큼 펀더멘털이 매우 강하다.",
-    "현재의 생산성·마진 강세는 앞으로 올 AI 생산성 호황 이전의 것이라고 본다.",
-    "AI 투자 호황이 얼마나 지속되고 어떤 모양이 될지는 불확실성으로 남아 있다.",
-    "Emanuel은 AI의 영향이 아직 초기이며 예상보다 빠르고 긍정적으로 커질 것이라고 본다."
-   ],
-   "evidence": [
-    {
-     "ko": "Emanuel은 AI의 영향이 아직 초기이며 예상보다 빠르고 긍정적으로 커질 것이라고 본다.",
-     "orig": "Like we’re not even in the bottom half of the first inning."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
-  },
-  {
-   "id": "ubs-house-view-daily-dip-buying-lifts-us-stocks-afte",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | 기술주 급락 뒤 저가 매수로 미국 증시 상승",
-   "title_orig": "House View Daily | Dip buying lifts US stocks after tech sell-off",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261110_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-10T21:54:37+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "수요·채택",
-    "쏠림",
-    "정책·지정학"
-   ],
-   "summary": "UBS CIO는 지난주 반도체·AI 인프라 급락이 AI 투자 사이클의 종료가 아니라 포지션 재조정이었다고 본다. AI 수요는 견조하고 설비투자도 2028년까지 늘어날 것으로 예상하며, 향후 6~12개월 주식 지수 상승 여력을 본다. 다만 투자 성과 입증 요구와 쏠림 때문에 변동성이 이어질 수 있어 분산과 집중도 관리를 권고한다.",
-   "points": [
-    "지난주 반도체·AI 인프라주 급락은 AI 투자 사이클의 하락 전환이 아니라 포지션 재조정이었다고 본다.",
-    "AI 수요가 견조하며 AI 설비투자는 2026년 1조 달러에서 2028년 1.5조 달러로 늘 것으로 전망한다.",
-    "투자자들이 AI 지출이 지속 가능한 매출과 수익으로 이어진다는 증거를 점점 더 요구해 기술주 변동성이 더 나타날 수 있다.",
-    "향후 6~12개월 광범위한 주가지수의 상승 여력을 보며, AI 테마는 유지하되 개별 기술주 쏠림은 줄이라고 권고한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
