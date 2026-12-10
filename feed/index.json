@@ -1,7 +1,25 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-10T09:32:06+09:00",
+ "generated_kst": "2026-12-10T11:37:43+09:00",
  "reports": [
+  {
+   "slug": "barclays-tech-2026-snow",
+   "type": "interview",
+   "title": "스노우플레이크 (Barclays Global Technology Conference 2026) : AI 소비가 이끈 재가속과 총마진 희석",
+   "companies": [
+    {
+     "name": "스노우플레이크",
+     "ticker": null
+    }
+   ],
+   "event": "Barclays Global Technology Conference 2026",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T11:37:43+09:00",
+   "revised_kst": "2026-12-10T11:37:43+09:00",
+   "revision": 1,
+   "summary": "경영진은 AI 사용 확대를 소비 모델의 레버리지로, 그로 인한 총마진 하락을 워크로드를 선점하기 위해 의도적으로 고른 비용으로 규정했다. 재가속의 논리는 일관되지만 AI 총마진이 언제 얼마나 회복되는지는 숫자로 제시되지 않았다. 앞으로 볼 핵심 변수는 AI 총마진의 방향이다.",
+   "path": "reports/barclays-tech-2026-snow.json"
+  },
   {
    "slug": "barclays-tech-2026-mrvl",
    "type": "interview",
@@ -13177,7 +13195,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-10T08:36:23+09:00",
+  "updated_kst": "2026-12-10T11:25:37+09:00",
   "path": "street.json"
  },
  "calendar": {
