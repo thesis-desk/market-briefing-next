@@ -8,13 +8,13 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 122
+   "items": 121
   },
   "market": {
    "value": -4,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 89
+   "items": 88
   },
   "by_group": [
    {
@@ -122,7 +122,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 27
+     "n": 26
     },
     {
      "tag": "투자 회수",
@@ -130,11 +130,11 @@
     },
     {
      "tag": "쏠림",
-     "n": 19
+     "n": 18
     },
     {
      "tag": "밸류에이션",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "금리·거시",
@@ -12118,119 +12118,6 @@
    "args": [
     "수요·채택",
     "자금 조달·신용"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "nbim-i-m-a-die-hard-believer-in-ai-says-nbim-ceo-nico",
-   "group": "자산운용",
-   "org": "노르웨이 국부펀드 (NBIM)",
-   "person": null,
-   "kind": "report",
-   "title": "NBIM CEO 니콜라이 탕엔: “나는 AI의 열렬한 신봉자다”",
-   "title_orig": "I'm a die-hard believer in AI, says NBIM CEO Nicolai Tangen",
-   "url": "https://www.msn.com/en-us/technology/tech-companies/i-m-a-die-hard-believer-in-ai-says-nbim-ceo-nicolai-tangen/vi-AA2h9610",
-   "outlet": "CNBC on MSN",
-   "published_kst": "2026-11-10T14:03:38+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "ackman-bill-ackman-and-warren-buffett-both-have-the-sam",
-   "group": "투자 거장",
-   "org": "Pershing Square",
-   "person": "Bill Ackman",
-   "kind": "report",
-   "title": "Bill Ackman과 Warren Buffett, 주식시장에 대해 같은 경고를 하다",
-   "title_orig": "Bill Ackman and Warren Buffett Both Have the Same Warning About the Stock Market",
-   "url": "https://www.fool.com/investing/2026/11/10/bill-ackman-and-warren-buffett-both-have-the-same-warning-about-the-stock-market",
-   "outlet": "The Motley Fool",
-   "published_kst": "2026-11-10T13:49:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "자금 조달·신용"
-   ],
-   "summary": "Ackman은 CNBC 인터뷰에서 많은 주식이 이해되지 않는 가격에 거래되고 있다고 말했다. 또한 시장이 95% 레버리지가 있던 카지노식 시장으로 돌아왔다고 평가했다.",
-   "points": [
-    "Ackman은 주식이 자신에게는 말이 되지 않는 가격에 거래되고 있다고 말했다.",
-    "Ackman은 95% 레버리지가 동원되던 카지노식 시장으로 우리가 돌아왔다고 말했다."
-   ],
-   "evidence": [
-    {
-     "ko": "Ackman은 95% 레버리지가 동원되던 카지노식 시장으로 우리가 돌아왔다고 말했다.",
-     "orig": "we're back to the casino-type markets when there was 95% leverage."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "dalio-ray-dalio-says-we-re-in-a-bond-bear-market-what",
-   "group": "투자 거장",
-   "org": "Bridgewater 창업자",
-   "person": "Ray Dalio",
-   "kind": "report",
-   "title": "Ray Dalio, 우리는 채권 약세장에 있다고 말해. 캐나다 채권·GIC·주택담보대출에 미칠 영향",
-   "title_orig": "Ray Dalio says we’re in a bond bear market. What it could mean for Canadian bonds, GICs and your mortgage",
-   "url": "https://www.msn.com/en-ca/money/investment/ray-dalio-says-we-re-in-a-bond-bear-market-what-it-could-mean-for-canadian-bonds-gics-and-your-mortgage/ar-AA2h932l",
-   "outlet": "Money.ca on MSN",
-   "published_kst": "2026-11-10T13:15:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "Dalio는 CNBC 인터뷰에서 정부와 기업이 투자자 자금을 놓고 경쟁하면서 글로벌 채권 매도세가 이어질 것으로 본다고 밝혔다. 정부는 재정 적자를 메우고 기업은 AI 같은 대형 프로젝트 자금을 빌리므로, 차입자가 많아 더 높은 금리를 제시해야 할 것이라고 우려했다.",
-   "points": [
-    "글로벌 채권 매도세가 계속될 것으로 예상한다. 정부와 기업이 투자자의 돈을 얻기 위해 서로 경쟁하고 있기 때문이다.",
-    "우리는 채권 약세장에 있다.",
-    "정부는 예산 부족분을 메우기 위해 자금이 필요하고, 기업은 인공지능 같은 대형 프로젝트 자금을 조달하려 차입하고 있다. 차입자가 이렇게 많으면 돈을 구하기 위해 투자자에게 더 높은 금리를 제시해야 할 것이라는 것이 Dalio의 우려다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "boe-boe-s-breeden-sees-ai-selloff-as-a-welcome-price",
-   "group": "중앙은행·국제기구",
-   "org": "영란은행",
-   "person": null,
-   "kind": "report",
-   "title": "BOE의 브리든, AI 매도세를 반가운 가격 조정으로 본다",
-   "title_orig": "BOE’s Breeden Sees AI Selloff as a Welcome Price Correction",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-10/boe-s-breeden-sees-ai-selloff-as-a-welcome-price-correction",
-   "outlet": "Bloomberg",
-   "published_kst": "2026-11-10T12:15:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션"
    ],
    "judged": {
     "basis": "headline_only",
