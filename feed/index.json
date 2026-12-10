@@ -1,7 +1,61 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-10T08:55:47+09:00",
+ "generated_kst": "2026-12-10T09:32:06+09:00",
  "reports": [
+  {
+   "slug": "barclays-tech-2026-mrvl",
+   "type": "interview",
+   "title": "마벨 매트 머피·루멘텀 마이클 헐스턴 (Barclays Global Technology Conference 2026) : 2028년 성장 동력과 루멘텀 인수 논리",
+   "companies": [
+    {
+     "name": "마벨",
+     "ticker": null
+    }
+   ],
+   "event": "Barclays Global Technology Conference 2026",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T09:15:23+09:00",
+   "revised_kst": "2026-12-10T09:15:23+09:00",
+   "revision": 1,
+   "summary": "두 CEO는 2028년 둔화 우려를 커스텀 실리콘 확대와 스케일업 옵틱스 램프(올해 0 → 2027년 중 연환산 10억 달러 → 2028년 수십억 달러)로 반박했다. 인수의 핵심 근거로는 스케일업·스케일인에서 광학과 스위칭·전기 소자를 한 번에 맞추는 통합 솔루션을 내세웠다. 다만 110억 달러 시너지는 스스로 정확히 정량화하지 못한다고 인정했으므로, 향후 매출로 이를 확인하는 부담은 투자자에게 남는다.",
+   "path": "reports/barclays-tech-2026-mrvl.json"
+  },
+  {
+   "slug": "barclays-tech-2026-dell",
+   "type": "interview",
+   "title": "델 CFO 데이비드 케네디 (Barclays Global Technology Conference 2026) : 1,320억 달러 AI 백로그의 출하 속도와 스토리지·OPEX가 받치는 마진",
+   "companies": [
+    {
+     "name": "델",
+     "ticker": null
+    }
+   ],
+   "event": "Barclays Global Technology Conference 2026",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-10T09:09:06+09:00",
+   "revised_kst": "2026-12-10T09:09:06+09:00",
+   "revision": 1,
+   "summary": "AI 주문이 두 분기 연속 분기당 600억 달러에 이르렀고 백로그는 1,320억 달러로 쌓였다. 병목은 수요가 아니라 부품 공급과 고객 데이터센터 준비이므로, 다음 관전 포인트는 출하 속도다. AI 서버의 낮은 마진은 Dell IP 스토리지, 전통 서버 마진 유지, OPEX 레버리지로 메운다는 전략이 그대로 유지됐다. 4분기 가이던스(235억 달러) 속도라면 현재 백로그만 소화하는 데도 약 5.6개 분기가 걸려, CFO가 말한 '1년 남짓'의 바깥쪽 끝에 걸린다.",
+   "path": "reports/barclays-tech-2026-dell.json"
+  },
+  {
+   "slug": "wells-fargo-tmt-2026-other",
+   "type": "event",
+   "title": "Wells Fargo TMT Summit 2026 (그 밖) : 프론티어 랩과 보안 플랫폼은 아직 파트너, 오픈AI 성장 논쟁은 4분기가 아니라 연말 이후 속도의 문제",
+   "companies": [
+    {
+     "name": "크라우드스트라이크",
+     "ticker": null
+    }
+   ],
+   "event": "Wells Fargo TMT Summit 2026 (그 밖)",
+   "event_date": "2026-12-08",
+   "published_kst": "2026-12-10T09:03:28+09:00",
+   "revised_kst": "2026-12-10T09:03:28+09:00",
+   "revision": 1,
+   "summary": "크라우드스트라이크는 프론티어 랩과 경쟁하기보다 그들의 배포 관문이자 토큰 통행세 징수자가 되는 길을 택했고, 내년 순신규 ARR 20% 성장 목표에는 신중함이 담겨 있다. 출처가 확인되지 않은 오픈AI CFO의 성장 반박은 계산해 보면 WSJ 보도와 4분기 매출 수준에서 5억 달러 안팎밖에 다르지 않다. 따라서 진짜 쟁점은 연말 이후의 성장 속도다.",
+   "path": "reports/wells-fargo-tmt-2026-other.json"
+  },
   {
    "slug": "wells-fargo-tmt-2026-infra",
    "type": "event",
@@ -13131,15 +13185,15 @@
   "path": "calendar.json"
  },
  "watch": {
-  "updated_kst": "2026-12-09T17:32:36+09:00",
+  "updated_kst": "2026-12-10T09:32:06+09:00",
   "path": "watch.json"
  },
  "market": {
-  "updated_kst": "2026-12-09T17:32:36+09:00",
+  "updated_kst": "2026-12-10T09:32:06+09:00",
   "path": "market.json"
  },
  "prices": {
-  "updated_kst": "2026-12-09T17:30:57+09:00",
+  "updated_kst": "2026-12-10T09:28:23+09:00",
   "path": "prices.json"
  },
  "datasets": [

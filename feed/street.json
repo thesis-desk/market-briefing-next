@@ -12212,40 +12212,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "jpmorgan-why-jpmorgan-says-sap-sap-is-no-longer-priced-fo",
-   "group": "투자은행",
-   "org": "JPMorgan",
-   "person": null,
-   "kind": "report",
-   "title": "JPMorgan이 SAP(SAP)가 '더 이상 AI 교란을 반영한 가격이 아니다'라고 말하는 이유",
-   "title_orig": "Why JPMorgan Says SAP (SAP) Is “No Longer Priced For AI Disruption”",
-   "url": "https://uk.finance.yahoo.com/news/why-jpmorgan-says-sap-sap-222205895.html",
-   "outlet": "Yahoo Finance UK",
-   "published_kst": "2026-11-10T09:31:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "수요·채택",
-    "경쟁·해자"
-   ],
-   "summary": "JPMorgan 애널리스트 Toby Ogg는 SAP 투자의견을 Neutral에서 Overweight로 올리고 목표가를 175유로에서 275유로로 상향했다. SAP 주가가 'AI 교란'을 더 이상 반영하지 않는다고 보며, 기업이 AI를 시범 단계에서 실제 운영으로 옮길수록 SAP 같은 기존 기록 시스템이 수혜를 입는다고 주장했다. 클라우드 수주잔고 증가를 근거로 들고 AI 기반 효율화가 마진을 뒷받침할 것으로 예상했다.",
-   "points": [
-    "JPMorgan 애널리스트 Toby Ogg는 11월 9일 월요일 SAP의 투자의견을 중립(Neutral)에서 비중확대(Overweight)로 올리고, 목표주가를 175유로에서 275유로로 상향했다.",
-    "Ogg는 SAP가 'AI 교란을 반영한 가격이 더는 아니다'라고 주장한다.",
-    "Ogg의 견해는 AI가 SAP의 사업 기반을 잠식할 수 있다는 우려와 반대다. 기업들이 AI를 시범 단계에서 실제 운영 단계로 옮길수록 SAP 같은 기존 기록 시스템(systems of record)이 수혜를 본다는 것이다.",
-    "Ogg는 근거로 클라우드 수주잔고를 든다. 이는 3분기 연속 예상을 웃돌았고, 3분기에 241억 4천만 유로로 28% 늘었다.",
-    "Ogg는 AI 기반 효율화가 마진을 뒷받침할 것으로 예상한다. 목표주가는 2028년 12월 기준이며 예상 이익의 약 24배를 가정한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
