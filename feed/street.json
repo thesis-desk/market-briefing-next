@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-12T02:32:08+09:00",
+ "updated_kst": "2026-12-12T05:33:19+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 1,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 133
+   "items": 136
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
-   "orgs": 28,
-   "items": 97
+   "orgs": 29,
+   "items": 100
   },
   "by_group": [
    {
@@ -54,10 +54,10 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -52,
+    "ai_tech": -53,
     "ai_tech_orgs": 8,
-    "market": -38,
-    "market_orgs": 6
+    "market": -33,
+    "market_orgs": 7
    },
    {
     "group": "중앙은행·국제기구",
@@ -119,44 +119,44 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": 3,
-    "ai_tech_orgs": 30,
-    "market": -1,
-    "market_orgs": 20
+    "ai_tech": -2,
+    "ai_tech_orgs": 32,
+    "market": 0,
+    "market_orgs": 21
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 28
     },
     {
      "tag": "자금 조달·신용",
-     "n": 23
+     "n": 26
     },
     {
      "tag": "밸류에이션",
-     "n": 19
+     "n": 22
     },
     {
      "tag": "쏠림",
-     "n": 18
+     "n": 19
     },
     {
      "tag": "금리·거시",
-     "n": 12
+     "n": 13
     },
     {
      "tag": "수요·채택",
      "n": 11
     },
     {
-     "tag": "정책·지정학",
-     "n": 6
+     "tag": "경쟁·해자",
+     "n": 7
     },
     {
-     "tag": "경쟁·해자",
+     "tag": "정책·지정학",
      "n": 6
     },
     {
@@ -206,6 +206,79 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "chanos-jim-chanos-warns-of-more-ai-victims",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": "Jim Chanos",
+   "kind": "publication",
+   "title": "Jim Chanos, AI '피해자'가 더 나올 것이라고 경고",
+   "title_orig": "Jim Chanos Warns of More AI 'Victims'",
+   "url": "https://www.youtube.com/watch?v=ICjwrY593v0",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-12T04:18:57+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "Chanos는 AI 매도 압력이 2027년에 네오클라우드·엔비디아 같은 핵심 수혜주에서 'AI 인접주'와 'AI 피해주'로 번질 것이라 본다. 수조 달러 규모의 투자가 수익으로 정당화될지 의문이며, AI 붐이 사기 적발의 시기를 낳고 있다고 경고한다. 다만 지수는 롱으로 보유하고 있고 S&P가 탄탄한 이익에 비해 적정한 수준이라 보며, 시장 전체 방향은 판단을 유보한다.",
+   "points": [
+    "우려가 2027년에 AI 인접주와 AI 피해주로 확산될 것이며 이미 많은 종목이 봄 이후 50~70% 하락했다.",
+    "대형 은행 CEO가 밝힌 AI의 이익 기여가 매우 작아, 수조 달러 투자의 회수가 의문이다.",
+    "엔비디아가 독점적 지대를 누리는 공급자이므로 이 영역의 다른 기업은 엔비디아보다 높은 밸류에이션을 받아서는 안 된다고 본다.",
+    "AI 빌드아웃의 부양 효과가 사라질 때 기업 이익이 얼마나 훼손될지가 관건이며, 그는 그 영향이 클 것으로 짐작한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "chanos-chanos-talks-nvidia-tech-pe-value-of-short-selli",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": "Jim Chanos",
+   "kind": "publication",
+   "title": "Chanos, 엔비디아·기술주·사모펀드·공매도의 가치를 말하다",
+   "title_orig": "Chanos Talks Nvidia, Tech, PE, Value of Short-Selling",
+   "url": "https://www.youtube.com/watch?v=6XzQzJpnVZg",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-12T04:18:03+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "밸류에이션"
+   ],
+   "summary": "Chanos는 AI가 삶에 깊이 스며들겠지만 수조 달러 규모의 투자가 수익으로 이어질지는 의문이라고 본다. 우려가 네오클라우드와 엔비디아에서 AI 인접 기업으로 번질 것이며 AI 변곡기에 사기가 드러날 것이라고 말한다. 다만 지수는 매수 상태로 헤지하고 있고, S&P의 향방은 모른다고 하며 사모신용에는 강한 우려를 표한다.",
+   "points": [
+    "수천억~조 달러 규모의 AI 투자가 실제 수익으로 돌아올지가 핵심 질문이라고 본다.",
+    "AI 시장 우려는 네오클라우드·엔비디아에서 AI 인접 기업과 AI 피해 기업으로 확산될 것으로 전망한다.",
+    "AI라는 변곡기에 사기가 대거 드러날 것이라고 주장한다.",
+    "사모신용에 대해 강한 우려를 가지고 있다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI라는 변곡기에 사기가 대거 드러날 것이라고 주장한다.",
+     "orig": "And now, clearly, it's AI. Yeah. And so we will see fraud be revealed. I've called this the golden age of fraud."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "doubleline-robert-cohen-where-ai-credit-makes-sense-bloombe",
    "group": "자산운용",
@@ -1070,6 +1143,40 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "gundlach-jeffrey-gundlach-the-fed-s-strange-cocktail-cnbc",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "publication",
+   "title": "Jeffrey Gundlach: 연준의 이상한 칵테일 | CNBC",
+   "title_orig": "Jeffrey Gundlach: The Fed's Strange Cocktail | CNBC",
+   "url": "https://www.youtube.com/watch?v=8ECULALwwyI",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-10T12:39:53+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -1
+   },
+   "args": [
+    "쏠림",
+    "밸류에이션",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Gundlach는 연준이 인플레이션 전망을 높이면서도 추가 인상을 예고하는 매파적 기조 속에서 저등급 신용 악화와 사모신용 문제가 커지고 있다고 본다. AI 열풍은 이미 정점을 지나 1998년식 블로오프 톱 이후 조정 국면이며 나스닥의 AI 쏠림을 피해야 한다고 주장한다. 그래서 동일가중 S&P 500, 금, 선별적 BBB 채권을 선호하고 재정적자 문제를 크게 경고한다.",
+   "points": [
+    "고금리 속에서 저등급 대출 중심으로 전형적인 신용 사이클 악화 초기 징후가 나타나고 있다고 본다.",
+    "AI 및 기술주에 대한 열광은 올해 6~7월에 정점이었고 이후 어두운 면이 부각되며 주도주가 부진하다고 본다.",
+    "AI 시장은 1998년과 유사한 블로오프 톱 이후 조정 국면이며 열기가 돌아오기 어렵다고 판단한다.",
+    "나스닥의 AI 과집중에서 거품이 빠지고 있어 동일가중 S&P 500이 핵심 보유 자산이라고 주장한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "gundlach-doesn-t-look-like-the-fed-got-things-back-on-tra",

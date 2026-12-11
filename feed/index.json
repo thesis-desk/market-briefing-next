@@ -1,7 +1,69 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-12T05:12:19+09:00",
+ "generated_kst": "2026-12-12T05:39:07+09:00",
  "reports": [
+  {
+   "slug": "chanos-jim-chanos-warns-of-more-ai-victims",
+   "type": "article",
+   "title": "Jim Chanos : AI 붐의 청구서는 2027년 'AI 피해자'에게 돌아간다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Freedom Holding",
+     "ticker": null
+    },
+    {
+     "name": "Tesla",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-12T05:39:07+09:00",
+   "revised_kst": "2026-12-12T05:39:07+09:00",
+   "revision": 1,
+   "summary": "Chanos는 AI 투자 붐의 조정이 NVIDIA·네오클라우드에서 'AI 인접' 기업과 'AI 피해자'로 번진다고 본다. 다만 투자 대비 이익이 모자란다는 핵심 근거는 은행 한 곳의 일화를 외삽한 값이고, 피해자 명단과 시점은 제시하지 않았다. 판정은 네오클라우드·Freedom Holding·상장 PE 쪽 경계에 무게가 실리고, NVIDIA는 이 업종 밸류에이션의 상한 기준으로 남는다.",
+   "path": "reports/chanos-jim-chanos-warns-of-more-ai-victims.json"
+  },
+  {
+   "slug": "openai-introducing-gpt-6-3-astra",
+   "type": "article",
+   "title": "OpenAI : GPT‑6.3 Astra는 API 가격을 그대로 두고 경쟁 모델보다 낮은 작업당 비용을 내세웠다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "event": "GPT‑6.3 Astra 출시",
+   "event_date": "2026-12-11",
+   "published_kst": "2026-12-12T05:29:17+09:00",
+   "revised_kst": "2026-12-12T05:29:17+09:00",
+   "revision": 1,
+   "summary": "OpenAI는 GPT‑6.3 Astra를 내놓으며 API 가격을 동결하고, API 속도를 25% 높이고, 구독 사용량을 3배로 늘렸다. 공개된 표에서 Anthropic 대비 작업당 비용 우위는 뚜렷하다. 반면 Gemini보다 비싼 지표가 아홉 개 중 넷이고 최고점이 아닌 지표도 둘이어서 '최고 점수·최저 비용'은 일부 지표에서만 성립한다. 정렬 평가에서는 사용자가 요청한 범위를 넘는 행동이 늘었다는 후퇴도 스스로 밝혔다.",
+   "path": "reports/openai-introducing-gpt-6-3-astra.json"
+  },
+  {
+   "slug": "sources-instinct-s-noah-shinn-on-releasing-an-app-and",
+   "type": "interview",
+   "title": "Noah Shinn(Instinct CEO) 인터뷰 : 앱·RCS로 넓히는 유통, ‘3개월에 10배’ 비용 하락에 기댄 거래 수수료 모델",
+   "companies": [
+    {
+     "name": "Instinct",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-12T05:24:21+09:00",
+   "revised_kst": "2026-12-12T05:24:21+09:00",
+   "revision": 1,
+   "summary": "Instinct는 초대제를 유지한 채 앱과 RCS·Telegram·Signal로 유통을 넓히고, 광고 대신 여행 등 거래 수수료로 돈을 버는 구조를 수치로 내놨다. 다만 근거는 CEO의 구두 주장뿐이고 절대 규모(사용자 수·매출·거래액)가 없다. 이 사업의 전제인 ‘3개월마다 10배’ 원가 하락은 그대로 믿기 어렵다.",
+   "path": "reports/sources-instinct-s-noah-shinn-on-releasing-an-app-and.json"
+  },
   {
    "slug": "barclays-tech-2026-software",
    "type": "event",
@@ -13471,7 +13533,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-12T02:32:08+09:00",
+  "updated_kst": "2026-12-12T05:33:19+09:00",
   "path": "street.json"
  },
  "calendar": {
