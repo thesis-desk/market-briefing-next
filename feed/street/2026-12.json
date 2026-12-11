@@ -1,8 +1,75 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-11T23:41:36+09:00",
+ "updated_kst": "2026-12-12T02:32:08+09:00",
  "items": [
+  {
+   "id": "doubleline-robert-cohen-where-ai-credit-makes-sense-bloombe",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Robert Cohen",
+   "kind": "publication",
+   "title": "Robert Cohen: AI 신용이 의미 있는 곳 | Bloomberg TV",
+   "title_orig": "Robert Cohen: Where AI Credit Makes Sense | Bloomberg TV",
+   "url": "https://www.youtube.com/watch?v=Octg0Tk5uZY",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-12T02:20:46+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "Robert Cohen은 AI를 하나의 거래로 보지 않고 개별 신용 분석이 필요하다고 주장한다. 우량 하이퍼스케일러 채권은 신용도 대비 프리미엄이 있어 매력적이며, Oracle·SpaceX도 가격과 구조가 맞으면 매력적이라고 본다. 시장 전반은 이익 성장이 이어지는 한 견조하며, 최근 스프레드 확대는 붕괴가 아닌 정상화라고 본다.",
+   "points": [
+    "AI 채권은 일괄 매수 대상이 아니라 개별 신용 분석으로 접근해야 한다.",
+    "우량 하이퍼스케일러는 신용도가 높으면서도 등급 대비 프리미엄을 주어 매력적이다.",
+    "BBB 등급이지만 하이일드처럼 거래되는 Oracle과 SpaceX는 하이일드 관점에서 보면 매력적이다.",
+    "CCC 등급 약세는 거시적 위기 신호가 아니라 2021~2022년 공격적 조달의 결과이며, 스프레드 확대는 정상화다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "a16z-charts-of-the-week-agents-pay-in-cache",
+   "group": "벤처캐피털",
+   "org": "Andreessen Horowitz (a16z)",
+   "person": null,
+   "kind": "publication",
+   "title": "이번 주의 차트: 에이전트는 캐시로 결제한다",
+   "title_orig": "Charts of the Week: Agents Pay In Cache",
+   "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+   "outlet": "a16z",
+   "published_kst": "2026-12-12T00:08:04+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "a16z는 에이전트가 토큰 수요의 주력이 되었고 캐싱 덕에 토큰 가격이 내려가며 수요가 폭증하는 제본스 역설 사례라고 주장한다. 토큰 가격 하락을 모델 계층의 비관 신호로 보는 시각을 반박한다. 인구 정체로 생산성 향상이 유일한 성장 동력이 되므로 AI와 데이터센터 투자가 계속 늘어야 한다고 본다.",
+   "points": [
+    "토큰 가격 하락은 모델 계층의 비관 신호가 아니라 에이전트라는 새 수요를 열어 수요 곡선을 밀어낸 제본스 역설의 사례다.",
+    "에이전트 입력 토큰의 93%가 캐시에서 읽히며, 캐시가 에이전트 가격 하락의 큰 부분을 설명한다.",
+    "AI를 도입한 중소기업은 대조군보다 매출이 빠르게 늘었고, 후발 도입 집단의 가속이 더 가팔랐다.",
+    "인구가 정체되어 생산성 향상이 유일한 성장 동력이 되므로 데이터센터 지출 곡선은 계속 상승해야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 21개 속 글자는 확인하지 못함"
+  },
   {
    "id": "ubs-house-view-daily-a-hawkish-fed-inflation-and-ai",
    "group": "투자은행",
@@ -467,27 +534,73 @@
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
+   "id": "a16z-uncovering-hidden-giants-in-the-industrial-stack",
+   "group": "벤처캐피털",
+   "org": "Andreessen Horowitz (a16z)",
+   "person": "a16z",
+   "kind": "publication",
+   "title": "산업 스택 속 숨은 거인들 발굴하기",
+   "title_orig": "Uncovering Hidden Giants in the Industrial Stack",
+   "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+   "outlet": "a16z",
+   "published_kst": "2026-12-11T00:33:06+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "경쟁·해자",
+    "수요·채택"
+   ],
+   "summary": "a16z는 연속 공정 제조(정유 등)의 분절된 소프트웨어 스택에서 AI 에이전트 운영자가 제어를 넘어 추론까지 맡을 수 있다고 본다. 기존 대형 업체는 유통 우위가 있지만 AI 도입이 느리고 벤더 간 이해가 엇갈려 중립적 AI 신생 기업에 기회가 있다고 주장한다. 신뢰와 데이터 통합은 과제로 인정한다.",
+   "points": [
+    "연속 제조 공장에 에이전트형 추론 능력을 도입하는 것이 매우 큰 기회라고 확신한다.",
+    "기존 대형 업체들은 지배력과 높은 전환 비용 때문에 혁신 유인이 적었다.",
+    "경쟁 업체의 시스템이 섞여 있어 벤더에 중립적인 AI 기업이 들어설 여지가 있다.",
+    "운영자는 보수적이어서 신뢰 확보가 AI 도입의 핵심 과제다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 6개 속 글자는 확인하지 못함"
+  },
+  {
    "id": "bofa-bank-of-america-warns-a-5-year-s-p-500-buying-wa",
    "group": "투자은행",
    "org": "Bank of America",
    "person": null,
    "kind": "report",
-   "title": "BofA: 5년간 이어진 S&P 500 매수세가 동력을 잃어가고 있다고 경고",
+   "title": "Bank of America, 5년간 이어진 S&P 500 매수 물결이 힘을 잃어가고 있다고 경고",
    "title_orig": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
    "url": "https://www.aol.com/articles/bank-america-warns-5-p-223700000.html",
    "outlet": "AOL",
    "published_kst": "2026-12-10T23:37:00+09:00",
    "stance": {
-    "ai_tech": null,
+    "ai_tech": -1,
     "market": -1
    },
    "args": [
+    "투자 회수",
+    "쏠림",
+    "밸류에이션",
     "금리·거시"
    ],
+   "summary": "Savita Subramanian은 고령화와 기업의 자본 수요 증가로 S&P 500의 기계적 매수세가 약해지고 있으며 지수 자체에 여전히 문제가 있다고 본다. AI 투자 사이클의 지속성, 높은 기대, 이익 마진 가시성 저하를 우려하면서도 지수 내 소외된 종목에는 기회가 있다고 말한다. Michael Hartnett은 경기 착륙 위험이 가장 덜 반영된 위험이라고 경고했다.",
+   "points": [
+    "Savita Subramanian은 Bloomberg 인터뷰에서 지금을 \"거래하기 어려운 시장\"이라고 불렀고, 고령화와 기업의 자본 수요 증가가 S&P 500 매수 열기를 갉아먹고 있다고 말했다.",
+    "Subramanian은 조정으로 인해 지수 안에 \"진지하게 살펴볼 만한 소외된 기회\"가 조용히 열렸다고 주장한다.",
+    "Subramanian은 \"지수 자체에는 여전히 문제가 있다\"고 Bloomberg에 말하며, 이익 마진 가시성 약화, AI 투자 사이클의 지속성에 대한 우려 확대, 높은 기대, 패시브 지수 안일함을 지적했다.",
+    "Subramanian은 10월에 향후 10년간 S&P 500의 장기 수익률이 연 5%를 밑돌 수 있다고 경고했으며, 설비투자도 매출도 모두 예상보다 높게 나올 것이라는 \"마찰 없는 환경\"론에 반대했다.",
+    "Subramanian은 S&P 500 이익 증가율이 2026년 약 35%에서 2027년 약 14%로 크게 둔화할 것으로 예상한다.",
+    "Michael Hartnett은 경기 착륙이 시장에서 가장 덜 반영된 위험이라고 경고하며, 급격한 침체를 예상하는 펀드매니저가 3%에 불과하고 포트폴리오 현금 비중도 3.6%로 얇다고 지적했다.",
+    "BofA는 헬스케어(XLV)와 금융(XLF)에 비중 확대 의견을 내며, 데이터센터 구축에 수십억 달러를 쓰는 기업보다 AI를 활용해 마진을 넓힐 기업에 베팅한다."
+   ],
    "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "kkr-kkr-says-korea-gains-investment-appeal-on-govern",
@@ -495,23 +608,43 @@
    "org": "KKR",
    "person": null,
    "kind": "report",
-   "title": "KKR: 지배구조 개혁으로 한국 투자 매력 증가, 다만 반도체 집중도 높아 선별 투자 필요",
+   "title": "KKR, 지배구조 개혁으로 한국의 투자 매력이 높아지고 있다고 평가",
    "title_orig": "KKR Says Korea Gains Investment Appeal on Governance Reform",
    "url": "https://en.sedaily.com/market/2026/12/11/kkr-says-korea-gains-investment-appeal-on-governance-reform",
    "outlet": "en.sedaily",
    "published_kst": "2026-12-10T22:04:00+09:00",
    "stance": {
-    "ai_tech": null,
-    "market": 1
+    "ai_tech": -1,
+    "market": 0
    },
    "args": [
+    "밸류에이션",
     "쏠림",
-    "정책·지정학"
+    "투자 회수",
+    "전력·공급 제약"
+   ],
+   "summary": "KKR의 헨리 맥베이 CIO는 기업이 주주환원·지배구조·자본효율을 중시하면서 한국의 투자 매력이 점차 커지고 있다고 평가했다. 다만 반도체 쏠림과 AI 투자 둔화 시 반도체 가격·마진 압박 위험을 경고하며, 투자자가 종목을 가려야 하고 지불하는 가격이 훨씬 중요해질 것이라고 밝혔다.",
+   "points": [
+    "맥베이 KKR CIO는 기업 경영진이 주주환원, 지배구조, 자본효율을 더 중시하면서 한국이 투자처로서 점차 더 매력적으로 변하고 있다고 말했다.",
+    "맥베이는 올해 10월 보고서에서도 한국 기업의 개혁을 통해 기업가치가 재평가될 가능성이 있다고 지적했다.",
+    "보고서는 지배구조 개선 흐름에도 불구하고 한국 시장의 반도체 편중을 위험 요인으로 짚었다. 올해 1~9월 반도체가 한국 총수출의 약 42%를 차지했고, 같은 기간 수출 증가분의 약 74%도 반도체에서 나왔다.",
+    "보고서는 한국 시장이 인공지능과 반도체에 크게 노출돼 있어 투자자가 선별적으로 접근해야 한다고 밝혔다.",
+    "보고서는 내년 미국 반도체 업종의 매출총이익률이 약 70%로 전망되어 역사적 평균인 약 55%를 크게 웃돈다고 짚었다. KKR은 AI 투자 증가세가 둔화하고 공급 부족이 해소되면 반도체 가격과 마진이 압박받을 수 있다고 말했다.",
+    "KKR은 AI 인프라 종목에 집중된 투자를 줄이고 미국 이외 주식으로 분산할 것을 권고했으나, 분산 대안에서 한국과 대만은 제외했다.",
+    "보고서는 한국과 일본의 발전설비·전력망 등 핵심 인프라 현대화에서 에너지 인프라 투자 기회를 찾을 수 있다고 밝혔다. 아시아 국가들이 안정적 에너지 공급을 확보하고 늘어나는 전력 수요에 대응하면서 관련 투자가 확대되고 있다는 분석이다.",
+    "맥베이는 지난 몇 년간은 에스컬레이터에 올라타는 것만으로 충분한 경우가 많았다고 말했다. 투자자들이 내년에도 더 높이 오를 수는 있지만, 어떤 계단을 고르느냐와 투자 시 지불하는 가격이 훨씬 더 중요해질 것이라고 했다."
+   ],
+   "evidence": [
+    {
+     "ko": "맥베이는 지난 몇 년간은 에스컬레이터에 올라타는 것만으로 충분한 경우가 많았다고 말했다. 투자자들이 내년에도 더 높이 오를 수는 있지만, 어떤 계단을 고르느냐와 투자 시 지불하는 가격이 훨씬 더 중요해질 것이라고 했다.",
+     "orig": "\"In the past several years, it was often enough just to step onto the escalator,\" McVey said. \"Investors may still be able to climb higher next year, but which stairs you choose and the price you pay to invest will matter far more.\""
+    }
    ],
    "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "a16z-a16z-says-vendor-consolidation-opens-a-lane-for",
@@ -519,7 +652,7 @@
    "org": "Andreessen Horowitz (a16z)",
    "person": null,
    "kind": "report",
-   "title": "a16z: 산업용 소프트웨어 벤더 통합이 중립적 AI 스타트업에 기회를 연다",
+   "title": "A16z, 벤더 통합이 산업용 소프트웨어 분야 중립적 AI 스타트업에 길을 열어준다고 주장",
    "title_orig": "A16z says vendor consolidation opens a lane for neutral AI startups in industrial software",
    "url": "https://cryptobriefing.com/a16z-neutral-ai-startups-industrial-software",
    "outlet": "Crypto Briefing",
@@ -529,12 +662,56 @@
     "market": null
    },
    "args": [
-    "경쟁·해자"
+    "경쟁·해자",
+    "수요·채택"
+   ],
+   "summary": "a16z는 기존 산업용 소프트웨어 업체들이 자사 AI를 경쟁사 시스템과 연동할 유인이 적다고 본다. 그래서 어떤 벤더에도 얽매이지 않는 중립적 AI 스타트업이 들어설 여지가 있다고 주장한다. 정유·화학 같은 연속공정 산업이 AI 도입 기회가 가장 즉각적인 분야라고 말한다.",
+   "points": [
+    "기존 산업용 소프트웨어 기업들은 자사 AI 도구가 경쟁사 시스템 전반에서 작동하도록 만들 유인이 거의 없다.",
+    "이러한 소극적 태도 때문에, 공장이 이미 운영 중인 모든 것 위에 얹힐 수 있는 중립적인 AI 스타트업이 들어설 여지가 생긴다.",
+    "지켜야 할 기존 제품이 없는 스타트업은 모든 벤더의 시스템과 함께 작동하는 AI를 만들 수 있다.",
+    "이런 도구는 공장이 이미 비용을 지불한 소프트웨어 위에서 작동할 수 있으므로, 공장이 기존 소프트웨어를 뜯어내 교체할 필요가 없다.",
+    "정유나 화학처럼 연속공정 산업이 AI 통합에서 가장 즉각적인 기회를 제공한다."
    ],
    "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "ubs-house-view-daily-market-outlook-remains-construc",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Aaron Kreischer",
+   "kind": "publication",
+   "title": "House View Daily | 연준·AI 불안에도 시장 전망은 여전히 건설적",
+   "title_orig": "House View Daily | Market outlook remains constructive despite Fed, AI jitters",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261210_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-12-10T20:28:19+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "UBS는 AI 설비투자 소화 불량 가능성이 커지고 있으나 구조적 수요가 아니라 시기의 문제라고 본다. 연준의 매파적 인상에도 거시 환경은 우호적이며 주식은 더 오르고 채권 수익률도 대체로 정점에 달했다고 전망한다. 다만 기술주에 쏠린 투자자는 분산하고 비중을 재조정하라고 권고한다.",
+   "points": [
+    "AI 설비투자 소화 불량 가능성이 커지지만 이는 구조적 수요가 아닌 시기의 문제라고 본다.",
+    "토큰 소비 증가와 소비자의 AI 에이전트 채택이 강해 AI 수요 기반은 견고하다고 본다.",
+    "초과 설비는 중기적으로 흡수될 것이며 주식은 계속 오를 것으로 전망하되 기술주 집중 투자자는 분산해야 한다고 권고한다.",
+    "연준의 매파적 인상에도 추가 긴축은 이미 상당 부분 가격에 반영되었고 국채 수익률은 대체로 정점을 지났다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "citi-citi-says-the-stock-market-sell-off-is-masking-s",
@@ -542,23 +719,32 @@
    "org": "Citi",
    "person": null,
    "kind": "report",
-   "title": "씨티: 증시 급락이 미국 경제의 견조함을 가리고 있다",
+   "title": "Citi, 주식시장 급락이 미국 경제의 탄력적 신호를 가리고 있다고 밝혀",
    "title_orig": "Citi says the stock market sell-off is masking signs of a resilient US economy",
    "url": "https://www.businessinsider.com/stock-market-sell-off-citi-resilient-ai-economy-outlook-2026-12",
    "outlet": "Insider",
    "published_kst": "2026-12-10T19:55:00+09:00",
    "stance": {
-    "ai_tech": null,
-    "market": 1
+    "ai_tech": 1,
+    "market": 2
    },
    "args": [
     "금리·거시",
+    "전력·공급 제약",
     "수요·채택"
    ],
+   "summary": "Citi Wealth CIO의 JP Coviello는 미국 경제 성장이 컨센서스 예상보다 탄력적일 것이라는 견해를 유지한다고 밝혔다. 기업 이익이 75년래 최고 수준에 근접했고 설비투자도 폭넓게 늘고 있으며, 시장이 최근 주가 흐름을 지나치게 비관적인 성장 전망으로 외삽했다고 주장했다. 한국 수출 호조는 AI 공급망 건전성의 지표로 본다고 했다.",
+   "points": [
+    "우리의 견해는 계속해서, 미국 경제 성장이 향후 몇 달간 컨센서스의 예상보다 더 탄력적임이 입증되리라는 것이며 지금도 그렇다.",
+    "GDP 성장에 기여하는 요인으로서의 기업 이익은 Citi의 '북극성(north star)'이며, 이는 75년래 최고 수준에 근접해 있다. 또한 2026년에는 모든 대형주 업종에서 순이익 증가세가 플러스로 나타나고 있는데, 이는 2008년 금융위기 이후 두 번밖에 없었던 일이다.",
+    "한국 수출은 여전히 매우 강하다. 한국에는 대형 반도체·메모리 기업들이 있어, AI 공급망 건전성의 선행지표로 계속 주시하고 있다.",
+    "시장이 최근의 가격 흐름을 지나치게 비관적인 성장 전망으로 외삽했다고 본다. 이익이 75년래 최고 수준에 근접하고, 설비투자가 폭넓게 늘고 있으며, 실질금리가 상승하고 있다는 점은 미국(및 글로벌) 경제가 심리가 시사하는 것보다 더 탄력적임을 보여준다."
+   ],
    "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "sacks-david-sacks-questions-lawmakers-push-for-a-us-da",
@@ -566,7 +752,7 @@
    "org": "Craft Ventures",
    "person": "David Sacks",
    "kind": "report",
-   "title": "데이비드 색스: 의원들의 미국 데이터센터 모라토리엄 추진에 의문 제기",
+   "title": "David Sacks, 의원들의 미국 데이터센터 모라토리엄 추진에 의문 제기",
    "title_orig": "David Sacks questions lawmakers’ push for a US data center moratorium",
    "url": "https://cryptobriefing.com/david-sacks-questions-us-data-center-moratorium",
    "outlet": "Crypto Briefing",
@@ -577,12 +763,20 @@
    },
    "args": [
     "정책·지정학",
+    "경쟁·해자",
     "전력·공급 제약"
    ],
+   "summary": "Sacks는 중국을 컴퓨팅에서 앞서는 것이 목표라면 의회가 왜 미국의 데이터센터 건설을 막으려 하느냐고 물으며, 데이터센터 모라토리엄 추진을 국가 전략의 모순으로 규정했다. 앞서 9월에는 AI 인프라를 중단하면 기술 주도권이 중국에 넘어가 미국 경제와 국가 안보에 심각한 결과를 낳는다고 말했다.",
+   "points": [
+    "중국을 컴퓨팅에서 이기는 것이 목표라면, 왜 의원들이 컴퓨팅을 수행하는 기계를 미국이 짓지 못하도록 막으려 하는지 워싱턴에 묻는다.",
+    "X 게시글에서 미국 데이터센터 모라토리엄 추진에 이의를 제기하며, 이를 국가 전략상의 모순으로 규정했다.",
+    "2026년 9월에 그는 AI 인프라를 중단하면 기술 주도권을 중국에 넘겨주게 되고 미국 경제와 국가 안보에 심각한 결과가 따를 것이라고 말했다."
+   ],
    "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "gundlach-dot-plot-suggests-pce-inflation-will-rise-from-2",
@@ -609,28 +803,70 @@
    }
   },
   {
-   "id": "dalio-billionaire-ray-dalio-says-rising-bond-yields-ar-3",
+   "id": "el-erian-biggest-tail-risk-for-the-economy-in-2027-a-tech",
    "group": "투자 거장",
-   "org": "Bridgewater 창업자",
-   "person": "Ray Dalio",
+   "org": "Mohamed El-Erian",
+   "person": null,
    "kind": "report",
-   "title": "레이 달리오: 채권 금리 상승이 주식시장의 완충 여력을 줄이고 있다고 경고",
-   "title_orig": "Billionaire Ray Dalio says rising bond yields are shrinking the stock market's cushion — what Canadian investors can learn",
-   "url": "https://www.msn.com/en-ca/news/other/billionaire-ray-dalio-says-rising-bond-yields-are-shrinking-the-stock-markets-cushion-what-canadian-investors-can-learn/ar-AA2jgZn5",
-   "outlet": "Money.ca on MSN",
-   "published_kst": "2026-12-10T14:15:00+09:00",
+   "title": "2027년 최대 꼬리 위험은 '기술 사고': 알리안츠의 모하메드 엘-에리언",
+   "title_orig": "Biggest tail risk for the economy in 2027? ‘A tech accident,’ says Allianz’s Mohamed El-Erian",
+   "url": "https://seekingalpha.com/news/4681212-biggest-tail-risk-for-the-economy-in-2027-a-tech-accident-says-allianz-s-mohamed-el-erian",
+   "outlet": "Seeking Alpha",
+   "published_kst": "2026-12-10T15:24:00+09:00",
    "stance": {
     "ai_tech": null,
     "market": -1
    },
    "args": [
-    "금리·거시",
-    "밸류에이션"
+    "자금 조달·신용"
    ],
    "judged": {
     "basis": "headline_only",
     "tier": "light"
    }
+  },
+  {
+   "id": "dalio-billionaire-ray-dalio-says-rising-bond-yields-ar-3",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "억만장자 Ray Dalio, 채권 금리 상승이 증시의 쿠션을 줄이고 있다고 말해 — 캐나다 투자자가 배울 점",
+   "title_orig": "Billionaire Ray Dalio says rising bond yields are shrinking the stock market's cushion — what Canadian investors can learn",
+   "url": "https://www.msn.com/en-ca/news/other/billionaire-ray-dalio-says-rising-bond-yields-are-shrinking-the-stock-markets-cushion-what-canadian-investors-can-learn/ar-AA2jgZn5",
+   "outlet": "Money.ca on MSN",
+   "published_kst": "2026-12-10T14:15:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "Dalio는 미 국채 금리 상승으로 주식과 채권의 기대수익률 격차(위험 쿠션)가 좁아져 주식이 비싸 보이고 주식의 금리 민감도도 커진다고 보았다. 또한 미국의 부채 위기가 3년 안에 올 것으로 예상하고 증시 쏠림을 우려했다. 다만 주식을 팔라는 것은 아니며, AI로 비용을 줄이거나 매출을 늘리는 기업이 다음 수익원이 될 수 있다고 했다.",
+   "points": [
+    "Dalio는 10월 6일 Bloomberg Television 인터뷰에서 채권 금리 상승으로 주식과 채권의 기대수익률이 서로 훨씬 가까워졌다고 말했다.",
+    "두 기대수익률 사이의 쿠션이 좁아졌다고 말했다.",
+    "부채가 상환되는 속도보다 빠르게 쌓이면 이자 상환 비용이 늘어난다고 말했다.",
+    "Dalio는 미국에서 향후 3년 안에 부채 위기가 올 것으로 예상한다.",
+    "Dalio는 다른 자산군, 특히 주식이 금리에 더 민감해질 것으로 예상하며, 이는 추가 보상 없이 주식시장의 위험을 더 키운다고 본다.",
+    "Dalio는 채권과 주식의 두 기대수익률이 가까워졌으며 이 때문에 주식이 '비싸' 보인다고 말한다.",
+    "Dalio가 우려하는 또 다른 점은 현재 주식시장의 쏠림이다.",
+    "Dalio는 다음 수익이 AI를 활용해 비용을 줄이거나 매출을 늘리는 기업에서 나올 수 있다고 보며, 이런 기업들이 '충분히 주목받지 못해 왔다'고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "Dalio는 다음 수익이 AI를 활용해 비용을 줄이거나 매출을 늘리는 기업에서 나올 수 있다고 보며, 이런 기업들이 '충분히 주목받지 못해 왔다'고 말했다.",
+     "orig": "He believes the next gains may come from companies using AI to cut costs or grow revenue — businesses he said have “been under looked.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "gundlach-doesn-t-look-like-the-fed-got-things-back-on-tra",
@@ -704,7 +940,7 @@
    "org": "McKinsey",
    "person": null,
    "kind": "report",
-   "title": "맥킨지: AI 경제에 12조 달러 가치가 걸려 있으며, 주요 수혜자는 소비자",
+   "title": "McKinsey, AI 경제에서 12조 달러가 걸려 있다고 봐… 샘 올트먼이 말하는 디플레이션만은 아니다",
    "title_orig": "McKinsey sees $12 trillion up for grabs in the AI economy, and it’s not all the deflation that Sam Altman talks about",
    "url": "https://www.msn.com/en-us/money/economy/mckinsey-sees-12-trillion-up-for-grabs-in-the-ai-economy-and-it-s-not-all-the-deflation-that-sam-altman-talks-about/ar-AA2jfoEg",
    "outlet": "Fortune on MSN",
@@ -714,12 +950,26 @@
     "market": null
    },
    "args": [
-    "수요·채택"
+    "투자 회수",
+    "수요·채택",
+    "경쟁·해자"
+   ],
+   "summary": "McKinsey Global Institute는 AI가 2035년까지 미국 경제에서 최대 12조 달러의 가치를 만들어낼 수 있다고 추정한다. 단기적으로 AI는 데이터센터 투자 등으로 일자리를 만들고 성장을 이끌 잠재력이 있으며, 효율화 가치는 경쟁 때문에 가격 하락으로 소비자에게 넘어갈 가능성이 크다고 본다. 다만 AI의 판단력 부재와 통제 문제, 청년 일자리 자동화의 결과는 불확실하다고 말한다.",
+   "points": [
+    "Tanguy Catlin은 12조 달러가 'ghost GDP'식 충격을 뜻하느냐는 질문에 '아니, 아니다'라고 답하며 그런 비교를 거부했다.",
+    "Catlin은 단기적으로 AI가 일자리를 만든다고 주장했다. 2030년까지 약 7조~10조 달러의 자본투자가 데이터센터 건설에 들어가며, 이것이 지금 미국에서 일자리를 만들고 있다는 것이다. 자동화는 저임금·저숙련 일자리를 대체하는 경향이 있고 새로 생기는 일자리는 임금이 더 높아 소비와 추가 일자리로 이어진다고 했다.",
+    "Catlin은 AI가 경제에 엄청난 성장을 이끌 잠재력이 있다는 견해를 가지고 있다고 말했다.",
+    "Catlin은 가장 먼저 꼭 짚어야 할 결론은 소비자인 우리가 주된 수혜자라는 점이라고 말했다.",
+    "Catlin은 이 수치가 GDP 성장 전망이 아니라 '걸려 있는 가치(value at stake)'임을 이해하는 것이 매우 중요하다고 말했다.",
+    "MGI 선임연구원 Kevin Russell은 가치의 더 큰 절반은 반대 방향으로 작동한다고 말했다. 가치를 지키는 산업은 계속 혁신해 사람들이 기꺼이 돈을 내는 더 나은 제품과 서비스를 만들어 내며, 이는 '디플레이션이 아니다'라고 했다.",
+    "Catlin은 많은 고객이 저연차 일자리를 자동화하고 새 세대 인력 채용을 중단해야 하는지 묻고 있다고 전하며, 앞으로 어떤 일이 벌어질지 알 수 없다고 말했다. 더 시니어 중심으로 바뀌는 인력 구조의 초기 징후는 결론을 내리기에 '매우 이르다'고 했다.",
+    "Catlin은 AI가 예측 비용을 0으로 낮추고 있으며, 추론은 인간보다 훨씬 잘하지만 판단력은 전혀 없다고 주장했다. 비 올 확률이 62%라고 알려줄 수는 있어도 우산을 들고 나가야 하는지는 알려주지 못한다는 것이다. 그는 사람들이 추론과 판단을 혼동하고 있으며, AI가 인간보다 똑똑해질 것을 걱정하는 것은 잘못된 두려움이고 우리는 AI의 통제를 걱정해야 한다고 말했다."
    ],
    "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ark-did-ai-just-break-bitcoin-the-brainstorm-161",
