@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-12T08:00:02+09:00",
+ "updated_kst": "2026-12-12T08:33:33+09:00",
  "unit": "십억 달러",
  "quarters": [
   {
@@ -111,11 +111,6 @@
      "verdict": "mixed",
      "recent": [
       {
-       "when": "2026-12-05",
-       "daily": true,
-       "verdict": "supported"
-      },
-      {
        "when": "2026-12-06",
        "daily": true,
        "verdict": "supported"
@@ -147,6 +142,11 @@
       },
       {
        "when": "2026-12-11",
+       "daily": true,
+       "verdict": "mixed"
+      },
+      {
+       "when": "2026-12-12",
        "daily": true,
        "verdict": "mixed"
       }
@@ -480,17 +480,17 @@
    "title": "자금 조달 구조",
    "question": "채권, 증자, 사모대출 비중이 늘고 AI 관련 회사채 스프레드가 벌어지는지 봅니다.",
    "state": "turn",
-   "headline": "AI 발행사 스프레드 확대 3/7곳 · IG 석 달 +14bp · HY 석 달 +94bp · 잉여현금흐름 적자 2/3곳",
+   "headline": "AI 발행사 스프레드 확대 3/7곳 · IG 석 달 +17bp · HY 석 달 +106bp · 잉여현금흐름 적자 2/3곳",
    "signals": [
     {
      "name": "미국 IG 스프레드",
-     "state": "ok",
-     "text": "석 달 +14bp, 한 달 +4bp"
+     "state": "turn",
+     "text": "석 달 +17bp(기준 +15bp)로 벌어지는 중"
     },
     {
      "name": "미국 HY 스프레드",
      "state": "turn",
-     "text": "석 달 +94bp(기준 +50bp)로 벌어지는 중"
+     "text": "석 달 +106bp(기준 +50bp)로 벌어지는 중"
     },
     {
      "name": "오라클 5.5% 2035",
@@ -541,11 +541,6 @@
      "verdict": "weakened",
      "recent": [
       {
-       "when": "2026-12-05",
-       "daily": true,
-       "verdict": "mixed"
-      },
-      {
        "when": "2026-12-06",
        "daily": true,
        "verdict": "mixed"
@@ -579,6 +574,11 @@
        "when": "2026-12-11",
        "daily": true,
        "verdict": "weakened"
+      },
+      {
+       "when": "2026-12-12",
+       "daily": true,
+       "verdict": "weakened"
       }
      ]
     }
@@ -591,16 +591,16 @@
     {
      "id": "ig-oas",
      "label": "미국 IG 스프레드",
-     "value": 0.95,
+     "value": 0.97,
      "unit": "%p",
-     "date": "2026-12-09",
-     "m1_bp": 4,
-     "m3_bp": 14,
+     "date": "2026-12-10",
+     "m1_bp": 7,
+     "m3_bp": 17,
      "range_52w": {
       "low": 0.73,
       "high": 0.99
      },
-     "pos": 85,
+     "pos": 92,
      "weekly": [
       0.8,
       0.79,
@@ -653,27 +653,27 @@
       0.98,
       0.97,
       0.94,
-      0.95
+      0.97
      ],
      "widen_bp": 15,
      "signal": {
-      "state": "ok",
-      "text": "석 달 +14bp, 한 달 +4bp"
+      "state": "turn",
+      "text": "석 달 +17bp(기준 +15bp)로 벌어지는 중"
      }
     },
     {
      "id": "hy-oas",
      "label": "미국 HY 스프레드",
-     "value": 3.65,
+     "value": 3.76,
      "unit": "%p",
-     "date": "2026-12-09",
-     "m1_bp": 31,
-     "m3_bp": 94,
+     "date": "2026-12-10",
+     "m1_bp": 46,
+     "m3_bp": 106,
      "range_52w": {
       "low": 2.6,
       "high": 3.77
      },
-     "pos": 90,
+     "pos": 99,
      "weekly": [
       2.9,
       2.86,
@@ -726,12 +726,12 @@
       3.76,
       3.68,
       3.55,
-      3.65
+      3.76
      ],
      "widen_bp": 50,
      "signal": {
       "state": "turn",
-      "text": "석 달 +94bp(기준 +50bp)로 벌어지는 중"
+      "text": "석 달 +106bp(기준 +50bp)로 벌어지는 중"
      }
     }
    ],
@@ -2473,8 +2473,8 @@
       },
       "prior_avg": 5,
       "last": {
-       "created": "2026-12-10T09:32:04+00:00",
-       "name": "Elevated errors with ChatGPT web and Codex Web",
+       "created": "2026-12-11T12:19:44+00:00",
+       "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
        "impact": "minor"
       }
      },
@@ -2750,18 +2750,18 @@
       "measure": "volume",
       "vendor": null,
       "group": "OpenRouter 구간",
-      "now": 2765804.25,
+      "now": 2916971,
       "short_pct": null,
       "long_pct": null,
-      "last": 2717615,
-      "week_pct": -7.965218251206563,
+      "last": 2858832,
+      "week_pct": -7.6328086607327155,
       "yoy": null,
       "trend": [
-       2302268,
-       2311984,
-       3080805,
-       2952813,
-       2717615
+       2485717,
+       2473465,
+       3240514,
+       3095073,
+       2858832
       ],
       "trend_end": "2026-11-30",
       "rough": false
@@ -4172,7 +4172,7 @@
     {
      "name": "H100 네오클라우드 정가",
      "state": "ok",
-     "text": "한 달 +2.0%"
+     "text": "한 달 +1.5%"
     },
     {
      "name": "B200 네오클라우드 정가",
@@ -4182,12 +4182,12 @@
     {
      "name": "B200 하이퍼스케일러 스팟",
      "state": "ok",
-     "text": "한 달 +14.5%"
+     "text": "한 달 +14.6%"
     },
     {
      "name": "B200 마켓플레이스",
      "state": "none",
-     "text": "기록 29일(2026-11-13부터)"
+     "text": "기록 30일(2026-11-13부터)"
     },
     {
      "name": "D램 수출물가지수",
@@ -4215,13 +4215,8 @@
      "id": "gpu-rental-pricing-firm-through-2027",
      "title": "GPU 임대 단가 상승, 2027년까지 유지",
      "statement": "AI 연산 공급 부족이 2027년까지 이어진다. 그래서 하이퍼스케일러의 GPU 임대 정가·스팟 가격이 오르는 흐름을 유지하고, 네오클라우드의 신규 장기계약 단가도 낮아지지 않을 것이다.",
-     "verdict": "mixed",
+     "verdict": "supported",
      "recent": [
-      {
-       "when": "2026-12-05",
-       "daily": true,
-       "verdict": "mixed"
-      },
       {
        "when": "2026-12-06",
        "daily": true,
@@ -4256,6 +4251,11 @@
        "when": "2026-12-11",
        "daily": true,
        "verdict": "mixed"
+      },
+      {
+       "when": "2026-12-12",
+       "daily": true,
+       "verdict": "supported"
       }
      ]
     },
@@ -4266,11 +4266,6 @@
      "verdict": "mixed",
      "recent": [
       {
-       "when": "2026-12-05",
-       "daily": true,
-       "verdict": "supported"
-      },
-      {
        "when": "2026-12-06",
        "daily": true,
        "verdict": "mixed"
@@ -4302,6 +4297,11 @@
       },
       {
        "when": "2026-12-11",
+       "daily": true,
+       "verdict": "mixed"
+      },
+      {
+       "when": "2026-12-12",
        "daily": true,
        "verdict": "mixed"
       }
@@ -4317,8 +4317,8 @@
      "label": "H100 네오클라우드 정가",
      "value": 3.54,
      "unit": "$/GPU·h",
-     "asof": "2026-12-11",
-     "m1_pct": 2.04,
+     "asof": "2026-12-12",
+     "m1_pct": 1.54,
      "m3_pct": 18.58,
      "trend": [
       2.401,
@@ -4423,13 +4423,14 @@
       3.542,
       3.559,
       3.54,
+      3.54,
       3.54
      ],
      "trend_step": "day",
      "drop_pct": 10,
      "signal": {
       "state": "ok",
-      "text": "한 달 +2.0%"
+      "text": "한 달 +1.5%"
      }
     },
     {
@@ -4437,7 +4438,7 @@
      "label": "B200 네오클라우드 정가",
      "value": 8.75,
      "unit": "$/GPU·h",
-     "asof": "2026-12-11",
+     "asof": "2026-12-12",
      "m1_pct": 11.62,
      "m3_pct": 33.75,
      "trend": [
@@ -4543,6 +4544,7 @@
       8.75,
       8.75,
       8.75,
+      8.75,
       8.75
      ],
      "trend_step": "day",
@@ -4557,8 +4559,8 @@
      "label": "B200 하이퍼스케일러 스팟",
      "value": 7.87,
      "unit": "$/GPU·h",
-     "asof": "2026-12-11",
-     "m1_pct": 14.52,
+     "asof": "2026-12-12",
+     "m1_pct": 14.55,
      "m3_pct": 50.25,
      "trend": [
       3.848,
@@ -4663,13 +4665,14 @@
       8.475,
       8.591,
       8.196,
+      7.87,
       7.87
      ],
      "trend_step": "day",
      "drop_pct": 10,
      "signal": {
       "state": "ok",
-      "text": "한 달 +14.5%"
+      "text": "한 달 +14.6%"
      }
     },
     {
@@ -4677,46 +4680,47 @@
      "label": "B200 마켓플레이스",
      "value": 7.05,
      "unit": "$/GPU·h",
-     "asof": "2026-12-11",
+     "asof": "2026-12-12",
      "m1_pct": null,
      "m3_pct": null,
      "trend": [
-      8.959,
-      8.446,
-      8.707,
-      8.707,
-      8.444,
-      7.896,
-      7.9,
-      6.774,
-      7.311,
-      7.05,
-      7.183,
+      8.958,
+      8.445,
+      8.705,
+      8.705,
+      8.443,
+      7.895,
+      7.899,
+      6.773,
+      7.31,
+      7.049,
+      7.182,
       6.659,
-      6.914,
-      8.061,
-      7.699,
-      7.82,
-      7.51,
-      7.699,
-      7.699,
-      7.051,
-      7.051,
-      7.206,
+      6.913,
+      8.06,
       7.698,
-      7.82,
-      7.572,
-      7.184,
-      7.316,
-      7.054,
+      7.819,
+      7.509,
+      7.698,
+      7.698,
+      7.05,
+      7.05,
+      7.205,
+      7.697,
+      7.819,
+      7.571,
+      7.183,
+      7.315,
+      7.053,
+      7.049,
       7.05
      ],
      "trend_step": "day",
      "drop_pct": 10,
-     "short": "기록 29일(2026-11-13부터)",
+     "short": "기록 30일(2026-11-13부터)",
      "signal": {
       "state": "none",
-      "text": "기록 29일(2026-11-13부터)"
+      "text": "기록 30일(2026-11-13부터)"
      }
     },
     {
