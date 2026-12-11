@@ -1,55 +1,62 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-10T11:25:37+09:00",
+ "updated_kst": "2026-12-11T23:41:36+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -4,
+   "value": 1,
    "label": "엇갈림",
-   "orgs": 36,
-   "items": 112
+   "orgs": 39,
+   "items": 125
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 80
+   "items": 94
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 33,
-    "ai_tech_orgs": 8,
+    "ai_tech": 41,
+    "ai_tech_orgs": 9,
     "market": -50,
     "market_orgs": 1
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -6,
-    "ai_tech_orgs": 4,
-    "market": 5,
+    "ai_tech": -5,
+    "ai_tech_orgs": 5,
+    "market": 8,
     "market_orgs": 5
    },
    {
     "group": "자산운용",
-    "ai_tech": 7,
+    "ai_tech": 13,
     "ai_tech_orgs": 5,
     "market": 9,
     "market_orgs": 6
    },
    {
     "group": "투자은행",
-    "ai_tech": 8,
+    "ai_tech": 6,
     "ai_tech_orgs": 7,
-    "market": 13,
+    "market": 15,
     "market_orgs": 7
+   },
+   {
+    "group": "컨설팅",
+    "ai_tech": 50,
+    "ai_tech_orgs": 1,
+    "market": null,
+    "market_orgs": 0
    },
    {
     "group": "투자 거장",
     "ai_tech": -53,
     "ai_tech_orgs": 8,
-    "market": -34,
+    "market": -38,
     "market_orgs": 6
    },
    {
@@ -112,37 +119,37 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": -2,
-    "ai_tech_orgs": 22,
-    "market": -1,
-    "market_orgs": 18
+    "ai_tech": 2,
+    "ai_tech_orgs": 28,
+    "market": -4,
+    "market_orgs": 19
    }
   ],
   "args": {
    "caution": [
     {
+     "tag": "투자 회수",
+     "n": 24
+    },
+    {
      "tag": "자금 조달·신용",
      "n": 23
     },
     {
-     "tag": "투자 회수",
-     "n": 23
+     "tag": "밸류에이션",
+     "n": 17
     },
     {
      "tag": "쏠림",
      "n": 16
     },
     {
-     "tag": "밸류에이션",
-     "n": 15
+     "tag": "수요·채택",
+     "n": 11
     },
     {
      "tag": "금리·거시",
-     "n": 10
-    },
-    {
-     "tag": "수요·채택",
-     "n": 10
+     "n": 11
     },
     {
      "tag": "정책·지정학",
@@ -160,35 +167,35 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 36
+     "n": 38
     },
     {
      "tag": "투자 회수",
-     "n": 23
+     "n": 24
     },
     {
      "tag": "금리·거시",
-     "n": 14
-    },
-    {
-     "tag": "경쟁·해자",
-     "n": 14
+     "n": 16
     },
     {
      "tag": "밸류에이션",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "전력·공급 제약",
-     "n": 13
+     "n": 15
+    },
+    {
+     "tag": "경쟁·해자",
+     "n": 15
     },
     {
      "tag": "자금 조달·신용",
-     "n": 12
+     "n": 13
     },
     {
      "tag": "정책·지정학",
-     "n": 11
+     "n": 12
     },
     {
      "tag": "쏠림",
@@ -199,6 +206,635 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "ubs-house-view-daily-a-hawkish-fed-inflation-and-ai",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Aaron Kreischer",
+   "kind": "publication",
+   "title": "House View Daily | 매파적 연준, 인플레이션, AI 우려가 미국 증시를 압박",
+   "title_orig": "House View Daily | A hawkish Fed, inflation, and AI concerns weigh on US stocks",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261211_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-12-11T20:08:41+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "UBS는 연준의 매파적 인상 속에서도 긴축이 미국 경제와 기업 실적을 꺾지는 않아 2027년 S&P 500 이익이 약 15% 늘 것으로 본다. AI는 컴퓨팅 수요가 강하지만 자금 조달 제약과 단기 용량 소화 불량 위험이 있어 종목 간 차별화가 커질 것으로 보며, 재무구조가 탄탄한 기업 중심의 선별과 분산을 권고한다.",
+   "points": [
+    "UBS는 완만한 통화 긴축이 미국 경제와 기업 실적을 무너뜨리지 않아 2027년 이익 증가가 추가 주가 상승을 뒷받침할 것으로 본다.",
+    "AI 컴퓨팅 수요는 여전히 강하지만, 향후 2년간 공급될 대규모 용량과의 사이에 일시적 격차가 생길 위험이 있다.",
+    "자금 조달 제약, 경쟁, AI 모델 가격 하락이 레버리지가 큰 인프라 업체의 일정과 수익성에 부담이 될 수 있다.",
+    "미국 대형 기술주 쏠림을 줄이고, AI 밸류체인에서는 재무가 탄탄한 기업 위주로 선별해야 한다고 권고한다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 컴퓨팅 수요는 여전히 강하지만, 향후 2년간 공급될 대규모 용량과의 사이에 일시적 격차가 생길 위험이 있다.",
+     "orig": "We also see a growing risk of near-term AI capacity indigestion."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "goldman-2027-market-outlook-why-stocks-and-bonds-can-bot",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Ashok",
+   "kind": "publication",
+   "title": "2027 시장 전망: 주식과 채권이 모두 좋을 수 있는 이유",
+   "title_orig": "2027 Market Outlook: Why Stocks and Bonds Can Both Win",
+   "url": "https://www.youtube.com/watch?v=MdIqESp1K5U",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-12-11T19:30:27+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "화자는 AI가 혁명적 기술이며 최근 밸류에이션 조정은 기회라고 보고, 계속 투자해야 한다고 말한다. AI 관련 채권도 재레버리지에도 안전할 것으로 보며, 장기 채권에 건설적이고 2027년에는 주식과 채권 모두 좋은 성과를 낼 것으로 전망한다.",
+   "points": [
+    "AI 관련 밸류에이션 조정은 기회이므로 투자를 유지해야 한다고 본다.",
+    "AI 관련 기업은 우량하고 낮은 레버리지에서 재레버리지하는 것이라 채권이 안전할 것으로 본다.",
+    "경기 둔화 가능성을 감안해 10년물 이상 장기 구간 채권에 건설적이다.",
+    "2027년에는 주식과 채권 모두 매우 좋은 성과를 낼 것으로 확신한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bofa-bank-of-america-warns-walmart-apple-costco-and-s",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "Bank of America, 월마트·애플·코스트코 등 안전자산 성격 종목 9개가 이제 가장 쏠린 경기침체 대비 거래라고 경고… 하트넷 \"공매도해야\"",
+   "title_orig": "Bank of America warns Walmart, Apple, Costco and six other safe-haven stocks are now the most crowded recession trade, and strategist Hartnett says investors should short them ...",
+   "url": "https://economictimes.indiatimes.com/world/us/bank-of-america-warns-walmart-apple-costco-and-six-other-safe-haven-stocks-are-now-the-most-crowded-recession-trade-and-strategist-hartnett-says-investors-should-short-them-first/articleshow/136655835.cms",
+   "outlet": "The Economic Times",
+   "published_kst": "2026-12-11T15:16:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "마이클 하트넷이 이끄는 BofA 팀은 시장 고점 이후 가장 잘 버틴 방어주 9종목('cloud 9 havens')이 월가에서 가장 쏠린 거래이며, 경기침체 시 가장 먼저 팔릴 공매도 대상이라고 경고했다. 경기 지표와 장단기 금리차를 근거로 정책 당국이 금리 인상에서 인하로 돌아설 때까지 안전자산을 유지하고, 달러 및 수익률곡선 플래트너 롱과 해당 종목 공매도·비중 축소를 권고했다.",
+   "points": [
+    "Bank of America 전략가들은 시장의 10월 고점 이후 가장 잘 버틴 9개 종목이 이제 월가에서 가장 쏠린 거래이며, 경기침체가 오면 공매도하기에 가장 좋은 종목이라고 말한다.",
+    "은행이 'cloud 9 havens'라 부르는 이 종목군은 올해 23% 올랐고, 같은 기간 S&P 500은 3% 올랐다.",
+    "하트넷이 이끄는 팀은 투자자들이 주식을 팔고 채권으로 갈아타야 하는 상황이 오면 이 종목들이 가장 심하게 매도될 것이라고 말한다.",
+    "하트넷 팀은 모두가 같은 방어주를 보유하고 있으면 빠져나가는 출구가 좁아진다고 주장한다.",
+    "전략가들은 애플 등 기술주 내 피난처로 여겨진 종목들이 이제 과밀 상태라고 말한다.",
+    "하트넷의 조언은 정책 당국이 당황해 금리 인상에서 인하로 돌아설 때까지 더 안전한 자산에 머무르라는 것이다.",
+    "팀은 미국 달러와 수익률곡선 플래트너를 롱으로 보유하고 있으며, cloud 9 종목은 공매도하거나 비중을 줄이라고 말한다."
+   ],
+   "evidence": [
+    {
+     "ko": "은행이 'cloud 9 havens'라 부르는 이 종목군은 올해 23% 올랐고, 같은 기간 S&P 500은 3% 올랐다.",
+     "orig": "The group, which the bank calls \"cloud 9 havens,\" is up 23% this year against 3% for the S&P 500."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "goldman-is-the-bond-market-ready-for-more-rate-hikes",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Mike Mitchell",
+   "kind": "publication",
+   "title": "채권시장은 추가 금리 인상에 대비돼 있는가?",
+   "title_orig": "Is the Bond Market Ready for More Rate Hikes?",
+   "url": "https://www.goldmansachs.com/insights/the-markets",
+   "outlet": "Goldman Sachs The Markets",
+   "published_kst": "2026-12-11T14:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "화자는 연준의 25bp 인상과 2027년 추가 인상 경로가 이미 시장에 충분히 반영됐다고 본다. 현재의 물가 초과분은 중동 분쟁과 관세 등 일회성 요인이 빠지면 내년 하반기에 낮아져 인상 논의가 인하 논의로 바뀔 것으로 예상한다. 이에 5년 구간 중심의 듀레이션 롱을 선호하며, AI 관련 설비투자와 실적은 성장 기대를 좌우할 주시 대상으로만 언급한다.",
+   "points": [
+    "인플레이션 초과분은 일회성 요인에서 비롯돼 시간이 지나면 자연히 낮아질 것이다.",
+    "내년 하반기에는 연준 논의가 인상에서 인하로 옮겨갈 것으로 본다.",
+    "높은 10년물 금리는 물가 우려가 아니라 경제가 견조할 것이라는 시장의 믿음을 반영한다.",
+    "연준 인상 폭은 이미 가격에 반영됐고 반영되지 않은 인하 가능성이 있어 5년물 롱이 매력적이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-we-will-be-in-a-recession-blackrock-ceo-larry-fi-3",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "우리는 경기침체에 빠질 것: BlackRock CEO Larry Fink, 데이터센터 모라토리엄은 경제 붕괴 위험이라고 경고",
+   "title_orig": "We will be in a recession: BlackRock CEO Larry Fink warns a data center moratorium risks an economic crash",
+   "url": "https://www.msn.com/en-us/money/economy/we-will-be-in-a-recession-blackrock-ceo-larry-fink-warns-a-data-center-moratorium-risks-an-economic-crash/ar-AA2jlBlr",
+   "outlet": "Moneywise on MSN",
+   "published_kst": "2026-12-11T13:00:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "금리·거시"
+   ],
+   "summary": "Larry Fink는 데이터센터 모라토리엄이 시행되면 미국이 경기침체에 빠질 것이라고 경고했다. AI 거품론을 부인하며 공급 부족 속에 수요가 예상보다 훨씬 빠르게 늘고 있다고 주장했고, 데이터센터가 일자리를 만든다며 더 빠른 증설을 촉구했다. 또한 국가 부채 증가가 신용 수요에 큰 영향을 주므로 민간 자본을 풀어야 한다고 말했다.",
+   "points": [
+    "이 나라에서 어떤 형태로든 모라토리엄이 시행되면 우리는 경기침체에 빠질 것이다. (10월 14일 CNBC 인터뷰)",
+    "데이터센터는 문제가 아니며, 그 어느 때보다 많은 새 일자리를 만들어내고 있다.",
+    "충분히 빠르게 움직이고 있다고 생각하지 않는다. AI 거품은 없으며 오히려 그 반대 상황이다. 공급 부족이 있고, 수요는 누구도 예상한 적 없는 속도로 훨씬 빠르게 늘고 있으며, 이는 미국에서만 나타나는 현상이다. (5월 Milken Institute Global Conference 패널)",
+    "더 빨리 더 많은 용량을 구축할수록 이를 더 민주화하여 모두가 이용할 수 있게 만들 수 있다. (9월 캐나다 금융 토론회)"
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "kkr-kkr-sees-resilient-global-economy-in-2027-but-wa",
+   "group": "PE·대체투자",
+   "org": "KKR",
+   "person": null,
+   "kind": "report",
+   "title": "KKR, 2027년 세계 경제는 견조하나 쉬운 시장 수익의 시대는 끝났다고 경고",
+   "title_orig": "KKR sees resilient global economy in 2027, but warns easy market gains are over",
+   "url": "https://www.cnbctv18.com/market/kkr-sees-resilient-global-economy-in-2027-but-warns-easy-market-gains-are-over-20052844.htm",
+   "outlet": "CNBCTV18",
+   "published_kst": "2026-12-11T09:48:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "KKR는 2027~2028년 세계 경제가 예상보다 탄탄할 것으로 보지만, 금융여건 긴축과 이익 성장 둔화로 시장의 쉬운 수익 시기는 끝났다고 본다. AI 투자는 성장에 크게 기여하나 기업 간 수익 배분은 불확실하며 시장의 AI 이익 의존이 커지고 있다고 지적한다. 시장 방향에는 '다소 건설적'이며, 선별적 접근을 권고한다.",
+   "points": [
+    "KKR는 2027년과 2028년 세계 경제 성장이 투자자 예상보다 탄탄할 것이라고 보지만, 금융시장이 최근 몇 년처럼 쉬운 수익을 더는 내주지 않을 수 있다고 전망했다.",
+    "KKR는 2027년 전망 보고서 '에스컬레이터에서 계단으로'에서, AI·에너지 인프라·국가안보·공급망 재편에 걸친 강한 투자 사이클이 세계 경기 확장을 뒷받침할 것으로 내다봤다.",
+    "KKR는 금융여건 긴축, 이익 성장 둔화, 대규모 자본조달이 투자 환경을 더 까다롭게 만들 것이며, 강한 경제가 반드시 강한 시장 수익으로 이어지지는 않으므로 투자자가 더 선별적이어야 한다고 보았다.",
+    "KKR는 \"에스컬레이터가 계단이 되었다\"고 말하며, 우호적 시장 환경이 자산 가격을 전반적으로 끌어올리던 시기에서 종목 선정, 포트폴리오 구성, 운영 개선에 따라 수익이 갈리는 시기로 바뀌었다고 설명했다.",
+    "KKR는 미국 실질 GDP가 2027년 2.5% 성장해 블룸버그 컨센서스 2.3%를 웃돌 것으로 예상했고, 유로존 1.3%, 중국 4.4%, 일본 1% 성장을 전망했다. 또 미국에서 AI 관련 투자가 2027년 GDP 성장에 90bp, 즉 36%를 기여할 것으로 추정했다.",
+    "KKR는 S&P 500 주당순이익이 2026년 약 28%에 이어 2027년 약 15%, 2028년 약 9% 증가해 시장 컨센서스(약 20%, 약 15%)를 밑돌 것으로 예상했다. 2027년 말 S&P 500 목표는 약 8,200으로 약 12% 상승 여력이며 컨센서스 8,455보다 낮다.",
+    "KKR는 시장이 AI 관련 이익에 의존하는 정도가 커지고 있다고 지적했다. AI 투자가 이미 경제 성장에 의미 있게 기여하고 있지만, 기술에 자금을 대고 짓고 쓰는 기업들 사이의 수익 배분은 불확실하며, 투자자들이 2027~2028년에 이런 투자를 더 면밀히 따질 것으로 보았다.",
+    "KKR는 주가 상승의 다음 국면에서 밸류에이션 확대에만 기대지 않고 이익 실현이 계속되어야 하며, 기업과 업종 간 변동성과 격차도 커질 것으로 보았다. 미 10년물 국채금리는 2027년 말 4.75%로 높게 유지될 것으로 예상했다."
+   ],
+   "evidence": [
+    {
+     "ko": "KKR는 \"에스컬레이터가 계단이 되었다\"고 말하며, 우호적 시장 환경이 자산 가격을 전반적으로 끌어올리던 시기에서 종목 선정, 포트폴리오 구성, 운영 개선에 따라 수익이 갈리는 시기로 바뀌었다고 설명했다.",
+     "orig": "“The escalator has turned into a staircase,” KKR said, describing the shift from an environment in which favourable market conditions lifted asset prices broadly to one where returns will increasingly depend on stock selection, portfolio construction and operational improvements."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "pimco-a-hawkish-fed-meets-a-peaking-economy",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Tiffany Wilding",
+   "kind": "publication",
+   "title": "매파적인 연준, 정점에 이른 경기를 만나다?",
+   "title_orig": "A Hawkish Fed Meets a Peaking Economy?",
+   "url": "https://www.youtube.com/watch?v=LiAnyAeQWc4",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-12-11T08:48:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "정책·지정학",
+    "전력·공급 제약"
+   ],
+   "summary": "PIMCO는 연준이 12월에 25bp를 인상하고 2027년 금리 경로를 높였지만, 물가와 AI 투자의 성장 충격이 정점에 가까워 긴축이 길게 이어지지는 않을 것으로 본다. AI 투자는 감소하지 않더라도 증가 속도가 둔화해 성장 기여가 줄고, 정치·수출 규제와 금융시장의 규율이 이를 뒷받침한다고 말한다. 다만 장기적인 AI 채택은 꺾이지 않을 것으로 보며, 1월과 3월 인상 뒤 장기간 동결과 채권 금리 하락을 예상한다.",
+   "points": [
+    "AI 투자는 감소하지 않아도 증가 폭만 줄면 성장에 대한 지지력이 약해진다.",
+    "금융시장이 AI 자금 조달 기업에 규율을 부과하기 시작해 주식 밸류에이션이 재조정되고 일부 기업의 신용 스프레드가 확대됐다.",
+    "정치·규제 제약은 장기적 AI 채택을 꺾지는 못하지만 계획된 투자의 실제 집행 속도를 늦출 수 있다.",
+    "PIMCO는 단기 추가 인상 뒤 물가가 안정되면서 장기간 동결이 이어질 것으로 예상한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "damodaran-nyu-stern-s-aswath-damodaran-warns-of-ai-market",
+   "group": "투자 거장",
+   "org": "NYU Stern",
+   "person": "Aswath Damodaran",
+   "kind": "report",
+   "title": "NYU Stern의 Aswath Damodaran, AI 시장의 망상을 경고하고 인도 소비 성장을 지지",
+   "title_orig": "NYU Stern's Aswath Damodaran warns of AI market delusion, backs Indian consumer growth",
+   "url": "https://www.cnbctv18.com/market/artificial-intelligence-market-delusion-india-consumer-growth-ai-nifty-nyu-stern-aswath-damodaran-alpha-article-20052757.htm",
+   "outlet": "CNBCTV18",
+   "published_kst": "2026-12-11T07:25:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "Damodaran은 현재 AI 붐이 닷컴 시대의 '거대 시장 망상'과 닮았다고 보며, 기술이 훌륭해도 사업으로 성공할지는 시험대에 올라 있다고 주장했다. 시장 가격은 총 시장 규모를 최대 10조 달러로 가정하고 있으며, 향후 1년은 3보 전진 2보 후퇴의 변동성 장세가 될 것으로 내다봤다. 최종 승자는 현재 선두 기업이 아닐 수 있고, AI 전환이 예상보다 느려 인도 IT 기업에는 시간을 벌어준다고 봤다.",
+   "points": [
+    "현재의 AI 붐은 닷컴 시대의 '거대 시장 망상'과 같으며, 시장이 뛰어난 기술이 실제로 존속 가능한 사업으로 이어질 수 있는지 시험하는 과정에서 조정이 불가피하다.",
+    "AI는 사람들이 살고 일하는 방식을 근본적으로 바꾸겠지만, 최종적인 기업 승자는 현재 이 분야를 지배하는 기업들이 아닐 수 있다.",
+    "최근 글로벌 기술주 매도는 AI 자체의 실패라기보다 자연스러운 시장 내 순환이지만, 이 분야의 비즈니스 모델에는 중대한 미해결 질문이 남아 있다.",
+    "OpenAI, Anthropic, Palantir 같은 기업의 현재 시장 가격은 총 시장 규모가 최대 10조 달러라고 가정하는데, 이만한 규모가 전부 새로운 시장일 수는 없고 다른 산업의 매출을 가져와야 한다.",
+    "우리는 훌륭한 기술이 훌륭한 사업이 될 것인지 시험하고 있으며, 향후 1년은 3보 전진 2보 후퇴의 변동성 있는 흐름이 될 것으로 예측했다.",
+    "AI 확산이 예상보다 느려 AI 지배를 예상해 기존에 외면받던 인도 IT·소프트웨어 기업들에 시간을 벌어준다. 인간의 관성이 신기술 도입을 늦추며, 변화는 옹호자들의 주장만큼 극적인 경우가 드물다.",
+    "인도는 양 방향으로 투자자의 과잉 반응이 나타나는 전형적인 성장 시장이다. 성장의 핵심 동력은 매년 중형 유럽 국가 인구에 맞먹는 인원이 중산층에 편입되는 것이며, 새로 구매 가능해진 소비재·서비스를 공급하는 기업이 가장 큰 수혜를 입는다. 의료는 소득이 오르면 선택적 지출에서 비선택적 일상 지출로 바뀐다.",
+    "Eternal(Zomato)에 대한 과거 45루피 밸류에이션과 관련해, 기업 가치는 영원불변이 아니며 기업의 근본적인 이야기가 바뀌면 조정되어야 한다. Blinkit 인수 이후 Zomato는 음식 배달에서 종합 라스트마일 물류 기업으로 진화했고, 오늘날의 밸류에이션은 매우 달라질 것이다."
+   ],
+   "evidence": [
+    {
+     "ko": "현재의 AI 붐은 닷컴 시대의 '거대 시장 망상'과 같으며, 시장이 뛰어난 기술이 실제로 존속 가능한 사업으로 이어질 수 있는지 시험하는 과정에서 조정이 불가피하다.",
+     "orig": "The current artificial intelligence (AI) boom mirrors the dot-com era's \"big market delusion,\" with inevitable corrections ahead as the market tests whether a supreme technology can translate into a viable business, according to Aswath Damodaran of NYU Stern School of Business."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "morgan-stanley-the-fed-s-path-to-more-hikes",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Matthew Hornbach, Michael Gapen",
+   "kind": "publication",
+   "title": "더 많은 금리 인상으로 향하는 연준의 경로",
+   "title_orig": "The Fed's Path to More Hikes",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-11T07:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수"
+   ],
+   "summary": "모건스탠리 전략가들은 연준이 금리를 인상하고 2027년 추가 인상을 예고해 시장 예상보다 매파적이었다고 본다. 11월 CPI는 예상 수준이었지만 서비스 물가에 우려가 남는다고 평가한다. 위험자산에서는 연준 긴축과 AI 설비투자 전망에 대한 우려가 나타나고 있어 연말 시장은 등락이 클 것으로 예상한다.",
+   "points": [
+    "연준은 최소 두 차례의 추가 금리 인상을 예상하고 있으며, 시장에는 예상보다 강한 신호였다.",
+    "연준의 긴축 기조와 관련해 위험자산 시장에서 우려 신호가 나타나고 있다.",
+    "AI 관련 설비투자 전망과 첨단 모델의 실제 역량에 대한 우려가 커지고 있다고 짚는다.",
+    "연말까지 거시 시장의 가격 흐름은 등락이 심할 것으로 전망한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "deutsche-bank-what-happens-to-us-dollar-if-ai-bubble-bursts-3",
+   "group": "투자은행",
+   "org": "Deutsche Bank",
+   "person": null,
+   "kind": "report",
+   "title": "AI 거품이 꺼지면 달러는? 도이체방크가 우려하는 3가지 이유",
+   "title_orig": "What happens to US dollar if AI bubble bursts? 3 reasons Deutsche Bank is worried",
+   "url": "https://www.livemint.com/market/what-happens-to-the-us-dollar-if-the-ai-bubble-bursts-3-reasons-deutsche-bank-is-worried-11796961321933.html",
+   "outlet": "Mint",
+   "published_kst": "2026-12-11T05:15:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "ackman-another-us-recession-scare-bill-ackman-says-fed",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "report",
+   "title": "또 미국 경기침체 우려? Bill Ackman, 연준의 인플레이션 목표는 비현실적이라고 말해",
+   "title_orig": "Another US recession scare? Bill Ackman says Fed's inflation goal is unrealistic",
+   "url": "https://www.msn.com/en-in/news/other/another-us-recession-scare-bill-ackman-says-feds-inflation-goal-is-unrealistic/ar-AA2jjy9v",
+   "outlet": "NDTV Profit on MSN",
+   "published_kst": "2026-12-11T04:11:13+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수"
+   ],
+   "summary": "Ackman은 연준의 금리 인상이 정책 실수이며 미국 경제를 침체로 몰아넣을 수 있다고 경고했다. 시장도 같은 판단을 하고 있다고 보았다. 또한 지정학 위험, 군비 지출, 탈세계화, 관세, AI 인프라·에너지 투자 때문에 2% 물가 목표는 비현실적이며 3%가 더 현실적이라고 주장했다.",
+   "points": [
+    "12월 회의를 앞두고 연준이 12월 9일에 또 한 번 실수를 저지르려 한다고 생각한다고 말했다.",
+    "금융 여건이 상당히 긴축된 상태인데 차입 비용을 또 올리는 것이 타당한지 의문을 제기했다.",
+    "구조적 변화 때문에 연준의 2% 물가 목표를 달성하기 어려울 수 있다고 주장했다. 지정학적 위험, 군비 지출 증가, 탈세계화, 관세, AI 인프라와 에너지에 대한 대규모 투자가 인플레이션을 높게 유지시킬 요인이라고 지목했다.",
+    "이런 상황에서는 3% 물가 목표가 더 현실적이며, 물가를 2%로 낮추려고 긴축을 계속하면 미국과 세계 경제가 침체에 빠질 수 있다고 경고했다.",
+    "12월 11일 X 게시글에서 시장은 연준이 미국 경제를 침체로 밀어 넣을 정책 실수를 했다고 믿는다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "goldman-goldman-sachs-2027-outlook-ties-selloff-to-ai-wo",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "Goldman Sachs 2027 전망, 매도세를 연준이 아닌 AI 우려와 연결",
+   "title_orig": "Goldman Sachs 2027 Outlook Ties Selloff to AI Worries, Not the Fed",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-2027-outlook-ties-010300874.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-11T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "Greg Calnon은 목요일 증시 하락이 연준 충격이 아니라 2028년 AI 실적에 대한 우려 때문이라고 연결했다. 금리 인상으로 위험 감수의 문턱이 높아졌지만 2027년에는 위험을 감수할 만큼 실적과 성장이 충분하다고 봤다. 핵심 위험으로 AI 수요 약화와 금리·에너지 충격·재정 불안을 꼽았다.",
+   "points": [
+    "Goldman Sachs 공공 투자 총괄 Greg Calnon은 목요일 주식 매도세를 연준 충격이 아니라 2028년 AI 실적에 대한 우려와 연결했다.",
+    "연준의 점도표가 2027년 두 차례 추가 인상을 시사하는데, 이 경로는 Goldman의 전망과 일치하며 일부 위원은 세 차례 인상을 거론했다고 Calnon은 말했다.",
+    "위험을 감수하기 위한 문턱이 이전보다 높아졌다.",
+    "Calnon은 전 세계 AI 투자가 2026년 1조 1천억 달러, 2027년 1조 8천억 달러라고 했다. 2027년 금액의 거의 전부는 이미 확정되어 있어, 시장의 초점은 2028년 실적이라고 말했다.",
+    "Goldman은 2027년이 견조할 것으로 보며, Calnon은 위험을 감수하는 것을 정당화할 만큼 충분한 실적과 성장이 있다고 본다.",
+    "Calnon은 AI 수요 약화를 핵심 위험으로 꼽았고, Goldman은 이를 클라우드 용량, GPU 사용, 토큰 사용으로 추적한다고 말했다.",
+    "두 번째 위험은 금리로, 에너지 충격이나 채권시장을 뒤흔드는 재정 불안이 포함된다고 Calnon은 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "morgan-stanley-morgan-stanley-s-mike-wilson-says-new-cyclical-b",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "Morgan Stanley의 Mike Wilson, 11월에 새로운 '순환적 강세장'이 시작됐다며 S&P 500이 빠르면 2027년 6월 8,700에 이를 것으로 전망",
+   "title_orig": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-11T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 2
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "Mike Wilson은 11월에 새로운 순환적 강세장이 시작됐고, 연준이 '매파 정점'에 도달해 S&P 500이 빠르면 2027년 6월 8,700에 이를 수 있다고 주장했다. AI 지출 기대는 여름에 과열됐으나 2027년에 붕괴하지는 않을 것이며 2028년은 우려하기엔 이르다고 봤다. AI 외 업종의 이익 흐름이 양호하다고 강조했다.",
+   "points": [
+    "새로운 순환적 강세장이 11월에 막 시작됐다고 본다.",
+    "2025년의 순환적 경기 침체(rolling recession)와 이어진 조정은 더 큰 시장 사이클의 일부였으며, 최근의 하락은 해당 강세장 안에서의 조정이었다고 설명했다.",
+    "중간선거와 계절적 자본 조달 등 주가를 짓눌렀던 여러 요인을 시장이 이미 소화했고, 연준 결정이 다가오는 만큼 강한 상승이 가능한 여건이라고 봤다. 연말이나 2027년 초에 주식이 '강력한 움직임'을 보일 것으로 전망했다.",
+    "Morgan Stanley의 S&P 500 목표치 8,700은 12개월 목표이며, 투자자들이 연준의 정책 전환을 기대하기 시작하면 지수가 빠르면 6월에 이 수준에 도달할 수 있다고 본다.",
+    "현재 연준의 발언은 '매파 정점'이며, 당국자들이 추가 금리 인상 가능성을 강조해 왔다고 했다. 다만 이것이 금리 인하가 임박했다는 뜻은 아니고, 연준이 계속 매파적 발언을 내놓을 필요가 없어졌다는 뜻이라고 선을 그었다.",
+    "신용 스프레드 확대 등으로 금융 여건이 이미 긴축됐으며, 시장이 연준을 대신해 이미 금리를 올려놓은 상태라고 주장했다.",
+    "AI 투자 지출 기대는 여름에 '통제 불능' 수준이었지만, 2027년에 AI 설비투자가 붕괴할 것으로는 보지 않는다. 지출은 2028년에 더 둔화될 수 있으나 그 해를 걱정하기엔 아직 이르다고 했다.",
+    "최대 AI 기업들을 제외한 이익 증가세는 과소평가돼 있으며, 동일가중 S&P 500의 상대적 강세가 이를 보여준다고 했다. AI를 제외하면 이익 흐름이 상당히 좋다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "bofa-bank-of-america-warns-a-5-year-s-p-500-buying-wa",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "BofA: 5년간 이어진 S&P 500 매수세가 동력을 잃어가고 있다고 경고",
+   "title_orig": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
+   "url": "https://www.aol.com/articles/bank-america-warns-5-p-223700000.html",
+   "outlet": "AOL",
+   "published_kst": "2026-12-10T23:37:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "kkr-kkr-says-korea-gains-investment-appeal-on-govern",
+   "group": "PE·대체투자",
+   "org": "KKR",
+   "person": null,
+   "kind": "report",
+   "title": "KKR: 지배구조 개혁으로 한국 투자 매력 증가, 다만 반도체 집중도 높아 선별 투자 필요",
+   "title_orig": "KKR Says Korea Gains Investment Appeal on Governance Reform",
+   "url": "https://en.sedaily.com/market/2026/12/11/kkr-says-korea-gains-investment-appeal-on-governance-reform",
+   "outlet": "en.sedaily",
+   "published_kst": "2026-12-10T22:04:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "쏠림",
+    "정책·지정학"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "a16z-a16z-says-vendor-consolidation-opens-a-lane-for",
+   "group": "벤처캐피털",
+   "org": "Andreessen Horowitz (a16z)",
+   "person": null,
+   "kind": "report",
+   "title": "a16z: 산업용 소프트웨어 벤더 통합이 중립적 AI 스타트업에 기회를 연다",
+   "title_orig": "A16z says vendor consolidation opens a lane for neutral AI startups in industrial software",
+   "url": "https://cryptobriefing.com/a16z-neutral-ai-startups-industrial-software",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-12-10T21:32:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "경쟁·해자"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "citi-citi-says-the-stock-market-sell-off-is-masking-s",
+   "group": "투자은행",
+   "org": "Citi",
+   "person": null,
+   "kind": "report",
+   "title": "씨티: 증시 급락이 미국 경제의 견조함을 가리고 있다",
+   "title_orig": "Citi says the stock market sell-off is masking signs of a resilient US economy",
+   "url": "https://www.businessinsider.com/stock-market-sell-off-citi-resilient-ai-economy-outlook-2026-12",
+   "outlet": "Insider",
+   "published_kst": "2026-12-10T19:55:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시",
+    "수요·채택"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "sacks-david-sacks-questions-lawmakers-push-for-a-us-da",
+   "group": "벤처캐피털",
+   "org": "Craft Ventures",
+   "person": "David Sacks",
+   "kind": "report",
+   "title": "데이비드 색스: 의원들의 미국 데이터센터 모라토리엄 추진에 의문 제기",
+   "title_orig": "David Sacks questions lawmakers’ push for a US data center moratorium",
+   "url": "https://cryptobriefing.com/david-sacks-questions-us-data-center-moratorium",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-12-10T19:39:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "전력·공급 제약"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "gundlach-dot-plot-suggests-pce-inflation-will-rise-from-2",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "report",
+   "title": "그라이들릭: 점도표상 PCE 물가 2.5%→2.7% 상승 전망, 저등급 채권 스프레드 확대",
+   "title_orig": "Dot plot suggests PCE inflation will rise from 2.5% to 2.7%, Gundlach points out",
+   "url": "https://tradersunion.com/news/market-voices/show/4650568-gundlach-fed-inflation-outlook",
+   "outlet": "tradersunion",
+   "published_kst": "2026-12-10T16:20:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "dalio-billionaire-ray-dalio-says-rising-bond-yields-ar-3",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "레이 달리오: 채권 금리 상승이 주식시장의 완충 여력을 줄이고 있다고 경고",
+   "title_orig": "Billionaire Ray Dalio says rising bond yields are shrinking the stock market's cushion — what Canadian investors can learn",
+   "url": "https://www.msn.com/en-ca/news/other/billionaire-ray-dalio-says-rising-bond-yields-are-shrinking-the-stock-markets-cushion-what-canadian-investors-can-learn/ar-AA2jgZn5",
+   "outlet": "Money.ca on MSN",
+   "published_kst": "2026-12-10T14:15:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "gundlach-doesn-t-look-like-the-fed-got-things-back-on-tra",
    "group": "투자 거장",
@@ -264,6 +900,29 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "mckinsey-mckinsey-sees-12-trillion-up-for-grabs-in-the-ai",
+   "group": "컨설팅",
+   "org": "McKinsey",
+   "person": null,
+   "kind": "report",
+   "title": "맥킨지: AI 경제에 12조 달러 가치가 걸려 있으며, 주요 수혜자는 소비자",
+   "title_orig": "McKinsey sees $12 trillion up for grabs in the AI economy, and it’s not all the deflation that Sam Altman talks about",
+   "url": "https://www.msn.com/en-us/money/economy/mckinsey-sees-12-trillion-up-for-grabs-in-the-ai-economy-and-it-s-not-all-the-deflation-that-sam-altman-talks-about/ar-AA2jfoEg",
+   "outlet": "Fortune on MSN",
+   "published_kst": "2026-12-10T06:01:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "ark-did-ai-just-break-bitcoin-the-brainstorm-161",

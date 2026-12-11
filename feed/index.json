@@ -1,7 +1,153 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-11T17:34:48+09:00",
+ "generated_kst": "2026-12-12T00:03:30+09:00",
  "reports": [
+  {
+   "slug": "barclays-tech-2026-intc",
+   "type": "interview",
+   "title": "인텔 CFO 데이브 진스너 (Barclays Global Technology Conference 2026) : 서버 CPU 공급 제약과 EMIB·14A 파운드리",
+   "companies": [
+    {
+     "name": "인텔",
+     "ticker": "INTC"
+    }
+   ],
+   "event": "Barclays Global Technology Conference 2026",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-12T00:03:30+09:00",
+   "revised_kst": "2026-12-12T00:03:30+09:00",
+   "revision": 1,
+   "summary": "서버 CPU 수요는 꺾이지 않았다. 다만 완제품 재고를 소진한 채 새해에 들어서 상반기 실적은 공급에 묶이고, 같은 시기에 PC 고객사 재고 조정과 맞춤형 실리콘의 마진 희석이 겹친다. 반등은 하반기 Intel 3 증설과 고객 재고 정상화라는 두 조건에 걸려 있다. 파운드리는 고객 이름 대신 2027년 14A 투자 증가를 신호로 보라는 것이 진스너의 답이다. 매출로는 EMIB 등 첨단 패키징이 2027년 하반기에 먼저 시작된다.",
+   "path": "reports/barclays-tech-2026-intc.json"
+  },
+  {
+   "slug": "apollo-apollo-s-slok-calls-fed-rate-hike-a-mistake",
+   "type": "article",
+   "title": "Apollo(Torsten Slok) : 이번 Fed 금리 인상은 실수다 — AI 데이터센터 투자가 꺾이면 내년 성장이 먼저 흔들린다",
+   "companies": [
+    {
+     "name": "Apollo",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "event": "Fed 금리 인상 결정 직후 Bloomberg Television 출연",
+   "published_kst": "2026-12-11T23:46:09+09:00",
+   "revised_kst": "2026-12-11T23:46:09+09:00",
+   "revision": 1,
+   "summary": "Slok의 선회는 데이터센터 투자가 미국 성장을 떠받치는 구조에 금융·정치·전력 쪽 균열이 동시에 보인다는 정성적 신호에 기댄다. 방향은 일관되지만 둔화의 규모·시점을 보여 주는 수치가 없다. 그래서 엔비디아·AI 인프라 쪽 악재 경고로는 확신이 낮고, 하이퍼스케일러 스프레드와 데이터센터 인허가 흐름을 확인할 관찰 목록으로 쓰는 편이 맞다.",
+   "path": "reports/apollo-apollo-s-slok-calls-fed-rate-hike-a-mistake.json"
+  },
+  {
+   "slug": "anthropic-risk-report-updates",
+   "type": "article",
+   "title": "Anthropic : 최신 내부 모델 때문에 오정렬·AI R&D 자동화 위험 평가를 올리고 다음 프런티어 사전학습을 1월로 미뤘다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-11T23:35:24+09:00",
+   "revised_kst": "2026-12-11T23:35:24+09:00",
+   "revision": 1,
+   "summary": "Anthropic은 내부 최상위 모델(Model 7)의 능력이 자사 위험 평가의 확신을 앞질렀다고 보고, 두 위험 평가를 모두 올렸다. 다음 프런티어 모델 사전학습은 1월까지 미뤘으며 조건이 충족되지 않으면 더 미룬다. 투자 측면에서 확인되는 것은 Anthropic 로드맵이 늦어질 가능성뿐이다. 상장 종목을 판정할 근거는 원문에 없다.",
+   "path": "reports/anthropic-risk-report-updates.json"
+  },
+  {
+   "slug": "deepmind-accurate-robust-transcription-for-real-world-audio",
+   "type": "article",
+   "title": "Google DeepMind : 실시간 음성과 장시간 녹음을 두 전사 모델로 나눠 정확도를 끌어올렸다",
+   "companies": [
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-11T23:31:55+09:00",
+   "revised_kst": "2026-12-11T23:31:55+09:00",
+   "revision": 1,
+   "summary": "구글이 음성인식을 실시간용(Gemini Transcribe Live 1)과 일괄 처리용(Gemini Transcribe 1)으로 나눠 새 이름 체계로 다시 냈다. 공개 벤치마크에서 전작보다 오류가 줄었지만 모든 평가에서 1위는 아니다. 가격·지연시간·경쟁 모델 이름이 빠져 있어 매출 영향은 원문으로 계량할 수 없다. 투자자가 읽을 차별점은 모델 성능보다 YouTube 전 영상 자동 자막, Gemini 앱, 외부 음성 플랫폼으로 동시에 퍼지는 배포망이다.",
+   "path": "reports/deepmind-accurate-robust-transcription-for-real-world-audio.json"
+  },
+  {
+   "slug": "semianalysis-vlsi2026",
+   "type": "article",
+   "title": "SemiAnalysis : VLSI 2026의 선단 로직은 백사이드 전력을 둘러싼 하프노드 경쟁이었고, CFET·1000단 NAND·3D DRAM은 아직 시제품 단계",
+   "companies": [
+    {
+     "name": "TSMC",
+     "ticker": null
+    },
+    {
+     "name": "Intel",
+     "ticker": null
+    },
+    {
+     "name": "Samsung Electronics",
+     "ticker": null
+    },
+    {
+     "name": "SK hynix",
+     "ticker": null
+    },
+    {
+     "name": "Kioxia",
+     "ticker": null
+    },
+    {
+     "name": "IBM",
+     "ticker": null
+    },
+    {
+     "name": "ASML",
+     "ticker": null
+    }
+   ],
+   "event": "VLSI 2026",
+   "published_kst": "2026-12-11T23:27:19+09:00",
+   "revised_kst": "2026-12-11T23:27:19+09:00",
+   "revision": 1,
+   "summary": "세 파운드리가 백사이드 전력을 각자 다르게 적용하면서 TSMC A16이 가장 공격적인 위치를 굳혔다는 것이 이 글이 가장 단단하게 뒷받침하는 결론이다. 그 밖의 차세대 기술(CFET, 다중 접합 NAND, 3D DRAM, Z-Angle 메모리, 2D 채널)은 수율과 원가가 빠진 시제품 단계여서 향후 1~2년 실적이나 CAPEX 전망에 반영할 근거가 되지 못한다.",
+   "path": "reports/semianalysis-vlsi2026.json"
+  },
+  {
+   "slug": "sixsigma-6-ai",
+   "type": "article",
+   "title": "식스시그마 : 금리·전력·웨이퍼 부족은 AI 거품을 막는 좋은 제약이고, 진짜 위험은 초지능이 돈을 벌어 줄지 모른다는 점",
+   "companies": [
+    {
+     "name": "Atreides Management",
+     "ticker": "NVDA"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "CSCO"
+    },
+    {
+     "name": "Cisco",
+     "ticker": "TSM"
+    },
+    {
+     "name": "TSMC",
+     "ticker": "TSLA"
+    },
+    {
+     "name": "Tesla",
+     "ticker": null
+    }
+   ],
+   "event": "모건스탠리 대담 「Break the Playbook with Gavin Baker」(식스시그마 해설)",
+   "event_date": "2026-10-27",
+   "published_kst": "2026-12-11T23:21:21+09:00",
+   "revised_kst": "2026-12-11T23:21:21+09:00",
+   "revision": 1,
+   "summary": "베이커의 논리는 '제약이 있어 과잉 건설이 막힌다'와 '엔비디아 배수는 거품이 아니다'로 요약되지만, 두 번째 근거는 한 문장 비교에 그치고 보유 종목과 이해관계가 겹친다. 그가 스스로 꼽은 최대 위험(초지능의 경제적 수익)은 2년 안에 검증된다고 하므로 확인 시점이 비교적 분명하다.",
+   "path": "reports/sixsigma-6-ai.json"
+  },
   {
    "slug": "barclays-tech-2026-snow",
    "type": "interview",
@@ -1915,7 +2061,7 @@
   {
    "slug": "reinvent-2026",
    "type": "event",
-   "title": "AWS re:Invent 2026 : AWS는 모든 층에서 단가를 스스로 깎고 Bedrock 추론을 자체 칩으로 옮긴다 — 이 선택이 매출로 얼마가 되는지는 닷새 내내 나오지 않았다",
+   "title": "AWS re:Invent 2026 : AWS는 스택 전 층에서 단가를 스스로 깎고 원가는 자체 칩으로 쥔다 — 그 차이를 메울 매출 지표는 끝까지 나오지 않았다",
    "companies": [
     {
      "name": "아마존",
@@ -1925,9 +2071,9 @@
    "event": "AWS re:Invent 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-03T09:08:57+09:00",
-   "revised_kst": "2026-12-05T20:25:04+09:00",
-   "revision": 2,
-   "summary": "닷새를 이어 보면 AWS의 선택은 하나다. 과제당 토큰, 토큰 단가, 질의·스토리지 단가를 모두 스스로 내리고, Bedrock 추론 원가는 자체 칩으로 옮기며, 잠금 효과를 내는 새 층은 무료로 깐다. 아마존에는 중간 강도의 호재로 보지만, 이 선택이 매출로 얼마가 되는지 보여 줄 값은 행사 끝까지 하나도 나오지 않았다. 단가 인하의 부담은 Bedrock 위 프런티어 랩, 특히 앤트로픽이 가장 먼저 진다.",
+   "revised_kst": "2026-12-11T23:57:33+09:00",
+   "revision": 3,
+   "summary": "닷새 동안 AWS는 과제당 토큰, 토큰 단가, 분석 질의 비용, 스토리지 과금을 차례로 스스로 내렸다. 그 원가는 Trainium 계열과 분기 GW급 증설로 쥐는 구도가 굳었다. 다만 단가 인하를 메울 매출·사용량 지표와 신제품 가격은 끝까지 나오지 않았다. 그래서 아마존 판정은 일자별 편의 '중간 호재'에서 더 올리지 않는다.",
    "path": "reports/reinvent-2026.json"
   },
   {
@@ -13195,7 +13341,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-10T11:25:37+09:00",
+  "updated_kst": "2026-12-11T23:41:36+09:00",
   "path": "street.json"
  },
  "calendar": {
