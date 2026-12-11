@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -3,
+   "value": -4,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 114
+   "items": 113
   },
   "market": {
-   "value": -3,
+   "value": -5,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 82
+   "items": 81
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 10,
+    "ai_tech": 7,
     "ai_tech_orgs": 7,
-    "market": 21,
+    "market": 14,
     "market_orgs": 7
    },
    {
@@ -164,11 +164,11 @@
     },
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 23
     },
     {
      "tag": "금리·거시",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "경쟁·해자",
@@ -11318,81 +11318,6 @@
     "선거 이후 향후 설비 확충에 위험 요인이 생기더라도, 최상위 하이퍼스케일러는 자본력이 충분해 설비투자 계획을 추진할 수 있고 전력 확보와 신규 데이터센터 착공에서 불확실성에 더 잘 대비하고 있다고 본다.",
     "투자와 수익화 사이의 간극을 메우기 위한 지분 매각을 포함한 추가 거래가 나와도 놀랍지 않을 것이라고 Lima는 덧붙였다.",
     "하이퍼스케일러 채권이 올해 가장 넓은 수준에 가깝고 A·BBB 등급과 비슷한 수준에서 거래되고 있어, 위험 대비 수익이 올해 들어 가장 좋은 수준이라고 Lima는 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ubs-house-view-daily-hotter-us-inflation-keeps-the-f",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | 미국 물가 상승 확대로 연준 인상 기조 지속",
-   "title_orig": "House View Daily | Hotter US inflation keeps the Fed on course to hike",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261111_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-11T20:04:38+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "금리·거시",
-    "쏠림"
-   ],
-   "summary": "UBS는 10월 미국 물가가 예상보다 강해 연준이 12월과 3월에 25bp씩 인상하고 추가 인상 위험도 커졌다고 본다. 단기 주식 변동성을 예상하며 단일 종목·기술주 쏠림을 관리하라고 권고한다. 채권은 우량 중단기, 원자재는 분산 노출을 선호한다.",
-   "points": [
-    "물가 보고서가 금리 인상 근거를 강화하고 예상보다 빠르거나 큰 긴축 위험을 키웠다.",
-    "단기적으로 주식시장 변동성이 이어질 것으로 본다.",
-    "투자자는 업종·지역 분산을 유지하고 단일 종목과 기술주 쏠림을 관리해야 한다.",
-    "채권 재평가로 우량 채권의 수익 여력이 회복돼 중단기를 선호하고 장기물은 경계한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "howard-marks-howard-marks-calls-ai-exposure-a-fault-line-runn",
-   "group": "투자 거장",
-   "org": "Oaktree Capital",
-   "person": "Howard Marks",
-   "kind": "report",
-   "title": "Howard Marks, AI 노출을 포트폴리오를 가로지르는 '단층선'이라 부르며 AI 관련 부채 발행이 600B 달러에 육박한다고 강조",
-   "title_orig": "Howard Marks Calls AI Exposure A ‘Fault Line’ Running Through Portfolios — Highlights Nearly $600B In AI-Related Debt Issuance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/howard-marks-calls-ai-exposure-170335336.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-11T18:03:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "쏠림",
-    "자금 조달·신용",
-    "투자 회수",
-    "금리·거시"
-   ],
-   "summary": "Marks는 주식·채권 시장이 AI에 점점 더 의존하면서 투자자에게 상당한 위험이 생겼다고 지적했다. 하이퍼스케일러의 차입 확대가 신용 등급과 국채 금리에 미칠 영향을 우려했다. 다만 AI 기술이 환상은 아니라고 하면서도, 투입되는 수조 달러를 정당화할 만큼의 가치가 나올지는 대체로 믿음의 문제라고 보았다.",
-   "points": [
-    "오늘날 우리 경제와 시장이 의존하는 요인들은 상대적으로 분산되어 있지 않다는 것이 핵심 관찰이라고 썼다.",
-    "Goldman Sachs 자료를 인용해, 2026년 전 세계 AI 관련 부채 발행이 약 6,000억 달러에 이르렀고 이 중 약 4,000억 달러가 미국 투자등급 시장에서 나왔다고 밝혔다.",
-    "AI는 앞으로 평균 연 1조 달러의 신규 자본이 필요할 것으로 보이며, 매년 수천억 달러가 부채 발행으로 조달될 가능성이 크다고 말했다.",
-    "'무슨 대가를 치르더라도 기꺼이 지불하려는, 금리에 둔감한 하이퍼스케일러'의 차입 수요가 정부의 차입 비용을 끌어올릴 수 있다고 경고했고, 이미 금리 상승에 기여했는지 의문을 제기했다.",
-    "하이퍼스케일러가 현금 보유분과 현금흐름을 AI 확장에 쓰면서 차입도 늘리고 있다고 짚었고, 부채가 늘면 신용도나 신용등급이 바뀔 수 있는지 물었다. 현재의 투자등급에 의존하는 대출자들에게 우려가 된다는 취지다.",
-    "데이터센터 임대 해지 조항, 담보로 잡힌 칩의 수명, AI 기업 간 순환 금융 거래에 대해서도 우려를 제기했다.",
-    "\"그러니 아니다, 이 기술은 환상이 아니다\"라고 썼다. 다만 투입되는 수조 달러를 정당화할 만큼 AI가 충분한 가치를 만들어 낼지는 '대체로 믿음의 문제'라고 말했다."
-   ],
-   "evidence": [
-    {
-     "ko": "\"그러니 아니다, 이 기술은 환상이 아니다\"라고 썼다. 다만 투입되는 수조 달러를 정당화할 만큼 AI가 충분한 가치를 만들어 낼지는 '대체로 믿음의 문제'라고 말했다.",
-     "orig": "\"So no, the technology isn't an illusion,\" he wrote. However, Marks said determining whether AI would generate sufficient value to justify the trillions being invested remained \"largely a matter of faith.\""
-    }
    ],
    "judged": {
     "basis": "full_text",
