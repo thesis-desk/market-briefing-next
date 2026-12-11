@@ -11592,47 +11592,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "damodaran-nvidia-is-an-amazing-company-but-a-bad-investmen",
-   "group": "투자 거장",
-   "org": "NYU Stern",
-   "person": "Aswath Damodaran",
-   "kind": "report",
-   "title": "'엔비디아는 놀라운 기업이지만 나쁜 투자': Aswath Damodaran의 밸류에이션 경고",
-   "title_orig": "'Nvidia is an amazing company, but a bad investment': Aswath Damodaran's valuation warning",
-   "url": "https://www.businesstoday.in/india/story/nvidia-is-an-amazing-company-but-a-bad-investment-aswath-damodarans-valuation-warning-566838-2026-11-11",
-   "outlet": "Business Today",
-   "published_kst": "2026-11-11T09:20:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "summary": "Damodaran은 엔비디아를 훌륭한 기업이지만 '역대 최고의 기업'으로 가격이 매겨져 나쁜 투자라고 평가했다. 좋은 기업도 가격이 틀리면 형편없는 투자라고 보며, 인도 성장 스토리에는 인프라·사법·관료제라는 구조적 약점이 있다고 지적했다.",
-   "points": [
-    "인도 도시는 인프라가 완전히 엉망이며, 이미 지어진 도시라 합리적인 비용으로는 고칠 수 없다.",
-    "느린 사법 체계는 사법 체계가 아예 없는 것과 거의 비슷할 만큼 나쁘다.",
-    "인도 관료제에 대한 더 큰 우려는 부패가 아니라 위험 회피다.",
-    "인도는 약간의 둔화와 후퇴에 대비해야 한다. 인도 스토리는 결실을 보겠지만 네 걸음 전진, 두 걸음 후퇴로 순 두 걸음 나아가는 식일 것이다.",
-    "10배·100배 상승주를 다루는 책에는 관심이 거의 없다. 이런 접근은 통계의 기본 법칙에 어긋난다.",
-    "시간이 지나며 승자와 패자를 가르는 가장 큰 요인은 운이다.",
-    "'꾸준한 복리 성장 기업'이라는 개념은 사후 확증 편향이다.",
-    "엔비디아는 놀라운 기업이지만 시장이 역대 최고의 기업으로 가격을 매겨 놓았으므로 나쁜 투자의 예다."
-   ],
-   "evidence": [
-    {
-     "ko": "'꾸준한 복리 성장 기업'이라는 개념은 사후 확증 편향이다.",
-     "orig": "He calls ‘consistent compounders’ a hindsight bias."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
