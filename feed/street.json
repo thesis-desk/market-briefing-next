@@ -8,7 +8,7 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 116
+   "items": 115
   },
   "market": {
    "value": -3,
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 8,
+    "ai_tech": 7,
     "ai_tech_orgs": 5,
     "market": 9,
     "market_orgs": 6
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 37
+     "n": 36
     },
     {
      "tag": "투자 회수",
@@ -168,11 +168,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 16
-    },
-    {
-     "tag": "전력·공급 제약",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "경쟁·해자",
@@ -183,8 +179,12 @@
      "n": 14
     },
     {
-     "tag": "자금 조달·신용",
+     "tag": "전력·공급 제약",
      "n": 13
+    },
+    {
+     "tag": "자금 조달·신용",
+     "n": 12
     },
     {
      "tag": "정책·지정학",
@@ -11487,105 +11487,6 @@
     "시간이 지나면 수정 통계에서 GDP 대비 설비(장비) 비중이 올라가고 있음이 드러날 것이다.",
     "AI 추론 비용이 매년 99%씩 떨어지고 있어 AI 기술의 폭넓은 도입이 가능해진다.",
     "AI는 다른 모든 혁신에 대한 가장 큰 촉매이며 로보틱스와 직접 연결되어 있다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "goldman-playing-for-scale-the-future-of-sports-investing",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "Nicole Pullen Ross",
-   "kind": "publication",
-   "title": "규모를 위한 경기: 스포츠 투자의 미래",
-   "title_orig": "Playing for Scale: The Future of Sports Investing",
-   "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges",
-   "outlet": "Goldman Sachs Exchanges",
-   "published_kst": "2026-11-11T14:00:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "밸류에이션",
-    "자금 조달·신용",
-    "투자 회수"
-   ],
-   "summary": "스포츠 투자가 미디어 중계권 수익 증가와 기관 자본 유입으로 빠르게 커지고 있다고 본다. 팀 가치 상승, 여성 스포츠·해외·신생 리그 등 성장 기회와 일반 투자자의 접근성 확대를 긍정적으로 설명한다. 건설비 상승과 고금리 같은 부담은 언급하지만 투자 확대 흐름을 우호적으로 평가한다.",
-   "points": [
-    "글로벌 미디어 중계권 시장이 빠르게 성장해 팀 가치 상승의 핵심 동력이 되고 있다.",
-    "스포츠 분야 사모펀드 거래가 2018년 대비 크게 늘어 기관 자본 유입이 뚜렷하다.",
-    "투자자들은 미국 밖, 여성 스포츠, 신생 리그에서 성장주 투자형 수익을 찾고 있다.",
-    "일반 투자자도 펀드나 상장 구단을 통해 스포츠에 투자할 접근 경로가 넓어지고 있다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기관이 회차 페이지에 낸 공식 대본(PDF) 기준. 화자 이름이 대본에 적혀 있음"
-  },
-  {
-   "id": "chanos-crwv-stock-surges-15-pre-market-as-coreweave-tou",
-   "group": "투자 거장",
-   "org": "Jim Chanos",
-   "person": null,
-   "kind": "report",
-   "title": "CRWV 주가, CoreWeave의 1,330억 달러 수주잔고 발표에 프리마켓 15% 급등 — 그러나 공매도 투자자 Jim Chanos는 낮은 자본수익률 경고: '세전 ROIC 2~3%'",
-   "title_orig": "CRWV stock surges 15% pre-market as CoreWeave touts $133 billion backlog — but short seller Jim Chanos warns of weak returns on capital: '2-3% pre-tax ROIC'",
-   "url": "https://www.msn.com/en-us/news/other/crwv-stock-surges-15-pre-market-as-coreweave-touts-133-billion-backlog-but-short-seller-jim-chanos-warns-of-weak-returns-on-capital-2-3-pre-tax-roic/ar-AA2he0fD",
-   "outlet": "Benzinga on MSN",
-   "published_kst": "2026-11-11T13:13:42+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용"
-   ],
-   "summary": "Chanos는 CoreWeave의 3분기 활성 메가와트당 연환산 매출이 전년 대비 감소했고, 매출 1달러를 내려고 자본 약 4달러를 쓰며 SBC 반영·자산수명 10년 가정 시 세전 ROIC가 2~3%에 그친다고 주장했다. 또한 현금이 빠듯하다며 조만간 추가 증자가 필요할 것이라고 봤다.",
-   "points": [
-    "CoreWeave의 3분기 연환산 평균 활성 메가와트당 매출은 920만 달러로, 전년 동기보다 감소했다.",
-    "CoreWeave는 여전히 매출 1달러를 만들어내는 데 자본 약 4달러를 쓰고 있으며, 주식보상비용을 반영하고 자산 수명을 10년으로 가정하면 사업의 세전 ROIC는 2~3%에 불과하다.",
-    "경영진이 설명한 고객 선수금에 이의를 제기하며 \"현금이 빠듯하다\"고 말했고, 자신이 계산한 당좌비율은 0.4배라고 제시했다.",
-    "자신의 생각으로는 CoreWeave가 곧 또 한 번의 증자를 해야 할 것이다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "khosla-billionaire-venture-capitalist-vinod-khosla-says",
-   "group": "벤처캐피털",
-   "org": "Khosla Ventures",
-   "person": null,
-   "kind": "report",
-   "title": "억만장자 벤처 투자자 Vinod Khosla, \"AI는 주가가 아니라 사용량으로 판단하라\"",
-   "title_orig": "Billionaire venture capitalist Vinod Khosla says judge AI by usage, not stock prices",
-   "url": "https://finance.yahoo.com/markets/article/billionaire-venture-capitalist-vinod-khosla-says-judge-ai-by-usage-not-stock-prices-190230250.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-11T13:00:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "전력·공급 제약",
-    "밸류에이션"
-   ],
-   "summary": "Khosla는 AI가 거품인지는 주가가 아니라 토큰으로 측정하는 실제 사용량으로 판단해야 한다고 주장했다. 닷컴 시기에도 인터넷 트래픽에서는 거품이 어디였는지 알 수 없다고 보았고, 의학 등 응용 분야가 방대하다고 말했다. 또 AI 칩은 향후 몇 년간 공급 부족이 이어질 것으로 내다봤다.",
-   "points": [
-    "중요한 것은 주가가 아니라 실제 사용량이다.",
-    "인터넷 트래픽을 보면 거품이 어디에 있었는지 구분할 수 없다.",
-    "의학 전체가 방대한 응용 분야다.",
-    "향후 몇 년간 실리콘(AI 칩) 부족이 있을 것이다."
    ],
    "judged": {
     "basis": "full_text",

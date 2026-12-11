@@ -33000,7 +33000,7 @@
   "tenday": {
    "source": {
     "name": "메리츠증권 반도체 수출입통계 잠정치(자료: TRASS)",
-    "url": "https://t.me/meritz_research/45267"
+    "url": "https://t.me/meritz_research/45322"
    },
    "items": [
     {
@@ -33032,9 +33032,9 @@
     }
    },
    "latest": {
-    "month": "2026-11",
-    "period": "full",
-    "through": "2026-11-30"
+    "month": "2026-12",
+    "period": "d10",
+    "through": "2026-12-10"
    },
    "periods": [
     {
@@ -34689,6 +34689,75 @@
        "mom": {
         "usd": 5.3,
         "unit_value": -0.2
+       }
+      }
+     }
+    },
+    {
+     "month": "2026-12",
+     "period": "d10",
+     "through": "2026-12-10",
+     "published": "2026-12-11",
+     "url": "https://t.me/meritz_research/45322",
+     "values": {
+      "memory": {
+       "usd": 13051370000,
+       "unit_value": 121727,
+       "yoy": {
+        "usd": 342.9,
+        "unit_value": 316.3
+       },
+       "mom": {
+        "usd": 16.5,
+        "unit_value": 36.3
+       }
+      },
+      "dram": {
+       "usd": 7176010000,
+       "unit_value": 134529,
+       "yoy": {
+        "usd": 486.4,
+        "unit_value": 415.6
+       },
+       "mom": {
+        "usd": 7.7,
+        "unit_value": 43.8
+       }
+      },
+      "nand": {
+       "usd": 1489190000,
+       "unit_value": 115404,
+       "yoy": {
+        "usd": 325.7,
+        "unit_value": 342.1
+       },
+       "mom": {
+        "usd": 65.3,
+        "unit_value": 10.7
+       }
+      },
+      "mcp": {
+       "usd": 4189820000,
+       "unit_value": 120400,
+       "yoy": {
+        "usd": 349.6,
+        "unit_value": 235.9
+       },
+       "mom": {
+        "usd": 32.8,
+        "unit_value": 24.7
+       }
+      },
+      "dram-module": {
+       "usd": 3079920000,
+       "unit_value": 49775,
+       "yoy": {
+        "usd": 303.6,
+        "unit_value": 300.5
+       },
+       "mom": {
+        "usd": -12.5,
+        "unit_value": -5.7
        }
       }
      }
