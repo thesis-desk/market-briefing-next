@@ -11399,29 +11399,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "sixth-street-sixth-street-ceo-warns-ai-race-rife-with-specula",
-   "group": "PE·대체투자",
-   "org": "Sixth Street",
-   "person": null,
-   "kind": "report",
-   "title": "Sixth Street CEO, AI 붐이 '투기적 행태'로 얼룩지고 있다고 경고",
-   "title_orig": "Sixth Street CEO Warns AI Race Rife With ‘Speculative Behaviors’",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-11/sixth-street-ceo-warns-ai-race-rife-with-speculative-behaviors",
-   "outlet": "Bloomberg",
-   "published_kst": "2026-11-11T17:45:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
