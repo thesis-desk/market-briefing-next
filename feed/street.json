@@ -11633,38 +11633,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "theory-who-captures-the-most-margin-in-ai",
-   "group": "벤처캐피털",
-   "org": "Tomasz Tunguz (Theory Ventures)",
-   "person": "Tomasz Tunguz",
-   "kind": "publication",
-   "title": "AI에서 가장 많은 마진을 가져가는 곳은 어디인가?",
-   "title_orig": "Who Captures the Most Margin in AI?",
-   "url": "https://tomtunguz.com/who-captures-the-most-margin-in-ai",
-   "outlet": "Tomasz Tunguz",
-   "published_kst": "2026-11-11T09:00:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "경쟁·해자",
-    "투자 회수",
-    "전력·공급 제약"
-   ],
-   "summary": "AI 가치사슬에서 전력, 데이터센터, 네오클라우드, 추론, 애플리케이션 순으로 총이익 풀을 나눠 보면 애플리케이션 40%, 네오클라우드 28%(감가상각 전)가 크다고 추정한다. 컴퓨트 가격이 오르면 가격 결정력이 시험받고, 각 계층이 이웃 계층을 흡수하며 마진을 확보하는 움직임이 나타난다고 본다.",
-   "points": [
-    "신규 장기 컴퓨트 계약 가격이 CoreWeave의 현재 평균 단가의 두 배를 넘는다.",
-    "컴퓨트 비용을 최종 고객에게 넘기지 못하면 계층들이 고정된 파이를 두고 다투게 된다.",
-    "애플리케이션의 가격 결정력은 고객에게 주는 투자수익률에 따라 달라진다.",
-    "여러 계층을 소유한 통합 사업자는 가격 변동을 흡수할 수 있어 단독 사업자보다 유리하다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
