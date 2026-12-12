@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-12T11:35:35+09:00",
+ "generated_kst": "2026-12-12T14:26:42+09:00",
  "reports": [
+  {
+   "slug": "invest-like-the-best-why-every-gpu-is-wasting-more-than-you",
+   "type": "interview",
+   "title": "Ben·Asher Spector(Flapping Airplanes) 인터뷰 : 메가커널로 GPU 더 짜내기, 그리고 데이터 효율 베팅",
+   "companies": [
+    {
+     "name": "Flapping Airplanes",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-12T14:26:42+09:00",
+   "revised_kst": "2026-12-12T14:26:42+09:00",
+   "revision": 1,
+   "summary": "23명짜리 연구소 공동창업자가 GPU 활용의 낭비와 인간 대비 데이터 효율 격차를 수치로 제시하며 '효율이 수요를 키운다'는 베팅을 설명했다. 컴퓨트 수요에는 장기 낙관이지만 2027년 말~2028년 초 공급 과잉 가능성을 스스로 인정했다. 성능·효율 주장 대부분은 공개 검증 수치가 없는 자체 추정이어서 상장 종목 판단의 근거로는 약하다.",
+   "path": "reports/invest-like-the-best-why-every-gpu-is-wasting-more-than-you.json"
+  },
   {
    "slug": "all-in-anthropic-captures-washington-regulatory-panic-open",
    "type": "interview",
