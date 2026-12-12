@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-12T08:33:33+09:00",
+ "generated_kst": "2026-12-12T09:05:21+09:00",
  "reports": [
+  {
+   "slug": "barclays-tech-2026-anet",
+   "type": "interview",
+   "title": "아리스타 (Barclays Global Technology Conference 2026) : 2027년 38~40% 성장 가이던스, Scale Across·스케일업 이더넷, EOS 보안",
+   "companies": [
+    {
+     "name": "아리스타",
+     "ticker": null
+    }
+   ],
+   "event": "Barclays Global Technology Conference 2026",
+   "event_date": "2026-12-09",
+   "published_kst": "2026-12-12T09:05:21+09:00",
+   "revised_kst": "2026-12-12T09:05:21+09:00",
+   "revision": 1,
+   "summary": "아리스타는 2027년 매출 38~40% 성장과 영업이익률 49%라는 강한 가이던스를 두 분기 PO 가시성과 18~24개월 로드맵 대화로 뒷받침했다. 새 성장 축으로 Scale Across와 스케일업 이더넷을 제시했지만, 스케일업은 2027년에 ‘작동한다는 것을 입증해야 하는’ 단계다. 따라서 2027년 숫자는 기존 사업과 Scale Across가 끌고, 스케일업은 2028년 이후의 선택지로 보는 것이 맞다.",
+   "path": "reports/barclays-tech-2026-anet.json"
+  },
+  {
+   "slug": "decoder-anthropic-ai-structure-noah-feldman-corporate",
+   "type": "interview",
+   "title": "노아 펠드먼 인터뷰 : Anthropic 지배구조(LTBT)의 설계 논리와 상장 이후의 시험대",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "event": "The Verge Decoder 인터뷰(노아 펠드먼)",
+   "event_date": "2026-12-10",
+   "published_kst": "2026-12-12T08:52:29+09:00",
+   "revised_kst": "2026-12-12T08:52:29+09:00",
+   "revision": 1,
+   "summary": "펠드먼이 설계에 참여한 Anthropic의 Long-Term Benefit Trust는 지분이 없는 신탁이 이사회 과반을 뽑게 해 이윤 동기를 견제하는 구조다. 다만 이사의 지분 보유 제한, 창업자 LLC의 내부 의결 규칙, 직원이 신탁을 해체하는 요건 같은 핵심 세부는 이번 대담에서도 확인되지 않았다. 따라서 상장 이후 이 장치가 투자자·정부·창업자의 압력을 버틸지는 아직 판단할 수 없다.",
+   "path": "reports/decoder-anthropic-ai-structure-noah-feldman-corporate.json"
+  },
   {
    "slug": "chanos-jim-chanos-warns-of-more-ai-victims",
    "type": "article",
@@ -13533,7 +13569,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-12T05:33:19+09:00",
+  "updated_kst": "2026-12-12T08:58:47+09:00",
   "path": "street.json"
  },
  "calendar": {
