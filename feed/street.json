@@ -12336,59 +12336,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "fidelity-if-the-ai-trade-is-over-says-fidelity-s-timmer-b",
-   "group": "자산운용",
-   "org": "Fidelity",
-   "person": null,
-   "kind": "report",
-   "title": "'AI 트레이드가 끝났다면,' Fidelity의 Timmer는 말한다 — 그렇다면 암호화폐는?",
-   "title_orig": "'If the AI Trade Is Over,' Says Fidelity's Timmer, but What About Crypto?",
-   "url": "https://cryptonews.net/news/bitcoin/33740170",
-   "outlet": "cryptonews",
-   "published_kst": "2026-11-12T13:00:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": 0
-   },
-   "args": [
-    "쏠림"
-   ],
-   "summary": "Fidelity의 Jurrien Timmer는 AI 트레이드가 끝났을 수 있고, 지금의 강세장이 상승세를 이어가려면 해내야 할 일이 많다고 본다. 균등가중 S&P 500의 흐름은 비교적 건강해 보이지만, 지수가 소수 종목에 쏠린 시장에서는 그것만으로 지수를 계속 끌어올리기에 부족할 수 있다고 말했다.",
-   "points": [
-    "Fidelity의 Jurrien Timmer에 따르면 AI 트레이드가 끝났을 수 있으며, 지금까지 이어진 강세장이 상승 속도를 유지하려면 해내야 할 일이 많다.",
-    "Timmer는 소수 종목에 쏠린(top-heavy) 시장에서는 균등가중 S&P 500이 비교적 건강해 보이더라도 그것만으로는 지수를 계속 끌어올리기에 충분하지 않을 수 있다고 언급했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "imf-imf-monitoring-ai-developments-too-early-to-say",
-   "group": "중앙은행·국제기구",
-   "org": "IMF",
-   "person": null,
-   "kind": "report",
-   "title": "IMF, AI 발전 모니터링 중…AI 재평가가 진행 중인지는 아직 판단하기 이르다",
-   "title_orig": "IMF monitoring AI developments, too early to say if AI reassessment underway",
-   "url": "https://www.charlotteobserver.com/news/business/article318047601.html",
-   "outlet": "Charlotte Observer",
-   "published_kst": "2026-11-12T12:49:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "정책·지정학"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
