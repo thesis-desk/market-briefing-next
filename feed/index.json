@@ -1,7 +1,64 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-12T17:31:50+09:00",
+ "generated_kst": "2026-12-12T17:58:08+09:00",
  "reports": [
+  {
+   "slug": "semianalysis-is-the-us-running-out-of-people-to",
+   "type": "article",
+   "title": "SemiAnalysis : 미국의 데이터센터 인력 부족은 총량이 아니라 배치의 문제다 — 수단을 모두 쓰면 2028년 정점도 지금 임금으로 메울 수 있다",
+   "companies": [
+    {
+     "name": "Sterling Infrastructure",
+     "ticker": null
+    },
+    {
+     "name": "Comfort Systems",
+     "ticker": null
+    },
+    {
+     "name": "EMCOR",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-12T17:51:26+09:00",
+   "revised_kst": "2026-12-12T17:51:26+09:00",
+   "revision": 1,
+   "summary": "SemiAnalysis는 미국 데이터센터 건설 인력 문제를 사람이 모자란 문제가 아니라 사람을 옮기는 문제로 본다. 모듈화·숙소·견습 비율·인력 유지를 함께 쓰면 2028년 정점도 오늘 임금으로 채울 수 있다고 결론 낸다. 다만 이 결론은 표본이 작은 현재 프리미엄(+142%)과 '투입 가능 비율 50%' 가정에 민감하다. 가장 분명한 수혜는 희소 인력을 묶어 파는 전기·기계 시공사다.",
+   "path": "reports/semianalysis-is-the-us-running-out-of-people-to.json"
+  },
+  {
+   "slug": "sixsigma-ai-6",
+   "type": "article",
+   "title": "식스시그마 : 머스크는 구글을 견제할 대항축이 없어 오픈AI를 세웠고, 지금도 의식의 보존을 기준으로 움직인다",
+   "companies": [
+    {
+     "name": "Tesla",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "X",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "event": "태블릿 매거진 대담 God Coded 1화 해설",
+   "published_kst": "2026-12-12T17:44:12+09:00",
+   "revised_kst": "2026-12-12T17:44:12+09:00",
+   "revision": 1,
+   "summary": "영상은 머스크의 대담 발언을 요약해 전하는 해설이다. 오픈AI 설립 동기(구글 견제)와 문명 후퇴 대비론이 머스크 본인 말로 확인되지만, 투자 판단에 쓸 수치·실적 정보는 없다. 전사 품질이 낮아 일부 구간은 신뢰하기 어렵다.",
+   "path": "reports/sixsigma-ai-6.json"
+  },
   {
    "slug": "invest-like-the-best-why-every-gpu-is-wasting-more-than-you",
    "type": "interview",
@@ -13627,7 +13684,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-12T11:35:35+09:00",
+  "updated_kst": "2026-12-12T17:58:08+09:00",
   "path": "street.json"
  },
  "calendar": {

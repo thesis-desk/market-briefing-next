@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-12T11:35:35+09:00",
+ "updated_kst": "2026-12-12T17:58:08+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 1,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 144
+   "items": 150
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 30,
-   "items": 108
+   "items": 112
   },
   "by_group": [
    {
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 11,
+    "ai_tech": 13,
     "ai_tech_orgs": 5,
     "market": 8,
     "market_orgs": 6
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -54,
+    "ai_tech": -53,
     "ai_tech_orgs": 8,
     "market": -31,
     "market_orgs": 7
@@ -119,9 +119,9 @@
    },
    {
     "week": "2026-12-07",
-    "ai_tech": -2,
+    "ai_tech": -1,
     "ai_tech_orgs": 33,
-    "market": -2,
+    "market": -3,
     "market_orgs": 22
    }
   ],
@@ -129,23 +129,23 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 31
+     "n": 33
     },
     {
      "tag": "자금 조달·신용",
-     "n": 29
+     "n": 31
     },
     {
      "tag": "밸류에이션",
-     "n": 24
+     "n": 27
     },
     {
      "tag": "쏠림",
-     "n": 19
+     "n": 20
     },
     {
      "tag": "금리·거시",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "수요·채택",
@@ -153,7 +153,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 8
+     "n": 9
     },
     {
      "tag": "정책·지정학",
@@ -167,7 +167,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 46
     },
     {
      "tag": "투자 회수",
@@ -175,11 +175,11 @@
     },
     {
      "tag": "금리·거시",
-     "n": 21
+     "n": 22
     },
     {
      "tag": "밸류에이션",
-     "n": 19
+     "n": 21
     },
     {
      "tag": "경쟁·해자",
@@ -187,11 +187,11 @@
     },
     {
      "tag": "자금 조달·신용",
-     "n": 16
+     "n": 17
     },
     {
      "tag": "전력·공급 제약",
-     "n": 16
+     "n": 17
     },
     {
      "tag": "정책·지정학",
@@ -199,7 +199,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 9
+     "n": 10
     }
    ]
   },
@@ -231,6 +231,46 @@
     "동일가중 지수는 AI 트레이드 쏠림이 없어 4분기에 시장을 크게 앞섰고, AI 트레이드는 압박을 받고 있다.",
     "연준 의장이 주식시장을 주된 관심사로 보지 않는다고 밝혀 연준 풋이 더 낮은 수준에 있다고 해석한다.",
     "인플레이션 압력이 넓게 남아 있어 연준이 금리를 내리기 어렵다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "chanos-chanos-warns-of-ai-victims-amid-nvidia-fallout-p",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": "Jim Chanos",
+   "kind": "publication",
+   "title": "Chanos, 엔비디아 파장 속 'AI 피해자'와 사모신용의 '청산 시점' 경고 | Bloomberg Money",
+   "title_orig": "Chanos Warns of 'AI-Victims' Amid Nvidia Fallout; Private Credit's 'Reckoning' | Bloomberg Money",
+   "url": "https://www.youtube.com/watch?v=fSsq-BOZ7lk",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-12T09:31:41+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "경쟁·해자",
+    "자금 조달·신용",
+    "밸류에이션"
+   ],
+   "summary": "Chanos는 AI 투자 붐에 대한 시장의 재고가 네오클라우드와 엔비디아 같은 핵심 기업에서 AI 인접 기업과 'AI 피해자'로 번질 것으로 본다. 올해 1조 달러 규모의 AI 설비투자가 수익으로 돌아올지 의문이며, 사모신용의 수익률 주장에도 강한 우려를 나타낸다. 다만 헤지 차원에서 지수는 매수 상태이고, S&P가 어디로 갈지는 모른다고 말한다.",
+   "points": [
+    "AI 수혜를 내세우던 기업 중 상당수가 결국 AI 피해자로 드러날 것이라고 본다.",
+    "막대한 AI 설비투자에 비해 기업이 얻는 수익 개선이 작아 투자 회수가 불확실하다고 지적한다.",
+    "AI 건설 붐의 효과가 걷힐 때 수익성에 미칠 충격이 클 것으로 의심하지만 수치로 제시하지는 못한다.",
+    "선순위 담보부채에 주식 수준의 수익률을 약속하는 사모신용 논리를 경계한다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 수혜를 내세우던 기업 중 상당수가 결국 AI 피해자로 드러날 것이라고 본다.",
+     "orig": "I suspect that as the AI revolution moves on inevitably, we're going to see more and more businesses that are claiming that they're AI adjacent or AI benefited are going to find out to be AI victims."
+    }
    ],
    "judged": {
     "basis": "full_text",
@@ -482,6 +522,30 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "chanos-jim-chanos-warns-ai-infrastructure-spending-may",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": null,
+   "kind": "report",
+   "title": "짐 채노스, AI 인프라 투자 지출이 닷컴 버블을 되풀이할 수 있다고 경고",
+   "title_orig": "Jim Chanos Warns AI Infrastructure Spending May Mirror Dot-Com Bubble",
+   "url": "https://www.kucoin.com/news/flash/jim-chanos-warns-ai-infrastructure-spending-may-mirror-dot-com-bubble",
+   "outlet": "kucoin",
+   "published_kst": "2026-12-12T01:23:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "blackrock-rick-rieder-on-bloomberg-fed-policy-economic-gro",
@@ -807,6 +871,40 @@
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
+   "id": "gundlach-gundlach-unlocked-our-fiscal-nightmare",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "publication",
+   "title": "Gundlach Unlocked: 우리의 재정 악몽",
+   "title_orig": "Gundlach Unlocked: Our Fiscal Nightmare",
+   "url": "https://www.youtube.com/watch?v=PV-4A7ntpiA",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-12-11T11:43:09+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "Gundlach는 재정적자 확대와 인플레이션 재가속, 연준 금리 인상 가능성으로 장기채와 위험자산에 비우호적인 환경이라고 본다. CAPE 38.3의 높은 주식 밸류에이션, 2027년 부도 사이클 시작, AI 관련 하이테크 채권 스프레드 확대를 경고하며 2027년이 더 어려운 해가 될 것으로 전망한다. 반면 모기지채(MBS)와 우량 BB 대출, 원자재, 금은 선호한다.",
+   "points": [
+    "CAPE가 35 이상이면 이후 10년 실질수익률이 플러스였던 적이 없어 현재 주식 밸류에이션이 매우 부담스럽다고 본다.",
+    "AI 및 AI 연관 기업 채권의 스프레드가 시장 전체와 분리되어 크게 벌어지고 있다고 지적한다.",
+    "오라클 채권은 투자등급이지만 시장은 단일 B 마이너스 수준으로 거래하며, 이 스프레드 확대가 계속될 것에 크게 베팅하겠다고 말한다.",
+    "국채·AI 관련 채권·IPO 발행이 몰려 자금이 부족해지면서 하위 등급 회사채와 대출, 국채금리에 압력이 가해진다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
    "id": "kkr-kkr-sees-resilient-global-economy-in-2027-but-wa",
    "group": "PE·대체투자",
    "org": "KKR",
@@ -959,6 +1057,44 @@
    }
   },
   {
+   "id": "pimco-farm-bill-and-ndaa-may-impact-markets-says-pimco",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Libby Cantrill",
+   "kind": "publication",
+   "title": "Pimco의 Libby Cantrill, 농업법안과 NDAA가 시장에 영향을 줄 수 있다",
+   "title_orig": "Farm bill and NDAA may impact markets, says Pimco's Libby Cantrill",
+   "url": "https://www.youtube.com/watch?v=lTL69pPLmAM",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-11T05:53:19+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "금리·거시"
+   ],
+   "summary": "Libby Cantrill은 정부 셧다운은 시장에 곁다리일 뿐이라고 보고, 농업법안의 SNAP 삭감 철회로 적자가 GDP 대비 6%를 웃돌 수 있다고 지적한다. NDAA에 반도체·장비 수출통제 강화가 담길 것으로 본다. 미국 경제가 AI 설비투자와 자산효과에 크게 기대고 있어 이 둘이 약해지면 성장이 둔화할 수 있다고 말한다.",
+   "points": [
+    "미국 경제는 사실상 AI 경제이며 2026년 성장의 상당 부분이 AI 설비투자와 관련돼 있다.",
+    "AI 설비투자와 자산효과가 약해지면 미국 성장이 둔화하고 세수에도 영향을 준다고 본다.",
+    "농업법안이 SNAP 삭감 일부를 되돌리면 지속적인 재정적자가 GDP 대비 6%를 웃돌게 된다.",
+    "NDAA에는 반도체와 반도체 장비에 대한 훨씬 엄격한 수출통제가 포함될 것으로 본다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 설비투자와 자산효과가 약해지면 미국 성장이 둔화하고 세수에도 영향을 준다고 본다.",
+     "orig": "And then if you start pulling on the string in terms of this AI story, both in terms of the CapEx and then also this potential wealth effect decreasing, you're going to have slower growth in the United States."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
    "id": "deutsche-bank-what-happens-to-us-dollar-if-ai-bubble-bursts-3",
    "group": "투자은행",
    "org": "Deutsche Bank",
@@ -1014,6 +1150,38 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "blackrock-jeff-rosenberg-on-bloomberg-tv-s-surveillance-th",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Jeff Rosenberg",
+   "kind": "publication",
+   "title": "Jeff Rosenberg, Bloomberg TV 'Surveillance: The Fed Decides' 출연",
+   "title_orig": "Jeff Rosenberg on Bloomberg TV's \"Surveillance: The Fed Decides\"",
+   "url": "https://www.youtube.com/watch?v=IzxG1Vi9umY",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-11T02:52:26+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "Rosenberg는 FOMC 이후 시장이 매파적 점도표에는 하락하고 의장 기자회견에는 다르게 반응하는 엇갈린 모습을 보였다고 짚는다. 연준 의장이 금융여건을 '타이트하지는 않지만 조여져 왔다'고 본 점과 인플레이션이 악화하지는 않는다고 본 점에 주목한다. 위험자산에 대한 입장은 연준 발표와 기자회견 전후로 크게 달라지지 않았다고 말한다.",
+   "points": [
+    "연준 의장은 금융여건이 타이트하진 않지만 조여져 왔다고 보며 이를 중시했다.",
+    "인플레이션이 악화하고 있지는 않으므로 연준은 조치가 필요하지만 지나치게 공격적일 필요는 없다.",
+    "위험자산에 대한 판단은 연준 회의와 기자회견 이후에도 크게 바뀌지 않았다.",
+    "물가 안정 강조는 채권 쪽에 다소 안도감을 주었다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "goldman-goldman-sachs-2027-outlook-ties-selloff-to-ai-wo",
@@ -1119,6 +1287,73 @@
     "tier": "standard"
    },
    "note": "웹 페이지 본문 기준. 그림 6개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "morgan-stanley-morgan-stanley-sees-many-ways-to-play-ai-through",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "publication",
+   "title": "Morgan Stanley, 실물자산을 통한 다양한 AI 투자 방법을 제시",
+   "title_orig": "Morgan Stanley Sees Many Ways to Play AI Through Real Assets",
+   "url": "https://www.youtube.com/watch?v=1zMmbe8tMOU",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-10T23:59:24+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "밸류에이션"
+   ],
+   "summary": "Morgan Stanley 화자는 AI에 투자하려는 수요가 크지만 데이터센터·전력·밸류에이션 부담을 피하고 싶어 한다고 보며, 실물자산을 통한 AI 투자 방법이 다양하다고 주장한다. 특히 가장 간과된 방법으로 산업용 부동산을 꼽고, 로봇·드론 보관, 전자상거래 가속, 데이터센터 주변 생태계가 임대 수요를 끌어올린다고 설명한다.",
+   "points": [
+    "산업용 부동산이 AI를 활용하는 가장 간과된 실물자산 투자 방법이라고 본다.",
+    "로봇·드론 등 물리적 AI를 보관하는 창고 수요 때문에 실리콘밸리 산업용 임대료가 크게 올랐다고 주장한다.",
+    "AI가 전자상거래를 가속해 산업용 부동산 임대 수요를 늘리고 있다고 본다.",
+    "데이터센터가 들어서면 산업용 토지 공급은 줄고 보관 수요는 늘어난다고 설명한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-blackrock-s-rieder-on-fed-rate-hike-inflation-ai",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Rick Rieder",
+   "kind": "publication",
+   "title": "BlackRock의 Rieder, 연준 금리 인상·인플레이션·AI 설비투자를 말하다",
+   "title_orig": "BlackRock’s Rieder on Fed Rate Hike, Inflation, AI Capex",
+   "url": "https://www.youtube.com/watch?v=Aoy76ytccqA",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-10T23:42:53+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "쏠림",
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "summary": "Rieder는 내년에도 명목 GDP 4% 이상과 상당한 AI 설비투자가 이어질 것으로 보며, 주식은 연 10~15% 수익이 가능하고 반도체 밸류에이션도 합리적이라고 말한다. 다만 엔비디아 보증 약화로 자금 조달이 까다로워졌고 주식·신용 모두 쏠림이 있으며 변동성이 커질 것이라고 본다. 신용에서는 단일 A 등급 약 7.25% 수익률을 선호하고, 금리 인상은 시스템이 감당할 수 있으나 효과는 제한적이라고 본다.",
+   "points": [
+    "AI 설비투자는 예상보다 둔화했지만 내년에도 여전히 상당한 규모로 이어질 것이라고 본다.",
+    "명목 GDP 성장과 부담스럽지 않은 멀티플을 근거로 내년 주식 전망을 긍정적으로 본다.",
+    "주식시장은 소수 종목에 매우 크게 쏠려 있어 포트폴리오 집중도를 크게 고민한다고 말한다.",
+    "엔비디아 보증에 의존하던 차입자에 대해 시장이 이미 담보·단기·매출 확신을 요구하며 자금 조달을 선별하고 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "bofa-bank-of-america-warns-a-5-year-s-p-500-buying-wa",
