@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-12T17:58:08+09:00",
+ "updated_kst": "2026-12-12T20:19:00+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 1,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 150
+   "items": 152
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 30,
-   "items": 112
+   "items": 113
   },
   "by_group": [
    {
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 7,
+    "ai_tech": 6,
     "ai_tech_orgs": 7,
     "market": 18,
     "market_orgs": 7
@@ -129,11 +129,11 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 33
+     "n": 34
     },
     {
      "tag": "자금 조달·신용",
-     "n": 31
+     "n": 32
     },
     {
      "tag": "밸류에이션",
@@ -141,7 +141,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 20
+     "n": 21
     },
     {
      "tag": "금리·거시",
@@ -1393,6 +1393,45 @@
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
+   "id": "goldman-goldman-sachs-jared-cohen-ai-swing-states-hold-l",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Jared Cohen",
+   "kind": "publication",
+   "title": "Goldman Sachs의 Jared Cohen: 'AI 스윙 국가'가 미중 칩 경쟁의 주도권을 쥐고 있다",
+   "title_orig": "Goldman Sachs' Jared Cohen: 'AI swing states' hold leverage over U.S.-China chip race",
+   "url": "https://www.youtube.com/watch?v=ZRy_wT0h1JU",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-10T22:54:13+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "전력·공급 제약",
+    "경쟁·해자"
+   ],
+   "summary": "Jared Cohen은 미국과 중국이 같은 공급망을 공유해 분리가 어렵고, 양국 모두에 필요한 'AI 스윙 국가'가 협상력을 쥔다고 주장한다. 네덜란드·한국·독일 같은 핵심 공정 보유국과 전력·자본을 가진 걸프국이 대표적이라고 본다. 전력 수요 전망도 언급하지만 AI 사이클의 전망은 뚜렷하게 밝히지 않는다.",
+   "points": [
+    "미국과 중국은 같은 공급망과 생태계를 공유하므로 5G처럼 둘로 분리하기 어렵다.",
+    "미국과 중국, 전 세계 기업 모두에 필요한 소수의 'AI 스윙 국가'가 협상력을 가진다.",
+    "골드만삭스 투자리서치는 2030년까지 연간 약 108GW의 전력이 필요하다고 본다.",
+    "공급망을 자국 대륙 안으로 옮기는 데는 시간이 걸리며 병목 지점 보유국의 동의도 필요하다."
+   ],
+   "evidence": [
+    {
+     "ko": "미국과 중국, 전 세계 기업 모두에 필요한 소수의 'AI 스윙 국가'가 협상력을 가진다.",
+     "orig": "THERE'S A SMALLER GROUP OF COUNTRIES, I CALL THEM AI, SWING STATES THAT HAVE LEVERAGE AND ARE NEEDED BY BOTH THE US AND CHINA AND COMPANIES AROUND THE WORLD."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
    "id": "kkr-kkr-says-korea-gains-investment-appeal-on-govern",
    "group": "PE·대체투자",
    "org": "KKR",
@@ -1435,6 +1474,45 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "el-erian-mohamed-el-erian-on-the-fat-tail-in-markets-he-s",
+   "group": "투자 거장",
+   "org": "Mohamed El-Erian",
+   "person": "Mohamed El-Erian",
+   "kind": "publication",
+   "title": "Mohamed El-Erian, 2027년 시장에서 우려하는 '팻테일'을 말하다",
+   "title_orig": "Mohamed El-Erian on the 'fat tail' in markets he's worried about in 2027",
+   "url": "https://www.youtube.com/watch?v=RVuS8KK6om4",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-10T22:00:23+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "엘에리언은 금리 인상 자체는 AI 데이터센터 투자를 크게 막지 않는다고 본다. 다만 순환 금융이 어려워지고 투자 계획이 재검토될 것이며, 내년에는 기술 사고나 금융 중단이라는 팻테일 위험이 있는데 시장은 이를 가격에 반영하지 않았다고 경고한다.",
+   "points": [
+    "금리 상승만으로는 AI 데이터센터 투자가 크게 위축되지 않지만, 위험 평가와 스프레드 문제는 별개로 작용한다.",
+    "순환 금융은 조달이 더 어려워지고 기존 투자 계획도 재검토될 것이며, 이는 금리 수준과 무관하게 일어난다.",
+    "내년의 팻테일 위험은 기술 사고이며, 시장은 이를 가격에 반영하지 않고 있다.",
+    "경제와 시장 모두 AI에 대한 레버리지 노출이 커서, 사고가 나면 거의 모든 시장에 하방 압력이 생긴다."
+   ],
+   "evidence": [
+    {
+     "ko": "경제와 시장 모두 AI에 대한 레버리지 노출이 커서, 사고가 나면 거의 모든 시장에 하방 압력이 생긴다.",
+     "orig": "WE ARE A VERY LEVIED ECONOMY AND A VERY LEVIED MARKET ON AI RIGHT NOW. SO IT WOULD BE CONSEQUENTIAL IF THIS WERE TO HAPPEN."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "a16z-a16z-says-vendor-consolidation-opens-a-lane-for",
