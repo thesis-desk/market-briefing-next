@@ -1,7 +1,49 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-12T09:05:21+09:00",
+ "generated_kst": "2026-12-12T11:35:35+09:00",
  "reports": [
+  {
+   "slug": "all-in-anthropic-captures-washington-regulatory-panic-open",
+   "type": "interview",
+   "title": "All-In Podcast 300회 대담 : Anthropic의 규제 포획 논쟁과 오픈 모델, 연준 인상이 겹친 AI 트레이드",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "SoftBank",
+     "ticker": null
+    }
+   ],
+   "event": "All-In Podcast 300회",
+   "event_date": "2026-12-12",
+   "published_kst": "2026-12-12T11:31:47+09:00",
+   "revised_kst": "2026-12-12T11:31:47+09:00",
+   "revision": 1,
+   "summary": "네 진행자는 두 가지를 주장했다. 오픈 모델이 토큰 점유율을 뒤집은 시점에 Anthropic이 연산량 문턱을 낮춘 규제로 경쟁자를 묶으려 한다는 것, 그리고 규제·데이터센터 모라토리엄·연준 인상·신용 경색이 동시에 AI 트레이드를 누른다는 것이다. 다만 화자 대부분이 이해관계가 있고 Anthropic의 반론은 거의 실리지 않았다. 방향을 읽는 신호로 쓰고, 수치는 원자료로 따로 확인해야 한다.",
+   "path": "reports/all-in-anthropic-captures-washington-regulatory-panic-open.json"
+  },
   {
    "slug": "barclays-tech-2026-anet",
    "type": "interview",
@@ -13569,7 +13611,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-12T08:58:47+09:00",
+  "updated_kst": "2026-12-12T11:35:35+09:00",
   "path": "street.json"
  },
  "calendar": {
