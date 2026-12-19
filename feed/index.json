@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-20T02:25:02+09:00",
+ "generated_kst": "2026-12-20T05:19:28+09:00",
  "reports": [
+  {
+   "slug": "ubs-house-view-daily-relief-rally",
+   "type": "article",
+   "title": "UBS : 2027년 이익 성장을 낙관해도 미국 기술주 쏠림은 줄여야 한다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-20T05:19:28+09:00",
+   "revised_kst": "2026-12-20T05:19:28+09:00",
+   "revision": 1,
+   "summary": "AI 투자 확대는 NVIDIA의 장비 매출에 유리하지만, 장비를 산 기업이 조달비용을 웃도는 수익을 거두는 시점은 다를 수 있다. 2027년 투자 확대가 이어지는 동안에도 2028년 이익 기대가 낮아져 기술주 밸류에이션이 하락할 위험이 있다.",
+   "path": "reports/ubs-house-view-daily-relief-rally.json"
+  },
   {
    "slug": "pimco-ai-s-next-bottleneck-built-but-not-switched-on",
    "type": "article",
