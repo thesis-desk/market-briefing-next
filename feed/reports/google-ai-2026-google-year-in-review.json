@@ -1,0 +1,306 @@
+{
+ "schema": 1,
+ "slug": "google-ai-2026-google-year-in-review",
+ "type": "article",
+ "title": "Google AI 블로그 : Gemini와 TPU를 용도별로 나누고 과학 연구에 여러 에이전트를 투입했다",
+ "summary": "Google이 2026년 TPU 설계를 학습·추론에서 대규모 문맥 처리와 기밀 연산까지 세분화하면서 에이전트의 작업당 원가를 낮출 여지가 커졌다. Google의 AI 사업에는 약한 호재지만, 연구자 1만 명 이상을 대상으로 한 Google Antigravity 시범사업은 최상위 등급을 무료로 제공해 단기 매출 전망을 높일 근거로는 약하다.",
+ "companies": [
+  {
+   "name": "Google",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-19T05:21:50+09:00",
+ "revised_kst": "2026-12-19T05:21:50+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google AI 블로그 — Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+   "date": "2026-12-19",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "Google의 2026년 연구 성과 회고 전문을 읽었다. 개별 연구와 조사 결과는 이 글에 소개된 범위에서 다뤘다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "Google은 AI가 이미 과학적 발견과 일상의 문제 해결을 앞당기고 있다고 본다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "AI가 연구와 의료, 재난 대응에서 실질적인 성과를 내기 시작했으며, 모델의 역량이 발전하는 속도에 맞춰 안전 대책을 강화해야 그 편익을 더 넓힐 수 있다는 주장이다.",
+     "src": 1,
+     "loc": "서문·Climate and crisis prediction, detection, and resilience·Looking ahead"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Google",
+     "text": "우리는 가장 큰 도움을 주는 AI가 가장 앞선 AI라고 믿는다.",
+     "src": 1,
+     "loc": "서문"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "모델과 칩 모두 에이전트가 맡는 작업에 맞춰 세분화했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Gemini 모델마다 맡는 일을 달리해 작업별로 성능·비용·속도·안전성의 균형을 조절할 수 있도록 했다.",
+     "items": [
+      "Gemini Argon, Carbon, Neon은 장시간 자율적으로 수행하는 엔지니어링과 과학 연구, 사이버 방어에 대응한다.",
+      "Hydrogen은 빠르고 효율적인 실행에 초점을 맞췄다.",
+      "새 Gemini Helium은 대량 작업과 하위 에이전트의 병렬 실행, 복잡한 일상 업무에서 높은 지능과 처리 효율을 함께 제공하는 것을 목표로 한다."
+     ],
+     "src": 1,
+     "loc": "Redefining the frontier"
+    },
+    {
+     "kind": "fact_table",
+     "title": "8세대 TPU는 4월에 두 가지 용도로 나뉜 뒤 가을에 두 시스템이 추가됐다",
+     "head": [
+      "시점",
+      "제품",
+      "설계 목적"
+     ],
+     "rows": [
+      [
+       "2026년 4월",
+       "TPU 8t",
+       "학습"
+      ],
+      [
+       "2026년 4월",
+       "TPU 8i",
+       "추론"
+      ],
+      [
+       "2026년 가을",
+       "TPU 8i Max",
+       "대규모 컨텍스트 윈도와 연산 밀도 극대화"
+      ],
+      [
+       "2026년 가을",
+       "TPU 8tx",
+       "보안 및 기밀 컴퓨팅"
+      ]
+     ],
+     "src": 1,
+     "loc": "Designing for AI infrastructure and moonshots"
+    },
+    {
+     "kind": "view",
+     "text": "투자 관점에서 더 중요한 변화는 가을에 나왔다. 학습과 추론을 나눈 뒤에도 긴 문맥을 처리하는 일과 민감한 데이터를 다루는 일에 별도 시스템을 설계했다. Google이 에이전트 수요를 처리량뿐 아니라 문맥 길이와 보안 요건까지 고려해 인프라에 반영하고 있다는 해석에 확신이 높다. 다만 용도별 수요가 충분히 커야 전용 시스템의 효율이 낮은 가동률에 따른 비용을 상쇄한다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "여러 에이전트가 가설을 검토하고 수학적 증명의 빈틈을 찾는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Google Antigravity를 화학과 구조생물학 등 과학 연구에 맞게 확장했다. 학술기관과 함께 /teamwork의 다중 에이전트 시스템을 수학·과학·복합 시스템 엔지니어링의 미해결 문제에 적용했다.",
+      "Gemini 기반의 Cogentic은 여러 에이전트가 연구 수준의 증명을 찾아내고 반례와 취약점을 점검한 뒤 수정하고 형식화한다. 정수론·조합론·게임이론·학습이론에서 수십 년간 이어진 난제를 돌파했다는 평가다.",
+      "Co-Scientist는 새 가설을 만들고 토론하고 개선하는 과정을 반복한다. 항미생물제 내성과 간섬유화 치료 연구 등에 적용했다.",
+      "Empirical Research Assistance(ERA)는 Gemini로 과학 연구용 코드를 작성하고 최적화한다. 역학 예측과 대기 중 CO₂ 농도 지도 작성 등에서 최고 수준의 성과를 냈다는 평가다."
+     ],
+     "src": 1,
+     "loc": "New tools for scientific research"
+    },
+    {
+     "kind": "fact",
+     "text": "Isomorphic Labs의 Drug Design Engine은 이전에 보지 못한 복잡한 분자 상호작용의 구조를 예측하는 정확도가 AlphaFold 3의 두 배를 넘었다는 평가다. 의약품으로 발전할 가능성이 있는 화합물을 찾는 데 걸리는 시간도 수년에서 수일로 단축했다고 소개했다.",
+     "src": 1,
+     "loc": "Scientific advances"
+    },
+    {
+     "kind": "view",
+     "text": "Cogentic과 Co-Scientist의 공통점은 첫 결과를 얻은 뒤 검증과 수정에도 연산을 투입한다는 점이다. Gemini Helium이 하위 에이전트의 병렬 실행을 겨냥한 이유와 맞물린다. 이런 연구 방식이 확산되면 연구자 한 명이 맡기는 과제 수가 그대로여도 과제당 추론 수요가 늘어날 가능성이 있다. 확신은 중간이다. 검증에 필요한 반복 횟수가 모델 개선으로 빠르게 줄어들면 연산 수요의 증가폭도 작아진다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "의료에서는 놓친 암을 찾는 효과와 판독 업무를 줄이는 효과를 따로 측정했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "유방암 검진 연구 두 건의 평가 대상이 다르다",
+     "head": [
+      "연구 규모",
+      "평가 대상",
+      "결과"
+     ],
+     "rows": [
+      [
+       "여성 12만 5,000명",
+       "기존 유방촬영에서 놓친 뒤 다음 정기 검진 전에 진단된 유방암",
+       "AI가 해당 암의 25%를 찾아냈다."
+      ],
+      [
+       "여성 5만 명",
+       "AI를 2차 판독자로 활용할 때 영상의학과 의사의 검진 판독 업무량",
+       "약 40% 줄어들 수 있다는 추정이다."
+      ]
+     ],
+     "note": "첫 번째 연구는 Imperial College London 및 영국 NHS와 진행했다. 두 번째 연구의 업무량 감소율은 추정치다.",
+     "src": 1,
+     "loc": "Health"
+    },
+    {
+     "kind": "fact",
+     "text": "인도·태국·호주의 수백 개 진료소에서 협력기관이 Google의 당뇨망막병증 선별 연구 모델로 시행한 검사는 100만 건을 넘었다. CXR 모델은 결핵 등 폐질환 선별을 위해 흉부 엑스레이 2만 5,000건 이상을 검사하는 데 쓰였다.",
+     "src": 1,
+     "loc": "Health"
+    },
+    {
+     "kind": "fact",
+     "text": "재난 대응에서는 미국 National Hurricane Center가 WeatherNext를 활용해 허리케인 Melissa의 자메이카 상륙을 닷새 앞두고 예측을 개선했다. Earth AI Planetary Prediction Engine은 콩고민주공화국 에볼라 유행에서 새로 나타난 집중 발생 지역의 83%를 짚어내 기존 예측 시스템을 앞섰다는 평가다.",
+     "src": 1,
+     "loc": "Climate and crisis prediction, detection, and resilience"
+    },
+    {
+     "kind": "view",
+     "text": "유방암 연구 두 건을 구분해야 AI 도입의 경제적 효과를 과대평가하지 않는다. 25%는 기존 판독에서 놓친 특정 암 집단을 분모로 삼았고, 40%는 2차 판독을 맡겼을 때의 업무량 절감 추정치다. 실제 의료기관의 비용 절감에 더 직접적으로 연결되는 지표는 후자다. 이 구분에는 확신이 높다. 현장에서 사람이 AI 판독을 다시 검토하는 시간이 길어질수록 예상 절감 효과는 줄어든다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "AI 사용은 널리 퍼졌지만 활용의 깊이는 아직 얕다는 자체 조사도 나왔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "첫 AI & Economy ATLAS는 AI가 널리 보급됐지만 활용의 깊이는 얕고, 업무와 인력을 보완하는 용도뿐 아니라 업무 외 영역에서도 광범위하게 쓰인다고 분석했다. 후속 ATLAS 2.0은 세계적으로 AI 도입을 가장 크게 제약하는 요인으로 인터넷 접근성을 꼽았다.",
+     "src": 1,
+     "loc": "Economy"
+    },
+    {
+     "kind": "fact",
+     "text": "과학자는 다른 직업군보다 AI 사용률이 높았다. AI를 사용하는 과학자들은 주당 평균 8시간을 절약했다고 응답했고, 새로운 연구 질문과 분야를 탐색할 수 있게 됐다고 답했다.",
+     "src": 1,
+     "loc": "Economy"
+    },
+    {
+     "kind": "fact",
+     "text": "100개국이 넘는 지역의 학계·비영리 연구자 1만 명 이상에게 Google Antigravity의 최상위 사용 등급을 무료로 제공하는 시범사업을 시작했다. AlphaGenome Atlas가 인간 유전체에서 가능한 단일 염기 변화 90억 가지의 영향을 예측한 결과도 학술 연구자에게 무상으로 개방했다.",
+     "src": 1,
+     "loc": "New tools for scientific research·Scientific advances"
+    },
+    {
+     "kind": "fact",
+     "text": "Google Quantum AI는 Massachusetts Institute of Technology(MIT)에 온프레미스 양자컴퓨터 이용권을 처음으로 판매했다. 항공 분야에서는 Cathay Pacific과 협력해 비행운 회피 기술의 적용 범위를 아시아태평양으로 넓혔다.",
+     "src": 1,
+     "loc": "Designing for AI infrastructure and moonshots·Climate and crisis prediction, detection, and resilience"
+    },
+    {
+     "kind": "view",
+     "text": "과학자의 높은 사용률과 주당 8시간의 체감 절감 효과는 Google이 연구자를 집중적으로 지원하는 이유를 설명한다. 이미 활용도가 높은 집단을 대상으로 최상위 등급을 개방하면 복잡한 작업에서 제품의 효용을 시험하기 좋다. 이 해석에 대한 확신은 중간이다. 반면 해당 조사 응답자와 무료 시범사업 참여자를 같은 집단으로 간주하거나, 과학자의 시간 절약을 일반 기업 고객에게 그대로 적용하면 시장 규모를 과대평가할 위험이 크다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "개발자에게 개방한 모델과 접근을 제한한 모델이 갈린다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Gemma 4는 고급 추론과 에이전트 작업을 지원하는 공개 모델로 Apache 2.0 라이선스를 적용했다. EmbeddingGemma 2는 텍스트·코드·이미지·오디오를 아우르는 온디바이스 검색을 개발자에게 제공한다.",
+     "src": 1,
+     "loc": "Redefining the frontier"
+    },
+    {
+     "kind": "fact",
+     "text": "사이버 방어용 Gemini Titanium은 Fairwind Beacon을 통해 선별한 협력기관에 순차 제공하고 있다. Fairwind Program은 정부와 기업의 신뢰할 수 있는 보안 담당자가 중요 시스템 방어에 강력한 Gemini 모델을 활용하도록 지원한다.",
+     "src": 1,
+     "loc": "Redefining the frontier·Advancing safety and responsibility"
+    },
+    {
+     "kind": "fact",
+     "text": "Google과 협력사 모델로 만든 이미지·영상·오디오를 판별하는 SynthID Detector를 제공했다. AI로 생성한 단백질에 표시를 넣고 이를 탐지하는 SynthID Bio는 개념증명 단계다. 생물보안과 통제력 상실 등 중대한 위험에 대응하는 Frontier Safety Framework도 계속 갱신했다.",
+     "src": 1,
+     "loc": "Advancing safety and responsibility"
+    },
+    {
+     "kind": "view",
+     "text": "Gemma 4와 Gemini Titanium의 배포 방식 차이는 Google이 개발자 저변 확대와 고위험 기능의 접근 통제를 동시에 추진한다는 구체적인 근거다. 이 방향에 대한 확신은 높다. 다만 개방형 모델이 유료 Gemini의 작업을 상당 부분 대체한다면 개발자 수가 늘어도 Google이 직접 얻는 추론 매출의 증가폭은 작아질 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "제품 전략은 구체적이지만 연구 성과마다 근거의 강도가 다르다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Google과 Alphabet의 연구·기술 책임자들이 공동 집필한 연말 회고다. 2026년에 자사 연구팀이 거둔 성과와 협력기관의 활용 사례, 자체 조사 결과를 골라 소개했다.",
+     "src": 1,
+     "loc": "서문·New tools for scientific research·Health·Economy"
+    },
+    {
+     "kind": "view",
+     "items": [
+      "**제품 전략을 읽는 근거는 강하다.** TPU의 출시 시점과 설계 목적, Gemini의 작업별 역할, 모델별 접근 조건을 함께 대조할 수 있다. Google이 어느 작업에 인프라와 연구 자원을 투입하는지 파악하려는 독자에게 원문을 직접 읽을 가치가 높다.",
+      "**의료 연구는 평가 대상이 구체적이다.** 협력기관과 표본 규모, 측정한 결과가 제시돼 개별 연구를 대조할 출발점이 분명하다. 반면 과학자의 주당 8시간 절약은 응답자의 체감치여서 같은 수준의 생산성 개선이 재현될 것이라는 확신은 낮다.",
+      "**성과 선별에는 글쓴이의 이해관계가 작용한다.** 자사 모델과 인프라를 개발하고 제공하는 경영진이 기술의 유용성과 책임 있는 개발을 함께 설득하는 자리다. 성공 사례가 다양한 분야에 걸쳐 있다는 점은 적용 범위를 뒷받침하지만, 새 연구 과제를 맡겼을 때의 평균 성공률까지 대표한다고 볼 근거는 약하다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "투자자는 에이전트의 작업당 원가와 유료 전환을 따로 봐야 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**Alphabet의 Google AI 인프라 사업에는 약한 호재다. 확신은 중간이다.** 모델과 칩을 함께 설계하는 Google은 과제의 난도와 문맥 길이에 따라 연산 자원을 달리 배치할 여지가 커졌다. 중기 수익성에 중요한 지표는 검증과 재시도를 모두 포함해 과제 하나를 성공적으로 끝내는 데 드는 비용이다. 전용 TPU의 가동률이 낮거나 에이전트 반복 실행량이 효율 개선폭을 넘어서면 원가 측면의 호재는 사라진다."
+    },
+    {
+     "kind": "view",
+     "text": "**Google Antigravity의 단기 매출에는 중립이다. 확신은 높다.** 연구자의 시간 절약은 지불 의사를 기대할 단서지만 무료 최상위 등급의 이용 규모를 매출 추정에 반영하면 수요를 앞당겨 잡게 된다. MIT의 유료 이용권 구매도 양자컴퓨터 거래여서 연구용 에이전트의 매출 근거로 쓰기 어렵다. 시범사업 이후 기관 단위 유료 계약과 갱신이 이어지면 호재로 바꿀 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "**Isomorphic Labs의 신약 후보 탐색 사업에는 중간 강도의 호재다. 확신은 중간이다.** 복잡한 분자 상호작용의 예측 정확도와 후보 탐색 시간이 함께 개선되면 같은 기간에 검토할 수 있는 후보의 범위가 넓어진다. 실험에서 유효성이 확인되는 후보의 비율까지 높아질 때 경제적 가치가 커진다. 후속 실험의 실패율이 높으면 탐색 단계의 시간 단축을 신약 개발 전체의 가치 상승으로 연결하기 어렵다."
+    },
+    {
+     "kind": "view",
+     "text": "**Cathay Pacific의 운항 사업에는 중립이다. 확신은 낮다.** 비행운 회피 기술을 아시아태평양 운항에 활용할 기회가 생겼다. 실제 적용 노선에서 비행운을 줄이면서 추가 연료와 운항 시간 부담도 제한할 수 있다면 약한 호재로 바뀐다. 우회 운항에 따른 비용이 크면 악재가 될 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 인프라 투자 수익률과 외부 조달의 변화다.** TPU별 가동률과 작업당 비용, 추가 투자액, 연구자 시범사업의 유료 전환율은 공개되지 않았다. 이 글을 근거로 Alphabet의 AI 관련 이익 추정치나 밸류에이션 배수를 높이지 않는 판단에 확신이 높다. 자체 TPU 확대가 외부 가속기 구매를 대체하는지, 새로 늘어난 연산 수요를 충당하는지에 따라 경쟁사와 공급사의 손익 방향도 갈린다. 개별 경쟁사·공급사는 조달 물량과 배분을 연결할 단서가 없어 판정할 근거가 없다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-19T05:21:25+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-19T05:21:50+09:00",
+   "result": "통과"
+  },
+  "summary": "재난 대응 성과의 출처에 지진 경보와 허리케인 상륙 예측 사례를 다룬 절을 추가하고, Co-Scientist의 연구 대상을 항미생물제 내성으로 바로잡았다. 두 수정 모두 원문과 일치하며 다른 절의 서술과도 일관된다.",
+  "history": []
+ }
+}

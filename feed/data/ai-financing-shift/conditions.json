@@ -1,0 +1,1130 @@
+{
+ "schema": 1,
+ "bundle": "M1",
+ "title": "금융여건 — 정책금리·금융여건 지수·스프레드와 AI 차입자만의 값",
+ "updated_kst": "2026-12-18T18:26:49+09:00",
+ "measure": null,
+ "notes": [
+  "방향(sides)은 AI 의 해석이다.",
+  "누가 잰 값·한 말인지(당국·회사 자기 보고·시장 추정·보도)는 definition 에, 보도·제안·협상·최대·조건부 같은 단계는 basis 에 밝혔다.",
+  "데스크의 다른 기록(심층 리포트·가격 탭)에서 옮긴 값은 definition 이나 basis 에 그렇다고 적었다."
+ ],
+ "summary": {
+  "records": 34,
+  "with_value": 26,
+  "by_hypothesis": {
+   "H1": {
+    "지지": 21,
+    "반박": 6,
+    "양쪽": 4,
+    "중립": 3
+   },
+   "H3": {
+    "지지": 3,
+    "반박": 0,
+    "양쪽": 2,
+    "중립": 0
+   }
+  }
+ },
+ "records": [
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "hy-oas-2026-12-16",
+   "metric": "미국 하이일드 OAS(ICE BofA)",
+   "value": 389,
+   "unit": "bp",
+   "asof": "2026-12-16",
+   "basis": "ICE BofA US High Yield OAS 종가(FRED BAMLH0A0HYM2)",
+   "definition": "ICE 지수 기반 시장 평균. 이해관계 없음",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED BAMLH0A0HYM2",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "전체 HY 스프레드가 석 달 새 크게 벌어졌으나 389bp 는 역사적 중간 수준이라 '전체는 아직 안 조였다'와 '일부가 더 조였다'를 모두 뒷받침한다.",
+   "note": "2026-09-01 265bp → 12-16 389bp(+124bp). 고점 12-15 391bp."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "ig-oas-2026-12-16",
+   "metric": "미국 투자등급 OAS(ICE BofA)",
+   "value": 103,
+   "unit": "bp",
+   "asof": "2026-12-16",
+   "basis": "ICE BofA US Corporate OAS 종가(FRED BAMLC0A0CM)",
+   "definition": "ICE 지수. 이해관계 없음",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED BAMLC0A0CM",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "IG 전체는 103bp 로 낮은 수준이라 '전체가 조였다'는 약하다. 다만 AI 차입자만 따로 조였다는 괴리 주장과는 양립한다.",
+   "note": "2026-09-01 81bp → 12-16 103bp(+22bp). 연중 고점 부근."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "ccc-oas-2026-12-16",
+   "metric": "미국 CCC 이하 OAS(ICE BofA)",
+   "value": 1370,
+   "unit": "bp",
+   "asof": "2026-12-16",
+   "basis": "ICE BofA CCC & Lower US High Yield OAS 종가(FRED BAMLH0A3HYC, 13.70%)",
+   "definition": "ICE 지수",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED BAMLH0A3HYC",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "최하위 등급이 가장 크게 벌어져 '자본이 약한 곳이 더 조여 있다'는 방향과 맞다. 단 CCC 가 AI 차입자만은 아니다.",
+   "note": "2026-09-01 1049bp → 12-16 1370bp(+321bp). 고점 11-25 1417bp. 같은 기간 IG +22bp, HY +124bp 와 비교."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "nfci-2026-12-11",
+   "metric": "시카고 연은 NFCI(전미 금융여건지수)",
+   "value": -0.433,
+   "unit": "지수(0=평균)",
+   "asof": "2026-12-11",
+   "basis": "Chicago Fed NFCI 주간. 음수는 평균보다 느슨(FRED NFCI)",
+   "definition": "시카고 연은 105개 지표 종합",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED NFCI",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "전체 지수가 여전히 평균보다 느슨해 '전체는 안 조였다'(워시 발언과 일치)이며 이는 괴리의 한쪽이자 '아직 안 조였다'는 반박 근거도 된다.",
+   "note": "석 달 전 2026-09-11 -0.531 → -0.433(+0.098). 11-27 -0.426 이 최근 최고, 이후 소폭 완화."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "ust10y-2026-12-16",
+   "metric": "미 10년물 국채 수익률",
+   "value": 4.9,
+   "unit": "%",
+   "asof": "2026-12-16",
+   "basis": "FRED DGS10 일간",
+   "definition": "재무부 CMT",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED DGS10",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "무위험 금리는 9월 이후 거의 안 올라 전체 금리 부담 가중은 작다. 워시도 '10년물은 거의 평탄'이라 말했다.",
+   "note": "2026-09-01 4.79% → 4.90%(+11bp). 10-05 고점 5.31%."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "mortgage30-2026-12-17",
+   "metric": "미 30년 고정 모기지 금리(프레디맥)",
+   "value": 7.15,
+   "unit": "%",
+   "asof": "2026-12-17",
+   "basis": "FRED MORTGAGE30US 주간",
+   "definition": "프레디맥 PMMS",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED MORTGAGE30US",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
+     "date": "2026-12-17",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "가계 쪽 금리도 올랐으나 고점(7.40) 아래로 내려와, AI 차입자만 조였다는 괴리의 다른 쪽(일반 차입자는 덜 조임)과 맞는다.",
+   "note": "2026-08-27 6.66% → 7.15%(+49bp). 10-08·10-15 고점 7.40%."
+  },
+  {
+   "city": null,
+   "quote": "Economic activity is expanding at a strong pace.",
+   "alt": [],
+   "country": "US",
+   "id": "fomc-dec-hike-2026-12-09",
+   "metric": "12/9 FOMC 정책금리 인상 폭",
+   "value": 25,
+   "unit": "bp",
+   "asof": "2026-12-09",
+   "basis": "목표범위 4.00~4.25% 로 인상, 12-0 만장일치",
+   "definition": "연준 성명",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FOMC statement Dec 9 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "date": "2026-12-09",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "성명은 경제를 강하다고 보고 금융여건·AI 차입을 따로 언급하지 않아 당국 말이 AI 차입자 사정을 반영하지 않는다는 쪽에 가깝다.",
+   "note": "WebFetch 요약으로 확인(전문 인용 제한). 성명 전문은 raw 에 요약만 저장."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "sep-median-2027-ffr",
+   "metric": "점도표(SEP) 2027년말 정책금리 중앙값",
+   "value": 4.6,
+   "unit": "%",
+   "asof": "2026-12-09",
+   "basis": "SEP 중앙값, 목표범위 중간값",
+   "definition": "FOMC 참가자 전망",
+   "sources": [
+    {
+     "n": 1,
+     "title": "SEP table Dec 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+     "date": "2026-12-09",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "추가 인상(약 2회)을 그려 정책 방향은 더 조이는 쪽이라 AI 차입자의 차입 비용 부담이 더 커질 여지를 뜻한다.",
+   "note": "2026말 4.1, 2027말 4.6, 2028말 4.1, 장기 3.4. 2027 GDP 2.5%, 실업 4.2%, PCE 2.4%."
+  },
+  {
+   "city": null,
+   "quote": "be hard-pressed to characterize overall financial conditions as tight",
+   "alt": [],
+   "country": "US",
+   "id": "warsh-overall-not-tight",
+   "metric": "워시 의장: 전체 금융여건이 타이트한지에 대한 평가",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-09",
+   "basis": "기자회견 모두발언",
+   "definition": "연준 의장 발언. 인상 기조를 정당화하는 이해관계",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Chairman Warsh press conference Dec 9 2026 (PDF)",
+     "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "당국이 '일부 기업·부문은 크게 조였으나 전체는 타이트하지 않다'고 직접 말해 전체와 일부의 괴리를 인정한다.",
+   "note": "'financial conditions are tighter ... tightening has been substantial for some firms and some sectors' 도 같은 대목."
+  },
+  {
+   "city": null,
+   "quote": "Spreads on the lowest-rated corporate bonds have increased rather considerably",
+   "alt": [],
+   "country": "US",
+   "id": "warsh-lowest-rated-spreads",
+   "metric": "워시 의장: 최저등급 회사채 스프레드",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-09",
+   "basis": "기자회견 모두발언",
+   "definition": "연준 의장 발언",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Chairman Warsh press conference Dec 9 2026 (PDF)",
+     "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "9월 이후 10년물은 평탄한데 최저등급 스프레드만 크게 올랐다고 당국이 인정, 약한 차입자에게 집중된 긴축이라는 주장과 맞는다.",
+   "note": "같은 대목에서 달러는 9월 이후 무역가중 거의 5% 상승, 모기지·소비자 금리는 '조금' 올랐다고 말함."
+  },
+  {
+   "city": null,
+   "quote": "We're seeing pretty tight conditions for some small subset of the sector. Pretty good conditions for the rest.",
+   "alt": [],
+   "country": "US",
+   "id": "warsh-data-centers-subset",
+   "metric": "워시 의장: 데이터센터 부문 금융여건",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-09",
+   "basis": "질의응답 답변",
+   "definition": "연준 의장 발언",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Chairman Warsh press conference Dec 9 2026 (PDF)",
+     "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "일부는 매우 조였다는 점은 지지, 그러나 '작은 일부'이고 나머지는 좋다고 해 '훨씬 조여 있다'의 범위는 좁다는 반박 근거.",
+   "note": "질문은 주택시장 관련 답변 중 나옴. 주택은 데이터센터보다 더 고전한다고 덧붙임."
+  },
+  {
+   "city": null,
+   "quote": "tightened by around 100 basis points in 2026",
+   "alt": [],
+   "country": "US",
+   "id": "goldman-fci-2026",
+   "metric": "골드만삭스 금융여건지수(FCI) 올해 긴축 폭",
+   "value": 100,
+   "unit": "bp",
+   "asof": "2026-11-23",
+   "basis": "골드만 FCI 연초 이후 변화, 대부분 9월 초 이후(2차 보도)",
+   "definition": "골드만삭스 이코노미스트 추정. 보도는 primexbt(2차)",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Goldman: Tighter Financial Conditions Could Drag on 2027 Growth and Fed Hikes",
+     "url": "https://primexbt.com/news/goldman-tighter-financial-conditions-could-drag-on-2027-growth-and-fed-hikes/",
+     "date": "2026-11-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "low",
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "민간 FCI 는 주가 하락·달러·금리를 담아 크게 조였다고 보여 NFCI·당국의 '타이트하지 않다'와 어긋나며, 전체 지수 자체가 조였다는 쪽의 증거다.",
+   "note": "지난 한 주에만 약 40bp. 2027 성장 0.5%p 하방 요인. NFCI(-0.43, 느슨)와 지수끼리 어긋남."
+  },
+  {
+   "city": null,
+   "quote": "Credit markets have differentiated among AI borrowers rather than broadly repricing the sector.",
+   "alt": [],
+   "country": "ZZ",
+   "id": "bis-cds-hyperscaler-36bp",
+   "metric": "BIS: 하이퍼스케일러 5년 CDS 중앙값 변화(6/1~10/21)",
+   "value": 36,
+   "unit": "bp",
+   "asof": "2026-10-21",
+   "basis": "BIS Box B, 달러 선순위 5년 CDS 중앙값 상승 폭",
+   "definition": "국제결제은행. 정책기구로 이해관계 낮음",
+   "sources": [
+    {
+     "n": 1,
+     "title": "BIS Quarterly Review Dec 2026: Rising financing costs bite into markets",
+     "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
+     "date": "2026-12-07",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "investingLive on BIS",
+     "url": "https://investinglive.com/stocks/bis-says-ai-selloff-is-orderly-as-weaker-firms-default-costs-jump-64bp/",
+     "date": "2026-12-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "AI 차입자는 CDS 가 비-AI(+3~8bp)보다 훨씬 오르고 시장이 AI 차입자를 가려 가격한다는 BIS 의 직접 서술이다.",
+   "note": "다른 AI 기업(주로 반도체)은 +64bp, 비AI 테크 +8bp, 기타 기업 +3bp. 최고조 때 한 AI 기업은 +600bp 이상. BIS 는 '질서 있는 조정'이라 평가."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "ZZ",
+   "id": "bis-cds-other-ai-64bp",
+   "metric": "BIS: 기타 AI 기업(주로 반도체) 5년 CDS 중앙값 변화",
+   "value": 64,
+   "unit": "bp",
+   "asof": "2026-10-21",
+   "basis": "BIS Box B 중앙값 상승 폭(6/1~10/21)",
+   "definition": "국제결제은행",
+   "sources": [
+    {
+     "n": 1,
+     "title": "BIS Quarterly Review Dec 2026: Rising financing costs bite into markets",
+     "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
+     "date": "2026-12-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "비AI 기업 +3bp 대비 AI 기업이 훨씬 크게 올라 괴리를 수치로 보여 준다.",
+   "note": "하이퍼스케일러 +36bp 보다 큼."
+  },
+  {
+   "city": null,
+   "quote": "Investment grade spreads surpassed the peaks reached at the beginning of the Iran conflict",
+   "alt": [],
+   "country": "ZZ",
+   "id": "bis-ig-spread-peak",
+   "metric": "BIS: 투자등급 스프레드가 이란 분쟁 초 고점을 넘음",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11-27",
+   "basis": "BIS 분기 보고서 검토기간(9/4~11/27) 서술",
+   "definition": "국제결제은행",
+   "sources": [
+    {
+     "n": 1,
+     "title": "BIS Quarterly Review Dec 2026: Rising financing costs bite into markets",
+     "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
+     "date": "2026-12-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "conf": "med",
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "AI 만이 아니라 IG 전반의 스프레드도 이전 고점을 넘었다는 서술로, 괴리가 아니라 광범위한 긴축을 시사한다. 단 FRED IG 는 103bp 로 낮음.",
+   "note": "BIS 의 이란 분쟁 초 고점 수치는 본문에 없음(미확인). 같은 기간 미 10년 +15bp, S&P500 -5%, 나스닥100 -10%."
+  },
+  {
+   "city": null,
+   "quote": "a snapshot, not an all-clear",
+   "alt": [],
+   "country": "ZZ",
+   "id": "ai-bond-sales-h1-2026",
+   "metric": "AI 기업 채권 발행(2026 상반기, BIS 연구 인용)",
+   "value": 300,
+   "unit": "십억달러",
+   "asof": "2026-06",
+   "basis": "BIS 4일 연구를 인용한 2차 보도. 2024 상반기 50십억달러 미만",
+   "definition": "BIS 연구, 보도는 investingLive",
+   "sources": [
+    {
+     "n": 1,
+     "title": "investingLive on BIS",
+     "url": "https://investinglive.com/stocks/bis-says-ai-selloff-is-orderly-as-weaker-firms-default-costs-jump-64bp/",
+     "date": "2026-12-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "low",
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "물량이 급증했다는 사실로, 조임의 원인 후보(공급 소화)와 조임의 대상 규모를 알려 줄 뿐 방향은 중립.",
+   "note": "BIS 는 2026~2030 대형 AI 기업 채권 발행 1.2~2.1조달러를 전망. 원 BIS 연구(Bulletin)는 열지 않음."
+  },
+  {
+   "city": null,
+   "quote": "decoupled from the rest of the investment grade index",
+   "alt": [],
+   "country": "ZZ",
+   "id": "jpm-ai-debt-ytd",
+   "metric": "올해 AI 관련 부채 발행액(JPM 자산운용)",
+   "value": 600,
+   "unit": "십억달러",
+   "asof": "2026-11-12",
+   "basis": "JPM 'nearly USD 600 billion' 올해 누계(2025 는 226십억달러), 발행 자료 11/12 기준",
+   "definition": "JPM 자산운용 리서치",
+   "sources": [
+    {
+     "n": 1,
+     "title": "JPM AM: The AI build-out is repricing credit",
+     "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/portfolio-insights/research-report/the-ai-build-out-is-repricing-credit-what-comes-next/",
+     "date": "2026-11-24",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "하이퍼스케일러 스프레드가 IG 지수에서 '분리'됐다고 해 전체 대비 AI 차입자만 따로 벌어졌다는 괴리를 직접 말한다.",
+   "note": "작년 대비 약 2.7배. 스프레드 수치·2027 공급 추정은 본문에 없음(차트만)."
+  },
+  {
+   "city": null,
+   "quote": "largely gone quiet on that front.",
+   "alt": [],
+   "country": "US",
+   "id": "hyperscaler-issuance-quiet",
+   "metric": "하이퍼스케일러 채권 발행 동향(최근 한 달, Fortune)",
+   "value": 13,
+   "unit": "십억달러",
+   "asof": "2026-12-12",
+   "basis": "12월 초 아마존 전환사채 130억달러가 최근 한 달 하이퍼스케일러 채권 거래의 유일 건",
+   "definition": "Fortune 기자 보도(WSJ 원문 아님)",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Fortune: AI debt boom, hyperscaler bonds and stock offerings",
+     "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing",
+     "date": "2026-12-12",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "발행 중단과 주식(메타 950억달러, 코어위브 30억달러) 전환은 채권시장이 닫혔다는 신호로 AI 차입자 조건이 나쁘다는 쪽.",
+   "note": "11월 초중순에는 MS·오라클·알파벳·메타가 발행했으므로 '한 달 사실상 중단'은 11월 중순 이후 기준. 완전 중단은 아님."
+  },
+  {
+   "city": null,
+   "quote": "priced 29% odds of that happening in the next five years",
+   "alt": [],
+   "country": "US",
+   "id": "oracle-default-odds-29",
+   "metric": "오라클 5년 내 부도 확률 시장 내재(Fortune)",
+   "value": 29,
+   "unit": "%",
+   "asof": "2026-12-12",
+   "basis": "투자자가 가격에 반영한 5년 부도확률(상품명 미표기, 통상 CDS 기반)",
+   "definition": "Fortune 인용. 산출 기관 미표기",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Fortune Dec 12 2026",
+     "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing",
+     "date": "2026-12-12",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "오라클은 투자등급(BBB-)인데 시장은 29% 부도를 가격에 넣어 등급 대비 크게 조인 차입 조건을 보여 준다.",
+   "note": "1년 전 10% 미만. CDS 확률 환산은 회수율 가정에 민감."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [
+    {
+     "value": 203,
+     "basis": "2026-07 Bloomberg 인용 5년 CDS 기록(aiweekly), 데이터 제공처 다름",
+     "url": "https://aiweekly.co/alerts/oracle-nvidia-alphabet-spacex-cds-hit-records-on-ai-debt"
+    }
+   ],
+   "country": "US",
+   "id": "oracle-cds-2026-12-04",
+   "metric": "오라클 5년 CDS(Markit)",
+   "value": 384.87,
+   "unit": "bp",
+   "asof": "2026-12-04",
+   "basis": "Markit 5년 CDS 종가 기록치(검색 요약)",
+   "definition": "Markit, 보도 2차",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Oracle five-year CDS record 384.87 bps (kotakneo, primexbt, roic)",
+     "url": "https://www.kotakneo.com/news/global-markets/oracles-five-year-cds-widens-to-a-record-high-of-384-87-bps-as-2031-bond-yield-hits-8-47-percent-on-openai-concerns/",
+     "date": "2026-12-04",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "투자등급 기업의 CDS 가 기록 수준이라 AI 차입자 조건이 전체와 따로 조였음을 보여 준다.",
+   "note": "이전 기록 11-25 356, 11-30 371. 2031년물 수익률 8.47%(Tradeweb). 7월 203bp(Bloomberg)와는 출처가 달라 직접 비교 불가. 페이지는 403 으로 못 열어 검색 요약만 사용. 같은 기사 제목에 2031년 만기 채권 수익률 8.47%가 함께 나온다. 기사 페이지를 직접 받아 제목·머리 문단의 값을 확인했다."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "oracle-new-issue-spread-2026-11",
+   "metric": "오라클 11/2 신규 발행 100억달러 가산금리 범위",
+   "value": 335,
+   "unit": "bp",
+   "asof": "2026-11-02",
+   "basis": "국채 대비 가산금리 최고 트랑슈(240~335bp), 2월 발행 대비 145~175bp 확대(2차 분석)",
+   "definition": "fourweekmba 블로그의 SEC 서류 해석. 2차",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Oracle prices $10B of bonds at spreads up to 175bp over Feb",
+     "url": "https://fourweekmba.com/ai-oracle-prices-10b-of-bonds-at-spreads-up-to-175bp-over-feb/",
+     "date": "2026-11-02",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "low",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "같은 회사의 발행 조건이 석 달 새 크게 비싸져 개별 AI 차입자 조건이 따로 조였음을 보여 준다.",
+   "note": "등급 BBB-. 페이지 403 으로 못 열었고 SEC 서류 원문 미확인."
+  },
+  {
+   "city": null,
+   "quote": "causing yields on the debt to top 15%",
+   "alt": [],
+   "country": "US",
+   "id": "coreweave-bond-yield-15",
+   "metric": "코어위브 채권 수익률(10월 중순 급락 뒤)",
+   "value": 15,
+   "unit": "% 이상",
+   "asof": "2026-10-15",
+   "basis": "'수익률 15% 상회'(Semafor)",
+   "definition": "Semafor 보도",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Semafor: The cost of insuring against AI company defaults spikes",
+     "url": "https://www.semafor.com/article/10/15/2026/the-cost-of-insuring-against-ai-company-defaults-spikes",
+     "date": "2026-10-15",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "신용도 낮은 네오클라우드의 차입비용이 15% 를 넘어 일반 시장 수준(HY OAS 389bp)과 크게 벌어져 있다.",
+   "note": "CDS 는 보증 100만달러당 약 10만달러(1년 전 4만달러 미만). 이후 11월 말 17.9%, 10월 중순 16% 초과 등 보도가 엇갈림(검색 요약). 12월 값은 못 찾음."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [
+    {
+     "value": 368,
+     "basis": "한 제공처 5년 CDS",
+     "url": "https://letsdatascience.com/news/coreweave-shares-and-bonds-slide-as-debt-fears-grip-ai-build-b082a38e"
+    },
+    {
+     "value": 1314,
+     "basis": "11월 기사 인용, 내재 부도확률 68%",
+     "url": "https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026"
+    }
+   ],
+   "country": "US",
+   "id": "coreweave-cds-conflict",
+   "metric": "코어위브 5년 CDS(보도 값이 엇갈림)",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11",
+   "basis": "제공처별로 368bp 에서 1,000bp 초과, 1,314bp(68% 내재 부도확률) 등",
+   "definition": "2차 보도 여럿",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CoreWeave CDS coverage (roic, letsdatascience, cryptobriefing)",
+     "url": "https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026",
+     "date": "2026-11-25",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [],
+   "conf": "low",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "값은 불확실하나 모든 보도가 부도 보험료가 매우 높다는 방향이라 AI 네오클라우드의 조건이 극단적으로 나쁨을 가리킨다.",
+   "note": "WSJ 의 '64%' 는 찾지 못함. 원문 페이지는 403/미개방이라 단일 값으로 쓰지 않음."
+  },
+  {
+   "city": null,
+   "quote": "Senior tranches of data center CMBS widened by 21 to 24 basis points in the week ended Oct. 23",
+   "alt": [],
+   "country": "US",
+   "id": "dc-cmbs-aaa-spread",
+   "metric": "데이터센터 CMBS AAA 고정금리 스프레드(Trepp)",
+   "value": 182,
+   "unit": "bp",
+   "asof": "2026-10-23",
+   "basis": "국채 대비 스프레드, 연초 대비 +60bp, 비(非)데이터센터 SASB 는 +1bp",
+   "definition": "Trepp 데이터, CRE Daily 보도",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CRE Daily: Data Center CMBS AAA Bonds Widen 60 bps Since Year-End",
+     "url": "https://www.credaily.com/?p=224676",
+     "date": "2026-10-28",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "같은 구조의 다른 SASB 는 거의 안 움직이는데 데이터센터 AAA 만 60bp 벌어져 AI 인프라만의 긴축을 보여 준다.",
+   "note": "6월 말 128bp → 10-16 161bp → 10-23 182bp. 대출은 모두 정상(연체 없음). 12월 값은 못 찾음."
+  },
+  {
+   "city": null,
+   "quote": null,
+   "alt": [],
+   "country": "US",
+   "id": "dc-high-yield-double-digit",
+   "metric": "수익률 10% 이상인 하이일드 데이터센터 거래 수(Bloomberg 집계)",
+   "value": 18,
+   "unit": "건",
+   "asof": "2026-10-28",
+   "basis": "Bloomberg 집계 '최소 18건', 볼타 인프라 50억달러 대출 11% 초과",
+   "definition": "Bloomberg 보도를 CRE Daily 가 전함",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CRE Daily: AI Data Center Debt Yields Hit Double Digits",
+     "url": "https://www.credaily.com/?p=224674",
+     "date": "2026-10-28",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "네오클라우드·개발사 대출이 두 자릿수 수익률로 팔려 조건이 일반 기업과 따로 조였음을 보여 준다.",
+   "note": "최상위 등급 데이터센터 채권 수익률은 연초 5% 미만 → 약 7%(모건스탠리). 인용문은 요약이라 quote 없음."
+  },
+  {
+   "city": null,
+   "quote": "Despite higher bond yields, credit spreads remain near multidecade lows; capital availability is a more pressing issue for AI investment than borrowing costs.",
+   "alt": [],
+   "country": "US",
+   "id": "morgan-stanley-credit-share",
+   "metric": "모건스탠리: 2026~28 하이퍼스케일러 지출 중 신용시장 조달 비중",
+   "value": 3.8,
+   "unit": "조달러(지출 전망)",
+   "asof": "2026-11-17",
+   "basis": "지출 3.8조달러의 절반 이상을 신용시장이 댈 전망(검색 요약, 비중 값 아님)",
+   "definition": "모건스탠리 크레딧 전략가 전망",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Morgan Stanley: How Credit Markets Are Financing AI Infrastructure",
+     "url": "https://www.morganstanley.com/insights/articles/credit-markets-financing-ai-infrastructure",
+     "date": "2026-11-17",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "반박",
+    "H3": "양쪽"
+   },
+   "side_basis": "11월 중순 시점의 모건스탠리는 스프레드가 수십 년 내 최저 부근이고 문제는 금리가 아니라 자본의 양이라고 봤다 — 조였다는 판단에 반대되는 값이다. 다만 지출의 절반 넘게를 신용시장이 대야 한다는 전망 자체가 자기 돈으로만 짓는 구조가 아님을 뜻한다.",
+   "note": "미국 IG 발행 9월까지 2.2조달러(+약 25%). 페이지는 시간 초과로 못 열었음."
+  },
+  {
+   "city": null,
+   "quote": "basically unchanged,",
+   "alt": [],
+   "country": "US",
+   "id": "sloos-2026-10-ci",
+   "metric": "연준 SLOOS(2026-10): 대출기관의 대기업·중견 C&I 대출 기준",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-10",
+   "basis": "대기업·중견 기준 '대체로 불변'(순비율 0~5%), 소기업 강화, 수요 약화",
+   "definition": "연준이 은행 대출담당자에게 묻는 설문",
+   "sources": [
+    {
+     "n": 1,
+     "title": "SLOOS October 2026",
+     "url": "https://www.federalreserve.gov/data/sloos/sloos-202610.htm",
+     "date": "2026-11-02",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "conf": "med",
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "은행은 대기업 기준을 안 조여 '전체는 안 조임'이나, 비은행(NDFI·사모펀드 포함) 대출 기준은 모든 유형에서 조여 AI 사모신용 쪽 긴축을 시사한다.",
+   "note": "데이터센터·AI 특별문항은 없음. 순비율 표는 못 읽어 수치 없음. 발표일은 설문 11월 초로 추정(미확인)."
+  },
+  {
+   "id": "neocloud-unsecured-yield-7-to-15",
+   "country": "US",
+   "city": null,
+   "metric": "네오클라우드 무담보 채권 수익률 — 1년 전 7% → 지금 15%",
+   "value": 15,
+   "unit": "%",
+   "asof": "2026-11-25",
+   "basis": "크레딧 투자자의 발언(자동 자막에서 옮긴 어림값). 칩 담보 대출의 금리가 아니라 대출이 덮지 못하는 자기자본 몫(약 20%)을 메우는 무담보 조달의 비용이다. 어느 발행을 가리키는지는 특정되지 않았다",
+   "definition": "Diameter Capital 쪽 발언이다. 이 시장에 이해관계가 있는 크레딧 투자자다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — Diameter·Oaktree 대담(TomorrowX Summit 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/tomorrowx-2026-who-pays-for-the-ai-build-out-diameter-and/",
+     "date": "2026-11-25",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Who Pays for the AI Build-Out? Diameter and Oaktree (TomorrowX Summit 2026, 영상)",
+     "url": "https://www.youtube.com/watch?v=YncbdhUL4cQ",
+     "date": "2026-11-25",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "같은 1년 동안 전체 하이일드 스프레드의 움직임보다 훨씬 큰 폭이다 — AI 인프라 차입자의 무담보 조달만 값이 두 배가 됐다.",
+   "note": "코어위브 무담보채는 11월 하순 15%대에 거래된다고 다른 대담에서도 언급됐다. 네오클라우드는 이 층을 고객 선불로 바꾸고 있다.",
+   "detail": {
+    "year_ago_pct": 7
+   }
+  },
+  {
+   "id": "coreweave-2031-bond-yield-18pct",
+   "country": "US",
+   "city": null,
+   "metric": "CoreWeave 2031 무담보 사채 요구 수익률(2026년 11월 말)",
+   "value": 18,
+   "unit": "%",
+   "asof": "2026-11",
+   "basis": "시장 거래 수익률(투자자 요구). 같은 글은 Meta 보증 대출 금리의 두 배 이상이라고 비교.",
+   "definition": "stockanalysis.com 편집부의 서술(원천 미표기). 가격 데이터 직접 확인은 못 함.",
+   "quote": "In late November, investors demanded about an 18% yield on its 2031 bond, more than twice the rate on a Meta-backed loan it was lining up.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CoreWeave raises $3B from Jane Street in stock and warrants (stockanalysis.com)",
+     "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/",
+     "date": "2026-12-07",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H1": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "무담보 차입자와 하이퍼스케일러 보증 차입자 사이 금리 격차가 매우 크다.",
+   "note": "조달 방식에 따라 갈린다: Meta 보증 대출은 낮고 무담보 사채는 18%. SemiAnalysis(7/6)는 2026년 중반 무담보 5년물을 약 10%로 적어, 5개월 새 약 8%p 벌어진 셈이나 두 출처의 정의가 달라 단순 비교는 금물."
+  },
+  {
+   "id": "ecb-hyperscaler-spread-vs-same-rating",
+   "country": "ZZ",
+   "city": null,
+   "metric": "하이퍼스케일러 채권 스프레드 — 같은 등급 미국 회사채 대비",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11",
+   "basis": "ECB 금융안정보고서 박스의 서술(그림 B 의 c, 2024-01~2026-11). 괴리의 bp 값은 그림에만 있고 본문에는 없다",
+   "definition": "ECB 직원의 분석이다(블룸버그 자료).",
+   "quote": "As issuance has increased, credit spreads on hyperscaler debt have widened relative to similarly rated corporate issuers, particularly at longer maturities",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ECB Financial Stability Review, November 2026 — Box: The debt financing of AI and its implications for financial stability",
+     "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_03~4fd1449eaa.en.html",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "같은 등급 회사채와 견줘 하이퍼스케일러만 스프레드가 벌어졌다 — 전체 지수로는 보이지 않는, AI 차입자에게만 붙는 가산금리다.",
+   "note": "ECB 는 이것이 신용평가사의 위험 평가를 시장이 너무 너그럽다고 본다는 신호일 수 있다고 적었다. JPM 자산운용도 하이퍼스케일러 스프레드가 투자등급 지수에서 떨어져 나왔다고 봤다(jpm-ai-debt-ytd)."
+  },
+  {
+   "id": "coreweave-cds-implied-default-64-wsj-relay",
+   "country": "US",
+   "city": null,
+   "metric": "CoreWeave CDS 가 시사하는 5년 내 부도 확률",
+   "value": 64,
+   "unit": "%",
+   "asof": "2026-12-11",
+   "basis": "보도 단계. LSEG 자료를 인용한 WSJ 보도의 전언. 회수율 가정은 알 수 없다",
+   "definition": "시장 가격에서 역산한 추정이지 사건이 아니다. WSJ 보도를 국내 텔레그램 채널이 옮긴 글이다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "WSJ 보도를 옮긴 텔레그램 채널 글(원문 미확인)",
+     "url": "https://t.me/fundeasy_choi/8946",
+     "date": "2026-12-11",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 68,
+     "basis": "CDS 1,314bp 에서 역산했다는 2차 보도(원문 미확인)",
+     "url": "https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026"
+    }
+   ],
+   "conf": "low",
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "같은 날 전체 하이일드 스프레드는 3%대 후반이다 — 한 차입자에게 매겨진 값이 지수와 한 자릿수 배 차이가 난다.",
+   "note": "다른 2차 출처에는 68%(CDS 1,314bp)라는 값이 있다. CDS 수준은 제공처마다 크게 달라 값을 하나로 고르지 않았다(coreweave-cds-conflict). 같은 보도의 오라클 약 29%는 Fortune 원문으로 확인했다(oracle-default-odds-29)."
+  },
+  {
+   "id": "waxman-chips-in-warehouses-200bn",
+   "country": "US",
+   "city": null,
+   "metric": "데이터센터 준공을 기다리며 창고에 있는 칩의 규모 — Sixth Street 자체 추정",
+   "value": 200,
+   "unit": "십억달러(추정)",
+   "asof": "2026-12-15",
+   "basis": "한 운용사의 자체 추정. 산출 방법과 기준일은 공개되지 않았다. 독립된 집계로 확인된 값이 아니다",
+   "definition": "Sixth Street 공동 창업자 겸 CEO Alan Waxman 의 a16z 팟캐스트 발언이다. 이 회사는 데이터센터·칩 채권은 사지 않고 데이터센터 지분(EdgeConneX)을 들고 있어 이해관계가 있다.",
+   "quote": "Right now, by our estimate, there’s about $200 billion of chips sitting in warehouses.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "StreetSignal — Alan Waxman of Sixth Street on the AI (a16z 팟캐스트 발언 정리)",
+     "url": "https://streetsignal.substack.com/p/alan-waxman-of-sixth-street-on-the",
+     "date": "2026-12-15",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "The Inference — Sixth Street's Alan Waxman estimates $200 billion of chips are sitting in warehouses waiting for data centers",
+     "url": "https://theinference.org/article/sixth-street-s-waxman-200-billion-of-ai-chips-are-sitting-in-warehouses",
+     "date": "2026-12-15",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H1": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "전력이 늦어 칩이 놓일 건물이 없고, 건설 대출을 투자등급 채권으로 갈아타는 길이 막혔다는 주장이다 — AI 인프라 차입자에게만 조인 금융여건(H1), 중견 개발사가 먼저 밀려난다는 전망(H3)과 같은 방향이다.",
+   "note": "같은 발언: 건설 대출은 보통 3+1+1년에 비용의 80%, 은행 수익률은 약 6%, 전력이 6개월 늦으면 많은 계약에서 하이퍼스케일러 임차인이 떠날 권리가 있다, 100억~200억달러짜리 거래 일부가 지금 성사되지 않는다. 엔비디아의 최근 두 분기 매출 합은 약 2,120억달러라, 2,000억달러는 그 대부분에 해당하는 크기다(데스크 계산). 11월 중순에도 같은 숫자가 전해졌다(텔레그램 11/15, WSJ 재인용 기사)."
+  },
+  {
+   "id": "ing-data-center-loan-sale-500m",
+   "country": "NL",
+   "city": null,
+   "metric": "ING 가 매각에 내놓은 데이터센터 대출 묶음",
+   "value": 0.5,
+   "unit": "십억달러(약)",
+   "asof": "2026-11-06",
+   "basis": "보도(블룸버그를 CNBC 가 인용). 대출 12건, 입찰 방식(BWIC), 응찰 마감 11/19. Vantage Data Centers·CyrusOne 관련 대출이 들어 있다",
+   "definition": "은행이 AI 데이터센터 대출의 신용 위험을 나눠 파는 움직임을 전한 기사다. 은행의 대출 재매각과 위험 이전(SRT)은 평소에도 하는 일이라는 설명도 함께 실렸다.",
+   "quote": "is reportedly seeking buyers for a portfolio of 12 data center loans worth around $500 million",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CNBC — AI debt concerns grow as ING reportedly seeks buyers for $500 million of data center loans",
+     "url": "https://www.cnbc.com/2026/11/06/ing-ai-data-center-loans-debt.html",
+     "date": "2026-11-06",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "양쪽"
+   },
+   "side_basis": "은행이 데이터센터 대출을 덜어 내고 있다 — 이 구간의 신용 공급이 줄고 있다는 증거다(H1). 다만 규모가 5억달러로 작고 평소의 분산 매각과 구분되지 않아, 빌려서 짓는 쪽이 막혔다는 증거로는 약하다(H3 양쪽).",
+   "note": "2차 출처로는 HSBC 가 오라클 Project Jupiter 관련 대출 3억달러를 액면의 약 85%에 팔았고 ING·HSBC·소시에테제네랄의 매각 합계가 약 11억달러라고 한다(원문 미확인)."
+  },
+  {
+   "id": "dc-lease-termination-on-power-delay",
+   "country": "US",
+   "city": null,
+   "metric": "전력·인도 지연 때 하이퍼스케일러 임차인의 해지권 — 계약 관행",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11-17",
+   "basis": "법무법인 해설과 2차 정리. 계약마다 다르다. 지연 기간의 표준은 확인되지 않았다(6~12개월이라는 2차 자료, 180일 사례 한 건)",
+   "definition": "데이터센터 개발 거래를 자문하는 변호사의 설명과, 개별 거래의 조건을 정리한 글이다.",
+   "quote": "When energy isn’t supplied by a certain date, hyperscalers typically want the option to receive liquidated damages based on how much rent they pay, and a termination right after a certain amount of time passes.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Troutman Pepper Locke — How Energy Scarcity Is Changing Data Center Deals",
+     "url": "https://www.troutman.com/insights/how-energy-scarcity-is-changing-data-center-deals/",
+     "date": "2025-12-04",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Restructuring Newsletter — How Data Centers Are Financed: Hyperscaler Leases, Guarantees & Credit Risk",
+     "url": "https://restructuringnewsletter.com/p/data-center-financing-primer",
+     "date": "2026-11-17",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "전력이 늦으면 임대가 깨질 수 있다는 조항이 건설 대출의 차환을 막는다 — 대주는 해지권에 반대하지만 임차인의 협상력이 더 세다. 자기 전력을 못 구한 개발사가 먼저 다친다.",
+   "note": "사례: TeraWulf–Fluidstack 임대는 준공이 목표일을 180일 넘기면 Fluidstack 이 해지할 수 있고, 그러면 구글의 보증도 붙기 전에 사라진다. 반대 사례: 오라클의 Project Jupiter 임대에는 지연 해지권이 없다. 같은 글은 대부분의 데이터센터 임대가 인도가 충분히 늦어지면 임차인이 해지할 수 있게 한다고 적었다."
+  }
+ ]
+}

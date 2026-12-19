@@ -1,0 +1,3716 @@
+{
+ "schema": 1,
+ "bundle": "D",
+ "title": "전력: 품질·가격·확보",
+ "updated_kst": "2026-11-18T21:32:06+09:00",
+ "measure": null,
+ "notes": [
+  "주제는 D1 품질(정전 시간·횟수), D2 가격, D3 확보(접속 기간과 제한 제도), D4 발전소 옆 직접 공급 사례, D5 전원 구성과 전력구매계약이다. 기록의 topic 으로 나뉜다.",
+  "D1 의 정전 지수는 나라마다 정의가 다르다. 일본은 저압 수용가 기준으로 작업 정전과 재해를 넣고, 호주는 이상치를 뺀 정규화 값이며, 한국은 5분 넘는 정전을 센다는 제3자 주석만 확인했다. 인도는 전국 지수가 없어 하루 평균 공급 시간을 따로 실었다. 같은 기준으로 맞추지 못했으므로 순위를 매기는 데 쓰지 않는다.",
+  "D5 의 전원 구성은 Ember 의 연간 전력 자료(CC BY 4.0)를 그대로 옮긴 것이고 `desk datasets power` 가 다시 만든다. 통화가 적힌 값의 달러 환산(usd)은 fx 의 연평균 환율로 나눈 계산값이다.",
+  "원문 확인 비중은 건수로 센다(measure 가 null)."
+ ],
+ "fx": {
+  "source": "미국 연방준비제도 G.5A(연평균)·H.10(일별) 환율, FRED 로 받음",
+  "url": "https://fred.stlouisfed.org/series/AEXKOUS",
+  "fetched": "2026-11-18",
+  "ytd_through": "2026-11-13",
+  "note": "1달러당 현지 통화다. 호주 달러는 원천이 1호주달러당 달러로 적어 역수를 썼다. 올해 값은 1월부터 ytd_through 까지 일별 값의 평균이다(계산).",
+  "rates": {
+   "KRW": {
+    "2019": 1165.8016,
+    "2020": 1180.5554,
+    "2021": 1144.8911,
+    "2022": 1291.7796,
+    "2023": 1306.7637,
+    "2024": 1363.4381,
+    "2025": 1421.3963,
+    "2026": 1444.1456
+   },
+   "JPY": {
+    "2019": 109.0188,
+    "2020": 106.7754,
+    "2021": 109.8429,
+    "2022": 131.4589,
+    "2023": 140.5001,
+    "2024": 151.4551,
+    "2025": 149.5686,
+    "2026": 158.4728
+   },
+   "SGD": {
+    "2019": 1.3641,
+    "2020": 1.38,
+    "2021": 1.3438,
+    "2022": 1.3787,
+    "2023": 1.3428,
+    "2024": 1.3363,
+    "2025": 1.3065,
+    "2026": 1.2787
+   },
+   "MYR": {
+    "2019": 4.1416,
+    "2020": 4.2029,
+    "2021": 4.1439,
+    "2022": 4.3982,
+    "2023": 4.5577,
+    "2024": 4.5747,
+    "2025": 4.2809,
+    "2026": 4.0194
+   },
+   "AUD": {
+    "2019": 1.4384,
+    "2020": 1.4495,
+    "2021": 1.3307,
+    "2022": 1.4386,
+    "2023": 1.5051,
+    "2024": 1.5158,
+    "2025": 1.5504,
+    "2026": 1.4225
+   },
+   "INR": {
+    "2019": 70.3777,
+    "2020": 74.1429,
+    "2021": 73.9351,
+    "2022": 78.5792,
+    "2023": 82.5708,
+    "2024": 83.6566,
+    "2025": 87.1468,
+    "2026": 94.1249
+   },
+   "TWD": {
+    "2019": 30.9049,
+    "2020": 29.4568,
+    "2021": 27.9366,
+    "2022": 29.7963,
+    "2023": 31.1525,
+    "2024": 32.1064,
+    "2025": 31.1663,
+    "2026": 31.8408
+   }
+  }
+ },
+ "by_country": {
+  "countries": {
+   "KR": {
+    "records": 9,
+    "by_topic": {
+     "D1": 2,
+     "D2": 1,
+     "D3": 3,
+     "D4": 1,
+     "D5": 2
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-kr",
+      "value": 9.32,
+      "unit": "분/호·년",
+      "asof": "2025"
+     },
+     "saifi": {
+      "id": "saifi-kr",
+      "value": null,
+      "unit": "회/호·년",
+      "asof": "2025"
+     },
+     "price_avg": {
+      "id": "price-avg-kr",
+      "value": 181.9,
+      "unit": "KRW/kWh",
+      "asof": "2025",
+      "usd": 0.128
+     },
+     "queue_mw": {
+      "id": "access-kr-queue",
+      "value": 33592,
+      "unit": "MW",
+      "asof": "2026-03"
+     },
+     "renewables_share": {
+      "id": "mix-kr",
+      "value": 10.5,
+      "unit": "%",
+      "asof": "2025"
+     },
+     "rec_price": {
+      "id": "ppa-kr-rec",
+      "value": 71.15,
+      "unit": "KRW/kWh",
+      "asof": "2026-11",
+      "usd": 0.0493
+     }
+    },
+    "onsite": {
+     "cases": 1,
+     "mw": 300,
+     "mw_unknown": 0,
+     "by_stage": {
+      "착공": 1
+     }
+    }
+   },
+   "JP": {
+    "records": 8,
+    "by_topic": {
+     "D1": 4,
+     "D2": 1,
+     "D3": 1,
+     "D5": 2
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-jp",
+      "value": 24,
+      "unit": "분/호·년",
+      "asof": "2024"
+     },
+     "saifi": {
+      "id": "saifi-jp",
+      "value": 0.13,
+      "unit": "회/호·년",
+      "asof": "2024"
+     },
+     "price_avg": {
+      "id": "price-ehv-jp",
+      "value": 18.12,
+      "unit": "JPY/kWh",
+      "asof": "2024",
+      "usd": 0.1196
+     },
+     "queue_mw": {
+      "id": "access-jp-tepco",
+      "value": 15000,
+      "unit": "MW",
+      "asof": "2026-09"
+     },
+     "renewables_share": {
+      "id": "mix-jp",
+      "value": 23.9,
+      "unit": "%",
+      "asof": "2025"
+     },
+     "ppa_price": {
+      "id": "ppa-jp-price",
+      "value": 21.5,
+      "unit": "JPY/kWh",
+      "asof": "2026-02",
+      "usd": 0.1357
+     }
+    },
+    "onsite": {
+     "cases": 0,
+     "mw": 0,
+     "mw_unknown": 0,
+     "by_stage": {}
+    }
+   },
+   "SG": {
+    "records": 6,
+    "by_topic": {
+     "D1": 2,
+     "D2": 1,
+     "D3": 1,
+     "D4": 1,
+     "D5": 1
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-sg",
+      "value": 0.328,
+      "unit": "분/호·년",
+      "asof": "2026-03"
+     },
+     "saifi": {
+      "id": "saifi-sg",
+      "value": 0.023,
+      "unit": "회/호·년",
+      "asof": "2026-03"
+     },
+     "price_tariff": {
+      "id": "tariff-sg-eht",
+      "value": 0.2284,
+      "unit": "SGD/kWh",
+      "asof": "2025",
+      "usd": 0.1748
+     },
+     "allocation_mw": {
+      "id": "access-sg-cfa2",
+      "value": 200,
+      "unit": "MW",
+      "asof": "2026-08-21"
+     },
+     "renewables_share": {
+      "id": "mix-sg",
+      "value": 5.5,
+      "unit": "%",
+      "asof": "2025"
+     }
+    },
+    "onsite": {
+     "cases": 1,
+     "mw": 700,
+     "mw_unknown": 0,
+     "by_stage": {
+      "발표": 1
+     }
+    }
+   },
+   "MY": {
+    "records": 8,
+    "by_topic": {
+     "D1": 3,
+     "D2": 1,
+     "D3": 2,
+     "D5": 2
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-my",
+      "value": 46.93,
+      "unit": "분/호·년",
+      "asof": "2025"
+     },
+     "saifi": {
+      "id": "saifi-my",
+      "value": 0.96,
+      "unit": "회/호·년",
+      "asof": "2024"
+     },
+     "price_base_all": {
+      "id": "tariff-my-base",
+      "value": 0.454,
+      "unit": "MYR/kWh",
+      "asof": "2025-07",
+      "usd": 0.1061
+     },
+     "queue_mw": {
+      "id": "access-my-esa",
+      "value": 8300,
+      "unit": "MW",
+      "asof": "2026-07"
+     },
+     "renewables_share": {
+      "id": "mix-my",
+      "value": 21,
+      "unit": "%",
+      "asof": "2025"
+     },
+     "ppa_wheeling": {
+      "id": "ppa-my-cress",
+      "value": 0.14,
+      "unit": "MYR/kWh",
+      "asof": "2026-10-15",
+      "usd": 0.0348
+     }
+    },
+    "onsite": {
+     "cases": 0,
+     "mw": 0,
+     "mw_unknown": 0,
+     "by_stage": {}
+    }
+   },
+   "AU": {
+    "records": 6,
+    "by_topic": {
+     "D1": 2,
+     "D2": 1,
+     "D3": 1,
+     "D4": 1,
+     "D5": 1
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-au",
+      "value": 129,
+      "unit": "분/호·년",
+      "asof": "2025"
+     },
+     "saifi": {
+      "id": "saifi-au",
+      "value": 1,
+      "unit": "회/호·년",
+      "asof": "2025"
+     },
+     "queue_mw": {
+      "id": "access-au-pipeline",
+      "value": 67000,
+      "unit": "MW",
+      "asof": "2026"
+     },
+     "renewables_share": {
+      "id": "mix-au",
+      "value": 39.8,
+      "unit": "%",
+      "asof": "2025"
+     }
+    },
+    "onsite": {
+     "cases": 1,
+     "mw": 30,
+     "mw_unknown": 0,
+     "by_stage": {
+      "발표": 1
+     }
+    }
+   },
+   "IN": {
+    "records": 6,
+    "by_topic": {
+     "D1": 3,
+     "D2": 1,
+     "D4": 1,
+     "D5": 1
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-in",
+      "value": null,
+      "unit": "분/호·년",
+      "asof": "2025"
+     },
+     "supply_hours_urban": {
+      "id": "supply-hours-in",
+      "value": 23.4,
+      "unit": "시간/일",
+      "asof": "2025"
+     },
+     "renewables_share": {
+      "id": "mix-in",
+      "value": 24.6,
+      "unit": "%",
+      "asof": "2025"
+     }
+    },
+    "onsite": {
+     "cases": 1,
+     "mw": 125,
+     "mw_unknown": 0,
+     "by_stage": {
+      "가동": 1
+     }
+    }
+   },
+   "TW": {
+    "records": 5,
+    "by_topic": {
+     "D1": 2,
+     "D2": 1,
+     "D3": 1,
+     "D5": 1
+    },
+    "keys": {
+     "saidi": {
+      "id": "saidi-tw",
+      "value": 15.831,
+      "unit": "분/호·년",
+      "asof": "2024"
+     },
+     "saifi": {
+      "id": "saifi-tw",
+      "value": 0.209,
+      "unit": "회/호·년",
+      "asof": "2024"
+     },
+     "price_avg": {
+      "id": "price-avg-tw",
+      "value": 3.6243,
+      "unit": "TWD/kWh",
+      "asof": "2024",
+      "usd": 0.1129
+     },
+     "renewables_share": {
+      "id": "mix-tw",
+      "value": 12.4,
+      "unit": "%",
+      "asof": "2025"
+     }
+    },
+    "onsite": {
+     "cases": 0,
+     "mw": 0,
+     "mw_unknown": 0,
+     "by_stage": {}
+    }
+   },
+   "ZZ": {
+    "records": 1,
+    "by_topic": {
+     "D5": 1
+    },
+    "keys": {
+     "ppa_volume_gw": {
+      "id": "ppa-apac-volume",
+      "value": 6.9,
+      "unit": "GW",
+      "asof": "2025"
+     }
+    },
+    "onsite": {
+     "cases": 0,
+     "mw": 0,
+     "mw_unknown": 0,
+     "by_stage": {}
+    }
+   }
+  }
+ },
+ "records": [
+  {
+   "id": "saidi-kr",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "KR",
+   "city": null,
+   "metric": "호당 연간 정전시간(SAIDI)",
+   "scope": "한국전력(전국)",
+   "definition": "한국전력의 공시에는 계산 기준이 없다. 대만전력의 비교표 주석은 한국이 5분 넘게 이어진 정전을 센다고 적었다. 작업 정전·재해 포함 여부는 확인하지 못했다.",
+   "value": 9.32,
+   "unit": "분/호·년",
+   "asof": "2025",
+   "basis": "한국전력이 공시한 호당 정전시간",
+   "key": "saidi",
+   "series": [
+    {
+     "period": "2022",
+     "value": 9.05,
+     "src": [
+      2
+     ]
+    },
+    {
+     "period": "2023",
+     "value": 9.14,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "2024",
+     "value": 9.29,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "2025",
+     "value": 9.32,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "한국전력 ESG 데이터센터 — 기업 전체(전력서비스: 호당 정전시간)",
+     "url": "https://www.kepco.co.kr/home/esg/esgdata/entire/conts.do",
+     "date": "2026-11-18",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "KEPCO ESG Data Center — Company-wide (Power Services: SAIDI)",
+     "url": "https://www.kepco.co.kr/eng/sustainability/esg-data-center/company-wide/conts.do",
+     "date": "2026-11-18",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Taiwan Power Company — Operational Metrics for International Power Utilities (2024년 실적 비교표와 주석)",
+     "url": "https://www.taipower.com.tw/2764/2826/2835/2841/25122",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2022년 값은 영문 페이지에서 읽었다. 대만전력의 국제 비교표는 한국전력 2023년 값을 9.14분으로 싣고, 한국과 미국은 5분 넘는 정전을 센다고 주석에 적었다."
+  },
+  {
+   "id": "saifi-kr",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "KR",
+   "city": null,
+   "metric": "호당 연간 정전횟수(SAIFI)",
+   "scope": "한국전력(전국)",
+   "definition": null,
+   "value": null,
+   "unit": "회/호·년",
+   "asof": "2025",
+   "basis": "최근 값이 공시된 곳을 찾지 못했다",
+   "key": "saifi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "한국전력 ESG 데이터센터 — 기업 전체(전력서비스: 호당 정전시간)",
+     "url": "https://www.kepco.co.kr/home/esg/esgdata/entire/conts.do",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "한국전력 ESG 데이터센터의 전력서비스 표에는 호당 정전시간만 있고 정전횟수는 없다. 전력통계정보시스템의 정전통계는 2013년에서 제공이 멈췄다."
+  },
+  {
+   "id": "saidi-jp",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "JP",
+   "city": null,
+   "metric": "저압 전등 수용가 1호당 연간 정전시간(SAIDI)",
+   "scope": "전국(10개 송배전 구역)",
+   "definition": "저압 전등 수용가 기준이며 사고 정전과 작업(계획) 정전을 더한다. 재해로 인한 정전을 빼지 않는다.",
+   "value": 24,
+   "unit": "분/호·년",
+   "asof": "2024",
+   "basis": "2024회계연도(2024년 4월~2025년 3월). 사고 정전 21분 + 작업 정전 3분",
+   "key": "saidi",
+   "series": [
+    {
+     "period": "FY2020",
+     "value": 27,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2021",
+     "value": 10,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2022",
+     "value": 25,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2023",
+     "value": 37,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2024",
+     "value": 24,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "OCCTO — Report on the Quality of the Electricity Supply, Data for Fiscal Year 2024",
+     "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+     "date": "2026-01",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Taiwan Power Company — Operational Metrics for International Power Utilities (2024년 실적 비교표와 주석)",
+     "url": "https://www.taipower.com.tw/2764/2826/2835/2841/25122",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2023회계연도 37분은 호쿠리쿠 구역 510분(노토반도 지진)이 끌어올린 값이다. 5개 연도 평균은 25분이다."
+  },
+  {
+   "id": "saidi-jp-kansai",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "JP",
+   "city": "오사카",
+   "metric": "저압 전등 수용가 1호당 연간 정전시간(SAIDI)",
+   "scope": "간사이 구역(Kansai Transmission and Distribution)",
+   "definition": "전국 값과 같은 기준이다.",
+   "value": 8,
+   "unit": "분/호·년",
+   "asof": "2024",
+   "basis": "2024회계연도. 사고 7분 + 작업 1분",
+   "series": [
+    {
+     "period": "FY2020",
+     "value": 8,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2021",
+     "value": 7,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2022",
+     "value": 7,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2023",
+     "value": 9,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2024",
+     "value": 8,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "OCCTO — Report on the Quality of the Electricity Supply, Data for Fiscal Year 2024",
+     "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+     "date": "2026-01",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "같은 해 정전횟수는 0.09회다(FY2020부터 0.10·0.10·0.12·0.13·0.09)."
+  },
+  {
+   "id": "saidi-jp-tokyo",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "JP",
+   "city": "도쿄",
+   "metric": "저압 전등 수용가 1호당 연간 정전시간(SAIDI)",
+   "scope": "도쿄 구역(TEPCO Power Grid)",
+   "definition": "전국 값과 같은 기준이다.",
+   "value": 6,
+   "unit": "분/호·년",
+   "asof": "2024",
+   "basis": "2024회계연도. 사고 6분, 작업 정전은 1분 미만",
+   "series": [
+    {
+     "period": "FY2020",
+     "value": 8,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2021",
+     "value": 7,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2022",
+     "value": 6,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2023",
+     "value": 5,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2024",
+     "value": 6,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "OCCTO — Report on the Quality of the Electricity Supply, Data for Fiscal Year 2024",
+     "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+     "date": "2026-01",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "같은 해 정전횟수는 0.08회다(FY2020부터 0.17·0.11·0.13·0.08·0.08)."
+  },
+  {
+   "id": "saifi-jp",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "JP",
+   "city": null,
+   "metric": "저압 전등 수용가 1호당 연간 정전횟수(SAIFI)",
+   "scope": "전국(10개 송배전 구역)",
+   "definition": "저압 전등 수용가 기준이며 사고 정전과 작업 정전을 더한다.",
+   "value": 0.13,
+   "unit": "회/호·년",
+   "asof": "2024",
+   "basis": "2024회계연도. 사고 0.11 + 작업 0.02",
+   "key": "saifi",
+   "series": [
+    {
+     "period": "FY2020",
+     "value": 0.17,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2021",
+     "value": 0.13,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2022",
+     "value": 0.16,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2023",
+     "value": 0.15,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "FY2024",
+     "value": 0.13,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "OCCTO — Report on the Quality of the Electricity Supply, Data for Fiscal Year 2024",
+     "url": "https://www.occto.or.jp/en/assets/en/information_disclosure/report_on_the_quality/of_electricity_supply_data_for_fy2024/2024_qualityofelectricity_260113.pdf",
+     "date": "2026-01",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "5개 연도 평균은 0.15회다."
+  },
+  {
+   "id": "saidi-sg",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "SG",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전시간(SAIDI)",
+   "scope": "SP Group(전국 송배전망)",
+   "definition": "SP Group 이 밝힌 값이며 계산 기준(계획 정전·최소 지속 시간)은 보고서에 없다.",
+   "value": 0.328,
+   "unit": "분/호·년",
+   "asof": "2026-03",
+   "basis": "2025/26회계연도(2025년 4월~2026년 3월)",
+   "key": "saidi",
+   "series": [
+    {
+     "period": "FY2023",
+     "value": 0.15,
+     "src": [
+      2
+     ]
+    },
+    {
+     "period": "FY2025",
+     "value": 0.328,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "SP Group — Sustainability Report FY2025/2026",
+     "url": "https://www.spgroup.com.sg/dam/spgroup/pdf/about-us/our-sustainability-commitment/sp-group-sustainability-report-fy2025-26",
+     "date": "2026",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "SP Group — Annual Report 2024 (Chairman's Message)",
+     "url": "https://www.spgroup.com.sg/about-us/media-resources/energy-hub/annual-report-2024",
+     "date": "2024",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2023/24회계연도는 0.15분이었다. 2024/25회계연도 값은 이번에 연 자료에 없었다. SP Group 은 2024~2025년 공개 자료로 견주어 베이징·멜버른·뮌헨·도쿄와 함께 가장 안정적인 축이라고 적었다."
+  },
+  {
+   "id": "saifi-sg",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "SG",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전횟수(SAIFI)",
+   "scope": "SP Group(전국 송배전망)",
+   "definition": "SP Group 이 밝힌 값이며 계산 기준은 보고서에 없다.",
+   "value": 0.023,
+   "unit": "회/호·년",
+   "asof": "2026-03",
+   "basis": "2025/26회계연도",
+   "key": "saifi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "SP Group — Sustainability Report FY2025/2026",
+     "url": "https://www.spgroup.com.sg/dam/spgroup/pdf/about-us/our-sustainability-commitment/sp-group-sustainability-report-fy2025-26",
+     "date": "2026",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "수용가 한 곳이 평균 43년에 한 번 정전을 겪는 빈도다(계산: 1 ÷ 0.023)."
+  },
+  {
+   "id": "saidi-my",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "MY",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전시간(SAIDI)",
+   "scope": "말레이반도(TNB 배전)",
+   "definition": "배전 기준 값이다. 계획 정전 포함 여부는 확인하지 못했다.",
+   "value": 46.93,
+   "unit": "분/호·년",
+   "asof": "2025",
+   "basis": "에너지위원회가 낸 반도 값",
+   "key": "saidi",
+   "series": [
+    {
+     "period": "2024",
+     "value": 47.88,
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "period": "2025",
+     "value": 46.93,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Suruhanjaya Tenaga(말레이시아 에너지위원회) — Performance Booklet",
+     "url": "https://st.gov.my/sites/default/files/2026-03/ST_Performance-Booklet_v2i-%28ZM%29.pdf",
+     "date": "2026-03",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "TNB — Supply Reliability (SAIDI & SAIFI Performance for TNB)",
+     "url": "https://www.tnb.com.my/smart-grid/supply-reliability/",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "TNB 의 2024년 목표는 48~50분이었다. 같은 책자에서 라부안은 2025년 82.16분, 2024년 95.36분이다. 사바·사라왁은 이 값에 들어 있지 않다."
+  },
+  {
+   "id": "saidi-my-kl",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "MY",
+   "city": "쿠알라룸푸르",
+   "metric": "수용가 1곳당 연간 정전시간(SAIDI)",
+   "scope": "쿠알라룸푸르(TNB)",
+   "definition": "배전 기준 값이다.",
+   "value": 20.28,
+   "unit": "분/호·년",
+   "asof": "2024",
+   "basis": "TNB 가 밝힌 도시 값",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TNB — Supply Reliability (SAIDI & SAIFI Performance for TNB)",
+     "url": "https://www.tnb.com.my/smart-grid/supply-reliability/",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "TNB 가 따로 보는 15개 도시의 2024년 값은 45.10분으로 목표 35분에 못 미쳤다(판매 전력량으로 가중한 평균). 조호르바루·이스칸다르 푸테리·파시르 구당이 이 15개 도시에 든다."
+  },
+  {
+   "id": "saifi-my",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "MY",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전횟수(SAIFI)",
+   "scope": "TNB(말레이반도)",
+   "definition": "배전 기준 값이다.",
+   "value": 0.96,
+   "unit": "회/호·년",
+   "asof": "2024",
+   "basis": "TNB 가 2024회계연도 통합연차보고서 56쪽을 출처로 밝힌 값",
+   "key": "saifi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TNB — Supply Reliability (SAIDI & SAIFI Performance for TNB)",
+     "url": "https://www.tnb.com.my/smart-grid/supply-reliability/",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "연차보고서 원문은 열지 않았고 TNB 의 공급 신뢰도 페이지에서 읽었다."
+  },
+  {
+   "id": "saidi-au",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "AU",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전시간(SAIDI, 정규화)",
+   "scope": "AER 가 규제하는 배전망(서호주 제외)",
+   "definition": "AER 는 정규화(이상치 제외) 값을 쓴다. 큰 재해일의 정전이 빠지므로 일본처럼 재해를 넣는 값과 바로 견줄 수 없다.",
+   "value": 129,
+   "unit": "분/호·년",
+   "asof": "2025",
+   "basis": "2025 규제연도(2025년 6월까지). 이상치를 뺀 정규화 값",
+   "key": "saidi",
+   "series": [
+    {
+     "period": "2024",
+     "value": 115,
+     "src": [
+      1
+     ],
+     "note": "계산: 129 − 14"
+    },
+    {
+     "period": "2025",
+     "value": 129,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "AER — Electricity infographic, Network performance report 2026 (3쪽 Network service outputs)",
+     "url": "https://www.aer.gov.au/system/files/2026-07/Electricity%20infographic%20-%20Network%20performance%20report%202026.pdf",
+     "date": "2026-07",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "AER — State of the energy market 2025, Chapter 3 Electricity networks",
+     "url": "https://www.aer.gov.au/system/files/2025-08/State%20of%20the%20energy%20market%202025%20-%20Chapter%203%20-%20Electricity%20networks.pdf",
+     "date": "2025-08",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 294.5,
+     "basis": "State of the energy market 2025 의 2023-24년 비계획 정전 시간(분). 검색 요약만 보았고 기준이 다르다",
+     "url": "https://www.aer.gov.au/system/files/2025-08/State%20of%20the%20energy%20market%202025%20-%20Chapter%203%20-%20Electricity%20networks.pdf"
+    }
+   ],
+   "conf": "med",
+   "note": "인포그래픽에서 읽은 값이고 2024년보다 14분 늘었다고 적혀 있다(2024년 115분은 계산). 송전은 311분으로 76분 늘었다(2024년 달력연도). 배전 사업자별 값은 보고서 본문을 열지 못해 넣지 않았다 — 규제기관 사이트가 자동 수집을 막아 브라우저로 인포그래픽만 읽었다."
+  },
+  {
+   "id": "saifi-au",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "AU",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전횟수(SAIFI, 정규화)",
+   "scope": "AER 가 규제하는 배전망(서호주 제외)",
+   "definition": "AER 의 정규화 값이다.",
+   "value": 1,
+   "unit": "회/호·년",
+   "asof": "2025",
+   "basis": "2025 규제연도. 이상치를 뺀 정규화 값(가중 평균)",
+   "key": "saifi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AER — Electricity infographic, Network performance report 2026 (3쪽 Network service outputs)",
+     "url": "https://www.aer.gov.au/system/files/2026-07/Electricity%20infographic%20-%20Network%20performance%20report%202026.pdf",
+     "date": "2026-07",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "AER — State of the energy market 2025, Chapter 3 Electricity networks",
+     "url": "https://www.aer.gov.au/system/files/2025-08/State%20of%20the%20energy%20market%202025%20-%20Chapter%203%20-%20Electricity%20networks.pdf",
+     "date": "2025-08",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 1.26,
+     "basis": "State of the energy market 2025 의 2023-24년 비계획 정전 횟수. 검색 요약만 보았다",
+     "url": "https://www.aer.gov.au/system/files/2025-08/State%20of%20the%20energy%20market%202025%20-%20Chapter%203%20-%20Electricity%20networks.pdf"
+    }
+   ],
+   "conf": "med",
+   "note": "2024년과 같다고 적혀 있다."
+  },
+  {
+   "id": "saidi-in",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "IN",
+   "city": null,
+   "metric": "수용가 1곳당 연간 정전시간(SAIDI)",
+   "scope": "전국",
+   "definition": null,
+   "value": null,
+   "unit": "분/호·년",
+   "asof": "2025",
+   "basis": "전국을 하나로 묶은 값이 공표되지 않는다",
+   "key": "saidi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "The Leap Blog — A review of outage reporting by Indian DISCOMs",
+     "url": "https://blog.theleapjournal.org/2025/09/a-review-of-outage-reporting-by-indian.html",
+     "date": "2025-09-25",
+     "read": "search_summary"
+    },
+    {
+     "n": 2,
+     "title": "PIB(인도 정부 공보국) — India's Power Sector: Progress, Reform, and the Road Ahead",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026318829301.pdf",
+     "date": "2026-03-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "중앙전력청(CEA)이 배전회사별 지수를 내지만 모든 회사가 들어 있지 않고 계산 기준도 주마다 다르다는 검토가 있다(검색 요약). 전국 수준의 공식 지표는 하루 평균 공급 시간이다(supply-hours-in)."
+  },
+  {
+   "id": "saidi-in-mumbai",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "IN",
+   "city": "뭄바이",
+   "metric": "수용가 1곳당 연간 정전시간(SAIDI)",
+   "scope": "뭄바이(Adani Electricity Mumbai 구역)",
+   "definition": null,
+   "value": 21.27,
+   "unit": "분/호·년",
+   "asof": "2025",
+   "basis": "2024-25회계연도. 회사 연차보고서의 값(검색 요약)",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Adani Energy Solutions — Annual Report 2024-25, Retail power distribution vertical",
+     "url": "https://connect.adani.com/annual_report/2025/aesl/retail-power-distribution-vertical.html",
+     "date": "2025",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "같은 해 정전횟수는 0.67회, 전년은 21.26분·0.69회로 요약에 나온다. 회사 페이지가 접속을 막아 원문을 열지 못했다. 뭄바이의 다른 배전 구역(Tata Power, BEST)은 찾지 못했다."
+  },
+  {
+   "id": "supply-hours-in",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "IN",
+   "city": null,
+   "metric": "하루 평균 전력 공급 시간(도시)",
+   "scope": "전국 도시 지역",
+   "definition": "배전회사가 보고한 공급 시간의 평균이다. 수용가 수로 가중한 정전 지수가 아니다.",
+   "value": 23.4,
+   "unit": "시간/일",
+   "asof": "2025",
+   "basis": "2024-25회계연도. 정부 공보 자료의 값",
+   "key": "supply_hours_urban",
+   "sources": [
+    {
+     "n": 1,
+     "title": "PIB(인도 정부 공보국) — India's Power Sector: Progress, Reform, and the Road Ahead",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026318829301.pdf",
+     "date": "2026-03-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "농촌은 22.6시간이다. 도시 값은 하루 0.6시간, 한 해 약 219시간의 공급 중단에 해당한다(계산: (24 − 23.4) × 365). 다른 나라의 SAIDI 와 정의가 달라 나란히 놓을 수 없다."
+  },
+  {
+   "id": "saidi-tw",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "TW",
+   "city": null,
+   "metric": "호당 연간 정전시간(SAIDI)",
+   "scope": "대만전력(전국)",
+   "definition": "계획(작업) 정전 포함 여부와 최소 지속 시간은 이 장에 없다.",
+   "value": 15.831,
+   "unit": "분/호·년",
+   "asof": "2024",
+   "basis": "대만전력 지속가능보고서의 전국 정전시간",
+   "key": "saidi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "台灣電力公司 2024 永續報告書 — 提升供電穩定性",
+     "url": "https://service.taipower.com.tw/csr/report/20O/2024_%E6%8F%90%E5%8D%87%E4%BE%9B%E9%9B%BB%E7%A9%A9%E5%AE%9A%E6%80%A7.pdf",
+     "date": "2025-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "대만전력은 자기 책임이 아닌 정전(굴착 제한, 공공 공사, 낙뢰, 가스 공급 문제)을 따로 설명한다."
+  },
+  {
+   "id": "saifi-tw",
+   "topic": "D1",
+   "kind": "reliability",
+   "country": "TW",
+   "city": null,
+   "metric": "호당 연간 정전횟수(SAIFI)",
+   "scope": "대만전력(전국)",
+   "definition": "계산 기준은 이 장에 없다.",
+   "value": 0.209,
+   "unit": "회/호·년",
+   "asof": "2024",
+   "basis": "대만전력 지속가능보고서의 값",
+   "key": "saifi",
+   "sources": [
+    {
+     "n": 1,
+     "title": "台灣電力公司 2024 永續報告書 — 提升供電穩定性",
+     "url": "https://service.taipower.com.tw/csr/report/20O/2024_%E6%8F%90%E5%8D%87%E4%BE%9B%E9%9B%BB%E7%A9%A9%E5%AE%9A%E6%80%A7.pdf",
+     "date": "2025-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "배전 사고로 인한 정전 횟수가 2022년보다 25% 가까이 줄었다고 적혀 있다."
+  },
+  {
+   "id": "price-avg-kr",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "KR",
+   "city": null,
+   "metric": "산업용 평균 판매단가",
+   "scope": "한국전력 산업용 전체(갑·을)",
+   "definition": "산업용 고객 전체의 평균이다(특고압만이 아니다). 판매단가라 기본요금과 연료비조정요금이 들어간 값으로 보았고, 부가가치세·전력산업기반기금 포함 여부는 화면에 없다.",
+   "value": 181.9,
+   "unit": "KRW/kWh",
+   "asof": "2025",
+   "basis": "판매단가(계약종별 연도 값)",
+   "key": "price_avg",
+   "series": [
+    {
+     "period": "2019",
+     "value": 106.56,
+     "src": [
+      1
+     ],
+     "usd": 0.0914
+    },
+    {
+     "period": "2020",
+     "value": 107.35,
+     "src": [
+      1
+     ],
+     "usd": 0.0909
+    },
+    {
+     "period": "2021",
+     "value": 105.48,
+     "src": [
+      1
+     ],
+     "usd": 0.0921
+    },
+    {
+     "period": "2022",
+     "value": 118.66,
+     "src": [
+      1
+     ],
+     "usd": 0.0919
+    },
+    {
+     "period": "2023",
+     "value": 153.71,
+     "src": [
+      1
+     ],
+     "usd": 0.1176
+    },
+    {
+     "period": "2024",
+     "value": 168.17,
+     "src": [
+      1
+     ],
+     "usd": 0.1233
+    },
+    {
+     "period": "2025",
+     "value": 181.9,
+     "src": [
+      1
+     ],
+     "usd": 0.128
+    }
+   ],
+   "currency": "KRW",
+   "tariff": {
+    "price_kind": "평균 판매단가",
+    "includes": {
+     "demand_charge": true,
+     "fuel_adjustment": true,
+     "tax_levy": null
+    },
+    "name": "산업용(갑·을) 평균",
+    "voltage": "전체"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "전력통계정보시스템(EPSIS) — 판매 > 판매단가(계약종별, 연도별)",
+     "url": "https://epsis.kpx.or.kr/epsisnew/selectEksaScfChart.do?menuId=060600",
+     "date": "2026-11-18",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "한국전력 — 전기요금표(산업용 갑·을)",
+     "url": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00103.jsp",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2021년 105.48원에서 2025년 181.90원으로 72% 올랐다(계산). 2025년 전체 평균은 170.37원, 주택용 158.97원, 일반용 172.69원으로 산업용이 가장 높다. 특고압만 따로 낸 평균은 없다. 한전의 옛 요금표 화면은 2023년 11월 9일 적용분까지만 보여 주어 현행 산업용(을) 고압B·C 단가는 여기서 확인하지 못했다.",
+   "usd": 0.128
+  },
+  {
+   "id": "price-ehv-jp",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "JP",
+   "city": null,
+   "metric": "특별고압 평균 단가",
+   "scope": "전국 평균(모든 소매사업자)",
+   "definition": "특별고압(계약전력 2,000kW 이상)의 판매액을 판매전력량으로 나눈 값이다. 연료비 조정액을 포함하고 재생에너지 부과금과 소비세는 들어 있지 않다.",
+   "value": 18.12,
+   "unit": "JPY/kWh",
+   "asof": "2024",
+   "basis": "2024회계연도 전국 평균. 규제기관의 전력거래 보고를 자연에너지재단이 집계한 값",
+   "key": "price_avg",
+   "series": [
+    {
+     "period": "FY2024",
+     "value": 18.12,
+     "src": [
+      1
+     ],
+     "usd": 0.1196
+    },
+    {
+     "period": "2026-07",
+     "value": 18.43,
+     "src": [
+      2
+     ],
+     "note": "한 달 값(계산)",
+     "usd": 0.1163
+    }
+   ],
+   "currency": "JPY",
+   "tariff": {
+    "price_kind": "평균 판매단가",
+    "includes": {
+     "demand_charge": true,
+     "fuel_adjustment": true,
+     "tax_levy": false
+    },
+    "name": "特別高圧",
+    "voltage": "특별고압(2,000kW 이상)"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "自然エネルギー財団 — コーポレートPPA 日本の最新動向 2026年版(電気料金の比較)",
+     "url": "https://www.renewable-ei.org/pdfdownload/activities/REI_JPCorporatePPA_2026.pdf",
+     "date": "2026-03",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "電力・ガス取引監視等委員会 — 電力取引の状況(電力取引報結果) 令和8年7月分 集計結果",
+     "url": "https://www.egc.meti.go.jp/info/public/excel/20261029001b.xlsx",
+     "date": "2026-10-29",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "新電力ネット — 電気料金の平均単価の推移(特高・高圧・低圧別)",
+     "url": "https://pps-net.org/unit",
+     "date": "2026-11-18",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "電力・ガス取引監視等委員会 — 電力取引の状況(電力取引報結果) 목록",
+     "url": "https://www.egc.meti.go.jp/info/business/report/results.html",
+     "date": "2026-11-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "같은 표에서 도쿄 구역 19.20엔, 간사이 16.75엔, 홋카이도 21.85엔, 규슈 14.93엔으로 구역 사이에 7엔 가까운 차이가 있다. 재단은 2025년 전국 평균 수준을 18엔으로 적었다. 2026년 7월 한 달 값은 규제기관 파일에서 직접 계산해 18.43엔이다(특별고압 판매액 379,802,751천 엔 ÷ 판매전력량 20,612,689MWh, 도쿄 구역 21.36엔·간사이 16.72엔). 2019~2023회계연도 값은 재단 자료에 그림으로만 있어 숫자를 읽지 못했고, 규제기관의 월별 파일은 사이트가 연속 조회를 막아 한 달분만 읽었다.",
+   "usd": 0.1196
+  },
+  {
+   "id": "tariff-sg-eht",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "SG",
+   "city": null,
+   "metric": "초고압(Extra High Tension) 규제 요금 — 24시간 일정 부하의 kWh당 값",
+   "scope": "SP Group 규제 요금(비경쟁 수용가)",
+   "definition": "부가가치세(GST)를 뺀 값이다. 피크는 07~23시, 비피크는 23~07시다. 부하율 100%를 가정했고 무효전력 요금과 미계약 용량 요금은 넣지 않았다.",
+   "value": 0.2284,
+   "unit": "SGD/kWh",
+   "asof": "2025",
+   "basis": "계산: (피크 16시간 × 피크 단가 + 비피크 8시간 × 비피크 단가) ÷ 24 + 계약용량요금 ÷ 730시간. 연간 요금표 값 기준",
+   "key": "price_tariff",
+   "series": [
+    {
+     "period": "2019",
+     "value": 0.1858,
+     "src": [
+      1
+     ],
+     "peak_cents": 19.9,
+     "offpeak_cents": 12.72,
+     "contracted_capacity_sgd_per_kw_month": 7.82,
+     "usd": 0.1362
+    },
+    {
+     "period": "2020",
+     "value": 0.1722,
+     "src": [
+      1
+     ],
+     "peak_cents": 18.26,
+     "offpeak_cents": 11.9,
+     "contracted_capacity_sgd_per_kw_month": 7.87,
+     "usd": 0.1248
+    },
+    {
+     "period": "2021",
+     "value": 0.1768,
+     "src": [
+      1
+     ],
+     "peak_cents": 18.66,
+     "offpeak_cents": 12.04,
+     "contracted_capacity_sgd_per_kw_month": 8.97,
+     "usd": 0.1316
+    },
+    {
+     "period": "2022",
+     "value": 0.2285,
+     "src": [
+      1
+     ],
+     "peak_cents": 24.66,
+     "offpeak_cents": 15.24,
+     "contracted_capacity_sgd_per_kw_month": 9.71,
+     "usd": 0.1657
+    },
+    {
+     "period": "2023",
+     "value": 0.2285,
+     "src": [
+      1
+     ],
+     "peak_cents": 24.61,
+     "offpeak_cents": 14.88,
+     "contracted_capacity_sgd_per_kw_month": 10.82,
+     "usd": 0.1702
+    },
+    {
+     "period": "2024",
+     "value": 0.2454,
+     "src": [
+      1
+     ],
+     "peak_cents": 25.88,
+     "offpeak_cents": 16.63,
+     "contracted_capacity_sgd_per_kw_month": 12.71,
+     "usd": 0.1836
+    },
+    {
+     "period": "2025",
+     "value": 0.2284,
+     "src": [
+      1
+     ],
+     "peak_cents": 23.78,
+     "offpeak_cents": 15.88,
+     "contracted_capacity_sgd_per_kw_month": 12.34,
+     "usd": 0.1748
+    }
+   ],
+   "currency": "SGD",
+   "tariff": {
+    "price_kind": "요금표 계산",
+    "includes": {
+     "demand_charge": true,
+     "fuel_adjustment": null,
+     "tax_levy": false
+    },
+    "name": "Extra High Tension Supplies",
+    "voltage": "초고압"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "data.gov.sg — Electricity Tariff, Annual (출처 SP Group, 싱가포르 통계청 관리)",
+     "url": "https://data.gov.sg/datasets/d_d610f8ed1864daa6c7e790318bbc3323/view",
+     "date": "2025-10-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 입력은 피크 23.78센트, 비피크 15.88센트, 계약용량요금 kW당 월 12.34싱가포르달러다. 계약용량요금은 2019년 7.82달러에서 2025년 12.34달러로 58% 올랐다(계산). 대용량 수용가는 대부분 소매사업자와 따로 계약하므로 실제 지불 가격은 이 규제 요금과 다를 수 있다.",
+   "usd": 0.1748
+  },
+  {
+   "id": "tariff-my-base",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "MY",
+   "city": null,
+   "metric": "평균 기준 요금(모든 수용가)",
+   "scope": "말레이반도(TNB), 제4차 규제기간",
+   "definition": "모든 수용가의 평균 기준 요금이며 산업용·초고압만의 값이 아니다. 자동 연료비 조정분은 따로 붙는다.",
+   "value": 0.454,
+   "unit": "MYR/kWh",
+   "asof": "2025-07",
+   "basis": "2025년 7월 1일부터의 평균 기준 요금 45.40센/kWh",
+   "key": "price_base_all",
+   "series": [
+    {
+     "period": "2025-07",
+     "value": 0.454,
+     "src": [
+      1
+     ],
+     "usd": 0.1061
+    }
+   ],
+   "currency": "MYR",
+   "tariff": {
+    "price_kind": "요금표",
+    "includes": {
+     "demand_charge": true,
+     "fuel_adjustment": false,
+     "tax_levy": null
+    },
+    "name": "Average base tariff (RP4)",
+    "voltage": "전체"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "TNB 보도 스크랩 — 새 요금 체계(RP4) 보도(2025-06-21)",
+     "url": "https://www.tnb.com.my/assets/newsclip/21062025b.pdf",
+     "date": "2025-06-21",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "The Star — New electricity tariff earnings-neutral for TNB",
+     "url": "https://www.thestar.com.my/business/business-news/2025/06/24/new-electricity-tariff-earnings-neutral-for-tnb",
+     "date": "2025-06-24",
+     "read": "search_summary"
+    },
+    {
+     "n": 3,
+     "title": "W.Media — Data centers in Malaysia brace for higher electricity bills",
+     "url": "https://w.media/data-centers-in-malaysia-brace-for-higher-electricity-bills/",
+     "date": "2025",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 0.6,
+     "basis": "새 초고압 요금이 kWh당 약 60센이라는 분석가 인용 보도(검색 요약)",
+     "url": "https://www.thestar.com.my/business/business-news/2025/06/24/new-electricity-tariff-earnings-neutral-for-tnb"
+    },
+    {
+     "value": 0.3995,
+     "basis": "이전 기준 요금 39.95~39.96센/kWh(검색 요약)",
+     "url": "https://w.media/data-centers-in-malaysia-brace-for-higher-electricity-bills/"
+    }
+   ],
+   "conf": "med",
+   "note": "2024년 12월에 승인된 45.62센보다 낮게 정해졌다. 새 요금표는 전압별로 나뉘고 에너지·용량·망 요금과 자동 연료비 조정으로 구성된다. 보도는 초고압 구분이 새로 생겼고 데이터센터가 여기에 들어가 요금이 10~15% 오를 것으로 전했으나(검색 요약), 초고압 단가를 적은 공식 요금표는 열지 못했다.",
+   "usd": 0.1061
+  },
+  {
+   "id": "wholesale-au-nsw",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "AU",
+   "city": null,
+   "metric": "도매 전력 현물가격 연평균(뉴사우스웨일스)",
+   "scope": "전국전력시장(NEM) 뉴사우스웨일스 권역",
+   "definition": "도매 현물가격이다. 망 요금, 소매 마진, 환경 부담금이 들어 있지 않아 다른 나라의 판매단가와 견줄 수 없다. 호주의 대용량 고객은 요금표가 아니라 개별 계약으로 산다.",
+   "value": 0.157,
+   "unit": "AUD/kWh",
+   "asof": "2023",
+   "basis": "2022-23회계연도 평균 157호주달러/MWh(검색 요약)",
+   "series": [
+    {
+     "period": "FY2019",
+     "value": 0.079,
+     "src": [
+      1
+     ],
+     "usd": 0.0549
+    },
+    {
+     "period": "FY2020",
+     "value": 0.072,
+     "src": [
+      1
+     ],
+     "usd": 0.0497
+    },
+    {
+     "period": "FY2022",
+     "value": 0.157,
+     "src": [
+      1
+     ],
+     "usd": 0.1091
+    }
+   ],
+   "currency": "AUD",
+   "fx_year": "2022",
+   "tariff": {
+    "price_kind": "도매가",
+    "includes": {
+     "demand_charge": false,
+     "fuel_adjustment": false,
+     "tax_levy": false
+    },
+    "name": "NEM spot (NSW)",
+    "voltage": "해당 없음"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "AER — State of the energy market 2023, Chapter 3 National Electricity Market",
+     "url": "https://www.aer.gov.au/system/files/2025-07/SOTEM%202023%20-%203%20-%20National%20Electricity%20Market.pdf",
+     "date": "2023",
+     "read": "search_summary"
+    },
+    {
+     "n": 2,
+     "title": "AER — State of the energy market 2025, Chapter 2 National Electricity Market",
+     "url": "https://www.aer.gov.au/system/files/2025-08/State%20of%20the%20energy%20market%202025%20-%20Chapter%202%20-%20National%20Electricity%20Market.pdf",
+     "date": "2025-08",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "2019-20은 79, 2020-21은 72호주달러/MWh로 요약에 나온다(같은 해 빅토리아는 84, 51). 규제기관 사이트가 자동 수집을 막아 보고서 본문을 열지 못했다. 2023-24 이후 값과 대용량 고객의 소매 계약가는 찾지 못했다.",
+   "usd": 0.1091
+  },
+  {
+   "id": "price-in-mh",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "IN",
+   "city": null,
+   "metric": "고압 산업용 요금(마하라슈트라 MSEDCL)",
+   "scope": "마하라슈트라주",
+   "definition": "주별 요금이다. 에너지 요금(kVAh당)·수요 요금(kVA당)·송전 이용 요금이 따로 붙는다.",
+   "value": null,
+   "unit": "INR/kWh",
+   "asof": "2025",
+   "basis": "확정 요금을 원문으로 확인하지 못했다",
+   "currency": "INR",
+   "tariff": {
+    "price_kind": "요금표",
+    "includes": {
+     "demand_charge": null,
+     "fuel_adjustment": null,
+     "tax_levy": null
+    },
+    "name": "HT-I Industry",
+    "voltage": "고압"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "MERC — MSEDCL 요금 청원 요약(Case 241 of 2024)",
+     "url": "https://merc.gov.in/wp-content/uploads/2025/01/Executive-Summary-English-BIA-241-of-2024.pdf",
+     "date": "2025-01",
+     "read": "search_summary"
+    },
+    {
+     "n": 2,
+     "title": "The Hitavada — Power tariff set to rise by 5 per cent as MERC admits errors in MYT order",
+     "url": "https://www.thehitavada.com/Encyc/2025/6/26/Power-tariff-set-to-rise-by-5-per-cent-as-MERC-admits-errors-in-MYT-order.html",
+     "date": "2025-06-26",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [],
+   "alt": [
+    {
+     "value": 7.36,
+     "basis": "MSEDCL 이 청원한 2025-26 HT-I 산업용 에너지 요금(Rs/kVAh). 수요 요금 449Rs/kVA·월, 송전 이용 2.16Rs/kVAh. 청원 값이며 확정 값이 아니다(검색 요약)",
+     "url": "https://merc.gov.in/wp-content/uploads/2025/01/Executive-Summary-English-BIA-241-of-2024.pdf"
+    }
+   ],
+   "conf": "low",
+   "note": "주 규제위원회(MERC)가 2025년 3월 28일 2025-26~2029-30 다년 요금 명령을 냈다가 오류를 인정하고 재검토 명령을 냈다(검색 요약). 확정 단가는 열지 못했다. 인도는 주마다 요금이 달라 전국 값이 없고, 중앙전력청의 주별 평균 요금 책자는 이번에 사이트가 열리지 않았다.",
+   "usd": null
+  },
+  {
+   "id": "price-avg-tw",
+   "topic": "D2",
+   "kind": "tariff",
+   "country": "TW",
+   "city": null,
+   "metric": "산업용 평균 단가",
+   "scope": "대만전력 산업용 전체",
+   "definition": "산업용 전체의 평균이다(특고압만이 아니다). 세금 포함 여부는 이 표에 없다.",
+   "value": 3.6243,
+   "unit": "TWD/kWh",
+   "asof": "2024",
+   "basis": "대만전력 지속가능보고서의 용도별 평균 단가",
+   "key": "price_avg",
+   "series": [
+    {
+     "period": "2019",
+     "value": 2.4738,
+     "src": [
+      3
+     ],
+     "usd": 0.08
+    },
+    {
+     "period": "2020",
+     "value": 2.4461,
+     "src": [
+      2,
+      3
+     ],
+     "usd": 0.083
+    },
+    {
+     "period": "2021",
+     "value": 2.4592,
+     "src": [
+      2,
+      3
+     ],
+     "usd": 0.088
+    },
+    {
+     "period": "2022",
+     "value": 2.6309,
+     "src": [
+      1,
+      2
+     ],
+     "usd": 0.0883
+    },
+    {
+     "period": "2023",
+     "value": 3.1076,
+     "src": [
+      1
+     ],
+     "usd": 0.0998
+    },
+    {
+     "period": "2024",
+     "value": 3.6243,
+     "src": [
+      1
+     ],
+     "usd": 0.1129
+    }
+   ],
+   "currency": "TWD",
+   "tariff": {
+    "price_kind": "평균 판매단가",
+    "includes": {
+     "demand_charge": true,
+     "fuel_adjustment": null,
+     "tax_levy": null
+    },
+    "name": "Industrial (average)",
+    "voltage": "전체"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "Taipower Sustainability Report 2024 — Taipower and Sustainability(2022~2024 평균 단가)",
+     "url": "https://service.taipower.com.tw/csr/en/download/sustainables/sections/wz/01_Taipower%20and%20Sustainability.pdf",
+     "date": "2025",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Taipower Sustainability Report 2022 — Taipower and Sustainability(2020~2022 평균 단가)",
+     "url": "https://service.taipower.com.tw/csr/en/download/sustainables/sections/LJ/01_Taipower%20and%20Sustainability.pdf",
+     "date": "2023",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Taipower Sustainability Report 2021 — (2019~2021 평균 단가)",
+     "url": "https://service.taipower.com.tw/csr/en/download/sustainables/sections/vj/sustainability.pdf",
+     "date": "2022",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "天下雜誌·數位時代 등 — 2025년 대만 전기요금 조정 보도",
+     "url": "https://www.bnext.com.tw/article/78656/electricity-price-2024",
+     "date": "2025",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 4.27,
+     "basis": "2025년 9월 조정 뒤 산업용 평균(세금 포함)이라는 보도(검색 요약)",
+     "url": "https://www.bnext.com.tw/article/78656/electricity-price-2024"
+    }
+   ],
+   "conf": "high",
+   "note": "2021년 2.4592에서 2024년 3.6243대만달러로 47% 올랐다(계산). 2024년 주택용은 2.7431, 상업용은 3.9185다. 2022년 7월 조정에서 대용량 수용가만 15% 올렸고 주택·소상공인은 동결했다고 2022년 보고서에 적혀 있다. 2025년 값은 열지 못했다(보도 요약은 산업용 4.27대만달러, 세금 포함).",
+   "usd": 0.1129
+  },
+  {
+   "id": "access-kr-impact",
+   "topic": "D3",
+   "kind": "access",
+   "country": "KR",
+   "city": null,
+   "metric": "전력계통영향평가 — 대용량 전기 사용 전에 받는 평가",
+   "scope": "지정 지역의 일정 규모 이상 수용가",
+   "definition": null,
+   "value": null,
+   "unit": "MW",
+   "asof": "2026-05",
+   "basis": "제도 기록(값 없음)",
+   "rule": {
+    "name": "전력계통영향평가(분산에너지 활성화 특별법)",
+    "authority": "기후에너지환경부",
+    "effective": "2024-06",
+    "threshold": "지정 지역에서 일정 규모 이상 전기를 쓰려는 사업자(10MW 이상으로 보도)"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "머니투데이 — 갈팡질팡 평가에 반쪽짜리 특별법…데이터센터 운명도 안갯속",
+     "url": "https://www.mt.co.kr/tech/2026/05/20/2026051922044934385",
+     "date": "2026-05-20",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "머니투데이 — '수도권 데이터센터' 몰리지만…전력망 '감당불가'",
+     "url": "https://www.mt.co.kr/tech/2026/05/23/2026052210211399740",
+     "date": "2026-05-23",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "2024년 6월 분산에너지 활성화 특별법 시행과 함께 도입됐다. 심사 기준은 장관 고시로 정하게 돼 있으나 2026년 5월 현재 고시가 없어 2년째 시범 운영 중이라고 보도됐다. 적용 기준이 10MW 이상이라는 것은 검색 요약에서만 보았다. 2026년 5월 국회를 통과한 AI 데이터센터 특별법은 비수도권 AI 데이터센터에 이 평가를 면제한다(시행은 2027년 3월 10일로 보도 — 검색 요약)."
+  },
+  {
+   "id": "access-kr-queue",
+   "topic": "D3",
+   "kind": "access",
+   "country": "KR",
+   "city": null,
+   "metric": "수도권 전력계통영향평가 1차 기술검토 신청 누적 용량",
+   "scope": "수도권",
+   "definition": "평가 신청 용량이다. 접속 대기 물량이나 실제 지어질 용량과 같지 않다.",
+   "value": 33592,
+   "unit": "MW",
+   "asof": "2026-03",
+   "basis": "2024년 8월부터 2026년 3월까지의 누적 신청 522건",
+   "key": "queue_mw",
+   "sources": [
+    {
+     "n": 1,
+     "title": "뉴시스 — AI 수요 폭증·전력난…수도권 데이터센터 '귀한 몸'",
+     "url": "https://mobile.newsis.com/view/NISX20260713_0003707405",
+     "date": "2026-07-14",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "머니투데이 — '수도권 데이터센터' 몰리지만…전력망 '감당불가'",
+     "url": "https://www.mt.co.kr/tech/2026/05/23/2026052210211399740",
+     "date": "2026-05-23",
+     "read": "search_summary"
+    },
+    {
+     "n": 3,
+     "title": "블록미디어 비트플래닛 — \"데이터센터 성공의 조건은?\" 한국 AI 데이터센터 지도(국내 프로젝트 4건의 가동 준비 현황)",
+     "url": "https://www.blockmedia.co.kr/archives/1141412",
+     "date": "2026-09-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "이 가운데 최종 공급 가능 승인을 받은 것은 10건으로 건수 기준 1.9%다. 승인 용량은 1,010MW 다(공개 보고서의 인용). 통신사 기사가 인용한 집계이고 정부 원문은 열지 못했다. 신청 용량은 같은 사업의 중복 신청을 가려내지 않은 값일 수 있다.",
+   "approved_mw": 1010
+  },
+  {
+   "id": "access-kr-queue-national",
+   "topic": "D3",
+   "kind": "access",
+   "country": "KR",
+   "city": null,
+   "metric": "전력계통영향평가 누적 신청 용량(전국)",
+   "scope": "전국",
+   "definition": "평가 신청 용량이다. 같은 사업의 중복 신청이 섞여 있을 수 있고 실제 지어질 용량과 같지 않다.",
+   "value": 63846,
+   "unit": "MW",
+   "asof": "2026-03",
+   "basis": "2026년 3월 말까지의 전국 누적 신청 용량. 각사·정부 발표를 모은 공개 보고서가 인용한 값이다",
+   "pending_mw": 9583,
+   "sources": [
+    {
+     "n": 1,
+     "title": "블록미디어 비트플래닛 — \"데이터센터 성공의 조건은?\" 한국 AI 데이터센터 지도(국내 프로젝트 4건의 가동 준비 현황)",
+     "url": "https://www.blockmedia.co.kr/archives/1141412",
+     "date": "2026-09-18",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "이 가운데 9,583MW 는 공급 가능 여부가 정해지지 않은 대기 물량이다. 수도권 값(33,592MW, 승인 10건·1,010MW)은 access-kr-queue 에 있다. 보고서가 인용한 원 자료는 열지 못했다."
+  },
+  {
+   "id": "access-jp-tepco",
+   "topic": "D3",
+   "kind": "access",
+   "country": "JP",
+   "city": null,
+   "metric": "데이터센터가 확보한 계통 접속 용량",
+   "scope": "도쿄전력 관내",
+   "definition": "이미 접속 용량을 확보한 물량이다. 한국의 신청 용량, 호주의 접속 절차 중 용량과 단계가 다르다.",
+   "value": 15000,
+   "unit": "MW",
+   "asof": "2026-09",
+   "basis": "도쿄전력 홀딩스 임원이 공개 행사에서 밝힌 값(15GW)",
+   "key": "queue_mw",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ITmedia ビジネスオンライン — データセンター増設ラッシュで「東京1つ分の電力」が必要に",
+     "url": "https://www.itmedia.co.jp/business/spv/2609/17/news052.html",
+     "date": "2026-09-17",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "ビジネスジャーナル — データセンター送電網増強の裏の論点",
+     "url": "https://biz-journal.jp/2026/07/post_395361.html",
+     "date": "2026-07",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "이용률 60%로 보면 연 790억 kWh 로 도쿄전력 파워그리드 취급량의 약 30%라고 했다. 전력광역적운영추진기관은 데이터센터·반도체 공장 신증설에 따른 최대 수요가 2026회계연도 83만 kW 에서 2035회계연도 762만 kW 로 늘 것으로 본다(기사 인용). 접속까지 길게는 10년이 걸렸다는 것은 검색 요약에서만 보았다. 대규모 수요의 접속 규율(용량 선점 방지)은 경제산업성 작업반에서 검토 중이라는 자료가 있으나 열지 못했다."
+  },
+  {
+   "id": "access-sg-cfa2",
+   "topic": "D3",
+   "kind": "access",
+   "country": "SG",
+   "city": null,
+   "metric": "정부 공모로 배정한 데이터센터 용량(2차 공모)",
+   "scope": "전국",
+   "definition": "정부가 공모로 배정한 용량이다. 신청이나 대기 물량이 아니다. IT 기준인지 수전 기준인지는 자료에 없다.",
+   "value": 200,
+   "unit": "MW",
+   "asof": "2026-08-21",
+   "basis": "네 사업자에 50MW 씩 잠정 배정",
+   "key": "allocation_mw",
+   "rule": {
+    "name": "Data Centre – Call for Application 2 (DC-CFA2)",
+    "authority": "EDB·IMDA",
+    "effective": "2025-12-01",
+    "threshold": "새 데이터센터 용량"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "EDB·IMDA — Fact Sheet: Four data centre proposals selected as part of Second Data Centre – Call for Application",
+     "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/four-data-centre-proposals-selected-as-part-of-second-data-centre/Fact%20Sheet%20-Four%20data%20centre%20proposals%20selected%20as%20part%20of%20second%20data%20centre.pdf",
+     "date": "2026-08-21",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Withers — Singapore's second data centre call for application: from pilot to power play",
+     "url": "https://www.withersworldwide.com/en-gb/insight/read/singapore-s-second-data-centre-call-for-application-from-pilot-to-power-play",
+     "date": "2026",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 12월 1일 공모를 시작해 20건 넘는 제안을 받았고 Digital Realty·Equinix·Keppel Data Centres 등 네 곳에 배정했다. 배정받은 시설은 주롱섬의 저탄소 데이터센터 단지에 들어간다. 전력의 절반 이상을 녹색 에너지 경로로 조달해야 하고 다음 공모는 18~24개월 뒤 검토한다는 것은 검색 요약에서만 보았다. 싱가포르는 새 데이터센터 용량을 정부 공모로 나눠 준다."
+  },
+  {
+   "id": "access-my-approvals",
+   "topic": "D3",
+   "kind": "access",
+   "country": "MY",
+   "city": null,
+   "metric": "결정이 보류된 새 데이터센터 신청",
+   "scope": "전국",
+   "definition": "건수다. 용량은 답변에 없다.",
+   "value": 24,
+   "unit": "건",
+   "asof": "2026-10-28",
+   "basis": "투자통상산업부 장관의 국회 답변",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Bernama — Govt Reviews Power Supply Before Deciding On 24 Data Centre Applications",
+     "url": "https://bernama.com/en/news.php?id=2626853",
+     "date": "2026-10-28",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "이미 승인한 117건의 전력 수요를 댈 수 있는지 살피는 중이며, 추가 승인 전에 TNB 에 공급 여력과 예비율 의견을 받겠다고 했다. 승인된 117건이 모두 가동하면 전력 수요가 23,000~23,500MW 에 이를 수 있다는 발언은 검색 요약에서만 보았다."
+  },
+  {
+   "id": "access-my-esa",
+   "topic": "D3",
+   "kind": "access",
+   "country": "MY",
+   "city": null,
+   "metric": "TNB 가 데이터센터와 맺은 전력 공급 계약 용량",
+   "scope": "말레이반도",
+   "definition": "공급 계약을 맺은 용량이다. 가동 중인 용량이 아니다.",
+   "value": 8300,
+   "unit": "MW",
+   "asof": "2026-07",
+   "basis": "59개 사업, 8.3GW(검색 요약)",
+   "key": "queue_mw",
+   "sources": [
+    {
+     "n": 1,
+     "title": "BusinessToday — TNB Locks In Growth Securing 59 Data Centre Projects With 8.3GW Capacity",
+     "url": "https://www.businesstoday.com.my/2026/07/11/tnb-locks-in-growth-securing-59-data-centre-projects-with-8-3gw-capacity/",
+     "date": "2026-07-11",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "note": "모두 5년 사용량 보장(take-or-pay) 계약이라고 보도됐다. 기사 사이트가 접속을 막아 원문을 열지 못했다."
+  },
+  {
+   "id": "access-au-pipeline",
+   "topic": "D3",
+   "kind": "access",
+   "country": "AU",
+   "city": null,
+   "metric": "접속 절차에 있는 데이터센터의 제안 접속 용량",
+   "scope": "전국전력시장(NEM)",
+   "definition": "문의·신청·이행 단계를 모두 더한 제안 용량이다. 같은 사업자가 여러 곳에 낸 문의가 겹친다.",
+   "value": 67000,
+   "unit": "MW",
+   "asof": "2026",
+   "basis": "AEMO 2026년 전력 기회 보고서(ESOO)의 225개 사업",
+   "key": "queue_mw",
+   "sources": [
+    {
+     "n": 1,
+     "title": "W.Media — AEMO: Australia's data centres to use 34TWh by 2035-36",
+     "url": "https://w.media/aemo-australias-data-centres-to-use-34twh-by-2035-36/",
+     "date": "2026",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "RenewEconomy — Data centres are already helping flatten solar duck curve, and there are 9 gigawatts more seeking grid connection",
+     "url": "https://reneweconomy.com.au/data-centres-are-already-helping-flatten-solar-duck-curve-and-there-are-9-gigawatts-more-seeking-grid-connection/",
+     "date": "2026",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "전년 평가의 38GW 에서 늘었다. AEMO 는 이 값을 수요 전망으로 보지 말라고 했고, 2025년 목록에 있던 사업의 약 36%가 그 뒤 취소됐다. 송전망 접속 절차에 있는 것은 17곳 9GW 로 신청 단계 12곳 7.6GW, 이행 단계 5곳 1.4GW 다(AEMO 분기 보고서 인용 기사). AEMO 원문은 사이트가 막아 열지 못했고 전문지 기사로 읽었다."
+  },
+  {
+   "id": "access-tw-north",
+   "topic": "D3",
+   "kind": "access",
+   "country": "TW",
+   "city": null,
+   "metric": "북부 지역 대형 데이터센터 전력 공급 신청 접수 중단",
+   "scope": "타오위안 이북",
+   "definition": null,
+   "value": null,
+   "unit": "MW",
+   "asof": "2024-08",
+   "basis": "제도 기록(값 없음)",
+   "rule": {
+    "name": "桃園以北 5MW 以上 資料中心 用電 不再核供",
+    "authority": "대만전력",
+    "effective": "2024-08",
+    "threshold": "5MW 이상 데이터센터"
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "數位時代 — 台電下令桃園以北拒供資料中心用電",
+     "url": "https://www.bnext.com.tw/article/80273/taipower-denied-power-provide-to-data-centre-north-of-taoyuan",
+     "date": "2024-08-26",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "工商時報 등 — 2026년 7월 대만전력의 조건부 완화 보도",
+     "url": "https://wantrich.chinatimes.com/news/20260716900015-420101",
+     "date": "2026-07-16",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "note": "대만전력은 2024년 8월 타오위안 이북에서 5MW 이상 데이터센터의 전력 공급을 더 승인하지 않겠다고 밝혔다. 북부의 발전·송전 용량이 모자라 중남부에서 전기를 보내는 구조라는 것이 이유이고, 중남부 입지를 권했다. 2026년 7월 발전소 인근 전용 구역을 조건으로 완화를 검토한다는 보도와, 경제부가 파악한 AI 데이터센터 신청량이 2035년까지 약 1.2GW 라는 보도는 검색 요약에서만 보았다."
+  },
+  {
+   "id": "onsite-kr-ulsan",
+   "topic": "D4",
+   "kind": "onsite",
+   "country": "KR",
+   "city": "울산",
+   "metric": "데이터센터 옆 발전소의 직접 공급",
+   "scope": "울산 미포 국가산업단지",
+   "definition": null,
+   "value": 300,
+   "unit": "MW",
+   "asof": "2025-08-29",
+   "basis": "공급 발전소의 용량(300MW 급, 검색 요약). 데이터센터 용량이 아니다",
+   "onsite": {
+    "site": "SK AI 데이터센터 울산",
+    "operator": "SK멀티유틸리티(연료는 SK가스)",
+    "customer": "SK·AWS",
+    "fuel": "LNG 열병합",
+    "stage": "착공",
+    "mw": {
+     "value": 300,
+     "basis": "generation"
+    }
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "SK텔레콤 뉴스룸 — 'SK AI 데이터센터 울산' 기공식 개최",
+     "url": "https://news.sktelecom.com/214708",
+     "date": "2025-08-29",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "뉴데일리 — SK AI 데이터센터 울산 기공식 보도(SK멀티유틸리티 300MW급 LNG 열병합)",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2025/08/29/2025082900220.html",
+     "date": "2025-08-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    2
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "SK텔레콤은 SK가스에서 LNG 를 받는 SK멀티유틸리티 발전소에서 한전보다 낮은 값으로 전력을 받을 수 있다고 밝혔다. 그 발전소가 300MW급 LNG 열병합발전소라는 것은 기사 원문에서 확인했다(회사 자료는 아니다). 분산에너지 특화지역 지정 여부는 확인하지 못했다. 데이터센터는 2025년 8월 착공했고 용량은 투자 장부(aws-kr-ulsan-sk)에 있다."
+  },
+  {
+   "id": "onsite-sg-jurong",
+   "topic": "D4",
+   "kind": "onsite",
+   "country": "SG",
+   "city": "싱가포르",
+   "metric": "저탄소 전원을 쓰는 데이터센터 단지",
+   "scope": "주롱섬",
+   "definition": null,
+   "value": 700,
+   "unit": "MW",
+   "asof": "2025",
+   "basis": "약 20헥타르 부지가 댈 수 있는 전력 용량의 상한('최대')",
+   "onsite": {
+    "site": "Jurong Island low-carbon data centre park",
+    "operator": "JTC",
+    "customer": "2차 공모 배정 사업자 등",
+    "fuel": "저탄소 전원(구성 미정)",
+    "stage": "발표",
+    "mw": {
+     "value": 700,
+     "basis": "unknown"
+    }
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "JTC — Jurong Island to host largest green data centre park in Singapore",
+     "url": "https://www.jtc.gov.sg/jurongisland/story-articles/jurong-island-to-host-largest-green-data-centre-park-in-singapore",
+     "date": "2025",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "EDB·IMDA — Fact Sheet: Four data centre proposals selected as part of Second Data Centre – Call for Application",
+     "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/four-data-centre-proposals-selected-as-part-of-second-data-centre/Fact%20Sheet%20-Four%20data%20centre%20proposals%20selected%20as%20part%20of%20second%20data%20centre.pdf",
+     "date": "2026-08-21",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "JTC 와 EDB 는 섬의 공용 에너지 저장 설비와 새 저탄소 에너지원을 쓸 수 있다고 했다. 2차 공모로 배정된 200MW 가 이 단지에 들어간다. 전원 구성(바이오메탄·암모니아·수소 등)과 가동 시점은 정해져 발표된 것이 없다."
+  },
+  {
+   "id": "onsite-au-southern-highlands",
+   "topic": "D4",
+   "kind": "onsite",
+   "country": "AU",
+   "city": null,
+   "metric": "데이터센터 단지 안 가스 발전",
+   "scope": "뉴사우스웨일스 서던하일랜즈",
+   "definition": null,
+   "value": 30,
+   "unit": "MW",
+   "asof": "2025-10-07",
+   "basis": "가스 발전기 2기의 합계(14MW + 16MW). 계획 서류의 값",
+   "onsite": {
+    "site": "Southern Highlands data centre campus",
+    "operator": "Square Energy",
+    "customer": "Cloud Carrier",
+    "fuel": "가스(배터리 80MW 병설)",
+    "stage": "발표",
+    "mw": {
+     "value": 30,
+     "basis": "generation"
+    }
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "RenewEconomy — Australian developer proposes gas turbines rather than renewables to power data centres",
+     "url": "https://reneweconomy.com.au/australian-developer-proposes-gas-turbines-rather-than-renewables-to-power-data-centres/",
+     "date": "2025-10-07",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "Cloud Carrier 와 관련 회사가 데이터센터 16개 동에 전기를 대려고 가스 발전기 2기와 80MW 배터리를 두는 계획을 냈다. 남는 전기는 계통에 판다고 적혀 있다. 호주에서는 2026년 8월 데이터센터가 전원을 스스로 마련하도록 하는 규칙 변경이 제안됐다는 보도가 있다(검색 요약)."
+  },
+  {
+   "id": "onsite-in-ctrls-nagpur",
+   "topic": "D4",
+   "kind": "onsite",
+   "country": "IN",
+   "city": null,
+   "metric": "데이터센터 사업자의 자가용(captive) 태양광",
+   "scope": "마하라슈트라 나그푸르 → 뭄바이 시설",
+   "definition": null,
+   "value": 125,
+   "unit": "MW",
+   "asof": "2025-02-06",
+   "basis": "태양광 설비 용량 125MWp(검색 요약)",
+   "onsite": {
+    "site": "GreenVolt 1",
+    "operator": "CtrlS Datacenters",
+    "customer": "CtrlS Datacenters",
+    "fuel": "태양광",
+    "stage": "가동",
+    "mw": {
+     "value": 125,
+     "basis": "generation"
+    }
+   },
+   "sources": [
+    {
+     "n": 1,
+     "title": "pv magazine — CtrlS Datacenters builds 125 MWp of solar to power site in Mumbai",
+     "url": "https://www.pv-magazine.com/2025/02/06/ctrls-datacenters-builds-125-mwp-of-solar-to-power-site-in-mumbai",
+     "date": "2025-02-06",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "기사 원문에서 확인했다 — 나그푸르의 자가용 태양광 125MWp 가운데 62.5MWp 가 2024년 6월부터 가동 중이고 나머지는 개발 중이다. 발전소가 데이터센터 옆에 있는 것이 아니라 송전망을 거쳐 자기 시설에 보내는 인도식 자가용 조달이다. NTPC Green 과의 2GW 양해각서 등은 검색 요약으로만 봤다."
+  },
+  {
+   "id": "mix-kr",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "KR",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 10.5,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 5.6,
+     "src": [
+      1
+     ],
+     "total_twh": 586.8,
+     "clean": 30.5,
+     "shares": {
+      "coal": 41.8,
+      "gas": 26.5,
+      "other_fossil": 1.3,
+      "nuclear": 24.9,
+      "hydro": 0.5,
+      "solar": 2.4,
+      "wind": 0.5,
+      "bioenergy": 2.3
+     }
+    },
+    {
+     "period": "2020",
+     "value": 7,
+     "src": [
+      1
+     ],
+     "total_twh": 577.1,
+     "clean": 34.8,
+     "shares": {
+      "coal": 36,
+      "gas": 28.2,
+      "other_fossil": 1,
+      "nuclear": 27.8,
+      "hydro": 0.7,
+      "solar": 3.4,
+      "wind": 0.5,
+      "bioenergy": 2.4
+     }
+    },
+    {
+     "period": "2021",
+     "value": 7.9,
+     "src": [
+      1
+     ],
+     "total_twh": 607.8,
+     "clean": 33.9,
+     "shares": {
+      "coal": 35.3,
+      "gas": 29.6,
+      "other_fossil": 1.2,
+      "nuclear": 26,
+      "hydro": 0.5,
+      "solar": 4.1,
+      "wind": 0.5,
+      "bioenergy": 2.8
+     }
+    },
+    {
+     "period": "2022",
+     "value": 8.9,
+     "src": [
+      1
+     ],
+     "total_twh": 622.6,
+     "clean": 37.2,
+     "shares": {
+      "coal": 33.6,
+      "gas": 28.2,
+      "other_fossil": 1,
+      "nuclear": 28.3,
+      "hydro": 0.6,
+      "solar": 4.9,
+      "wind": 0.5,
+      "bioenergy": 2.9
+     }
+    },
+    {
+     "period": "2023",
+     "value": 9.5,
+     "src": [
+      1
+     ],
+     "total_twh": 621,
+     "clean": 38.6,
+     "shares": {
+      "coal": 32.7,
+      "gas": 27.6,
+      "other_fossil": 1.1,
+      "nuclear": 29.1,
+      "hydro": 0.6,
+      "solar": 5.4,
+      "wind": 0.5,
+      "bioenergy": 3
+     }
+    },
+    {
+     "period": "2024",
+     "value": 10.5,
+     "src": [
+      1
+     ],
+     "total_twh": 627.8,
+     "clean": 40.5,
+     "shares": {
+      "coal": 29.7,
+      "gas": 28.7,
+      "other_fossil": 1,
+      "nuclear": 30.1,
+      "hydro": 0.7,
+      "solar": 6,
+      "wind": 0.6,
+      "bioenergy": 3.2
+     }
+    },
+    {
+     "period": "2025",
+     "value": 10.5,
+     "src": [
+      1
+     ],
+     "total_twh": 627.8,
+     "clean": 39.9,
+     "shares": {
+      "coal": 31.1,
+      "gas": 28,
+      "other_fossil": 1,
+      "nuclear": 29.4,
+      "hydro": 0.6,
+      "solar": 6,
+      "wind": 0.6,
+      "bioenergy": 3.2
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 627.8TWh. 전원별 비중은 series 의 shares 에 있다(석탄 31.1%, 가스 28.0%, 원자력 29.4%)."
+  },
+  {
+   "id": "ppa-kr-rec",
+   "topic": "D5",
+   "kind": "ppa",
+   "country": "KR",
+   "city": null,
+   "metric": "재생에너지 공급인증서(REC) 현물 가격",
+   "scope": "육지 현물시장",
+   "definition": "인증서 1개를 1MWh 로 보고 kWh 로 나눈 값이다(가중치 미반영). 전기 값은 들어 있지 않다.",
+   "value": 71.15,
+   "unit": "KRW/kWh",
+   "asof": "2026-11",
+   "basis": "계산: 2026년 11월 둘째 주 육지 평균 71,150원/REC ÷ 1,000kWh",
+   "key": "rec_price",
+   "currency": "KRW",
+   "sources": [
+    {
+     "n": 1,
+     "title": "해줌 — 2026년 11월 2주차 SMP·REC 가격 동향(출처: 전력거래소, 신재생 원스톱 REC 거래속보)",
+     "url": "https://blog.haezoom.com/smprec_202611week2/",
+     "date": "2026-11-16",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "비건뉴스 — 직접 PPA 누적 계약 건수 보도(기후에너지환경부 자료 인용)",
+     "url": "https://www.vegannews.co.kr/news/tag_list_all.html?tag=RE100",
+     "date": "2026",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "같은 주 육지 계통한계가격(SMP)은 kWh 당 131.92원이다. 정리 글이 전력거래소와 신재생 원스톱의 값을 옮긴 것이고 원자료는 열지 않았다. 직접 전력구매계약은 2026년 5월까지 누적 118건이라는 보도가 있으나(검색 요약) 용량과 단가는 찾지 못했다.",
+   "usd": 0.0493
+  },
+  {
+   "id": "mix-jp",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "JP",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 23.9,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 16.8,
+     "src": [
+      1
+     ],
+     "total_twh": 1047.3,
+     "clean": 23.1,
+     "shares": {
+      "coal": 33.5,
+      "gas": 39.8,
+      "other_fossil": 3.6,
+      "nuclear": 6.3,
+      "hydro": 7.1,
+      "solar": 6.4,
+      "wind": 0.7,
+      "bioenergy": 2.6
+     }
+    },
+    {
+     "period": "2020",
+     "value": 19.1,
+     "src": [
+      1
+     ],
+     "total_twh": 1010.8,
+     "clean": 23.3,
+     "shares": {
+      "coal": 33.7,
+      "gas": 40.5,
+      "other_fossil": 2.5,
+      "nuclear": 4.3,
+      "hydro": 7.8,
+      "solar": 7.5,
+      "wind": 0.8,
+      "bioenergy": 3
+     }
+    },
+    {
+     "period": "2021",
+     "value": 20.1,
+     "src": [
+      1
+     ],
+     "total_twh": 1034.7,
+     "clean": 26,
+     "shares": {
+      "coal": 33.7,
+      "gas": 37.3,
+      "other_fossil": 3,
+      "nuclear": 5.9,
+      "hydro": 7.7,
+      "solar": 8.1,
+      "wind": 0.9,
+      "bioenergy": 3.4
+     }
+    },
+    {
+     "period": "2022",
+     "value": 20.5,
+     "src": [
+      1
+     ],
+     "total_twh": 1040.5,
+     "clean": 25.5,
+     "shares": {
+      "coal": 33.7,
+      "gas": 36.4,
+      "other_fossil": 4.4,
+      "nuclear": 5,
+      "hydro": 7.2,
+      "solar": 8.8,
+      "wind": 0.9,
+      "bioenergy": 3.6
+     }
+    },
+    {
+     "period": "2023",
+     "value": 22.1,
+     "src": [
+      1
+     ],
+     "total_twh": 1006.7,
+     "clean": 29.8,
+     "shares": {
+      "coal": 32.5,
+      "gas": 34.5,
+      "other_fossil": 3.2,
+      "nuclear": 7.7,
+      "hydro": 7.4,
+      "solar": 9.6,
+      "wind": 1,
+      "bioenergy": 4.2
+     }
+    },
+    {
+     "period": "2024",
+     "value": 22.8,
+     "src": [
+      1
+     ],
+     "total_twh": 1015,
+     "clean": 31.1,
+     "shares": {
+      "coal": 32.3,
+      "gas": 34.2,
+      "other_fossil": 2.4,
+      "nuclear": 8.4,
+      "hydro": 7.8,
+      "solar": 9.5,
+      "wind": 1.1,
+      "bioenergy": 4.3
+     }
+    },
+    {
+     "period": "2025",
+     "value": 23.9,
+     "src": [
+      1
+     ],
+     "total_twh": 1027.4,
+     "clean": 33,
+     "shares": {
+      "coal": 31.8,
+      "gas": 32.7,
+      "other_fossil": 2.4,
+      "nuclear": 9.2,
+      "hydro": 7.2,
+      "solar": 10.8,
+      "wind": 1.2,
+      "bioenergy": 4.6
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 1027.4TWh. 전원별 비중은 series 의 shares 에 있다(석탄 31.8%, 가스 32.7%, 원자력 9.2%)."
+  },
+  {
+   "id": "ppa-jp-price",
+   "topic": "D5",
+   "kind": "ppa",
+   "country": "JP",
+   "city": null,
+   "metric": "오프사이트 전력구매계약의 수용가 비용(태양광, 고압)",
+   "scope": "전국 표준 수준",
+   "definition": "자연에너지재단의 2026년 2월 추정이다. 계약 기간 20년, 소비세 제외. 발전 측 송전 과금과 용량 거출금은 넣지 않았다.",
+   "value": 21.5,
+   "unit": "JPY/kWh",
+   "asof": "2026-02",
+   "basis": "계산: 재단이 추정한 범위 20~23엔의 가운데 값",
+   "key": "ppa_price",
+   "currency": "JPY",
+   "range": [
+    20,
+    23
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "自然エネルギー財団 — コーポレートPPA 日本の最新動向 2026年版",
+     "url": "https://www.renewable-ei.org/pdfdownload/activities/REI_JPCorporatePPA_2026.pdf",
+     "date": "2026-03",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "발전 비용 13~16엔 + 소매 비용 3엔 + 송배전 이용료 4엔이다. 일반 전기요금(고압, 2025년 전국 평균 22엔)과 비슷한 수준이고 둘 다 재생에너지 부과금이 따로 붙는다. 옥상형 온사이트 계약은 14~17엔으로 더 낮다. 재단은 오프사이트 계약 단가가 최근 달라지지 않았다고 적었다.",
+   "usd": 0.1357
+  },
+  {
+   "id": "mix-sg",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "SG",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 5.5,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 2.8,
+     "src": [
+      1
+     ],
+     "total_twh": 54.1,
+     "clean": 2.8,
+     "shares": {
+      "coal": 1.2,
+      "gas": 95.6,
+      "other_fossil": 0.4,
+      "solar": 0.4,
+      "bioenergy": 2.4
+     }
+    },
+    {
+     "period": "2020",
+     "value": 2.8,
+     "src": [
+      1
+     ],
+     "total_twh": 53.1,
+     "clean": 2.8,
+     "shares": {
+      "coal": 1,
+      "gas": 95.8,
+      "other_fossil": 0.4,
+      "solar": 0.6,
+      "bioenergy": 2.2
+     }
+    },
+    {
+     "period": "2021",
+     "value": 2.9,
+     "src": [
+      1
+     ],
+     "total_twh": 55.8,
+     "clean": 2.9,
+     "shares": {
+      "coal": 1.2,
+      "gas": 94.9,
+      "other_fossil": 1,
+      "solar": 0.7,
+      "bioenergy": 2.2
+     }
+    },
+    {
+     "period": "2022",
+     "value": 4.1,
+     "src": [
+      1
+     ],
+     "total_twh": 56.9,
+     "clean": 4.1,
+     "shares": {
+      "coal": 1,
+      "gas": 92.3,
+      "other_fossil": 2.6,
+      "solar": 1.2,
+      "bioenergy": 2.9
+     }
+    },
+    {
+     "period": "2023",
+     "value": 4.5,
+     "src": [
+      1
+     ],
+     "total_twh": 57.3,
+     "clean": 4.5,
+     "shares": {
+      "coal": 1,
+      "gas": 92.6,
+      "other_fossil": 1.9,
+      "solar": 1.6,
+      "bioenergy": 2.9
+     }
+    },
+    {
+     "period": "2024",
+     "value": 5,
+     "src": [
+      1
+     ],
+     "total_twh": 59.6,
+     "clean": 5,
+     "shares": {
+      "coal": 1,
+      "gas": 92.1,
+      "other_fossil": 1.9,
+      "solar": 2.1,
+      "bioenergy": 2.8
+     }
+    },
+    {
+     "period": "2025",
+     "value": 5.5,
+     "src": [
+      1
+     ],
+     "total_twh": 60.1,
+     "clean": 5.5,
+     "shares": {
+      "coal": 0.9,
+      "gas": 91.1,
+      "other_fossil": 2.5,
+      "solar": 2.7,
+      "bioenergy": 2.8
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 60.1TWh. 전원별 비중은 series 의 shares 에 있다(석탄 0.9%, 가스 91.1%, 원자력 0%)."
+  },
+  {
+   "id": "mix-my",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "MY",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 21,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 16.1,
+     "src": [
+      1
+     ],
+     "total_twh": 178.5,
+     "clean": 16.1,
+     "shares": {
+      "coal": 42.8,
+      "gas": 40.5,
+      "other_fossil": 0.6,
+      "hydro": 14.7,
+      "solar": 0.8,
+      "wind": 0,
+      "bioenergy": 0.6
+     }
+    },
+    {
+     "period": "2020",
+     "value": 17.6,
+     "src": [
+      1
+     ],
+     "total_twh": 174,
+     "clean": 17.6,
+     "shares": {
+      "coal": 51.1,
+      "gas": 30.9,
+      "other_fossil": 0.5,
+      "hydro": 15.7,
+      "solar": 1.2,
+      "wind": 0,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2021",
+     "value": 19.3,
+     "src": [
+      1
+     ],
+     "total_twh": 178.6,
+     "clean": 19.3,
+     "shares": {
+      "coal": 47.4,
+      "gas": 32.7,
+      "other_fossil": 0.5,
+      "hydro": 17.4,
+      "solar": 1.2,
+      "wind": 0,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2022",
+     "value": 19.1,
+     "src": [
+      1
+     ],
+     "total_twh": 192.5,
+     "clean": 19.1,
+     "shares": {
+      "coal": 42.7,
+      "gas": 36.5,
+      "other_fossil": 1.6,
+      "hydro": 16.6,
+      "solar": 1.8,
+      "wind": 0,
+      "bioenergy": 0.8
+     }
+    },
+    {
+     "period": "2023",
+     "value": 18.8,
+     "src": [
+      1
+     ],
+     "total_twh": 202.8,
+     "clean": 18.8,
+     "shares": {
+      "coal": 42.2,
+      "gas": 36.9,
+      "other_fossil": 2.1,
+      "hydro": 15.8,
+      "solar": 2.2,
+      "wind": 0,
+      "bioenergy": 0.8
+     }
+    },
+    {
+     "period": "2024",
+     "value": 19.8,
+     "src": [
+      1
+     ],
+     "total_twh": 211.2,
+     "clean": 19.8,
+     "shares": {
+      "coal": 42.4,
+      "gas": 35.6,
+      "other_fossil": 2.2,
+      "hydro": 16,
+      "solar": 3,
+      "wind": 0,
+      "bioenergy": 0.8
+     }
+    },
+    {
+     "period": "2025",
+     "value": 21,
+     "src": [
+      1
+     ],
+     "total_twh": 212,
+     "clean": 21,
+     "shares": {
+      "coal": 44.5,
+      "gas": 33.2,
+      "other_fossil": 1.3,
+      "hydro": 16.3,
+      "solar": 3.9,
+      "wind": 0,
+      "bioenergy": 0.8
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 212.0TWh. 전원별 비중은 series 의 shares 에 있다(석탄 44.5%, 가스 33.2%, 원자력 0%)."
+  },
+  {
+   "id": "ppa-my-cress",
+   "topic": "D5",
+   "kind": "ppa",
+   "country": "MY",
+   "city": null,
+   "metric": "기업 재생에너지 공급 제도(CRESS)의 계통 이용 요금",
+   "scope": "말레이반도",
+   "definition": "발전사업자가 송전망을 빌려 수용가에 전기를 보낼 때 내는 요금이다. 전기 값이 아니다.",
+   "value": 0.14,
+   "unit": "MYR/kWh",
+   "asof": "2026-10-15",
+   "basis": "가속 패키지 대상 개발사에 10년 고정으로 적용하는 14센/kWh",
+   "key": "ppa_wheeling",
+   "currency": "MYR",
+   "sources": [
+    {
+     "n": 1,
+     "title": "The Star — CRESS charges fixed at 14 sen/kwh for developers, 4 sen for green consumers",
+     "url": "https://www.thestar.com.my/business/business-news/2026/10/15/cress-charges-fixed-at-14-senkwh-for-developers-4-sen-for-green-consumers",
+     "date": "2026-10-15",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "The Edge Malaysia — CRESS 시스템 접속 요금 보도",
+     "url": "https://theedgemalaysia.com/node/821755",
+     "date": "2026-10-14",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "녹색 전력을 사는 수용가에는 kWh 당 4센이 따로 붙는다. 일반 요율이 18센이고 CRESS 로 사는 전기의 전체 단가가 48~50센으로 추정된다는 것, 등록된 사업이 약 3.15GW 라는 것은 검색 요약에서만 보았다.",
+   "usd": 0.0348
+  },
+  {
+   "id": "mix-au",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "AU",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 39.8,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 20.8,
+     "src": [
+      1
+     ],
+     "total_twh": 265.9,
+     "clean": 20.8,
+     "shares": {
+      "coal": 56.4,
+      "gas": 21,
+      "other_fossil": 1.9,
+      "hydro": 5.3,
+      "solar": 6.9,
+      "wind": 7.3,
+      "bioenergy": 1.3
+     }
+    },
+    {
+     "period": "2020",
+     "value": 24.2,
+     "src": [
+      1
+     ],
+     "total_twh": 265.2,
+     "clean": 24.2,
+     "shares": {
+      "coal": 53.9,
+      "gas": 20,
+      "other_fossil": 1.8,
+      "hydro": 5.4,
+      "solar": 9,
+      "wind": 8.5,
+      "bioenergy": 1.3
+     }
+    },
+    {
+     "period": "2021",
+     "value": 28.9,
+     "src": [
+      1
+     ],
+     "total_twh": 267.5,
+     "clean": 28.9,
+     "shares": {
+      "coal": 51.4,
+      "gas": 17.8,
+      "other_fossil": 1.9,
+      "hydro": 6,
+      "solar": 11.7,
+      "wind": 10,
+      "bioenergy": 1.2
+     }
+    },
+    {
+     "period": "2022",
+     "value": 32,
+     "src": [
+      1
+     ],
+     "total_twh": 272.9,
+     "clean": 32,
+     "shares": {
+      "coal": 47.3,
+      "gas": 18.6,
+      "other_fossil": 2,
+      "hydro": 6.1,
+      "solar": 13.8,
+      "wind": 11,
+      "bioenergy": 1.2
+     }
+    },
+    {
+     "period": "2023",
+     "value": 35,
+     "src": [
+      1
+     ],
+     "total_twh": 274.8,
+     "clean": 35,
+     "shares": {
+      "coal": 45.8,
+      "gas": 17.1,
+      "other_fossil": 2.1,
+      "hydro": 5.5,
+      "solar": 16.7,
+      "wind": 11.6,
+      "bioenergy": 1.2
+     }
+    },
+    {
+     "period": "2024",
+     "value": 35.8,
+     "src": [
+      1
+     ],
+     "total_twh": 283.9,
+     "clean": 35.8,
+     "shares": {
+      "coal": 45,
+      "gas": 17.2,
+      "other_fossil": 2,
+      "hydro": 4.7,
+      "solar": 18.3,
+      "wind": 11.6,
+      "bioenergy": 1.2
+     }
+    },
+    {
+     "period": "2025",
+     "value": 39.8,
+     "src": [
+      1
+     ],
+     "total_twh": 285.9,
+     "clean": 39.8,
+     "shares": {
+      "coal": 42.9,
+      "gas": 15.5,
+      "other_fossil": 1.9,
+      "hydro": 4.4,
+      "solar": 20.4,
+      "wind": 13.8,
+      "bioenergy": 1.1
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 285.9TWh. 전원별 비중은 series 의 shares 에 있다(석탄 42.9%, 가스 15.5%, 원자력 0%)."
+  },
+  {
+   "id": "mix-in",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "IN",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 24.6,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 18.2,
+     "src": [
+      1
+     ],
+     "total_twh": 1612.5,
+     "clean": 21,
+     "shares": {
+      "coal": 74.3,
+      "gas": 4.5,
+      "other_fossil": 0.2,
+      "nuclear": 2.8,
+      "hydro": 10.1,
+      "solar": 3,
+      "wind": 3.9,
+      "bioenergy": 1.2
+     }
+    },
+    {
+     "period": "2020",
+     "value": 19.5,
+     "src": [
+      1
+     ],
+     "total_twh": 1573.6,
+     "clean": 22.4,
+     "shares": {
+      "coal": 72.7,
+      "gas": 4.8,
+      "other_fossil": 0.2,
+      "nuclear": 2.8,
+      "hydro": 10.4,
+      "solar": 4,
+      "wind": 3.8,
+      "bioenergy": 1.3
+     }
+    },
+    {
+     "period": "2021",
+     "value": 19.3,
+     "src": [
+      1
+     ],
+     "total_twh": 1688.6,
+     "clean": 21.9,
+     "shares": {
+      "coal": 74.4,
+      "gas": 3.6,
+      "other_fossil": 0.2,
+      "nuclear": 2.6,
+      "hydro": 9.5,
+      "solar": 4.5,
+      "wind": 4,
+      "bioenergy": 1.3
+     }
+    },
+    {
+     "period": "2022",
+     "value": 20.6,
+     "src": [
+      1
+     ],
+     "total_twh": 1814.6,
+     "clean": 23.2,
+     "shares": {
+      "coal": 74.1,
+      "gas": 2.5,
+      "other_fossil": 0.2,
+      "nuclear": 2.5,
+      "hydro": 9.6,
+      "solar": 5.8,
+      "wind": 3.9,
+      "bioenergy": 1.3
+     }
+    },
+    {
+     "period": "2023",
+     "value": 19.6,
+     "src": [
+      1
+     ],
+     "total_twh": 1935.6,
+     "clean": 22.1,
+     "shares": {
+      "coal": 74.8,
+      "gas": 2.6,
+      "other_fossil": 0.5,
+      "nuclear": 2.5,
+      "hydro": 7.7,
+      "solar": 6.5,
+      "wind": 4.2,
+      "bioenergy": 1.2
+     }
+    },
+    {
+     "period": "2024",
+     "value": 20.2,
+     "src": [
+      1
+     ],
+     "total_twh": 2052.7,
+     "clean": 22.9,
+     "shares": {
+      "coal": 73.7,
+      "gas": 2.8,
+      "other_fossil": 0.7,
+      "nuclear": 2.7,
+      "hydro": 7.6,
+      "solar": 7.5,
+      "wind": 4,
+      "bioenergy": 1.1
+     }
+    },
+    {
+     "period": "2025",
+     "value": 24.6,
+     "src": [
+      1
+     ],
+     "total_twh": 2092.9,
+     "clean": 27.1,
+     "shares": {
+      "coal": 70,
+      "gas": 2.3,
+      "other_fossil": 0.6,
+      "nuclear": 2.6,
+      "hydro": 8.5,
+      "solar": 9.8,
+      "wind": 5,
+      "bioenergy": 1.2
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 2092.9TWh. 전원별 비중은 series 의 shares 에 있다(석탄 70.0%, 가스 2.3%, 원자력 2.6%)."
+  },
+  {
+   "id": "mix-tw",
+   "topic": "D5",
+   "kind": "mix",
+   "key": "renewables_share",
+   "country": "TW",
+   "city": null,
+   "metric": "발전량 가운데 재생에너지 비중",
+   "scope": "전국",
+   "definition": "Ember 가 나라 통계를 같은 분류로 맞춘 값이다. 재생에너지는 수력·태양광·풍력·바이오와 그 밖의 재생이고, 원자력은 따로 센다(clean 은 재생+원자력). 나라가 스스로 내는 비중과 분류가 달라 값이 다를 수 있다.",
+   "value": 12.4,
+   "unit": "%",
+   "asof": "2025",
+   "basis": "연간 발전량 기준 비중. 가장 최근 해의 값이며 뒤에 고쳐질 수 있다",
+   "series": [
+    {
+     "period": "2019",
+     "value": 4.9,
+     "src": [
+      1
+     ],
+     "total_twh": 274.1,
+     "clean": 16.7,
+     "shares": {
+      "coal": 47.1,
+      "gas": 34,
+      "other_fossil": 2.2,
+      "nuclear": 11.8,
+      "hydro": 2,
+      "solar": 1.4,
+      "wind": 0.7,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2020",
+     "value": 4.8,
+     "src": [
+      1
+     ],
+     "total_twh": 280.2,
+     "clean": 16.1,
+     "shares": {
+      "coal": 45.9,
+      "gas": 36.4,
+      "other_fossil": 1.6,
+      "nuclear": 11.2,
+      "hydro": 1.1,
+      "solar": 2.2,
+      "wind": 0.8,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2021",
+     "value": 5.5,
+     "src": [
+      1
+     ],
+     "total_twh": 291.4,
+     "clean": 15.1,
+     "shares": {
+      "coal": 45.1,
+      "gas": 37.9,
+      "other_fossil": 1.9,
+      "nuclear": 9.5,
+      "hydro": 1.2,
+      "solar": 2.9,
+      "wind": 0.8,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2022",
+     "value": 7.7,
+     "src": [
+      1
+     ],
+     "total_twh": 288.4,
+     "clean": 16,
+     "shares": {
+      "coal": 42.8,
+      "gas": 39.6,
+      "other_fossil": 1.6,
+      "nuclear": 8.2,
+      "hydro": 2,
+      "solar": 3.8,
+      "wind": 1.2,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2023",
+     "value": 9,
+     "src": [
+      1
+     ],
+     "total_twh": 282.8,
+     "clean": 15.3,
+     "shares": {
+      "coal": 43,
+      "gas": 40.3,
+      "other_fossil": 1.4,
+      "nuclear": 6.3,
+      "hydro": 1.4,
+      "solar": 4.7,
+      "wind": 2.2,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2024",
+     "value": 11.1,
+     "src": [
+      1
+     ],
+     "total_twh": 289.1,
+     "clean": 15.3,
+     "shares": {
+      "coal": 40,
+      "gas": 43.2,
+      "other_fossil": 1.5,
+      "nuclear": 4.2,
+      "hydro": 1.5,
+      "solar": 5.3,
+      "wind": 3.6,
+      "bioenergy": 0.7
+     }
+    },
+    {
+     "period": "2025",
+     "value": 12.4,
+     "src": [
+      1
+     ],
+     "total_twh": 288.9,
+     "clean": 13.5,
+     "shares": {
+      "coal": 36.1,
+      "gas": 48.8,
+      "other_fossil": 1.5,
+      "nuclear": 1.1,
+      "hydro": 1.9,
+      "solar": 5.5,
+      "wind": 4.2,
+      "bioenergy": 0.8
+     }
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "Ember — Yearly Electricity Data (release_generation_yearly_global.csv)",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025년 발전량 288.9TWh. 전원별 비중은 series 의 shares 에 있다(석탄 36.1%, 가스 48.8%, 원자력 1.1%)."
+  },
+  {
+   "id": "ppa-apac-volume",
+   "topic": "D5",
+   "kind": "ppa",
+   "country": "ZZ",
+   "city": null,
+   "metric": "기업의 청정 전력 구매 계약 발표 물량(아시아·태평양)",
+   "scope": "아시아·태평양 전체",
+   "definition": null,
+   "value": 6.9,
+   "unit": "GW",
+   "asof": "2025",
+   "basis": "BloombergNEF 집계. 한 해 동안 발표된 계약",
+   "key": "ppa_volume_gw",
+   "series": [
+    {
+     "period": "2024",
+     "value": 10.7,
+     "src": [
+      1
+     ]
+    },
+    {
+     "period": "2025",
+     "value": 6.9,
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "title": "BloombergNEF — Corporate Clean Energy Buying Fell in 2025 After Nearly a Decade of Growth",
+     "url": "https://about.bnef.com/insights/clean-energy/corporate-clean-energy-buying-fell-in-2025-after-nearly-a-decade-of-growth/",
+     "date": "2026-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "pv magazine — Corporate PPA deals down 10% in 2025 as AI demand plugs gaps",
+     "url": "https://www.pv-magazine.com/2026/02/20/corporate-ppa-deals-down-10-in-2025-as-ai-demand-plugs-gaps",
+     "date": "2026-02-20",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2024년 10.7GW 에서 줄었고 인도와 한국의 둔화가 주된 이유라고 했다. 세계 전체는 55.9GW 로 10% 줄었다. 일본은 기업 계약이 정교해지는 시장, 말레이시아는 제도 지원에 기대는 시장으로 적었다. 일본이 1.1GW 로 최고 기록이라는 것은 검색 요약에서만 보았다. 나라별 표는 유료 보고서에 있어 싣지 않았다."
+  }
+ ]
+}

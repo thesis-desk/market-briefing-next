@@ -1,0 +1,298 @@
+{
+ "schema": 1,
+ "slug": "mistral-mistral-5",
+ "type": "article",
+ "title": "Mistral AI : Mistral 5는 더 적은 파라미터로 최상위 오픈 모델과 성능을 겨룬다",
+ "summary": "Mistral 5에서 기업의 도입 결정을 가장 크게 바꿀 제품은 NVIDIA Hopper GPU 한 장에서 구동되는 Nano다. 사이버 방어 업무를 내부로 가져올 문턱이 낮아진 동시에 Nano의 API 단가도 Flash의 절반이어서, 자체 운영의 경제성은 같은 품질로 업무 한 건을 끝내는 비용에 달렸다.",
+ "companies": [
+  {
+   "name": "Mistral AI",
+   "ticker": null
+  }
+ ],
+ "event": "Mistral 5 Nano와 Mistral 5 Flash 프리뷰 공개",
+ "event_date": "2026-12-17",
+ "prev_slug": null,
+ "published_kst": "2026-12-18T05:18:18+09:00",
+ "revised_kst": "2026-12-18T05:18:18+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Mistral AI — Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5",
+   "date": "2026-12-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문과 모델 카드를 확인했다. 그림 3개는 캡션만 확인했으며 그림 안의 개별 모델 점수와 순위는 대조하지 못했다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "Mistral AI는 최상위권 모델을 기업이 직접 운용할 수 있다고 본다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Mistral AI의 주장은 Mistral 5 Nano와 Flash가 모델 크기와 추론 비용을 낮추면서도 최상위 오픈 모델에 견줄 지능을 갖춰, 기업이 자체 인프라에서 고성능 AI를 운용할 수 있다는 것이다.",
+     "src": 1,
+     "loc": "Summary, Introducing the NemoChonks, Raising the bar, pound for pound, Committed to a safer frontier"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "Nano와 Flash가 오픈 웨이트 종합 지능 상위 5개 모델에 함께 들었다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "두 모델은 NVIDIA 및 Nemotron Coalition과 협력해 NVIDIA DSX AI Factory Platform에서 개발했다. Mistral과 Nemotron의 사전학습팀이 사전학습을 함께 진행했고 후속학습은 Mistral이 맡았다. 2026년 12월 17일 공개한 두 모델 모두 프리뷰 버전이다.",
+     "src": 1,
+     "loc": "Introducing the NemoChonks"
+    },
+    {
+     "kind": "fact_table",
+     "title": "Mistral 5의 MoE 구성과 목표 업무",
+     "head": [
+      "모델",
+      "전체 파라미터",
+      "활성 파라미터",
+      "목표 업무"
+     ],
+     "rows": [
+      [
+       "Mistral 5 Nano",
+       "95B",
+       "7B",
+       "처리량·지연시간·비용에 민감한 추론과 에이전트 업무"
+      ],
+      [
+       "Mistral 5 Flash",
+       "422B",
+       "24B",
+       "지능·속도·비용의 균형이 중요한 에이전트와 코딩 업무"
+      ]
+     ],
+     "src": 1,
+     "loc": "Introducing the NemoChonks 및 모델 카드"
+    },
+    {
+     "kind": "fact",
+     "text": "현재 종합 지능을 선도하는 모델들은 파라미터가 1조 개를 넘는다. 지식 업무·코딩·과학·일반 지능을 종합하는 Artificial Analysis Intelligence Index에서 Flash와 Nano가 오픈 웨이트 모델 상위 5자리 중 두 자리를 차지했다는 설명이다.",
+     "src": 1,
+     "loc": "Raising the bar, pound for pound"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Nano의 전체 파라미터는 Mistral AI가 제시한 최상위 모델 평균의 약 10분의 1이며, NVIDIA Hopper GPU 한 장에서 구동할 수 있다.",
+      "Flash는 Artificial Analysis Intelligence Index에서 40.4점을 받았으며, 더 작은 모델 크기로 DeepSeek·GLM·Qwen의 최신 모델과 대등한 성능을 냈다는 평가다.",
+      "미국에서 개발된 모든 오픈 웨이트 모델보다 Flash의 성능이 높고, AI 업무의 90%에서 지능·속도·비용·신뢰의 균형이 가장 좋다는 것이 Mistral AI의 주장이다."
+     ],
+     "src": 1,
+     "loc": "Introducing the NemoChonks"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "Nano의 API 단가는 입력부터 출력까지 Flash의 절반이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "2026년 12월 17일 프리뷰 API 요금",
+     "head": [
+      "모델",
+      "입력",
+      "캐시 입력",
+      "출력"
+     ],
+     "rows": [
+      [
+       "Mistral 5 Nano",
+       "$0.105",
+       "$0.0125",
+       "$0.30"
+      ],
+      [
+       "Mistral 5 Flash",
+       "$0.21",
+       "$0.025",
+       "$0.60"
+      ]
+     ],
+     "note": "각 항목은 100만 토큰당 달러 기준이다.",
+     "src": 1,
+     "loc": "Start building with NemoChonk"
+    },
+    {
+     "kind": "fact",
+     "text": "Hugging Face에서 가중치를 내려받거나 OpenRouter와 Mistral 플랫폼에서 모델을 이용할 수 있다. 프리뷰 단계부터 배포와 맞춤화가 가능하며 Mistral Vibe의 모든 유료 사용자도 두 모델을 이용할 수 있다.",
+     "src": 1,
+     "loc": "Start building with NemoChonk"
+    },
+    {
+     "kind": "fact",
+     "text": "두 모델에는 MIT 라이선스를 수정한 Mistral Ecosystem Open-Weight 5가 적용된다. 테스트와 벤치마킹은 허용된다.",
+     "src": 1,
+     "loc": "Start building with NemoChonk"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Mistral AI",
+     "text": "기본적으로 이 모델들로 큰돈을 버는 경우(모델 호스팅 업체나 대기업)가 아니라면 무료로 사용할 수 있다.",
+     "orig": "Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies).",
+     "src": 1,
+     "loc": "Start building with NemoChonk"
+    },
+    {
+     "kind": "fact",
+     "text": "기업이 자체 IP와 민감한 데이터, 평가 체계, 업무 절차, 운영 피드백을 활용해 모델을 맞춤화하고 최적화하는 수단으로 Mistral Forge를 제시했다.",
+     "src": 1,
+     "loc": "Raising the bar, pound for pound"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "Nano는 사이버 방어 과제에서 크기가 28배인 모델과 오픈 모델 공동 선두에 올랐다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Artificial Analysis Cyber Index의 방어 과제에서 Nano는 모델 크기가 28배인 경쟁 모델과 오픈 모델 공동 최고점을 기록했다는 설명이다. 사이버 평가에서 비슷한 점수를 받는 다른 오픈 모델에는 GPU 클러스터가 필요하지만 Nano는 GPU 한 장에서 구동할 수 있다고 강조했다.",
+     "src": 1,
+     "loc": "Committed to a safer frontier"
+    },
+    {
+     "kind": "fact",
+     "text": "Nano의 강점으로 에이전트 기반 사이버 방어와 취약점 패치 성능을 꼽았다. 고성능 방어 모델을 호스팅 API로만 이용하면 공급자가 단기간에 가격을 바꾸거나 접근을 제한하고 서비스를 중단할 수 있다는 점을 자체 운영의 근거로 들었다.",
+     "src": 1,
+     "loc": "Introducing the NemoChonks 및 Committed to a safer frontier"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "여러 사이버 벤치마크에서 Flash와 Nano의 악성 요청 거부율은 예비 평가 기준 97.7~100%로, 기존 Mistral 모델보다 높고 Kimi K3.1 Pro 및 DeepSeek V4.1 Flash 1214와 같거나 높은 수준이다.",
+      "Mistral API에는 직전 주력 모델과 같은 콘텐츠 조정 장치를 적용한다. 별도 심사를 거친 KYC 파트너에게는 정당한 목적에 한해 이중용도 사이버 과제의 보호 장치를 해제할 수 있는 프로그램을 제공한다.",
+      "외부 레드팀 평가가 진행 중이며 추가 안전성 결과는 2027년 1월 초에 발표할 예정이다."
+     ],
+     "src": 1,
+     "loc": "Committed to a safer frontier"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "외부 평가 지수가 뒷받침하는 주장과 Mistral AI의 자체 평가는 범위가 다르다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "발표문이 제시한 성능 근거",
+     "head": [
+      "근거",
+      "발표문에서 확인한 내용",
+      "근거의 성격"
+     ],
+     "rows": [
+      [
+       "Artificial Analysis Intelligence Index",
+       "두 모델의 오픈 웨이트 상위 5위 진입과 Flash 40.4점",
+       "외부 종합 지수를 인용한 결과"
+      ],
+      [
+       "Artificial Analysis Cyber Index",
+       "Nano의 방어 과제 오픈 모델 공동 최고점",
+       "외부 지수 중 방어 과제 결과"
+      ],
+      [
+       "여러 사이버 벤치마크",
+       "악성 요청 거부율 97.7~100%",
+       "Mistral AI가 제시한 예비 결과"
+      ],
+      [
+       "제품 경쟁력 평가",
+       "Nano의 달러당 지능 우위와 Flash의 AI 업무 90% 적합성",
+       "Mistral AI의 종합 판단"
+      ]
+     ],
+     "note": "외부 지수의 수치와 순위는 Mistral AI 발표문 본문에 명시된 범위다. 외부 평가 원자료와 발표문 그림 속 세부 수치는 직접 대조하지 못했다.",
+     "src": 1,
+     "loc": "Introducing the NemoChonks, Raising the bar, pound for pound, Committed to a safer frontier"
+    },
+    {
+     "kind": "view",
+     "text": "종합 지능 상위권과 사이버 방어 공동 선두는 두 모델을 기업의 성능 평가 후보에 넣을 만한 근거다. 확신은 중간이다. 반면 Flash가 업무의 90%에서 최적이라는 주장의 신뢰도는 낮다. 종합 지수 한 개로는 업무별 지연시간과 비용, 신뢰에 서로 다른 가중치를 부여한 결과까지 설명할 수 없다. 실제 고객의 업무별 비교에서 Flash가 일관되게 우세하면 이 평가를 높일 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "원문은 프리뷰 요금과 배포 경로, 라이선스 예외를 함께 살펴볼 독자에게 직접 읽을 가치가 크다. Mistral AI는 모델 개발사이면서 API와 기업 맞춤화 플랫폼을 제공한다. 자체 운영의 장점을 강조할수록 Forge의 잠재 고객도 늘어나는 구조다. 이 이해관계를 감안하면 모델 선택의 근거로는 제품 사양과 외부 지수 인용에 더 큰 비중을 두는 편이 타당하다. 확신은 높다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "기업이 비교할 값은 토큰 단가와 업무 성공 한 건당 비용이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**Nano의 비용 우위에는 명확한 경계가 있다.** 입력·캐시 입력·출력의 구성 비율이 같다면 재시도까지 포함해 업무 성공 한 건에 Nano가 Flash의 두 배만큼 토큰을 쓰는 지점에서 API 비용이 같아진다. 프리뷰 요금이 유지되는 동안 이 경계에 대한 확신은 높다. 복잡한 에이전트 업무에서 두 모델의 캐시 활용도나 출력 비중이 달라지면 항목별 사용량을 따로 비교해야 한다."
+    },
+    {
+     "kind": "view",
+     "text": "**Nano의 낮은 API 가격은 자체 운영의 비용 절감 여지도 줄인다.** GPU 한 장으로 시작할 수 있어도 이용률이 낮으면 저렴한 API에 비해 고정비를 회수하기 어렵다. 초기 도입 유인은 데이터 통제와 서비스 지속성이 중요한 보안팀에서 가장 클 것으로 본다. 확신은 중간이다. 높은 이용률에서 자체 운영 비용이 API 비용을 충분히 밑돌면 일반 기업 업무까지 도입 근거가 넓어진다."
+    },
+    {
+     "kind": "view",
+     "text": "**방어 과제의 높은 점수와 악성 요청 거부율은 별개로 평가해야 한다.** 정상적인 방어 요청까지 자주 거절하면 보안팀이 체감하는 처리량은 낮아진다. Mistral API와 자체 배포 환경의 보호 장치 구성도 평가 결과를 달라지게 할 수 있다. 현재 거부율을 자체 운영 환경의 안전성 보증으로 받아들이기에는 확신이 낮다. 외부 평가에서 정상 요청의 오거부율이 낮고 배포 방식별 결과가 일관되면 신뢰도가 높아진다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "기업용 AI 도입 확대와 낮은 추론 단가가 수익성을 가른다",
+   "layer": "investor",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**Mistral AI의 기업용 AI 사업에는 중간 강도의 호재다. 확신은 중간이다.** Nano는 연산 자원이 제한된 기업까지 잠재 고객을 넓히고 Flash는 더 높은 성능이 필요한 업무를 맡을 수 있다. 가중치를 직접 배포하는 고객도 Forge와 상업용 라이선스를 통해 매출로 연결할 여지가 있다. 다만 저가 API 확산만으로 매출 성장률과 수익성 추정치를 함께 높이기는 이르다. 정식 출시 이후 자체 배포 고객의 유료 전환율과 업무당 추론 원가가 판정을 가른다."
+    },
+    {
+     "kind": "view",
+     "text": "**NVIDIA의 기업 추론용 GPU 사업에는 중립이다. 확신은 중간이다.** 공동 개발과 Hopper 한 장에서의 구동은 NVIDIA 인프라를 활용할 기업의 범위를 넓힌다. 동시에 비슷한 방어 성능에 필요한 GPU 수가 줄어드는 효과도 있다. 신규 도입 기업과 기업당 처리량의 증가가 업무당 GPU 사용량 감소를 넘어설 때 호재로 바뀐다. 기존 장비 활용에 그치면 신규 GPU 매출에 미치는 효과는 작다."
+    },
+    {
+     "kind": "view",
+     "text": "**DeepSeek·GLM·Qwen의 오픈 모델 사업에는 약한 악재다. 확신은 낮다.** Flash가 DeepSeek·GLM·Qwen 최신 모델과 대등하다는 평가가 실제 기업 업무에서도 재현되면, 자체 운영 비용에 민감한 고객을 두고 경쟁이 심해진다. 기존 모델이 업무 성공률이나 처리량에서 우위를 유지하거나 Mistral의 상업용 라이선스 비용이 규모의 이점을 상쇄하면 중립으로 바뀐다. Kimi의 모델 사업에는 중립으로 본다. 확신은 낮으며 예비 거부율 비교만으로는 고객의 모델 교체 유인이 작다."
+    },
+    {
+     "kind": "view",
+     "text": "**Hugging Face와 OpenRouter의 모델 유통 사업에는 약한 호재다. 확신은 낮다.** 출시일부터 각각 가중치 배포와 API 이용 경로에 포함돼 기업의 초기 평가 수요를 확보할 기회가 생겼다. 평가가 끝난 고객이 자체 인프라나 Mistral 플랫폼으로 이동하면 지속적인 매출 효과는 작아진다. 고객 측에서는 서비스 중단 위험에 민감한 보안 조직의 선택권이 늘지만, 대형 호스팅 업체는 라이선스 비용에 따라 수익성이 달라진다. 개별 고객사는 판정할 근거가 없다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 성능 우위가 반복 매출과 이익으로 이어지는 조건이다.** 외부 레드팀 평가는 진행 중이며 2027년 1월 초에 추가 안전성 결과가 공개될 예정이다. 이때 정상 방어 요청의 성공률과 배포 환경별 차이가 제시되는지 확인할 필요가 있다. 다음으로 Hopper 한 장에서의 동시 처리량·지연시간, 정식 API 가격, 대기업과 호스팅 업체의 라이선스 적용 기준·요율이 중요하다. 발표문에는 이들 수치와 고객 계약 실적, 주가·밸류에이션 자료가 없어 이번 발표의 이익 기여 규모와 시장 가격 반영 정도에 대한 확신은 낮다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-18T05:17:36+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-18T05:18:18+09:00",
+   "result": "통과"
+  },
+  "summary": "원문에 없는 경쟁사명을 제거하고 외부 레드팀 평가의 진행 상태와 추가 결과 공개 일정을 구분했다. 핵심 주장의 출처 위치와 사이버 방어 평가의 비교 범위, 추론 단가 표현도 원문과 대조한 결과 수정 사항이 모두 적절하게 반영됐다.",
+  "history": []
+ }
+}

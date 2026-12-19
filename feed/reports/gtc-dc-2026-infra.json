@@ -1,0 +1,764 @@
+{
+ "schema": 1,
+ "slug": "gtc-dc-2026-infra",
+ "type": "event",
+ "title": "GTC DC 2026 (서버·데이터센터) : 병목은 GPU에서 전력과 운전자본으로 — 엔비디아는 ‘같은 전력에서 더 많은 토큰’을 팔았다",
+ "summary": "이번 GTC 워싱턴의 데이터센터 발표는 GPU를 더 파는 이야기가 아니었다. 전력·냉각·배치 속도의 효율을 파는 이야기였고, 엔비디아도 자기 데이터센터에서 전력이 없어 GPU를 놀렸다고 인정했다. 같은 주에 보도된 랙 단가 상승과 수출 재심사 지연은 그 부담이 서버 공급사와 네오클라우드의 운전자본으로 넘어가고 있음을 시사한다. 다만 이 부분의 근거는 텔레그램 2차 자료뿐이다.",
+ "companies": [
+  {
+   "name": "엔비디아",
+   "ticker": null
+  }
+ ],
+ "event": "NVIDIA GTC Washington, D.C. 2026 (서버·데이터센터)",
+ "event_date": "2026-11-30",
+ "prev_slug": null,
+ "published_kst": "2026-12-10T02:43:14+09:00",
+ "revised_kst": "2026-12-10T02:43:14+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "NVIDIA Newsroom — Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+   "date": "2026-12-04",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 2,
+   "title": "NVIDIA Newsroom — NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+   "date": "2026-12-04",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 3,
+   "title": "Tom's Hardware — Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
+   "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+   "date": "2026-12-05",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "유료 기사 목록을 소개하는 글이다. 소개된 기사 본문은 읽지 못했다."
+  },
+  {
+   "n": 4,
+   "title": "Tom's Hardware — Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+   "date": "2026-12-05",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "행사와 무관한 기사다. 본문에 Ian Buck 기자 문답 기사의 제목만 나온다."
+  },
+  {
+   "n": 5,
+   "title": "Tom's Hardware — Facebook owner Meta abandons use of NDAs for AI data center building",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+   "date": "2026-12-08",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "행사 밖 기사다. 데이터센터 입지 여론의 맥락으로만 썼다."
+  },
+  {
+   "n": 6,
+   "title": "Data Center Dynamics — Axelera AI and SiPearl co-develop first European-designed AI server",
+   "url": "https://www.datacenterdynamics.com/en/news/axelera-ai-and-sipearl-co-develop-first-european-designed-ai-server",
+   "date": "2026-12-07",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "파리 행사의 발표로 GTC와 무관하다."
+  },
+  {
+   "n": 7,
+   "title": "gamesbeat — Nvidia touts data center contributions to the economy on the eve of GTC DC event",
+   "url": "https://gamesbeat.com/nvidia-touts-data-center-contributions-to-the-economy-on-the-eve-of-gtc-dc-event",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도(사전 기자 브리핑 정리)"
+  },
+  {
+   "n": 8,
+   "title": "creativestrategies — Nvidia at GTC Washington: Nemotron 4, Orbital Compute, and New Uses for Groq LPX",
+   "url": "https://creativestrategies.com/research/nvidia-gtc-washington-nemotron-4-orbital-compute-groq-lpx",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도. 글쓴이의 자체 모델 분석이 섞여 있다."
+  },
+  {
+   "n": 9,
+   "title": "Unite.AI — NVIDIA Expands US AI Manufacturing and Data-Center Job Training",
+   "url": "https://www.unite.ai/nvidia-expands-us-ai-manufacturing-and-data-center-job-training",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도(AI가 생성하고 편집부가 검토한 기사)"
+  },
+  {
+   "n": 10,
+   "title": "briefs — Nvidia Maps Out Space-bound AI, Safety Tools and Houston Manufacturing at Washington GTC",
+   "url": "https://www.briefs.co/news/nvidia-maps-out-space-bound-ai-safety-tools-and-houston-manu",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 11,
+   "title": "Yahoo Finance — Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 12,
+   "title": "CBS News — Jensen Huang makes surprise appearance at Nvidia event, minus his trademark leather jacket",
+   "url": "https://www.cbsnews.com/news/jensen-huang-gtc-dc-appearance-leather-jacket",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 13,
+   "title": "텔레그램 서화백의 그림놀이 🚀 — 📝 텔레그램 심층 분석 Report (11시 03분) 기준",
+   "url": "https://t.me/easobi/17429",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 14,
+   "title": "텔레그램 딘스티커 Dean's Ticker — AI 공급망의 신뢰가 깨지고 있다 ― Nikkei Asia",
+   "url": "https://t.me/d_ticker/4288",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "Nikkei Asia 보도를 텔레그램 채널이 옮긴 2차 자료. 원 기사는 읽지 못했다."
+  },
+  {
+   "n": 15,
+   "title": "텔레그램 🗽엄브렐라(Umbrella Research) 리서치+ 유튭 옆집부자형 since 2020 — 엔비디아 프리마켓 +5%대",
+   "url": "https://t.me/umbrellaresearch/43762",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 16,
+   "title": "텔레그램 카이에 de market — 진 문스터 × 사라 액설로드(크루소 정책총괄) × 워런 바클리(엔비디아 AI 팩토리 총괄) 대담 요약",
+   "url": "https://t.me/cahier_de_market/11779",
+   "date": "2026-12-08",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "대담 영상을 텔레그램 채널이 요약한 2차 자료. 영상 원본은 읽지 못했다."
+  },
+  {
+   "n": 17,
+   "title": "NVIDIA Newsroom — NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 18,
+   "title": "NVIDIA Newsroom — From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 19,
+   "title": "StartupHub AI — NVIDIA GTC Washington DC announcements 2026 put a certified robot chip on the factory floor",
+   "url": "https://www.startuphub.ai/robotics/humanoids/nvidia-gtc-washington-dc-announcements-2026-put-a-certified-robot-chip-on-the-factory-floor",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 20,
+   "title": "TierraGamer — NVIDIA potencia RTX Spark y la IA local con nuevas funciones anunciadas en GTC DC",
+   "url": "https://tierragamer.com/noticias/tecnologia/nvidia-rtx-spark-ia-local-gtc-dc-2026",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 21,
+   "title": "Mint — ‘I missed Nvidia…’: Jensen Huang stuns GTC crowd with surprise appearance, jokes about being away for 2 weeks",
+   "url": "https://www.livemint.com/companies/people/i-missed-nvidia-jensen-huang-stuns-gtc-crowd-with-surprise-appearance-jokes-about-being-away-for-2-weeks-11796269267451.html",
+   "date": "2026-12-03",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "기사 본문 없이 기자 소개만 수집됐다."
+  },
+  {
+   "n": 22,
+   "title": "텔레그램 요약하는 고잉 — ■ 이번주 다음주 주요일정",
+   "url": "https://t.me/one_going/4617",
+   "date": "2026-12-01",
+   "access": "public",
+   "kind": "telegram",
+   "read": "전문",
+   "note": "텔레그램 채널이 옮기거나 정리한 2차 자료"
+  },
+  {
+   "n": 23,
+   "title": "데스크 투자 가설 (이 사이트의 가설 탭)",
+   "url": "https://thesis-desk.github.io/market-briefing-next/theses/",
+   "access": "public",
+   "kind": "desk",
+   "read": "요약만",
+   "note": "사실의 근거가 아니라 견줄 기준"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "핵심",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "이번 행사로 판단을 바꿔야 할 대상은 AI 인프라의 병목이 어디 있느냐다. 엔비디아는 데이터센터 세션 전체를 ‘전력 MW당 산출’로 짰고, 자기 데이터센터에서 전력이 없어 GPU 1,000개를 놀렸다고 밝혔다. 병목은 GPU 공급에서 전력·부지 수용성·배치 속도로 옮겨 갔다. 같은 주 보도대로라면 랙 단가가 두 배로 뛴 베라 루빈 세대에서 그 비용의 상당 부분이 서버 공급사와 네오클라우드의 운전자본으로 넘어간다."
+    },
+    {
+     "kind": "view",
+     "items": [
+      "전력이 GPU를 놀리게 만드는 병목이 됐다 — 엔비디아의 데이터센터 메시지는 ‘같은 전력에서 더 많은 토큰’으로 옮겨 갔다 (확신 높음)",
+      "전력망 유연성과 무증발 냉각은 증설 허가를 얻는 조건이 돼 가고 있다 — 다만 ‘송전망 없이 100GW’라는 논리는 전력기기 수요 가설과 엇갈린다 (확신 중간)",
+      "보도대로 랙 값이 두 배라면, 조립·검증을 공장으로 옮긴 베라 루빈 세대의 돈 부담은 서버 공급사와 네오클라우드가 진다 (확신 낮음~중간, 핵심 근거가 텔레그램)",
+      "궤도 데이터센터는 지상 전력 부족의 방증일 뿐이다 — 고객과 경제성은 이번에도 나오지 않았다 (확신 중간)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "전력이 GPU를 놀리게 만드는 병목이 됐다 — 엔비디아의 데이터센터 메시지는 ‘같은 전력에서 더 많은 토큰’으로 옮겨 갔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "엔비디아 Eos 데이터센터(산타클라라)에는 전력이 모자라 놀고 있던 GPU가 1,000개 있었다.",
+      "Eos가 요청 시 수요를 줄일 수 있음을 보이자 Silicon Valley Power가 FLIP 프로그램으로 공급 용량을 약 9MW(수전)에서 11MW(수전)로 25% 늘려 주겠다고 제안했다."
+     ],
+     "src": 1,
+     "loc": "Earning More Power"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Warren Barkley",
+     "role": "엔비디아 SI 팩토리 부사장",
+     "text": "이 데이터센터에는 전력이 없어서 그냥 놀고 있던 GPU가 1,000개 있었습니다.",
+     "src": 1,
+     "loc": "Earning More Power"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "100MW(수전) 부지에서 시설 오버헤드·랙 손실·운영 비효율을 빼면 연산에 남는 전력은 약 60MW다(Barkley).",
+      "DSX MaxLPS는 워크로드 증감에 맞춰 랙 사이로 전력을 옮기고 스파이크를 평활해 같은 전력에서 토큰을 더 뽑는다. 개선 폭은 회사 블로그에 수치로 나오지 않았다.",
+      "연산 다음으로 전력을 많이 쓰는 것은 냉각이다(Troy). Phaidra 등이 DSX Exchange를 통해 냉각과 연산이 정보를 주고받게 해 온도 변동 전에 대응한다."
+     ],
+     "src": 1,
+     "loc": "Every Watt, Every Drop"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "광 네트워크가 오늘날 연산 전력의 10% 가까이를 쓴다. 엔비디아의 대책은 광 엔진을 스위치 칩과 한 패키지에 넣는 CPO다.",
+      "Lambda 팩토리는 Blackwell Ultra GPU 1만 개 이상을 플러거블 광과 CPO로 나눠 운용해 나란히 비교했다. 16랙 포드 전체로 키웠을 때 지연이 10% 줄었고 광모듈 온도는 플러거블보다 15°C 낮았으며 처리량과 오류율은 유지됐다.",
+      "Shainer는 CPO로 바꾼 스위치 한 대가 3년간 약 10만 달러의 가치라고 했다. 아낀 전력으로 GPU를 더 돌릴 수 있다는 계산이다."
+     ],
+     "src": 2,
+     "loc": "본문(Lambda 대담)"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Fiachra Groarke",
+     "role": "Lambda 클라우드·AI 네트워킹 부사장",
+     "text": "매번 나오는 두 가지 제약, 전력과 신뢰성을 넘어 확장하는 데 도움이 됩니다. 고객을 위해 그것을 낫게 할 수 있다면 1%든 10%든 할 가치가 있습니다.",
+     "src": 2,
+     "loc": "본문(Lambda 대담)"
+    },
+    {
+     "kind": "fact",
+     "text": "Nscale은 DSX 초기 시험에서 전력망 신호를 받은 뒤 GPU 전력 소비를 25% 줄였다.",
+     "src": 17,
+     "loc": "Strengthening the Grid and Exploring Energy Abundance"
+    },
+    {
+     "kind": "fact",
+     "text": "Creative Strategies는 자체 모델 기준으로 2030년 기본 시나리오에서 가용 전력이 가속기 수요의 약 72%까지만 가동을 허용한다고 추정한다. 이미 출하됐지만 전력을 기다리는 가속기가 많다는 것이 글쓴이의 판단이다.",
+     "src": 8,
+     "loc": "Nvidia and SpaceX take Vera Rubin to new heights"
+    },
+    {
+     "kind": "fact",
+     "text": "대담 요약 채널이 전한 값: 전력 스무딩으로 같은 전력에서 토큰을 25~40% 더 만든다(요약에 화자 표시 없음).",
+     "src": 16
+    },
+    {
+     "kind": "view",
+     "text": "두 세션(전력망·전력·물을 다룬 전력 세션과 네트워크 세션)의 공통 단위는 GPU 수가 아니라 ‘들어온 MW당 산출’이었다. 엔비디아가 자기 시설에서 GPU를 놀렸다고 밝힌 것은 출하가 곧 가동이 아니라는 점을 공급자 스스로 인정한 것이다. 전력이 묶여 있으면 고객의 효용은 칩 성능보다 수전 MW 대비 연산 MW의 비율(이번 예시에서 약 60%)에서 갈린다. 그 손실 40%를 줄이는 장치들, 곧 CPO·MaxLPS·냉각 제어·유연 접속이 이제 GPU와 같은 예산을 두고 경쟁하는 제품이 된다.\n\n크기와 시점: 엔비디아가 금액으로 밝힌 것은 CPO 스위치당 3년 약 10만 달러뿐이다. MaxLPS의 개선 폭은 회사 자료에 없고, 텔레그램 요약의 25~40%가 유일한 수치다. CPO는 이미 대규모 운용 중이며(Lambda), 새 광모듈은 2027년 3월 OFC에서 시연이 예고됐다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: 엔비디아는 칩 단가가 아니라 ‘전력당 산출’로 시스템 가격을 정당화할 근거를 얻는다. CPO 스위치와 DSX 소프트웨어는 GPU 밖의 매출 축이다. 전력에 묶인 운영자(Lambda·Nscale 같은 네오클라우드)는 같은 계약 전력으로 더 많은 GPU를 돌릴 수 있다. 플러거블 광모듈 쪽은 CPO 전환 속도만큼 몫이 줄 수 있다. 다만 원문은 업체를 특정하지 않으므로 종목 판정은 하지 않는다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 효율 수치는 모두 엔비디아 측정이거나 파트너(Lambda) 발언이다. 스위치당 10만 달러는 전력이 병목이라는 전제에서만 성립한다. 전력이 풀린 부지에서는 같은 계산이 나오지 않는다. 2030년 72%는 매체의 모델 값이지 측정값이 아니다. 엔비디아가 자기 시설의 놀던 GPU를 사례로 고른 것은 메시지에 맞춘 선택일 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "전력망 유연성과 무증발 냉각은 증설 허가를 얻는 조건이 돼 가고 있다 — 다만 ‘송전망 없이 100GW’라는 논리는 전력기기 수요 가설과 엇갈린다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Barkley는 데이터센터가 전체 시간의 0.5%(연 약 44시간)만 전력을 줄이면 미국 전력망에서 약 100GW(기준 불명)를 열 수 있다고 했다. Troy는 이를 후버댐 약 50개, 원전 100기에 견줬다.",
+      "목표는 모든 데이터센터가 수동적 부하가 아니라 ‘훌륭한 전력망 시민’이 되는 것이라고 Troy는 말했다.",
+      "여름 저녁 피닉스처럼 전력망이 압박받을 때 일부 추론을 늦추고 학습을 한밤중으로 옮긴다. 현장 배터리와 발전기가 그 사이를 메울 수 있다."
+     ],
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Vladimir Troy",
+     "role": "엔비디아 SI 인프라 부사장",
+     "text": "그건 엄청난 송전망입니다. 엄청난 투자고요. 그리고 그게 이미 거기 있습니다.",
+     "orig": "That’s a lot of transmission. That’s a lot of investment. And that’s already right there.",
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "DSX 전력망 연동 제어에는 GE Vernova·Hitachi Energy가 함께한다. GE Vernova는 자사 에너지 시스템과 DSX가 신호를 주고받아 전력 사용을 조정하는 모의 시험을 마쳤다.",
+      "에너지 인프라·소프트웨어 협력사로 Baker Hughes, Eaton, Johnson Controls, SLB 등이 이름을 올렸다. 전력망 유연성 협력사는 Constellation Energy, ENGIE, Silicon Valley Power, TotalEnergies다. 엔비디아는 EPRI와 협력하고 ERCOT·FERC와 접촉한다.",
+      "45°C 냉각수로 도는 폐쇄 루프 설계라 증발 없이 건식 냉각기를 쓸 수 있다. 피닉스에서도 트림 쿨러는 연중 일부에만 필요하다. Switch가 이미 증발식 냉각을 쓰지 않는 데이터센터를 배치 중이다."
+     ],
+     "src": 1,
+     "loc": "Earning More Power, Every Watt, Every Drop"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "메타는 데이터센터 사업을 논의할 때 지방정부 관료에게 NDA 서명을 요구하지 않기로 했고, 주·지방정부와 맺은 기존 NDA를 해지하고 있다. 마이크로소프트는 2026년 3월에, 아마존은 10월에 같은 조치를 했고 아마존은 입지 지역사회에 10억 달러를 약속했다.",
+      "중간선거에서 AI 데이터센터 관련 안건이 크게 패했고 민주당이 상·하원을 모두 가져갔다. 전기요금·물 사용·대기·소음 문제로 지역 반발이 커졌다."
+     ],
+     "src": 5
+    },
+    {
+     "kind": "fact",
+     "text": "대담 요약 채널이 전한 값: 데이터센터 확대로 가정용 전기요금이 2~4% 올랐다. 피닉스에서는 전력 피크 때 30초 안에 데이터센터 전력의 약 30%를 전력망에 돌려줬다. 반발 때문에 건설이 늦어지지는 않는다는 말도 요약에 있다(화자 표시 없음).",
+     "src": 16
+    },
+    {
+     "kind": "view",
+     "text": "엔비디아는 세션 주제를 전력망·전력·물 세 가지로 짰다. 하이퍼스케일러들은 같은 시기에 NDA를 접고 있다. 둘을 나란히 놓으면 데이터센터 사업의 제약이 ‘전력을 살 수 있느냐’에서 ‘지역이 허락하느냐’로 넓어졌다는 점이 보인다. 유연 접속과 무증발 냉각은 그 허락을 사는 기술적 수단으로 팔리고 있다. Eos 사례는 유연성이 곧 추가 전력(+2MW(수전))으로 돌아온다는 실례다.\n\n그런데 Troy의 논리는 ‘새 송전망 없이 이미 있는 용량’이다. 유연성이 퍼질수록 신규 송전·변전 투자의 필요가 그만큼 줄어든다는 뜻이다. 반대로 GE Vernova·Hitachi Energy·Eaton은 이 제어 계층의 협력사로 들어와 있다. 전력기기 업체 입장에서는 하드웨어 수주의 일부를 소프트웨어·제어 매출로 바꾸는 구도다.\n\n크기와 시점: 100GW는 미국 전력망 전체에 대한 이론값이고 근거 연구는 원문에 밝혀지지 않았다. 실측은 Nscale 초기 시험(25% 감축)과 GE Vernova 모의 시험뿐이라 2027년 실적에 잡힐 규모는 가늠할 수 없다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: 유연 접속을 먼저 갖춘 개발사(Nebius·Nscale·Verrus)는 계통 접속에서 앞줄에 설 수 있다. 무증발 냉각은 물 문제로 막힌 건조 지역 부지를 다시 열어 준다. GE Vernova·Eaton·Hitachi Energy에는 엇갈린다. 제어 계층의 새 몫이 생기지만 ‘송전 증설 대신 유연성’이 정책 대안으로 굳으면 대형 전력기기 수요의 상단이 낮아질 수 있다(확신 낮음)."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 0.5% 감축은 미룰 수 있는 워크로드가 충분하다는 전제다. 지연에 민감한 추론 비중이 커지면 줄일 수 있는 몫도 준다. 유틸리티와 규제기관(FERC·ERCOT)이 유연 접속을 실제 접속 우선순위나 용량 배정으로 보상해 주지 않으면 허가 수단이 되지 못한다. ‘반발이 건설을 늦추지 않는다’는 이해당사자의 말이고 텔레그램 요약으로만 확인된다. 중간선거 결과는 그 반대 방향의 근거다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "보도대로 랙 값이 두 배라면, 조립·검증을 공장으로 옮긴 베라 루빈 세대의 돈 부담은 서버 공급사와 네오클라우드가 진다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Foxconn이 휴스턴 캠퍼스에서 DSX Pod 컨테이너를 처음으로 생산하며 베라 루빈 랙을 월 500개 가까이 만든다(Ian Buck, 보도).",
+      "보통 6개월쯤 걸리던 인프라 구축이 DSX Pod로는 14일이면 된다. 1GW(기준 불명) AI 팩토리가 한 분기 일찍 돌아 100억 달러 넘는 매출로 이어진다는 것이 Buck의 설명이다."
+     ],
+     "src": 7,
+     "loc": "본문(기자 브리핑)"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "DSX Pod는 2027년 초 가용 예정이다. 배선·배관·기능 검증을 공장으로 옮기고 출하 전에 시험한다.",
+      "현장에는 여전히 준비된 부지와 전력·시설 용수·냉각·네트워크 연결이 필요하다. 초기 대상은 대규모 그린필드 수랭 AI 인프라다.",
+      "미국 내 최대 5,000억 달러 생산 목표는 엔비디아와 협력사의 생산 계획이지 엔비디아의 별도 자본 약정이 아니다."
+     ],
+     "src": 9,
+     "loc": "Factory-Built AI Infrastructure, Key Points"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Nikkei Asia 보도를 채널이 옮긴 내용: 엔비디아 서버 공급사들은 미국 수출 통제로 선적이 사실상 멈췄다고 밝혔다. 미선적분을 포함한 모든 주문이 엔비디아의 무역규정 준수(GTC) 심사를 다시 거쳐야 하고, 이 심사에 통상 8주 넘게 걸린다(행사 이름과는 무관한 약어다).",
+      "채널이 전한 값: 베라 루빈 랙당 단가는 1,000만 달러로 그레이스 블랙웰(450만 달러)의 두 배를 넘는다.",
+      "공급사는 심사 승인 뒤 데이터센터 고객에게 주문 금액의 100% 선결제를 요구하고, 결제가 끝나야 배송 대기 명단에 올린다. 네오클라우드 고객은 유동성에 따라 50%·70%·100%를 받는 사례가 있다."
+     ],
+     "src": 14
+    },
+    {
+     "kind": "calc",
+     "text": "엔비디아의 ‘한 분기 앞당김 = 100억 달러 이상’ 셈법은 AI 팩토리 매출을 MW당 연 4,000만 달러 이상으로 놓아야 성립한다. 회사가 이 단가를 직접 밝히지는 않았다. 배치가 하루 늦어질 때의 기회비용을 고객이 얼마로 보는지 가늠하는 기준값이다.",
+     "inputs": [
+      {
+       "name": "앞당겨 얻는 매출(엔비디아 주장)",
+       "value": "100억 달러 이상"
+      },
+      {
+       "name": "앞당기는 기간",
+       "value": "한 분기(0.25년)"
+      },
+      {
+       "name": "용량",
+       "value": "1GW = 1,000MW(기준 불명)"
+      }
+     ],
+     "formula": "100억 달러 ÷ (1,000MW × 0.25년) = MW당 연 4,000만 달러"
+    },
+    {
+     "kind": "view",
+     "text": "두 발표를 이으면 돈의 흐름이 보인다. DSX Pod는 현장에서 하던 배선·배관·검증을 공장으로 옮긴다. 랙 한 대에 담기는 부가가치와 재고 금액은 그만큼 조립사(Foxconn) 쪽에 쌓인다. 같은 주 보도대로 랙 단가가 두 배를 넘고 8주 넘는 수출 재심사로 선적이 묶이면, 같은 출하량에 필요한 운전자본은 두 배 넘게 늘고 묶이는 기간도 길어진다. 공급사가 100% 선결제로 이를 고객에게 넘기고 있다는 보도는 그 부담이 결국 구매자, 특히 현금이 얇은 네오클라우드로 간다는 뜻이다.\n\n엔비디아의 셈법(MW당 연 4,000만 달러 이상)은 왜 고객이 선결제를 감수하는지도 설명한다. 전력이 확보된 부지에서 하루 늦는 비용이 크면 선급금은 줄을 서는 값이 된다. 시점: 선적 지연은 지금, DSX Pod 납품은 2027년 초다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: Foxconn은 DSX Pod 첫 생산자로 랙당 가치와 미국 생산 정치 프리미엄을 함께 얻는다. 원문에 이름이 나오지 않은 엔비디아 서버 공급사 묶음은 재고·운전자본 부담을 지고, 선결제를 못 받는 만큼 손해를 본다. 네오클라우드는 주문 금액의 50~100%를 미리 내야 하므로 조달 부담이 커진다. 엔비디아는 수요 신호로는 우호적이지만 재심사가 길어지면 출하 시점이 밀릴 위험이 있다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 운전자본 부분의 근거는 Nikkei Asia 보도를 옮긴 텔레그램 글 하나다. 익명 임원의 발언이고 랙 단가도 확인되지 않은 값이다. 재심사가 일회성으로 몇 주 안에 풀리면 부담은 일시적이다. 월 500랙과 6개월→14일은 기자 브리핑을 옮긴 보도이고, 14일은 부지·전력·냉각이 준비된 뒤의 기간이다. 전력 연결이 늦으면 ‘한 분기 앞당김’은 성립하지 않는다(Unite.AI도 이 조건을 짚었다)."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "궤도 데이터센터는 지상 전력 부족의 방증일 뿐이다 — 고객과 경제성은 이번에도 나오지 않았다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Kyber Galaxy는 NVL72 베라 루빈을 지상형의 3분의 1 크기로 줄였다. 컴퓨트 트레이를 PCB 한 장으로 만들고 백플레인 케이블을 없애 무게를 약 1.5톤에서 0.5톤으로 줄였다. SpaceX와 함께 개발했으며 첫 발사는 2027년 예정이다.",
+      "초기 고객을 묻는 질문에 Buck은 연산 수요가 공급을 계속 앞선다는 일반론으로 답했다. 위성 센서 옆에 연산을 두는 쓰임새를 예로 들었다.",
+      "글쓴이는 지상 건설의 어려움 말고 우주 인프라의 경제성·기술적 장점을 뒷받침하는 결정적 논거는 듣지 못했다고 평가했다."
+     ],
+     "src": 8,
+     "loc": "Nvidia and SpaceX take Vera Rubin to new heights"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Buck에 따르면 Kyber Galaxy는 표준 NVL72 랙의 약 3분의 1 크기에 같은 전력·성능을 낸다.",
+      "회의론자들은 냉각 문제와 궤도상 유지보수를 지적한다.",
+      "엔비디아 주가는 발표 날(12월 1일) 프리마켓에서 4.06% 올랐다(동부시간 오전 7시 53분 기준). 기사 상단 시세 표시는 NVDA +0.33%, SPCX +4.07%이고 조회 시각은 밝혀져 있지 않다."
+     ],
+     "src": 11
+    },
+    {
+     "kind": "fact",
+     "text": "Kyber Galaxy는 내년부터 궤도에서 가동을 시작해 2030년대에 수 GW 규모의 연산 용량을 목표로 한다(보도).",
+     "src": 10
+    },
+    {
+     "kind": "view",
+     "text": "우주 서버 발표의 근거는 지상 데이터센터의 전력·토지 제약이고(t1·t2), 엔비디아가 내세운 이점도 ‘무제한 태양광’이다. 그러나 2027년 발사 이후 일정, 고객, 궤도 MW당 비용은 나오지 않았다. 목표 규모도 2030년대 수 GW다. 같은 행사에서 지상 유연성으로 100GW를 말한 것과 비교하면 2030년대 전까지 공급 부족을 메우는 수단으로 볼 근거는 없다. 판단을 바꿀 것은 없고, 지상 제약이 그만큼 심각하다는 엔비디아 쪽 신호로 읽는다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: SpaceX는 개발 협력사로 이름을 올렸지만 고객·경제성이 나오지 않아 기대 이상의 근거는 없다. 기사 상단의 SPCX 시세는 조회 시각이 불명이라 발표에 대한 반응으로 읽지 않는다. 엔비디아에는 지상 NVL72 설계를 경량화한 파생 제품일 뿐 2027년 실적에 의미 있는 매출 근거가 없다. 이 시사점의 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 위성 데이터 처리(지리공간 분석)처럼 지상 전송 비용을 아끼는 틈새에서 고객이 확인되면 초기 수요가 생긴다. Creative Strategies도 정부 HPC의 틈새였던 InfiniBand·GPU가 커진 예를 들어 그 가능성을 남겼다. 다만 지금은 ‘수요가 공급을 앞선다’는 일반론 말고 근거가 없다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "데스크 가설에 미치는 영향",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "가설",
+      "영향",
+      "근거가 된 시사점",
+      "까닭"
+     ],
+     "rows": [
+      [
+       "북미 전력망 수주, AI 투자 논쟁과 별개로 견조",
+       "엇갈림",
+       "t2",
+       "GE Vernova·Eaton·Hitachi Energy가 DSX 제어 협력사로 들어가 새 몫을 얻는다. 그러나 엔비디아의 논리는 ‘새 송전망 없이 유연성으로 100GW’이고, 지역 반발이 커지면서 유연성이 정책 대안이 될 수 있다. 수주에 미치는 크기는 원문으로 가늠할 수 없다. 확신 낮음."
+      ],
+      [
+       "AI 인프라 자금조달, 비용은 올라도 막히지 않음",
+       "약화(약함)",
+       "t3",
+       "보도대로라면 네오클라우드가 주문 금액의 50~100%를 선결제해야 하고, 랙 단가 상승으로 건당 금액도 커진다. 조달 실패의 징후는 아니지만 조달 필요액이 앞당겨진다. 근거가 텔레그램뿐이라 확신 낮음."
+      ],
+      [
+       "GPU 임대 단가 상승, 2027년까지 유지",
+       "강화(약함)",
+       "t1, t3",
+       "엔비디아 자기 시설에서도 전력이 없어 GPU가 놀았다. 고객이 100% 선결제를 감수한다는 보도도 가동 가능한 연산이 빠듯하다는 신호다. 임대 가격을 직접 다룬 자료는 없어 확신 낮음."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "종목 판정",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "종목(묶음)",
+      "판정",
+      "강도",
+      "근거가 된 시사점",
+      "판정을 바꾸는 조건"
+     ],
+     "rows": [
+      [
+       "엔비디아",
+       "호재",
+       "약 · 확신 중간",
+       "t1, t3",
+       "전력당 산출(CPO·DSX)로 시스템 가치를 정당화할 근거를 얻었다. 발표 날 프리마켓 +4%로 일부는 반영됐다. 수출 재심사로 출하가 분기 단위로 밀린다는 확인이 나오면 중립 이하로 바꾼다."
+      ],
+      [
+       "Foxconn(훙하이)",
+       "호재",
+       "중간 · 확신 중간",
+       "t3",
+       "DSX Pod 첫 생산자이고 휴스턴 월 약 500랙(보도)이다. 2027년 초 납품이 밀리거나 수출 재심사 지연으로 재고가 쌓이면 약화된다."
+      ],
+      [
+       "엔비디아 서버 공급사 묶음(원문에 업체명 없음)",
+       "악재",
+       "중간 · 확신 낮음",
+       "t3",
+       "Nikkei Asia 보도를 옮긴 채널에 따르면 수출 재심사에 8주 이상이 걸리고 랙 단가는 두 배를 넘는다. 이것이 맞다면 운전자본 부담이 커진다. 100% 선결제 관행이 정착하거나 재심사가 빨리 풀리면 중립으로 바꾼다. 근거는 텔레그램 하나다."
+      ],
+      [
+       "네오클라우드(네비우스 등)",
+       "악재",
+       "약 · 확신 낮음",
+       "t3, t2",
+       "선결제 50~100% 보도로 조달 부담이 앞당겨진다. 반면 네비우스는 DSX 유연 접속 협력사라 계통 접속에서 득을 볼 수 있다. 선결제 보도가 확인되지 않으면 중립이다."
+      ],
+      [
+       "GE 버노바·이튼·히타치 에너지",
+       "중립",
+       "— · 확신 낮음",
+       "t2",
+       "제어 계층 협력의 득과 ‘송전 증설 대신 유연성’ 논리의 실이 맞선다. 유틸리티가 유연 접속을 대규모 용량 배정으로 보상하기 시작하면 판정을 다시 본다."
+      ],
+      [
+       "SpaceX",
+       "중립",
+       "약 · 확신 중간",
+       "t4",
+       "개발 협력사로 이름을 올렸으나 고객·경제성은 미공개다. 기사 상단 시세(SPCX +4.07%)는 조회 시각이 불명이라 반영 정도를 가늠하지 않는다. 첫 고객 계약이나 발사 일정이 구체화되면 호재로 바꾼다."
+      ]
+     ]
+    },
+    {
+     "kind": "view",
+     "items": [
+      "엔비디아 다음 실적 발표: Nikkei Asia가 보도한 무역규정 준수 재심사가 출하·재고·매출 인식 시점에 영향을 줬는지. 언급이 있으면 t3의 확신을 올리고 엔비디아 판정을 낮춘다.",
+      "2027년 초 DSX Pod 첫 납품: Foxconn 휴스턴이 월 500랙에 근접하는지, 14일 배치가 실제 고객 현장에서 확인되는지.",
+      "2027년 3월 OFC: 새 광모듈과 CPO의 전력·비용 수치. 스위치당 3년 10만 달러보다 큰 값이 나오면 t1이 강해진다.",
+      "GE Vernova 모의 시험 이후 실계통 시험과, Eos(9→11MW(수전)) 같은 유연성 대가 용량 증설 사례가 늘어나는지. 늘어나면 t2의 전력기기 엇갈림을 다시 본다.",
+      "Ian Buck 기자 문답 전문(CPX 보류·올해 LPU 디코드 출하라는 제목만 확인): 추론 서버 로드맵이 바뀌었는지.",
+      "Kyber Galaxy 첫 고객과 2027년 발사 일정."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "발표 목록",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "head": [
+      "기업",
+      "발표",
+      "핵심 사양·수치",
+      "시점"
+     ],
+     "rows": [
+      [
+       "엔비디아",
+       "DSX AI Factory Platform 전력망 유연성",
+       "전력망 신호에 따라 미룰 수 있는 워크로드를 늦추거나 멈춘다. Nscale 초기 시험에서 GPU 전력 25% 감축. GE Vernova 모의 시험 완료",
+       "2026-12-01 발표"
+      ],
+      [
+       "엔비디아",
+       "DSX MaxLPS",
+       "랙 사이로 전력을 옮겨 스파이크를 평활한다(개선 폭 미공개, s1)",
+       "—"
+      ],
+      [
+       "엔비디아·Phaidra",
+       "DSX Exchange 냉각 에이전트",
+       "냉각과 연산이 정보를 공유해 온도 변동 전에 대응한다(s1)",
+       "—"
+      ],
+      [
+       "엔비디아",
+       "45°C 냉각수 폐쇄 루프·건식 냉각",
+       "증발 없이 운용. Switch가 증발식 미사용 데이터센터 배치 중(s1)",
+       "—"
+      ],
+      [
+       "엔비디아·Foxconn",
+       "DSX Pod 컨테이너",
+       "휴스턴 생산, 월 약 500랙(보도, s7), 준비된 부지에서 14일 배치(s9)",
+       "2027년 초 가용(s9)"
+      ],
+      [
+       "엔비디아·협력사",
+       "미국 내 첨단 컴퓨팅 인프라 생산 목표",
+       "최대 5,000억 달러. 협력사 생산 계획이며 엔비디아 자본 약정이 아니다(s9)",
+       "—"
+      ],
+      [
+       "엔비디아·SpaceX",
+       "Kyber Galaxy 궤도용 NVL72",
+       "지상형의 3분의 1 크기, 약 1.5톤에서 0.5톤(s8)",
+       "2027년 발사"
+      ],
+      [
+       "엔비디아",
+       "네트워크 5종 구성",
+       "NVLink 스케일업 72 GPU에서 1,000개 이상으로 확대 계획, 멀티플레인 토폴로지(s2)",
+       "새 광모듈 2027년 3월 OFC 시연"
+      ],
+      [
+       "Lambda",
+       "CPO 대규모 운용 결과",
+       "Blackwell Ultra 1만 개 이상, 지연 10% 감소, 광모듈 15°C 낮음(s2)",
+       "운용 중"
+      ],
+      [
+       "엔비디아",
+       "Vera RTX Pro 서버",
+       "Cisco·Dell·HPE·Lenovo 출하(s7)",
+       "2027년 상반기"
+      ],
+      [
+       "엔비디아",
+       "데이터센터 인력 인증 2종",
+       "AI Power and Cooling Associate, AI Rack and Interconnect Professional. IBEW Local 26과 전기공 약 6,000명·견습생 약 2,400명 교육(s9)",
+       "첫해"
+      ]
+     ],
+     "note": "행마다 근거가 다르다. 괄호에 출처 id를 적지 않은 행은 s17이다. TotalEnergies를 s1은 전력망 유연성 협력사로, s17은 에너지 인프라·소프트웨어 협력사로 적어 분류가 다르다.",
+     "src": 17
+    },
+    {
+     "kind": "explain",
+     "text": "이 리포트가 읽지 못한 것: 원천이 막아 본문을 받지 못한 글이 17건 있다. 세션 영상·전사본은 직접 읽지 못했고, 대담(문스터·액설로드·바클리)은 텔레그램 요약(s16)으로만 확인했다. Mint 기사(s21)는 본문 없이 기자 소개만 수집됐다. Tom's Hardware의 유료 기사(Ian Buck 기자 문답 전사본, UALink, 엔터프라이즈 SSD 로드맵 등)는 제목만 봤다. 젠슨 황의 의회 출석, 모델·로봇·보안·양자·6G 발표는 이 행사의 다른 주제 편이 다루므로 여기서는 쓰지 않았다. Axelera·SiPearl 서버(s6)와 xAI Colossus 2 가스 배출(s4)은 GTC와 무관해 쓰지 않았다. 엔비디아 주가 상승 폭은 Yahoo Finance(프리마켓 +4.06%)를 따랐고, 텔레그램(s15)은 +5%대로 적었다."
+    }
+   ]
+  }
+ ],
+ "capacity": [
+  {
+   "label": "데이터센터가 시간의 0.5%만 감축하면 미국 전력망에서 열 수 있다는 용량(엔비디아 주장)",
+   "value": 100,
+   "unit": "GW",
+   "basis": "unknown",
+   "src": 1,
+   "note": "근거 연구는 원문에 없다"
+  },
+  {
+   "label": "엔비디아 Eos 데이터센터 공급 용량(Silicon Valley Power 증설 제안 후)",
+   "value": 11,
+   "unit": "MW",
+   "basis": "utility",
+   "src": 1,
+   "note": "약 9MW에서 증설. FLIP 프로그램"
+  },
+  {
+   "label": "연산 가용 전력 예시 부지",
+   "value": 100,
+   "unit": "MW",
+   "basis": "utility",
+   "src": 1,
+   "note": "오버헤드·손실을 빼면 연산에 약 60MW가 남는다(Barkley의 예시)"
+  },
+  {
+   "label": "DSX Pod로 한 분기 앞당긴다는 AI 팩토리 규모",
+   "value": 1,
+   "unit": "GW",
+   "basis": "unknown",
+   "src": 7,
+   "note": "기자 브리핑을 옮긴 보도"
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-10T02:40:17+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-10T02:43:14+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토는 종목 판정 표의 서버 공급사 행에서 Nikkei Asia 보도를 옮긴 텔레그램 값(재심사 8주 이상, 랙 단가 두 배 이상)을 단정하던 문장을 채널이 전한 조건문으로 고쳤다. 이번 확인에서 고친 문장은 s14와 맞았고, 핵심·가설 표·t3 본문의 같은 주장과도 어긋나지 않아 남은 필수 수정은 없다.",
+  "history": []
+ }
+}

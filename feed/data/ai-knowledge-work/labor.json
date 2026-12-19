@@ -1,0 +1,6752 @@
+{
+ "schema": 1,
+ "bundle": "K4",
+ "title": "노동시장 — 고용·채용·외주 인력·생산성",
+ "updated_kst": "2026-11-19T13:57:57+09:00",
+ "measure": null,
+ "notes": [
+  "대체가 일어나는가를 고용 쪽에서 본다. 기술 통계와 인과 추정을 definition 에서 가른다.",
+  "분야별 채용 공고 지수(postings-…)와 업종별 고용(employment-…)은 `desk datasets labor` 가 공개 자료에서 다시 만든다(auto). 방향은 전체 대비 변화가 2022-11 뒤와 최근 1년 두 구간 모두 문턱(공고 5%, 고용 2%)을 넘는지로 매긴다.",
+  "기준점(2022-11-30, ChatGPT 공개일)은 금리 인상과 채용 과열의 되돌림이 시작된 때와 겹친다. 그 뒤의 약세를 AI 로 읽으려면 최근 1년의 방향이 같아야 한다고 보았다.",
+  "IT서비스·업무처리 아웃소싱 회사의 인원(itsvc-headcount-…)과 매출 증가율(bpo-revenue-growth-…)은 손으로 넣는다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이다."
+ ],
+ "summary": {
+  "records": 43,
+  "with_value": 40,
+  "with_series": 40,
+  "by_hypothesis": {
+   "H1": {
+    "지지": 4,
+    "반박": 4,
+    "양쪽": 15,
+    "중립": 20
+   }
+  },
+  "by_link": {
+   "coding": {
+    "지지": 0,
+    "반박": 0,
+    "양쪽": 1,
+    "중립": 3
+   },
+   "spread": {
+    "지지": 4,
+    "반박": 4,
+    "양쪽": 13,
+    "중립": 15
+   },
+   "slope": {
+    "지지": 0,
+    "반박": 0,
+    "양쪽": 1,
+    "중립": 0
+   },
+   "counter": {
+    "지지": 4,
+    "반박": 4,
+    "양쪽": 15,
+    "중립": 20
+   }
+  }
+ },
+ "records": [
+  {
+   "id": "us-young-exposed-employment-gap",
+   "country": "US",
+   "city": null,
+   "metric": "젊은 층의 AI 고노출 직종 고용 격차(미국)",
+   "value": 19,
+   "unit": "%",
+   "asof": "2026-06",
+   "basis": "22~25세의 AI 고노출 직종 고용이, 저노출 직종의 같은 연령대만큼 늘었을 때보다 낮은 정도(ADP 급여 자료)",
+   "definition": "저자들은 인과 추정이 아닌 기술 통계라고 적었다. 학력을 통제하면 격차가 줄고, 일부 추세는 생성형 AI 확산 전부터 보이며, ADP 표본의 격차가 전국 조사보다 크다.",
+   "series": [
+    {
+     "period": "2025-07",
+     "value": 15,
+     "src": 1,
+     "note": "2025-07 자료 기준, 개정판 산식"
+    },
+    {
+     "period": "2026-06",
+     "value": 19,
+     "src": 1
+    }
+   ],
+   "links": [
+    "spread",
+    "slope",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "격차가 11개월에 15%에서 19%로 벌어진 것은 대체가 채용에서 실제로 일어난다는 쪽이다. 경제 전체의 대체는 보이지 않는다는 같은 글의 결론은 회의론 쪽이다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Stanford Digital Economy Lab — No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19%",
+     "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+     "date": "2026-08-12",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "경력자에게는 격차가 없고, 조정은 해고보다 채용 축소로 일어난다. AI 가 과제를 자동화하는 쪽으로 쓰이는 직종에 몰려 있다."
+  },
+  {
+   "id": "us-nonfarm-productivity",
+   "country": "US",
+   "city": null,
+   "metric": "미국 노동생산성 증가율",
+   "value": 3.6,
+   "unit": "% (전기 대비 연율)",
+   "asof": "2026-09",
+   "basis": "미국 비농업 기업 부문 노동생산성(시간당 산출), 3Q26, 계절조정",
+   "definition": null,
+   "series": [
+    {
+     "period": "2023Q1",
+     "value": 1.4,
+     "src": 1
+    },
+    {
+     "period": "2023Q2",
+     "value": 3.5,
+     "src": 1
+    },
+    {
+     "period": "2023Q3",
+     "value": 4.8,
+     "src": 1
+    },
+    {
+     "period": "2023Q4",
+     "value": 4.2,
+     "src": 1
+    },
+    {
+     "period": "2024Q1",
+     "value": 1.2,
+     "src": 1
+    },
+    {
+     "period": "2024Q2",
+     "value": 3.6,
+     "src": 1
+    },
+    {
+     "period": "2024Q3",
+     "value": 3.4,
+     "src": 1
+    },
+    {
+     "period": "2024Q4",
+     "value": 2.1,
+     "src": 1
+    },
+    {
+     "period": "2025Q1",
+     "value": -0.1,
+     "src": 1
+    },
+    {
+     "period": "2025Q2",
+     "value": 4.2,
+     "src": 1
+    },
+    {
+     "period": "2025Q3",
+     "value": 4.5,
+     "src": 1
+    },
+    {
+     "period": "2025Q4",
+     "value": 1.2,
+     "src": 1
+    },
+    {
+     "period": "2026Q1",
+     "value": 1.4,
+     "src": 1
+    },
+    {
+     "period": "2026Q2",
+     "value": 2.1,
+     "src": 1
+    },
+    {
+     "period": "2026Q3",
+     "value": 3.6,
+     "src": 1
+    }
+   ],
+   "links": [
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "2026년 들어 세 분기 연속 올랐지만 분기 값이 크게 출렁이고(2025Q1 −0.1, 2025Q3 4.5), 이 통계만으로 AI 의 몫을 가를 수 없다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "FRED — Nonfarm Business Sector: Labor Productivity (PRS85006092), 원천 BLS Productivity and Costs",
+     "url": "https://fred.stlouisfed.org/series/PRS85006092",
+     "date": "2026-11-05",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "거시 통계에 AI 가 잡히는가를 볼 때의 기준 계열이다. 원인을 다룬 연구는 아직 모으지 않았다."
+  },
+  {
+   "id": "postings-total",
+   "metric": "미국 채용 공고 지수 — 전체",
+   "value": 106.23,
+   "basis": "Indeed 미국 전체 채용 공고 지수, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 146.65,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 142.78,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 135.53,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 130.29,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 125.68,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 120.56,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 118.97,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 113.34,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 112.37,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 110.64,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 106.77,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 104.82,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 101.37,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 103.38,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 102.24,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 100.96,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 103.76,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 106.23,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -27.6,
+    "last_year_pct": 5.2
+   },
+   "links": [
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "분야별 값을 견줄 기준이다.",
+   "note": "기준점(2022-11-30)은 채용 과열이 꺼지기 시작한 때와 겹친다. 그 뒤의 하락을 AI 로 읽을 수 없는 까닭이다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-software-development",
+   "metric": "미국 채용 공고 지수 — 소프트웨어 개발",
+   "value": 81.71,
+   "basis": "Indeed 미국 채용 공고 지수, 소프트웨어 개발 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 142.49,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 130.51,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 99.62,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 82.72,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 75.11,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 72.62,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 70.79,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 70.06,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 69.32,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 67.52,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 62.54,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 65.53,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 64.27,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 67.29,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 72.87,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 73.43,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 78.27,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 81.71,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -42.7,
+    "last_year_pct": 23.6,
+    "vs_total_since_base_pct": -20.9,
+    "vs_total_last_year_pct": 17.5,
+    "low_since_base": {
+     "date": "2025-05-17",
+     "value": 61.1
+    }
+   },
+   "links": [
+    "coding",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "소프트웨어 개발 공고는 2022-11 뒤 -42.7%(전체 대비 -20.9%), 최근 1년 +23.6%(전체 대비 +17.5%)다. 두 구간의 방향이 반대다. 앞 구간의 약세가 AI 때문인지 금리·채용 과열의 되돌림인지 이 값으로는 가르지 못한다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-data-analytics",
+   "metric": "미국 채용 공고 지수 — 데이터·분석",
+   "value": 61.84,
+   "basis": "Indeed 미국 채용 공고 지수, 데이터·분석 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 137.55,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 128.68,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 102.62,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 84.26,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 77.27,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 74.7,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 69.49,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 70.1,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 69.02,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 68.05,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 63.34,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 62.48,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 58.5,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 58.22,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 62.23,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 61.03,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 62.79,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 61.84,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -55,
+    "last_year_pct": 4.1,
+    "vs_total_since_base_pct": -37.8,
+    "vs_total_last_year_pct": -1,
+    "low_since_base": {
+     "date": "2026-01-06",
+     "value": 58
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "데이터·분석 공고는 2022-11 뒤 -55.0%(전체 대비 -37.8%), 최근 1년 +4.1%(전체 대비 -1.0%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-it-operations",
+   "metric": "미국 채용 공고 지수 — IT 운영·지원",
+   "value": 70.4,
+   "basis": "Indeed 미국 채용 공고 지수, IT 운영·지원 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 131.41,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 126.02,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 111.06,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 98.01,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 88.61,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 85.7,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 83.05,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 78.92,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 74.87,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 74.23,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 71.37,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 68.29,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 63.95,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 64.92,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 70.96,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 70.03,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 68.91,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 70.4,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -46.4,
+    "last_year_pct": 10.2,
+    "vs_total_since_base_pct": -26,
+    "vs_total_last_year_pct": 4.8,
+    "low_since_base": {
+     "date": "2025-12-11",
+     "value": 63.66
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "IT 운영·지원 공고는 2022-11 뒤 -46.4%(전체 대비 -26.0%), 최근 1년 +10.2%(전체 대비 +4.8%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-it-systems",
+   "metric": "미국 채용 공고 지수 — IT 시스템·솔루션",
+   "value": 78.12,
+   "basis": "Indeed 미국 채용 공고 지수, IT 시스템·솔루션 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 133.58,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 124.72,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 106.09,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 88.56,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 86.03,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 82.19,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 78.99,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 79.19,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 77.15,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 82.27,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 70.13,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 71.2,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 69.93,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 69.53,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 71.85,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 70.99,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 76.06,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 78.12,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -41.5,
+    "last_year_pct": 13.6,
+    "vs_total_since_base_pct": -19.2,
+    "vs_total_last_year_pct": 8,
+    "low_since_base": {
+     "date": "2025-06-13",
+     "value": 66.1
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "IT 시스템·솔루션 공고는 2022-11 뒤 -41.5%(전체 대비 -19.2%), 최근 1년 +13.6%(전체 대비 +8.0%)다. 두 구간의 방향이 반대다. 앞 구간의 약세가 AI 때문인지 금리·채용 과열의 되돌림인지 이 값으로는 가르지 못한다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-customer-service",
+   "metric": "미국 채용 공고 지수 — 고객 서비스",
+   "value": 90.51,
+   "basis": "Indeed 미국 채용 공고 지수, 고객 서비스 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 123.91,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 116.81,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 107.47,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 106.33,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 103.74,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 99.34,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 97.35,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 92.8,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 90.13,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 87.6,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 83.44,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 83.67,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 88.73,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 90.92,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 89.6,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 87.79,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 87.64,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 90.51,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -27,
+    "last_year_pct": 3.6,
+    "vs_total_since_base_pct": 0.8,
+    "vs_total_last_year_pct": -1.5,
+    "low_since_base": {
+     "date": "2025-05-30",
+     "value": 81.27
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "고객 서비스 공고는 2022-11 뒤 -27.0%(전체 대비 +0.8%), 최근 1년 +3.6%(전체 대비 -1.5%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-administrative-assistance",
+   "metric": "미국 채용 공고 지수 — 사무 보조",
+   "value": 93.31,
+   "basis": "Indeed 미국 채용 공고 지수, 사무 보조 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 163.68,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 160.24,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 149.61,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 137.96,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 130.94,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 122.13,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 122.46,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 115.88,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 111.9,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 109.89,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 99.74,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 97.28,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 94.59,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 96.48,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 94.59,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 93.53,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 95.99,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 93.31,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -43,
+    "last_year_pct": -1.6,
+    "vs_total_since_base_pct": -21.3,
+    "vs_total_last_year_pct": -6.5,
+    "low_since_base": {
+     "date": "2026-04-14",
+     "value": 92.09
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "사무 보조 공고는 2022-11 뒤 -43.0%(전체 대비 -21.3%), 최근 1년 -1.6%(전체 대비 -6.5%)다. 두 구간 모두 전체보다 약하다. 이 분야에서 사람을 덜 찾는다는 쪽이다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-accounting",
+   "metric": "미국 채용 공고 지수 — 회계",
+   "value": 106.6,
+   "basis": "Indeed 미국 채용 공고 지수, 회계 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 191.11,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 185.57,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 153.94,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 144.3,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 147.27,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 142.47,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 120.3,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 117.03,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 131.59,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 127.84,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 105.19,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 100.89,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 110.43,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 111.79,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 109.68,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 91.81,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 104.01,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 106.6,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -44.2,
+    "last_year_pct": -2.6,
+    "vs_total_since_base_pct": -22.9,
+    "vs_total_last_year_pct": -7.4,
+    "low_since_base": {
+     "date": "2026-08-09",
+     "value": 85.17
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "회계 공고는 2022-11 뒤 -44.2%(전체 대비 -22.9%), 최근 1년 -2.6%(전체 대비 -7.4%)다. 두 구간 모두 전체보다 약하다. 이 분야에서 사람을 덜 찾는다는 쪽이다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-banking-finance",
+   "metric": "미국 채용 공고 지수 — 금융",
+   "value": 107.31,
+   "basis": "Indeed 미국 채용 공고 지수, 금융 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 143.67,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 136.97,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 116.52,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 108.14,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 100.46,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 93.5,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 96.84,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 93.55,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 94.1,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 93.51,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 94.55,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 97.08,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 95.66,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 99.22,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 101.99,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 102.75,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 106.61,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 107.31,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -25.3,
+    "last_year_pct": 11.9,
+    "vs_total_since_base_pct": 3.2,
+    "vs_total_last_year_pct": 6.4,
+    "low_since_base": {
+     "date": "2024-10-23",
+     "value": 91.28
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "금융 공고는 2022-11 뒤 -25.3%(전체 대비 +3.2%), 최근 1년 +11.9%(전체 대비 +6.4%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-insurance",
+   "metric": "미국 채용 공고 지수 — 보험",
+   "value": 127.38,
+   "basis": "Indeed 미국 채용 공고 지수, 보험 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 153.48,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 151.74,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 146.56,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 126.94,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 139.46,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 132.61,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 132.11,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 139.69,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 138.09,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 135.61,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 133.18,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 124.85,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 120.9,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 126.81,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 130.21,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 126.37,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 125.94,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 127.38,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -17,
+    "last_year_pct": 4.8,
+    "vs_total_since_base_pct": 14.6,
+    "vs_total_last_year_pct": -0.4,
+    "low_since_base": {
+     "date": "2025-09-15",
+     "value": 119.28
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "보험 공고는 2022-11 뒤 -17.0%(전체 대비 +14.6%), 최근 1년 +4.8%(전체 대비 -0.4%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-legal",
+   "metric": "미국 채용 공고 지수 — 법무",
+   "value": 126.35,
+   "basis": "Indeed 미국 채용 공고 지수, 법무 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 155.22,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 153.64,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 143.33,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 138.65,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 134.08,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 126.29,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 130.77,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 129.65,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 128.22,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 128.77,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 124.78,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 120.95,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 120.8,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 120.76,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 119.07,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 116.08,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 122.01,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 126.35,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -18.6,
+    "last_year_pct": 5.4,
+    "vs_total_since_base_pct": 12.4,
+    "vs_total_last_year_pct": 0.2,
+    "low_since_base": {
+     "date": "2026-06-01",
+     "value": 114.88
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "법무 공고는 2022-11 뒤 -18.6%(전체 대비 +12.4%), 최근 1년 +5.4%(전체 대비 +0.2%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-marketing",
+   "metric": "미국 채용 공고 지수 — 마케팅",
+   "value": 78.44,
+   "basis": "Indeed 미국 채용 공고 지수, 마케팅 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 122.15,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 115.53,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 99.27,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 90.22,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 86.24,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 83.76,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 81.02,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 79.71,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 81.14,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 81.89,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 76.43,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 74.53,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 78.27,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 79.44,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 74.35,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 73.87,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 75.66,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 78.44,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -35.8,
+    "last_year_pct": 0.8,
+    "vs_total_since_base_pct": -11.3,
+    "vs_total_last_year_pct": -4.2,
+    "low_since_base": {
+     "date": "2026-04-29",
+     "value": 73.61
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "마케팅 공고는 2022-11 뒤 -35.8%(전체 대비 -11.3%), 최근 1년 +0.8%(전체 대비 -4.2%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-media-communications",
+   "metric": "미국 채용 공고 지수 — 미디어·커뮤니케이션",
+   "value": 66.02,
+   "basis": "Indeed 미국 채용 공고 지수, 미디어·커뮤니케이션 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 124.19,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 116.51,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 105.51,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 95.69,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 86.93,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 84.78,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 84.1,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 80.35,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 78.03,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 75.56,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 66.72,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 64.46,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 64.35,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 66.87,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 62.36,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 65.2,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 70.48,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 66.02,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -46.8,
+    "last_year_pct": 3.7,
+    "vs_total_since_base_pct": -26.5,
+    "vs_total_last_year_pct": -1.4,
+    "low_since_base": {
+     "date": "2025-08-29",
+     "value": 60.06
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "미디어·커뮤니케이션 공고는 2022-11 뒤 -46.8%(전체 대비 -26.5%), 최근 1년 +3.7%(전체 대비 -1.4%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-human-resources",
+   "metric": "미국 채용 공고 지수 — 인사",
+   "value": 100.82,
+   "basis": "Indeed 미국 채용 공고 지수, 인사 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 155.45,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 144.75,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 127.38,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 112.76,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 108.63,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 101.52,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 100.62,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 94.07,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 96.5,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 92,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 87.63,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 84.91,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 84.82,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 88.47,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 91.17,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 93.04,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 97.48,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 100.82,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -35.1,
+    "last_year_pct": 17.9,
+    "vs_total_since_base_pct": -10.4,
+    "vs_total_last_year_pct": 12.1,
+    "low_since_base": {
+     "date": "2025-05-30",
+     "value": 82.86
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "인사 공고는 2022-11 뒤 -35.1%(전체 대비 -10.4%), 최근 1년 +17.9%(전체 대비 +12.1%)다. 두 구간의 방향이 반대다. 앞 구간의 약세가 AI 때문인지 금리·채용 과열의 되돌림인지 이 값으로는 가르지 못한다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-sales",
+   "metric": "미국 채용 공고 지수 — 영업",
+   "value": 95.14,
+   "basis": "Indeed 미국 채용 공고 지수, 영업 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 117.85,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 114.85,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 106.71,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 102.9,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 97.84,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 96.88,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 95.2,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 93.18,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 93.51,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 94.69,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 94.68,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 93.69,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 90.97,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 98.06,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 95.41,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 90.43,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 92.3,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 95.14,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -19.3,
+    "last_year_pct": 3.9,
+    "vs_total_since_base_pct": 11.5,
+    "vs_total_last_year_pct": -1.2,
+    "low_since_base": {
+     "date": "2026-08-06",
+     "value": 89.07
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "영업 공고는 2022-11 뒤 -19.3%(전체 대비 +11.5%), 최근 1년 +3.9%(전체 대비 -1.2%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-management",
+   "metric": "미국 채용 공고 지수 — 관리",
+   "value": 106,
+   "basis": "Indeed 미국 채용 공고 지수, 관리 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 135.99,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 129.2,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 121.73,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 119.82,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 117.72,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 115.93,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 114.84,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 104.85,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 108.25,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 107.28,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 102.44,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 100.42,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 96,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 100.56,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 99.92,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 99.52,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 103.87,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 106,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -22.1,
+    "last_year_pct": 9,
+    "vs_total_since_base_pct": 7.6,
+    "vs_total_last_year_pct": 3.6,
+    "low_since_base": {
+     "date": "2025-10-03",
+     "value": 95.67
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "관리 공고는 2022-11 뒤 -22.1%(전체 대비 +7.6%), 최근 1년 +9.0%(전체 대비 +3.6%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-project-management",
+   "metric": "미국 채용 공고 지수 — 프로젝트 관리",
+   "value": 119.04,
+   "basis": "Indeed 미국 채용 공고 지수, 프로젝트 관리 분야, 2026-11-13",
+   "series": [
+    {
+     "period": "2022-11-30",
+     "value": 155.28,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12-31",
+     "value": 150.04,
+     "src": 1
+    },
+    {
+     "period": "2023-03-31",
+     "value": 135.65,
+     "src": 1
+    },
+    {
+     "period": "2023-06-30",
+     "value": 127.55,
+     "src": 1
+    },
+    {
+     "period": "2023-09-30",
+     "value": 124.2,
+     "src": 1
+    },
+    {
+     "period": "2023-12-31",
+     "value": 119.55,
+     "src": 1
+    },
+    {
+     "period": "2024-03-31",
+     "value": 117.38,
+     "src": 1
+    },
+    {
+     "period": "2024-06-30",
+     "value": 115.22,
+     "src": 1
+    },
+    {
+     "period": "2024-09-30",
+     "value": 111.97,
+     "src": 1
+    },
+    {
+     "period": "2024-12-31",
+     "value": 109.35,
+     "src": 1
+    },
+    {
+     "period": "2025-03-31",
+     "value": 103.4,
+     "src": 1
+    },
+    {
+     "period": "2025-06-30",
+     "value": 99.17,
+     "src": 1
+    },
+    {
+     "period": "2025-09-30",
+     "value": 99.35,
+     "src": 1
+    },
+    {
+     "period": "2025-12-31",
+     "value": 105.82,
+     "src": 1
+    },
+    {
+     "period": "2026-03-31",
+     "value": 106.46,
+     "src": 1
+    },
+    {
+     "period": "2026-06-30",
+     "value": 108.84,
+     "src": 1
+    },
+    {
+     "period": "2026-09-30",
+     "value": 118.38,
+     "src": 1
+    },
+    {
+     "period": "2026-11-13",
+     "value": 119.04,
+     "src": 1,
+     "label": "최근"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -23.3,
+    "last_year_pct": 18,
+    "vs_total_since_base_pct": 5.9,
+    "vs_total_last_year_pct": 12.2,
+    "low_since_base": {
+     "date": "2025-05-17",
+     "value": 98.56
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "프로젝트 관리 공고는 2022-11 뒤 -23.3%(전체 대비 +5.9%), 최근 1년 +18.0%(전체 대비 +12.2%)다. 두 구간 모두 전체보다 강하다. 대체가 고용 쪽 숫자에 보이지 않는다는 쪽이다.",
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±5% 를 넘는지로 매겼다.",
+   "country": "US",
+   "city": null,
+   "unit": "지수(2020-02-01=100)",
+   "asof": "2026-11-13",
+   "definition": "Indeed 에 올라온 미국 채용 공고 수의 지수다(2020-02-01 = 100, 7일 이동평균, 계절조정). 한 구인 사이트의 공고이고 고용이 아니다. 분야는 Indeed 의 분류다. 자료는 CC BY 4.0 으로 공개돼 있다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Indeed Hiring Lab — Job Postings Tracker(미국, 분야별)",
+     "url": "https://github.com/hiring-lab/job_postings_tracker",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "auto": true
+  },
+  {
+   "id": "postings-knowledge-vs-total",
+   "metric": "사무·지식 분야 채용 공고의 전체 대비 변화",
+   "value": null,
+   "unit": "%(전체 대비 변화)",
+   "asof": "2026-11-13",
+   "basis": "계산: 사무·지식 분야 16개의 공고 지수 변화를 전체 지수의 변화로 나눈다. 두 구간 모두 전체보다 5% 넘게 약한 분야 2개, 강한 분야 1개, 방향이 반대인 분야 3개",
+   "definition": "분야마다 (1 + 분야 변화) ÷ (1 + 전체 변화) − 1 을 2022-11-30 뒤와 최근 52주 두 구간에 낸다. 분야의 크기로 가중하지 않았다. 대면·현장 분야의 평균(hands_on_mean)은 견줄 값이다.",
+   "detail": {
+    "counts": {
+     "지지": 2,
+     "반박": 1,
+     "양쪽": 3,
+     "중립": 10
+    },
+    "sectors": {
+     "software-development": {
+      "name": "소프트웨어 개발",
+      "side": "양쪽",
+      "since_base_pct": -42.7,
+      "last_year_pct": 23.6,
+      "vs_total_since_base_pct": -20.9,
+      "vs_total_last_year_pct": 17.5
+     },
+     "data-analytics": {
+      "name": "데이터·분석",
+      "side": "중립",
+      "since_base_pct": -55,
+      "last_year_pct": 4.1,
+      "vs_total_since_base_pct": -37.8,
+      "vs_total_last_year_pct": -1
+     },
+     "it-operations": {
+      "name": "IT 운영·지원",
+      "side": "중립",
+      "since_base_pct": -46.4,
+      "last_year_pct": 10.2,
+      "vs_total_since_base_pct": -26,
+      "vs_total_last_year_pct": 4.8
+     },
+     "it-systems": {
+      "name": "IT 시스템·솔루션",
+      "side": "양쪽",
+      "since_base_pct": -41.5,
+      "last_year_pct": 13.6,
+      "vs_total_since_base_pct": -19.2,
+      "vs_total_last_year_pct": 8
+     },
+     "customer-service": {
+      "name": "고객 서비스",
+      "side": "중립",
+      "since_base_pct": -27,
+      "last_year_pct": 3.6,
+      "vs_total_since_base_pct": 0.8,
+      "vs_total_last_year_pct": -1.5
+     },
+     "administrative-assistance": {
+      "name": "사무 보조",
+      "side": "지지",
+      "since_base_pct": -43,
+      "last_year_pct": -1.6,
+      "vs_total_since_base_pct": -21.3,
+      "vs_total_last_year_pct": -6.5
+     },
+     "accounting": {
+      "name": "회계",
+      "side": "지지",
+      "since_base_pct": -44.2,
+      "last_year_pct": -2.6,
+      "vs_total_since_base_pct": -22.9,
+      "vs_total_last_year_pct": -7.4
+     },
+     "banking-finance": {
+      "name": "금융",
+      "side": "중립",
+      "since_base_pct": -25.3,
+      "last_year_pct": 11.9,
+      "vs_total_since_base_pct": 3.2,
+      "vs_total_last_year_pct": 6.4
+     },
+     "insurance": {
+      "name": "보험",
+      "side": "중립",
+      "since_base_pct": -17,
+      "last_year_pct": 4.8,
+      "vs_total_since_base_pct": 14.6,
+      "vs_total_last_year_pct": -0.4
+     },
+     "legal": {
+      "name": "법무",
+      "side": "중립",
+      "since_base_pct": -18.6,
+      "last_year_pct": 5.4,
+      "vs_total_since_base_pct": 12.4,
+      "vs_total_last_year_pct": 0.2
+     },
+     "marketing": {
+      "name": "마케팅",
+      "side": "중립",
+      "since_base_pct": -35.8,
+      "last_year_pct": 0.8,
+      "vs_total_since_base_pct": -11.3,
+      "vs_total_last_year_pct": -4.2
+     },
+     "media-communications": {
+      "name": "미디어·커뮤니케이션",
+      "side": "중립",
+      "since_base_pct": -46.8,
+      "last_year_pct": 3.7,
+      "vs_total_since_base_pct": -26.5,
+      "vs_total_last_year_pct": -1.4
+     },
+     "human-resources": {
+      "name": "인사",
+      "side": "양쪽",
+      "since_base_pct": -35.1,
+      "last_year_pct": 17.9,
+      "vs_total_since_base_pct": -10.4,
+      "vs_total_last_year_pct": 12.1
+     },
+     "sales": {
+      "name": "영업",
+      "side": "중립",
+      "since_base_pct": -19.3,
+      "last_year_pct": 3.9,
+      "vs_total_since_base_pct": 11.5,
+      "vs_total_last_year_pct": -1.2
+     },
+     "management": {
+      "name": "관리",
+      "side": "중립",
+      "since_base_pct": -22.1,
+      "last_year_pct": 9,
+      "vs_total_since_base_pct": 7.6,
+      "vs_total_last_year_pct": 3.6
+     },
+     "project-management": {
+      "name": "프로젝트 관리",
+      "side": "반박",
+      "since_base_pct": -23.3,
+      "last_year_pct": 18,
+      "vs_total_since_base_pct": 5.9,
+      "vs_total_last_year_pct": 12.2
+     }
+    },
+    "hands_on_mean": {
+     "vs_total_since_base_pct": 2,
+     "vs_total_last_year_pct": -0.1
+    },
+    "hands_on_sectors": [
+     "Nursing",
+     "Construction",
+     "Food Preparation & Service",
+     "Driving",
+     "Installation & Maintenance",
+     "Personal Care & Home Health",
+     "Retail",
+     "Cleaning & Sanitation"
+    ]
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "사무·지식 분야 16개 가운데 2022-11 뒤와 최근 1년 모두 전체보다 약한 것이 2개, 모두 강한 것이 1개, 방향이 반대인 것이 3개다. 소프트웨어 개발은 2022-11 뒤 전체 대비 -20.9% 였다가 최근 1년에는 +17.5% 다.",
+   "refs": [
+    {
+     "bundle": "K4",
+     "id": "postings-total"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-software-development"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-data-analytics"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-it-operations"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-it-systems"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-customer-service"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-administrative-assistance"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-accounting"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-banking-finance"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-insurance"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-legal"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-marketing"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-media-communications"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-human-resources"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-sales"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-management"
+    },
+    {
+     "bundle": "K4",
+     "id": "postings-project-management"
+    }
+   ],
+   "sources": [],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "auto": true,
+   "country": "US",
+   "city": null,
+   "note": "공고는 채용 의향이고 고용이 아니다. 2022~2023년의 하락은 금리와 채용 과열의 되돌림이 겹쳐 있다. 방향은 AI 의 해석이다."
+  },
+  {
+   "id": "employment-total",
+   "metric": "미국 고용 — 비농업 전체",
+   "value": 159293,
+   "asof": "2026-10",
+   "basis": "미국 비농업 전체 고용(계절조정), 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 154242,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 154342,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 155134,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 155880,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 156417,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 156857,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 157466,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 157695,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 157912,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 158316,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 158377,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 158478,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 158548,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 158432,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 158650,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 158892,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 159128,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 159293,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": 3.3,
+    "last_year_pct": 0.6
+   },
+   "links": [
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "업종별 값을 견줄 기준이다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES0000000001",
+     "url": "https://data.bls.gov/timeseries/CES0000000001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "업종별 기록은 그 업종의 가장 최근 달과 같은 달의 전체 값에 견준다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-computer-systems-design",
+   "metric": "미국 고용 — 컴퓨터 시스템 설계·관련 서비스(IT서비스)",
+   "value": 2354.1,
+   "asof": "2026-10",
+   "basis": "미국 컴퓨터 시스템 설계·관련 서비스(IT서비스)(북미산업분류 5415) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 2482.9,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 2483,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 2483.5,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 2472.9,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 2456.5,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 2449.8,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 2439.8,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 2444.7,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 2437.6,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 2431.4,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 2408.9,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 2399.9,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 2387.6,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 2380.6,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 2369.6,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 2368.3,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 2350.9,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 2354.1,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -5.2,
+    "last_year_pct": -1.1,
+    "vs_total_since_base_pct": -8.2,
+    "vs_total_last_year_pct": -1.7,
+    "change_since_base_thousands": -128.8,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 15.3,
+     "vs_total_pct": 12.2
+    }
+   },
+   "links": [
+    "coding",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "컴퓨터 시스템 설계·관련 서비스(IT서비스) 고용은 2022-11 뒤 -5.2%(전체 대비 -8.2%), 최근 1년 -1.1%(전체 대비 -1.7%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6054150001",
+     "url": "https://data.bls.gov/timeseries/CES6054150001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +15.3%(전체 대비 +12.2%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-custom-programming",
+   "metric": "미국 고용 — 주문형 프로그래밍 서비스",
+   "value": 1058,
+   "asof": "2026-09",
+   "basis": "미국 주문형 프로그래밍 서비스(북미산업분류 541511) 고용, 2026-09",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 1126.8,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 1125.6,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 1125.9,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 1116.6,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 1101,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 1091.2,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 1086.3,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 1088.8,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 1082.7,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 1079.7,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 1065.8,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 1066.8,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 1066,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 1066.8,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 1063.4,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 1061.4,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 1058,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -6.1,
+    "last_year_pct": -0.8,
+    "vs_total_since_base_pct": -9,
+    "vs_total_last_year_pct": -1.2,
+    "change_since_base_thousands": -68.8,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 18.3,
+     "vs_total_pct": 15.1
+    }
+   },
+   "links": [
+    "coding",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "주문형 프로그래밍 서비스 고용은 2022-11 뒤 -6.1%(전체 대비 -9.0%), 최근 1년 -0.8%(전체 대비 -1.2%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6054151101",
+     "url": "https://data.bls.gov/timeseries/CES6054151101",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +18.3%(전체 대비 +15.1%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-software-publishers",
+   "metric": "미국 고용 — 소프트웨어 출판",
+   "value": 653.8,
+   "asof": "2026-09",
+   "basis": "미국 소프트웨어 출판(북미산업분류 5132) 고용, 2026-09",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 664.3,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 660.2,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 657.3,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 657.2,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 661.2,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 643.6,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 642,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 644.2,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 641.9,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 651.4,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 651.6,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 652.7,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 661.4,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 656.8,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 659.4,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 658.6,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 653.8,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -1.6,
+    "last_year_pct": -1.1,
+    "vs_total_since_base_pct": -4.7,
+    "vs_total_last_year_pct": -1.5,
+    "change_since_base_thousands": -10.5,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 50.7,
+     "vs_total_pct": 46.6
+    }
+   },
+   "links": [
+    "coding",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "소프트웨어 출판 고용은 2022-11 뒤 -1.6%(전체 대비 -4.7%), 최근 1년 -1.1%(전체 대비 -1.5%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES5051320001",
+     "url": "https://data.bls.gov/timeseries/CES5051320001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +50.7%(전체 대비 +46.6%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-data-processing-hosting",
+   "metric": "미국 고용 — 컴퓨팅 인프라·데이터 처리·호스팅",
+   "value": 454.8,
+   "asof": "2026-10",
+   "basis": "미국 컴퓨팅 인프라·데이터 처리·호스팅(북미산업분류 518) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 483,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 485.8,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 483.3,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 485.5,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 485.3,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 484.2,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 482.6,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 481.8,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 481.5,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 480.9,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 482.9,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 481.4,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 476.3,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 472.9,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 464,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 460,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 454.8,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 454.8,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -5.8,
+    "last_year_pct": -5.4,
+    "vs_total_since_base_pct": -8.8,
+    "vs_total_last_year_pct": -6,
+    "change_since_base_thousands": -28.2,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 46,
+     "vs_total_pct": 42
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "컴퓨팅 인프라·데이터 처리·호스팅 고용은 2022-11 뒤 -5.8%(전체 대비 -8.8%), 최근 1년 -5.4%(전체 대비 -6.0%)다. 두 구간 모두 전체보다 약하다. 이 분야에서 사람을 덜 찾는다는 쪽이다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES5051800001",
+     "url": "https://data.bls.gov/timeseries/CES5051800001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +46.0%(전체 대비 +42.0%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-call-centers",
+   "metric": "미국 고용 — 전화 상담 센터",
+   "value": 307,
+   "asof": "2026-09",
+   "basis": "미국 전화 상담 센터(북미산업분류 56142) 고용, 2026-09",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 423,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 422,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 410.9,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 402.1,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 385.6,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 373,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 364.7,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 358.6,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 351.2,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 343.3,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 334.5,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 328.3,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 322.2,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 317.5,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 311,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 309.1,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 307,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -27.4,
+    "last_year_pct": -4.7,
+    "vs_total_since_base_pct": -29.7,
+    "vs_total_last_year_pct": -5.1,
+    "change_since_base_thousands": -116,
+    "before_base": {
+     "from": "2019-01",
+     "pct": -16.4,
+     "vs_total_pct": -18.7
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "지지"
+   },
+   "side_basis": "전화 상담 센터 고용은 2022-11 뒤 -27.4%(전체 대비 -29.7%), 최근 1년 -4.7%(전체 대비 -5.1%)다. 두 구간 모두 전체보다 약하다. 이 분야에서 사람을 덜 찾는다는 쪽이다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6056142001",
+     "url": "https://data.bls.gov/timeseries/CES6056142001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 -16.4%(전체 대비 -18.7%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-legal-services",
+   "metric": "미국 고용 — 법률 서비스",
+   "value": 1251.2,
+   "asof": "2026-10",
+   "basis": "미국 법률 서비스(북미산업분류 5411) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 1180.4,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 1180.7,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 1180,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 1185.5,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 1190.1,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 1200.3,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 1194.6,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 1196.2,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 1199.7,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 1207.3,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 1215.7,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 1220.9,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 1226.2,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 1231.2,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 1234.1,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 1244.4,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 1248.8,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 1251.2,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": 6,
+    "last_year_pct": 1.9,
+    "vs_total_since_base_pct": 2.6,
+    "vs_total_last_year_pct": 1.3,
+    "change_since_base_thousands": 70.8,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 3.2,
+     "vs_total_pct": 0.4
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "법률 서비스 고용은 2022-11 뒤 +6.0%(전체 대비 +2.6%), 최근 1년 +1.9%(전체 대비 +1.3%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6054110001",
+     "url": "https://data.bls.gov/timeseries/CES6054110001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +3.2%(전체 대비 +0.4%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-accounting-services",
+   "metric": "미국 고용 — 회계·세무·장부·급여 서비스",
+   "value": 1125.9,
+   "asof": "2026-10",
+   "basis": "미국 회계·세무·장부·급여 서비스(북미산업분류 5412) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 1134,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 1132.7,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 1142.4,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 1145.4,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 1142.5,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 1155.3,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 1153.9,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 1152.6,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 1138.3,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 1125,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 1126,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 1127.6,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 1128.5,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 1129.8,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 1120.9,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 1124.8,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 1123.6,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 1125.9,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -0.7,
+    "last_year_pct": 0,
+    "vs_total_since_base_pct": -3.9,
+    "vs_total_last_year_pct": -0.6,
+    "change_since_base_thousands": -8.1,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 11.9,
+     "vs_total_pct": 8.9
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "회계·세무·장부·급여 서비스 고용은 2022-11 뒤 -0.7%(전체 대비 -3.9%), 최근 1년 -0.0%(전체 대비 -0.6%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6054120001",
+     "url": "https://data.bls.gov/timeseries/CES6054120001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +11.9%(전체 대비 +8.9%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-management-consulting",
+   "metric": "미국 고용 — 경영·과학·기술 컨설팅",
+   "value": 1905.7,
+   "asof": "2026-10",
+   "basis": "미국 경영·과학·기술 컨설팅(북미산업분류 5416) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 1820.8,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 1827.3,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 1846.8,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 1859.2,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 1865.8,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 1864.3,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 1856,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 1861.7,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 1857.3,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 1880,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 1864.3,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 1858.7,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 1860,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 1871.6,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 1875.2,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 1887.9,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 1888.4,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 1905.7,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": 4.7,
+    "last_year_pct": 2.5,
+    "vs_total_since_base_pct": 1.4,
+    "vs_total_last_year_pct": 1.9,
+    "change_since_base_thousands": 84.9,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 21.1,
+     "vs_total_pct": 17.8
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "경영·과학·기술 컨설팅 고용은 2022-11 뒤 +4.7%(전체 대비 +1.4%), 최근 1년 +2.5%(전체 대비 +1.9%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6054160001",
+     "url": "https://data.bls.gov/timeseries/CES6054160001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +21.1%(전체 대비 +17.8%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-advertising-pr",
+   "metric": "미국 고용 — 광고·홍보",
+   "value": 478.2,
+   "asof": "2026-10",
+   "basis": "미국 광고·홍보(북미산업분류 5418) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 500.5,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 500.7,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 502.3,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 501.4,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 498.8,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 498.2,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 494.5,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 495.3,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 492.3,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 488.4,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 482.1,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 481.2,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 481.3,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 481.7,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 480.5,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 477.8,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 477.8,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 478.2,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -4.5,
+    "last_year_pct": -0.6,
+    "vs_total_since_base_pct": -7.6,
+    "vs_total_last_year_pct": -1.2,
+    "change_since_base_thousands": -22.3,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 1.6,
+     "vs_total_pct": -1.2
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "광고·홍보 고용은 2022-11 뒤 -4.5%(전체 대비 -7.6%), 최근 1년 -0.6%(전체 대비 -1.2%)다. 한 구간이 전체와 비슷해 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6054180001",
+     "url": "https://data.bls.gov/timeseries/CES6054180001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +1.6%(전체 대비 -1.2%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-staffing",
+   "metric": "미국 고용 — 고용 알선·인력 파견",
+   "value": 3228.9,
+   "asof": "2026-10",
+   "basis": "미국 고용 알선·인력 파견(북미산업분류 5613) 고용, 2026-10",
+   "definition": "사업체 조사(CES)의 전 종사자 수이고 계절조정 값이다. 업종은 사업체의 주된 활동으로 나눈 것이라 직종이 아니다. 최근 두 달은 잠정치다.",
+   "series": [
+    {
+     "period": "2022-11",
+     "value": 3817.2,
+     "src": 1,
+     "label": "ChatGPT 공개"
+    },
+    {
+     "period": "2022-12",
+     "value": 3759,
+     "src": 1
+    },
+    {
+     "period": "2023-03",
+     "value": 3697,
+     "src": 1
+    },
+    {
+     "period": "2023-06",
+     "value": 3624.7,
+     "src": 1
+    },
+    {
+     "period": "2023-09",
+     "value": 3521.4,
+     "src": 1
+    },
+    {
+     "period": "2023-12",
+     "value": 3409,
+     "src": 1
+    },
+    {
+     "period": "2024-03",
+     "value": 3388.8,
+     "src": 1
+    },
+    {
+     "period": "2024-06",
+     "value": 3330.1,
+     "src": 1
+    },
+    {
+     "period": "2024-09",
+     "value": 3271.5,
+     "src": 1
+    },
+    {
+     "period": "2024-12",
+     "value": 3256.1,
+     "src": 1
+    },
+    {
+     "period": "2025-03",
+     "value": 3223.6,
+     "src": 1
+    },
+    {
+     "period": "2025-06",
+     "value": 3197.3,
+     "src": 1
+    },
+    {
+     "period": "2025-09",
+     "value": 3157.4,
+     "src": 1
+    },
+    {
+     "period": "2025-12",
+     "value": 3143.7,
+     "src": 1
+    },
+    {
+     "period": "2026-03",
+     "value": 3180.5,
+     "src": 1
+    },
+    {
+     "period": "2026-06",
+     "value": 3210.4,
+     "src": 1
+    },
+    {
+     "period": "2026-09",
+     "value": 3208.6,
+     "src": 1,
+     "note": "잠정"
+    },
+    {
+     "period": "2026-10",
+     "value": 3228.9,
+     "src": 1,
+     "note": "잠정"
+    }
+   ],
+   "detail": {
+    "since_base_pct": -15.4,
+    "last_year_pct": 2.9,
+    "vs_total_since_base_pct": -18.1,
+    "vs_total_last_year_pct": 2.3,
+    "change_since_base_thousands": -588.3,
+    "before_base": {
+     "from": "2019-01",
+     "pct": 5.1,
+     "vs_total_pct": 2.2
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "고용 알선·인력 파견 고용은 2022-11 뒤 -15.4%(전체 대비 -18.1%), 최근 1년 +2.9%(전체 대비 +2.3%)다. 두 구간의 방향이 반대다. 앞 구간의 약세가 AI 때문인지 금리·채용 과열의 되돌림인지 이 값으로는 가르지 못한다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "미국 노동통계국(BLS) — Current Employment Statistics, 시계열 CES6056130001",
+     "url": "https://data.bls.gov/timeseries/CES6056130001",
+     "date": "2026-11-19",
+     "read": "full"
+    }
+   ],
+   "note": "방향은 전체 대비 변화가 두 구간 모두 ±2% 를 넘는지로 매겼다. 기준점 앞(2019-01~2022-11)에는 +5.1%(전체 대비 +2.2%)였다.",
+   "country": "US",
+   "city": null,
+   "unit": "천 명",
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "auto": true
+  },
+  {
+   "id": "employment-knowledge-vs-total",
+   "metric": "지식 서비스 업종 고용의 전체 대비 변화",
+   "value": null,
+   "unit": "%(전체 대비 변화)",
+   "asof": "2026-10",
+   "basis": "계산: 지식 서비스 업종 10개의 고용 변화를 비농업 전체의 변화로 나눈다. 두 구간 모두 전체보다 2% 넘게 약한 업종 2개, 강한 업종 0개, 방향이 반대인 업종 1개",
+   "definition": "업종마다 (1 + 업종 변화) ÷ (1 + 전체 변화) − 1 을 2022-11 뒤와 최근 12개월 두 구간에 낸다.",
+   "detail": {
+    "counts": {
+     "지지": 2,
+     "반박": 0,
+     "양쪽": 1,
+     "중립": 7
+    },
+    "industries": {
+     "computer-systems-design": {
+      "name": "컴퓨터 시스템 설계·관련 서비스(IT서비스)",
+      "side": "중립",
+      "since_base_pct": -5.2,
+      "last_year_pct": -1.1,
+      "vs_total_since_base_pct": -8.2,
+      "vs_total_last_year_pct": -1.7,
+      "change_since_base_thousands": -128.8,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 15.3,
+       "vs_total_pct": 12.2
+      }
+     },
+     "custom-programming": {
+      "name": "주문형 프로그래밍 서비스",
+      "side": "중립",
+      "since_base_pct": -6.1,
+      "last_year_pct": -0.8,
+      "vs_total_since_base_pct": -9,
+      "vs_total_last_year_pct": -1.2,
+      "change_since_base_thousands": -68.8,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 18.3,
+       "vs_total_pct": 15.1
+      }
+     },
+     "software-publishers": {
+      "name": "소프트웨어 출판",
+      "side": "중립",
+      "since_base_pct": -1.6,
+      "last_year_pct": -1.1,
+      "vs_total_since_base_pct": -4.7,
+      "vs_total_last_year_pct": -1.5,
+      "change_since_base_thousands": -10.5,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 50.7,
+       "vs_total_pct": 46.6
+      }
+     },
+     "data-processing-hosting": {
+      "name": "컴퓨팅 인프라·데이터 처리·호스팅",
+      "side": "지지",
+      "since_base_pct": -5.8,
+      "last_year_pct": -5.4,
+      "vs_total_since_base_pct": -8.8,
+      "vs_total_last_year_pct": -6,
+      "change_since_base_thousands": -28.2,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 46,
+       "vs_total_pct": 42
+      }
+     },
+     "call-centers": {
+      "name": "전화 상담 센터",
+      "side": "지지",
+      "since_base_pct": -27.4,
+      "last_year_pct": -4.7,
+      "vs_total_since_base_pct": -29.7,
+      "vs_total_last_year_pct": -5.1,
+      "change_since_base_thousands": -116,
+      "before_base": {
+       "from": "2019-01",
+       "pct": -16.4,
+       "vs_total_pct": -18.7
+      }
+     },
+     "legal-services": {
+      "name": "법률 서비스",
+      "side": "중립",
+      "since_base_pct": 6,
+      "last_year_pct": 1.9,
+      "vs_total_since_base_pct": 2.6,
+      "vs_total_last_year_pct": 1.3,
+      "change_since_base_thousands": 70.8,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 3.2,
+       "vs_total_pct": 0.4
+      }
+     },
+     "accounting-services": {
+      "name": "회계·세무·장부·급여 서비스",
+      "side": "중립",
+      "since_base_pct": -0.7,
+      "last_year_pct": 0,
+      "vs_total_since_base_pct": -3.9,
+      "vs_total_last_year_pct": -0.6,
+      "change_since_base_thousands": -8.1,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 11.9,
+       "vs_total_pct": 8.9
+      }
+     },
+     "management-consulting": {
+      "name": "경영·과학·기술 컨설팅",
+      "side": "중립",
+      "since_base_pct": 4.7,
+      "last_year_pct": 2.5,
+      "vs_total_since_base_pct": 1.4,
+      "vs_total_last_year_pct": 1.9,
+      "change_since_base_thousands": 84.9,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 21.1,
+       "vs_total_pct": 17.8
+      }
+     },
+     "advertising-pr": {
+      "name": "광고·홍보",
+      "side": "중립",
+      "since_base_pct": -4.5,
+      "last_year_pct": -0.6,
+      "vs_total_since_base_pct": -7.6,
+      "vs_total_last_year_pct": -1.2,
+      "change_since_base_thousands": -22.3,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 1.6,
+       "vs_total_pct": -1.2
+      }
+     },
+     "staffing": {
+      "name": "고용 알선·인력 파견",
+      "side": "양쪽",
+      "since_base_pct": -15.4,
+      "last_year_pct": 2.9,
+      "vs_total_since_base_pct": -18.1,
+      "vs_total_last_year_pct": 2.3,
+      "change_since_base_thousands": -588.3,
+      "before_base": {
+       "from": "2019-01",
+       "pct": 5.1,
+       "vs_total_pct": 2.2
+      }
+     }
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "지식 서비스 업종 10개 가운데 두 구간 모두 전체보다 약한 것이 2개, 모두 강한 것이 0개다. 가장 약한 것은 전화 상담 센터(2022-11 뒤 -27.4%, -116.0천 명)이다.",
+   "refs": [
+    {
+     "bundle": "K4",
+     "id": "employment-total"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-computer-systems-design"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-custom-programming"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-software-publishers"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-data-processing-hosting"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-call-centers"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-legal-services"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-accounting-services"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-management-consulting"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-advertising-pr"
+    },
+    {
+     "bundle": "K4",
+     "id": "employment-staffing"
+    }
+   ],
+   "sources": [],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "auto": true,
+   "country": "US",
+   "city": null,
+   "note": "업종 고용은 그 업종에 속한 사업체의 모든 직종을 센다. 줄어든 까닭(해외 이전, 경기, 자동화)은 이 값으로 가르지 못한다. 방향은 AI 의 해석이다."
+  },
+  {
+   "id": "itsvc-headcount-tcs",
+   "country": "IN",
+   "city": null,
+   "metric": "TCS 인원",
+   "value": 598056,
+   "unit": "명",
+   "asof": "2026-09-30",
+   "basis": "TCS 의 기말 인원, Q2 FY27",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2023-06-30",
+     "value": 615318,
+     "src": 1,
+     "label": "Q1 FY24"
+    },
+    {
+     "period": "2024-03-31",
+     "value": 601546,
+     "src": 2,
+     "label": "Q4 FY24"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 612724,
+     "src": 3,
+     "label": "Q2 FY25"
+    },
+    {
+     "period": "2024-12-31",
+     "value": 607354,
+     "src": 4,
+     "label": "Q3 FY25"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 607979,
+     "src": 5,
+     "label": "Q4 FY25"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 613069,
+     "src": 5,
+     "label": "Q1 FY26"
+    },
+    {
+     "period": "2025-09-30",
+     "value": 593314,
+     "src": 6,
+     "label": "Q2 FY26"
+    },
+    {
+     "period": "2025-12-31",
+     "value": 582163,
+     "src": 7,
+     "label": "Q3 FY26"
+    },
+    {
+     "period": "2026-03-31",
+     "value": 584519,
+     "src": 8,
+     "label": "Q4 FY26"
+    },
+    {
+     "period": "2026-09-30",
+     "value": 598056,
+     "src": 9,
+     "label": "Q2 FY27"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 달러",
+     "values": {
+      "Q3 FY24": 7281,
+      "Q4 FY24": 7363,
+      "Q2 FY25": 7670,
+      "Q3 FY25": 7539,
+      "Q1 FY26": 7420,
+      "Q2 FY27": 7642
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "고정환율 전년 대비",
+     "values": {
+      "Q1 FY24": 7,
+      "Q4 FY24": 2.2,
+      "Q2 FY25": 5.5,
+      "Q3 FY25": 4.5,
+      "Q1 FY26": -3.1,
+      "Q2 FY27": 2.8
+     }
+    },
+    "revenue_per_employee": {
+     "from": {
+      "period": "2024-03-31",
+      "headcount": 601546,
+      "quarterly_revenue_mn": 7363,
+      "annualized_per_employee": 48961
+     },
+     "to": {
+      "period": "2026-09-30",
+      "headcount": 598056,
+      "quarterly_revenue_mn": 7642,
+      "annualized_per_employee": 51112
+     },
+     "years": 2.5,
+     "revenue_change_pct": 3.8,
+     "headcount_change_pct": -0.6,
+     "per_employee_change_pct": 4.4,
+     "per_employee_annualized_pct": 1.7
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "인원은 2023-06 615,318명에서 2026-09 598,056명으로 -2.8%(연 -0.9%)다. 구간의 처음과 끝(2024-03 → 2026-09)을 견준 1인당 매출은 2.5년에 +4.4%(연 +1.7%) 변했다. 인원은 멈췄지만 1인당 매출의 오름폭이 통상의 단가·생산성 개선 범위다. 채용을 멈춘 것이 AI 때문인지 수요 둔화 때문인지 이 값으로는 가르지 못한다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TCS — Q1 FY24 보도",
+     "url": "https://businessworld.in/article/tcs-reports-strong-q1-fy24-results-net-profit-rises-17-483974",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "TCS — Q4 FY24 보도",
+     "url": "https://businessworld.in/article/tcs-headcount-drops-by-1759-in-q4-516906",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "TCS — Q2 FY25 보도",
+     "url": "https://www.businesstoday.in/markets/stocks/story/tcs-q2-fy25-results-here-are-the-key-takeaways-from-it-companys-quarterly-results-449547-2024-10-10",
+     "date": "2024-10-10",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "TCS — Q3 FY25 보도",
+     "url": "https://www.businesstoday.in/markets/stocks/story/tcs-shares-jump-5-on-modest-q3-results-management-commentary-460253-2025-01-10",
+     "date": "2025-01-10",
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "TCS — Q4 FY25 보도",
+     "url": "https://www.peoplematters.in/news/business/tcs-headcount-falls-by-11151-in-q3-fy26-extending-workforce-decline-47995",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "TCS — Q2 FY26 보도",
+     "url": "https://www.businesstoday.in/latest/corporate/story/tcs-q2-fy26-results-it-giants-workforce-shrinks-by-nearly-20000-in-q2-fy26-amid-restructuring-497579-2025-10-09",
+     "date": "2025-10-09",
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "TCS — Q3 FY26 보도",
+     "url": "https://www.angelone.in/news/stocks/tcs-workforce-declines-by-11-151-to-5-82-lakh-in-q3fy26",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "TCS — Q4 FY26 보도",
+     "url": "https://ianslive.in/tcs-attrition-edges-up-to-137-pc-in-q4-fy26-even-as-headcount-rise--20260409183008",
+     "date": "2026-04-09",
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "TCS — Q2 FY27 보도",
+     "url": "https://lapaasvoice.com/tcs-q2-fy27-annualized-ai-revenue-crosses-3-1-billion-as-india-business-falls-10-3-qoq/",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "TCS — Q3 FY24 보도",
+     "url": "https://www.idbidirect.in/IDBIAdmin/Pdf/TCS-RR-13042024-15-April-2024-1295933345.pdf",
+     "date": "2024-04-15",
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "TCS — Q2 FY25 보도",
+     "url": "https://quartr.com/events/tata-consultancy-services-limited-tcs-q2-24-25_3suYBsMK",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 12,
+     "title": "TCS — Q2 FY27 보도",
+     "url": "https://quartr.com/events/tata-consultancy-services-limited-tcs-q2-26-27_3suYK3xn",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 13,
+     "title": "TCS — Q3 FY25 보도",
+     "url": "https://www.sightsinplus.com/news/industry-news/tcs-q3-fy25-headcount-drops-5370-profit-and-revenue-grow",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 14,
+     "title": "TCS — Q2 FY27 보도",
+     "url": "https://www.staffingindustry.com/news/global-daily-news/tcs-q2-revenue-climbs-28-as-ai-business-tops-3-billion",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    9
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "인원·매출 모두 보도에서 읽었다(회사 사이트와 거래소 공시는 403). 2026-06 말 인원은 찾지 못했다. 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "itsvc-headcount-infosys",
+   "country": "IN",
+   "city": null,
+   "metric": "Infosys 인원",
+   "value": 332542,
+   "unit": "명",
+   "asof": "2026-09-30",
+   "basis": "Infosys 의 기말 인원, Q2 FY27",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2023-09-30",
+     "value": 328764,
+     "src": 1,
+     "label": "Q2 FY24"
+    },
+    {
+     "period": "2024-03-31",
+     "value": 317240,
+     "src": 2,
+     "label": "Q4 FY24"
+    },
+    {
+     "period": "2024-06-30",
+     "value": 315332,
+     "src": 1,
+     "label": "Q1 FY25"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 317788,
+     "src": 1,
+     "label": "Q2 FY25"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 323578,
+     "src": 2,
+     "label": "Q4 FY25"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 323788,
+     "src": 3,
+     "label": "Q1 FY26"
+    },
+    {
+     "period": "2026-06-30",
+     "value": 328062,
+     "src": 4,
+     "label": "Q1 FY27"
+    },
+    {
+     "period": "2026-09-30",
+     "value": 332542,
+     "src": 4,
+     "label": "Q2 FY27"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 달러",
+     "values": {
+      "Q1 FY24": 4617,
+      "Q2 FY24": 4718,
+      "Q3 FY24": 4663,
+      "Q4 FY24": 4564,
+      "Q1 FY25": 4714,
+      "Q2 FY25": 4894,
+      "Q3 FY25": 4939,
+      "Q4 FY25": 4730,
+      "Q1 FY26": 4941,
+      "Q2 FY26": 5076,
+      "Q3 FY26": 5099,
+      "Q4 FY26": 5040,
+      "Q1 FY27": 5082,
+      "Q2 FY27": 5145
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "고정환율 전년 대비",
+     "values": {
+      "Q1 FY24": 4.2,
+      "Q2 FY24": 2.5,
+      "Q3 FY24": -1,
+      "Q4 FY24": 0,
+      "Q1 FY25": 2.5,
+      "Q2 FY25": 3.3,
+      "Q3 FY25": 6.1,
+      "Q4 FY25": 4.8,
+      "Q1 FY26": 3.8,
+      "Q2 FY26": 2.9,
+      "Q3 FY26": 1.7,
+      "Q4 FY26": 4.1,
+      "Q1 FY27": 2.4,
+      "Q2 FY27": 1.5
+     }
+    },
+    "revenue_per_employee": {
+     "from": {
+      "period": "2023-09-30",
+      "headcount": 328764,
+      "quarterly_revenue_mn": 4718,
+      "annualized_per_employee": 57403
+     },
+     "to": {
+      "period": "2026-09-30",
+      "headcount": 332542,
+      "quarterly_revenue_mn": 5145,
+      "annualized_per_employee": 61887
+     },
+     "years": 3,
+     "revenue_change_pct": 9.1,
+     "headcount_change_pct": 1.1,
+     "per_employee_change_pct": 7.8,
+     "per_employee_annualized_pct": 2.5
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "인원은 2023-09 328,764명에서 2026-09 332,542명으로 +1.1%(연 +0.4%)다. 같은 분기끼리(2023-09 → 2026-09) 견준 1인당 매출은 3.0년에 +7.8%(연 +2.5%) 변했다. 인원은 멈췄지만 1인당 매출의 오름폭이 통상의 단가·생산성 개선 범위다. 채용을 멈춘 것이 AI 때문인지 수요 둔화 때문인지 이 값으로는 가르지 못한다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Infosys — Q2 FY24 보도",
+     "url": "https://www.business-standard.com/companies/news/infosys-boosts-headcount-by-2-456-in-q2-reversing-earlier-staff-cuts-124101700997_1.html",
+     "date": "2024-10-17",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Infosys — Q4 FY24 보도",
+     "url": "https://ianslive.in/infosys-headcount-rises-for-3rd-straight-quarter-adds-6388-employees-in-fy25--20250417180903",
+     "date": "2025-04-17",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Infosys — Q1 FY26 보도",
+     "url": "https://www.peoplematters.in/news/talent-management/infosys-adds-210-jobs-in-q1-but-holds-off-on-next-salary-hike-decision-46413",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "Infosys — Q1 FY27 보도",
+     "url": "https://www.analyticsinsight.net/business/infosys-q2-fy27-results-net-profit-rises-62-ai-revenue-jumps",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "Infosys — Q1 FY24 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749123000047/exv99w02.htm",
+     "date": "2023-07-20",
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "Infosys — Q2 FY24 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749123000055/exv99w02.htm",
+     "date": "2023-10-12",
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "Infosys — Q3 FY24 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749124000002/exv99w02.htm",
+     "date": "2024-01-11",
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "Infosys — Q4 FY24 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749124000014/exv99w02.htm",
+     "date": "2024-04-18",
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "Infosys — Q1 FY25 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749124000024/exv99w02.htm",
+     "date": "2024-07-18",
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "Infosys — Q2 FY25 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749124000032/exv99w02.htm",
+     "date": "2024-10-17",
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "Infosys — Q3 FY25 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749125000002/exv99w02.htm",
+     "date": "2025-01-16",
+     "read": "partial"
+    },
+    {
+     "n": 12,
+     "title": "Infosys — Q4 FY25 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749125000008/exv99w02.htm",
+     "date": "2025-04-17",
+     "read": "partial"
+    },
+    {
+     "n": 13,
+     "title": "Infosys — Q1 FY26 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749125000020/exv99w02.htm",
+     "date": "2025-07-23",
+     "read": "partial"
+    },
+    {
+     "n": 14,
+     "title": "Infosys — Q2 FY26 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749125000034/exv99w02.htm",
+     "date": "2025-10-16",
+     "read": "partial"
+    },
+    {
+     "n": 15,
+     "title": "Infosys — Q3 FY26 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749126000002/exv99w02.htm",
+     "date": "2026-01-14",
+     "read": "partial"
+    },
+    {
+     "n": 16,
+     "title": "Infosys — Q4 FY26 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749126000014/exv99w02.htm",
+     "date": "2026-04-23",
+     "read": "partial"
+    },
+    {
+     "n": 17,
+     "title": "Infosys — Q1 FY27 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749126000034/exv99w02.htm",
+     "date": "2026-07-23",
+     "read": "partial"
+    },
+    {
+     "n": 18,
+     "title": "Infosys — Q2 FY27 공시 서류",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067491/000106749126000042/exv99w02.htm",
+     "date": "2026-10-23",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    4
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "매출·성장률은 미국 증권거래위원회에 낸 보도자료, 인원은 보도에서 읽었다. 2025-09~2026-03 인원은 찾지 못했다 — 공시의 순증을 더하면 2025-12 말 약 33.7만 명인데 2026-06 말 보도 값은 32.8만 명이라 그 사이 두 분기에 약 9천 명이 줄었어야 한다(확인하지 못했다). 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "itsvc-headcount-wipro",
+   "country": "IN",
+   "city": null,
+   "metric": "Wipro 인원",
+   "value": 236328,
+   "unit": "명",
+   "asof": "2026-09-30",
+   "basis": "Wipro 의 기말 인원, Q2 FY27",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2023-06-30",
+     "value": 249758,
+     "src": 1,
+     "label": "Q1 FY24"
+    },
+    {
+     "period": "2023-09-30",
+     "value": 244707,
+     "src": 2,
+     "label": "Q2 FY24"
+    },
+    {
+     "period": "2023-12-31",
+     "value": 239655,
+     "src": 3,
+     "label": "Q3 FY24",
+     "note": "뒤에 정정된 값"
+    },
+    {
+     "period": "2024-03-31",
+     "value": 232614,
+     "src": 3,
+     "label": "Q4 FY24",
+     "note": "뒤에 정정된 값"
+    },
+    {
+     "period": "2024-06-30",
+     "value": 232911,
+     "src": 3,
+     "label": "Q1 FY25",
+     "note": "뒤에 정정된 값"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 233889,
+     "src": 3,
+     "label": "Q2 FY25"
+    },
+    {
+     "period": "2024-12-31",
+     "value": 232732,
+     "src": 4,
+     "label": "Q3 FY25"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 233346,
+     "src": 5,
+     "label": "Q4 FY25"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 233232,
+     "src": 6,
+     "label": "Q1 FY26"
+    },
+    {
+     "period": "2025-09-30",
+     "value": 235492,
+     "src": 7,
+     "label": "Q2 FY26"
+    },
+    {
+     "period": "2025-12-31",
+     "value": 242021,
+     "src": 8,
+     "label": "Q3 FY26"
+    },
+    {
+     "period": "2026-03-31",
+     "value": 242156,
+     "src": 9,
+     "label": "Q4 FY26"
+    },
+    {
+     "period": "2026-06-30",
+     "value": 243044,
+     "src": 10,
+     "label": "Q1 FY27"
+    },
+    {
+     "period": "2026-09-30",
+     "value": 236328,
+     "src": 11,
+     "label": "Q2 FY27"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 달러",
+     "values": {
+      "Q1 FY24": 2778.5,
+      "Q2 FY24": 2713.3,
+      "Q3 FY24": 2656.1,
+      "Q4 FY24": 2657.4,
+      "Q1 FY25": 2625.9,
+      "Q2 FY25": 2660.1,
+      "Q3 FY25": 2629.1,
+      "Q4 FY25": 2596.5,
+      "Q1 FY26": 2587.4,
+      "Q2 FY26": 2604.3,
+      "Q3 FY26": 2635.4,
+      "Q4 FY26": 2651,
+      "Q1 FY27": 2614.5,
+      "Q2 FY27": 2611.5
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "고정환율 전년 대비",
+     "values": {
+      "Q1 FY24": 1.1,
+      "Q2 FY24": -4.8,
+      "Q3 FY24": -6.9,
+      "Q4 FY24": -6.6,
+      "Q1 FY25": -4.9,
+      "Q2 FY25": -2.3,
+      "Q3 FY25": -0.7,
+      "Q4 FY25": -1.2,
+      "Q1 FY26": -2.3,
+      "Q2 FY26": -2.6,
+      "Q3 FY26": -1.2,
+      "Q4 FY26": -0.2,
+      "Q1 FY27": 0.9,
+      "Q2 FY27": 0.6
+     }
+    },
+    "revenue_per_employee": {
+     "from": {
+      "period": "2023-06-30",
+      "headcount": 249758,
+      "quarterly_revenue_mn": 2778.5,
+      "annualized_per_employee": 44499
+     },
+     "to": {
+      "period": "2026-09-30",
+      "headcount": 236328,
+      "quarterly_revenue_mn": 2611.5,
+      "annualized_per_employee": 44201
+     },
+     "years": 3.25,
+     "revenue_change_pct": -6,
+     "headcount_change_pct": -5.4,
+     "per_employee_change_pct": -0.7,
+     "per_employee_annualized_pct": -0.2
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "인원은 2023-06 249,758명에서 2026-09 236,328명으로 -5.4%(연 -1.7%)다. 구간의 처음과 끝(2023-06 → 2026-09)을 견준 1인당 매출은 3.25년에 -0.7%(연 -0.2%) 변했다. 인원은 멈췄지만 1인당 매출의 오름폭이 통상의 단가·생산성 개선 범위다. 채용을 멈춘 것이 AI 때문인지 수요 둔화 때문인지 이 값으로는 가르지 못한다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Wipro — Q1 FY24 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2023-2024/q1fy24/datasheet-q1fy24.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Wipro — Q2 FY24 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2023-2024/q2fy24/datasheet-q2fy24.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Wipro — Q3 FY24 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2024-2025/q2fy25/datasheet-q2fy25.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "Wipro — Q3 FY25 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2024-2025/q3fy25/datasheet-q3fy25.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "Wipro — Q4 FY25 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2024-2025/q4fy25/datasheet-q4fy25.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "Wipro — Q1 FY26 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2025-2026/q1fy26/datasheet-q1fy26.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "Wipro — Q2 FY26 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2025-2026/q2fy26/datasheet-q2fy26.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "Wipro — Q3 FY26 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2025-2026/q3fy26/datasheet-q3fy26.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "Wipro — Q4 FY26 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2025-2026/q4fy26/datasheet-q4fy26.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "Wipro — Q1 FY27 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q1fy27/datasheet-q1fy27.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "Wipro — Q2 FY27 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/datasheet-q2fy27.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 12,
+     "title": "Wipro — Q3 FY24 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2023-2024/q3fy24/datasheet-q3fy24.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 13,
+     "title": "Wipro — Q4 FY24 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2023-2024/q4fy24/datasheet-q4fy24.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 14,
+     "title": "Wipro — Q1 FY25 분기 자료표",
+     "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2024-2025/q1fy25/datasheet-q1fy25.pdf",
+     "date": null,
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    11
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "회사의 분기 자료표에서 읽었다. 매출은 IT서비스 부문 기준이다. 2023-12~2024-06 인원은 회사가 뒤에 정정한 값이다. 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "itsvc-headcount-hcltech",
+   "country": "IN",
+   "city": null,
+   "metric": "HCLTech 인원",
+   "value": 223889,
+   "unit": "명",
+   "asof": "2026-06-30",
+   "basis": "HCLTech 의 기말 인원, Q1 FY27",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2023-06-30",
+     "value": 223438,
+     "src": 1,
+     "label": "Q1 FY24"
+    },
+    {
+     "period": "2023-09-30",
+     "value": 221139,
+     "src": 1,
+     "label": "Q2 FY24"
+    },
+    {
+     "period": "2023-12-31",
+     "value": 224756,
+     "src": 1,
+     "label": "Q3 FY24"
+    },
+    {
+     "period": "2024-03-31",
+     "value": 227481,
+     "src": 1,
+     "label": "Q4 FY24"
+    },
+    {
+     "period": "2024-06-30",
+     "value": 219401,
+     "src": 2,
+     "label": "Q1 FY25"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 218621,
+     "src": 3,
+     "label": "Q2 FY25"
+    },
+    {
+     "period": "2024-12-31",
+     "value": 220755,
+     "src": 4,
+     "label": "Q3 FY25"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 223420,
+     "src": 5,
+     "label": "Q4 FY25"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 223151,
+     "src": 6,
+     "label": "Q1 FY26"
+    },
+    {
+     "period": "2025-09-30",
+     "value": 226640,
+     "src": 7,
+     "label": "Q2 FY26"
+    },
+    {
+     "period": "2025-12-31",
+     "value": 226379,
+     "src": 8,
+     "label": "Q3 FY26"
+    },
+    {
+     "period": "2026-03-31",
+     "value": 227181,
+     "src": 9,
+     "label": "Q4 FY26"
+    },
+    {
+     "period": "2026-06-30",
+     "value": 223889,
+     "src": 10,
+     "label": "Q1 FY27"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 달러",
+     "values": {
+      "Q1 FY24": 3200,
+      "Q2 FY24": 3224.7,
+      "Q3 FY24": 3415,
+      "Q4 FY24": 3429.9,
+      "Q1 FY25": 3363.8,
+      "Q2 FY25": 3445.2,
+      "Q3 FY25": 3532.9,
+      "Q4 FY25": 3498.2,
+      "Q1 FY26": 3545,
+      "Q2 FY26": 3644,
+      "Q3 FY26": 3793,
+      "Q4 FY26": 3682,
+      "Q1 FY27": 3650,
+      "Q2 FY27": 3700
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "고정환율 전년 대비",
+     "values": {
+      "Q4 FY24": 6,
+      "Q1 FY25": 5.6,
+      "Q2 FY25": 6.2,
+      "Q3 FY25": 4.1,
+      "Q4 FY25": 2.9,
+      "Q1 FY26": 3.7,
+      "Q2 FY26": 4.6,
+      "Q3 FY26": 4.8,
+      "Q4 FY26": 2.4,
+      "Q1 FY27": 2.6,
+      "Q2 FY27": 2.6
+     }
+    },
+    "revenue_per_employee": {
+     "from": {
+      "period": "2023-06-30",
+      "headcount": 223438,
+      "quarterly_revenue_mn": 3200,
+      "annualized_per_employee": 57287
+     },
+     "to": {
+      "period": "2026-06-30",
+      "headcount": 223889,
+      "quarterly_revenue_mn": 3650,
+      "annualized_per_employee": 65211
+     },
+     "years": 3,
+     "revenue_change_pct": 14.1,
+     "headcount_change_pct": 0.2,
+     "per_employee_change_pct": 13.8,
+     "per_employee_annualized_pct": 4.4
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "인원은 2023-06 223,438명에서 2026-06 223,889명으로 +0.2%(연 +0.1%)다. 같은 분기끼리(2023-06 → 2026-06) 견준 1인당 매출은 3.0년에 +13.8%(연 +4.4%) 변했다. 인원은 멈췄지만 1인당 매출의 오름폭이 통상의 단가·생산성 개선 범위다. 채용을 멈춘 것이 AI 때문인지 수요 둔화 때문인지 이 값으로는 가르지 못한다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "HCLTech — Q1 FY24 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/HCLTech_Q4_FY24_Investor_Release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "HCLTech — Q1 FY25 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/HCLTech_Q1_FY25_Investor_Release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "HCLTech — Q2 FY25 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/hcl-tech-q2-fy25-investor-release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "HCLTech — Q3 FY25 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/HCL_Tech_Q3_FY25_Investor_Release_0.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "HCLTech — Q4 FY25 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/HCLTech_Q4_FY25_Investor_Release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "HCLTech — Q1 FY26 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/hcltech-q1-fy26-investor-release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "HCLTech — Q2 FY26 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2025-10/HCLTech_Q2_FY26_Investor_Release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "HCLTech — Q3 FY26 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/HCLTech_Q3_FY26_Investor_Release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "HCLTech — Q4 FY26 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/hcltech-q4-fy26-investor-release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "HCLTech — Q1 FY27 실적 보도자료",
+     "url": "https://www.hcltech.com/sites/default/files/documents/investor-reports/HCLTech_Q1_FY27_Investor_Release.pdf",
+     "date": null,
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "HCLTech — Q2 FY27 실적 보도자료",
+     "url": "https://www.hcltech.com/press-releases/hcltech-delivers-strong-q2-led-record-deal-bookings-33-billion",
+     "date": "2026-10-12",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    10
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "회사의 분기 발표 자료에서 읽었다. 2026-09 말 인원은 찾지 못했다(그 분기 순증 +6,450명은 보도자료에 있다). 회사는 2026-09 분기에 1인당 연매출이 6.54만 달러로 전년보다 2.4% 늘었다고 밝혔다. 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "itsvc-headcount-accenture",
+   "country": "IE",
+   "city": null,
+   "metric": "Accenture 인원",
+   "value": 814000,
+   "unit": "명",
+   "asof": "2026-08-31",
+   "basis": "Accenture 의 기말 인원, Q4 FY26",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2023-11-30",
+     "value": 743000,
+     "src": 1,
+     "label": "Q1 FY24"
+    },
+    {
+     "period": "2024-02-29",
+     "value": 742000,
+     "src": 2,
+     "label": "Q2 FY24"
+    },
+    {
+     "period": "2024-05-31",
+     "value": 750000,
+     "src": 3,
+     "label": "Q3 FY24"
+    },
+    {
+     "period": "2024-08-31",
+     "value": 774000,
+     "src": 4,
+     "label": "Q4 FY24"
+    },
+    {
+     "period": "2024-11-30",
+     "value": 799000,
+     "src": 5,
+     "label": "Q1 FY25"
+    },
+    {
+     "period": "2025-02-28",
+     "value": 801000,
+     "src": 6,
+     "label": "Q2 FY25"
+    },
+    {
+     "period": "2025-05-31",
+     "value": 791000,
+     "src": 7,
+     "label": "Q3 FY25"
+    },
+    {
+     "period": "2025-08-31",
+     "value": 779000,
+     "src": 8,
+     "label": "Q4 FY25"
+    },
+    {
+     "period": "2025-11-30",
+     "value": 784000,
+     "src": 9,
+     "label": "Q1 FY26"
+    },
+    {
+     "period": "2026-02-28",
+     "value": 786000,
+     "src": 10,
+     "label": "Q2 FY26"
+    },
+    {
+     "period": "2026-05-31",
+     "value": 799000,
+     "src": 11,
+     "label": "Q3 FY26"
+    },
+    {
+     "period": "2026-08-31",
+     "value": 814000,
+     "src": 12,
+     "label": "Q4 FY26"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 달러",
+     "values": {
+      "Q1 FY23": 15747.8,
+      "Q2 FY23": 15814.2,
+      "Q3 FY23": 16564.6,
+      "Q4 FY23": 15985.2,
+      "Q1 FY24": 16224.3,
+      "Q2 FY24": 15799.5,
+      "Q3 FY24": 16466.8,
+      "Q4 FY24": 16405.8,
+      "Q1 FY25": 17689.5,
+      "Q2 FY25": 16659.3,
+      "Q3 FY25": 17727.9,
+      "Q4 FY25": 17596.3,
+      "Q1 FY26": 18742.1,
+      "Q2 FY26": 18044.1,
+      "Q3 FY26": 18718.1,
+      "Q4 FY26": 18679.1
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "현지 통화 전년 대비",
+     "values": {
+      "Q1 FY24": 1,
+      "Q2 FY24": 0,
+      "Q3 FY24": 1.4,
+      "Q4 FY24": 5,
+      "Q1 FY25": 8,
+      "Q2 FY25": 8.5,
+      "Q3 FY25": 7,
+      "Q4 FY25": 4.5,
+      "Q1 FY26": 5,
+      "Q2 FY26": 4,
+      "Q3 FY26": 3,
+      "Q4 FY26": 7
+     }
+    },
+    "revenue_per_employee": {
+     "from": {
+      "period": "2023-11-30",
+      "headcount": 743000,
+      "quarterly_revenue_mn": 16224.3,
+      "annualized_per_employee": 87345
+     },
+     "to": {
+      "period": "2026-08-31",
+      "headcount": 814000,
+      "quarterly_revenue_mn": 18679.1,
+      "annualized_per_employee": 91789
+     },
+     "years": 2.75,
+     "revenue_change_pct": 15.1,
+     "headcount_change_pct": 9.6,
+     "per_employee_change_pct": 5.1,
+     "per_employee_annualized_pct": 1.8
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "인원은 2023-11 743,000명에서 2026-08 814,000명으로 +9.6%(연 +3.4%)다. 구간의 처음과 끝(2023-11 → 2026-08)을 견준 1인당 매출은 2.75년에 +5.1%(연 +1.8%) 변했다. 인원이 매출과 함께 늘고 있다. 사람을 대신한다는 모습은 회사 전체 숫자에 없다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Accenture — Q1 FY24 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/1QFY24-Earnings/accenture-reports-first-quarter-fiscal-2024-results.pdf",
+     "date": "2023-12-19",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Accenture — Q2 FY24 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/accenture-reports-second-quarter-fiscal-2024-results.pdf",
+     "date": "2024-03-21",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Accenture — Q3 FY24 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/3QFY24-Earnings/accenture-reports-third-quarter-fiscal-2024-results.pdf",
+     "date": "2024-06-20",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "Accenture — Q4 FY24 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/4q-full-fy24-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2024-results.pdf",
+     "date": "2024-09-26",
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "Accenture — Q1 FY25 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/1qfy25-earnings/accenture-reports-first-quarter-fiscal-2025-results.pdf",
+     "date": "2024-12-19",
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "Accenture — Q2 FY25 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/2qfy25-earnings/accenture-reports-second-quarter-fiscal-2025-results.pdf",
+     "date": "2025-03-20",
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "Accenture — Q3 FY25 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/3qfy25-earnings/accenture-reports-third-quarter-fiscal-2025-results.pdf",
+     "date": "2025-06-20",
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "Accenture — Q4 FY25 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/4q-full-fy25-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2025-results.pdf",
+     "date": "2025-09-25",
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "Accenture — Q1 FY26 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/1qfy26-earnings/accenture-reports-first-quarter-fiscal-2026-results.pdf",
+     "date": "2025-12-18",
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "Accenture — Q2 FY26 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/2qfy26-earnings/accenture-reports-second-quarter-fiscal-2026-results.pdf",
+     "date": "2026-03-19",
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "Accenture — Q3 FY26 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/3qfy26-earnings/accenture-reports-third-quarter-fiscal-2026-results.pdf",
+     "date": "2026-06-18",
+     "read": "partial"
+    },
+    {
+     "n": 12,
+     "title": "Accenture — Q4 FY26 실적 보도자료",
+     "url": "https://newsroom.accenture.com/content/4q-full-fy26-earnings/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results.pdf",
+     "date": "2026-10-01",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    12
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "인원은 보도자료 문구의 어림값(약 ○○만 명)이고 공시 서류의 기말 인원이 아니다. 2025-09 에 재교육이 어려운 인력을 내보내는 6개월 프로그램을 밝혔고 비용은 약 8.65억 달러다(퇴직금 3.44억 달러, 인원 수는 밝히지 않았다). 같은 발표에서 2026 회계연도 인원은 늘린다고 했고 실제로 81.4만 명으로 늘었다. 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "itsvc-headcount-cognizant",
+   "country": "US",
+   "city": null,
+   "metric": "Cognizant 인원",
+   "value": 359900,
+   "unit": "명",
+   "asof": "2026-09-30",
+   "basis": "Cognizant 의 기말 인원, Q3 2026",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2023-06-30",
+     "value": 345600,
+     "src": 1,
+     "label": "Q2 2023",
+     "note": "발표된 증감으로 계산"
+    },
+    {
+     "period": "2023-09-30",
+     "value": 346600,
+     "src": 2,
+     "label": "Q3 2023",
+     "note": "발표된 증감으로 계산"
+    },
+    {
+     "period": "2024-03-31",
+     "value": 344400,
+     "src": 1,
+     "label": "Q1 2024",
+     "note": "발표된 증감으로 계산"
+    },
+    {
+     "period": "2024-06-30",
+     "value": 336300,
+     "src": 1,
+     "label": "Q2 2024"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 340100,
+     "src": 2,
+     "label": "Q3 2024"
+    },
+    {
+     "period": "2024-12-31",
+     "value": 336800,
+     "src": 3,
+     "label": "Q4 2024"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 336300,
+     "src": 4,
+     "label": "Q1 2025"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 343800,
+     "src": 5,
+     "label": "Q2 2025"
+    },
+    {
+     "period": "2025-09-30",
+     "value": 349800,
+     "src": 6,
+     "label": "Q3 2025"
+    },
+    {
+     "period": "2025-12-31",
+     "value": 351600,
+     "src": 7,
+     "label": "Q4 2025"
+    },
+    {
+     "period": "2026-03-31",
+     "value": 357600,
+     "src": 8,
+     "label": "Q1 2026"
+    },
+    {
+     "period": "2026-06-30",
+     "value": 356700,
+     "src": 9,
+     "label": "Q2 2026"
+    },
+    {
+     "period": "2026-09-30",
+     "value": 359900,
+     "src": 10,
+     "label": "Q3 2026"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 달러",
+     "values": {
+      "Q2 2023": 4886,
+      "Q3 2023": 4897,
+      "Q4 2023": 4758,
+      "FY 2023": 19353,
+      "Q1 2024": 4760,
+      "Q2 2024": 4850,
+      "Q3 2024": 5044,
+      "Q4 2024": 5082,
+      "FY 2024": 19736,
+      "Q1 2025": 5115,
+      "Q2 2025": 5245,
+      "Q3 2025": 5415,
+      "Q4 2025": 5333,
+      "FY 2025": 21108,
+      "Q1 2026": 5413,
+      "Q2 2026": 5481,
+      "Q3 2026": 5664
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "고정환율 전년 대비",
+     "values": {
+      "Q3 2024": 2.7,
+      "Q4 2024": 6.7,
+      "FY 2024": 1.9,
+      "Q1 2025": 8.2,
+      "Q2 2025": 7.2,
+      "Q3 2025": 6.5,
+      "Q4 2025": 3.8,
+      "FY 2025": 6.4,
+      "Q1 2026": 3.9,
+      "Q2 2026": 4.1,
+      "Q3 2026": 4.8
+     }
+    },
+    "revenue_per_employee": {
+     "from": {
+      "period": "2023-06-30",
+      "headcount": 345600,
+      "quarterly_revenue_mn": 4886,
+      "annualized_per_employee": 56551
+     },
+     "to": {
+      "period": "2026-09-30",
+      "headcount": 359900,
+      "quarterly_revenue_mn": 5664,
+      "annualized_per_employee": 62951
+     },
+     "years": 3.25,
+     "revenue_change_pct": 15.9,
+     "headcount_change_pct": 4.1,
+     "per_employee_change_pct": 11.3,
+     "per_employee_annualized_pct": 3.4
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "인원은 2023-06 345,600명에서 2026-09 359,900명으로 +4.1%(연 +1.3%)다. 구간의 처음과 끝(2023-06 → 2026-09)을 견준 1인당 매출은 3.25년에 +11.3%(연 +3.4%) 변했다. 인원이 매출과 함께 늘고 있다. 사람을 대신한다는 모습은 회사 전체 숫자에 없다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Cognizant — Q2 2023 실적 보도자료",
+     "url": "https://news.cognizant.com/2024-07-31-Cognizant-Reports-Second-Quarter-2024-Results",
+     "date": "2024-07-31",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Cognizant — Q3 2023 실적 보도자료",
+     "url": "https://news.cognizant.com/2024-10-30-Cognizant-Reports-Third-Quarter-2024-Results",
+     "date": "2024-10-30",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Cognizant — Q4 2024 실적 보도자료",
+     "url": "https://news.cognizant.com/2025-02-05-Cognizant-Reports-Fourth-Quarter-and-Full-Year-2024-Results",
+     "date": "2025-02-05",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "Cognizant — Q1 2025 실적 보도자료",
+     "url": "https://news.cognizant.com/2025-04-30-Cognizant-Reports-First-Quarter-2025-Results",
+     "date": "2025-04-30",
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "Cognizant — Q2 2025 실적 보도자료",
+     "url": "https://news.cognizant.com/2025-07-30-Cognizant-Reports-Second-Quarter-2025-Results",
+     "date": "2025-07-30",
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "Cognizant — Q3 2025 실적 보도자료",
+     "url": "https://news.cognizant.com/2025-10-29-Cognizant-Reports-Third-Quarter-2025-Results",
+     "date": "2025-10-29",
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "Cognizant — Q4 2025 실적 보도자료",
+     "url": "https://news.cognizant.com/2026-02-04-Cognizant-Reports-Fourth-Quarter-and-Full-Year-2025-Results",
+     "date": "2026-02-04",
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "Cognizant — Q1 2026 실적 보도자료",
+     "url": "https://news.cognizant.com/2026-04-29-Cognizant-Reports-First-Quarter-2026-Results",
+     "date": "2026-04-29",
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "Cognizant — Q2 2026 실적 보도자료",
+     "url": "https://news.cognizant.com/2026-07-29-Cognizant-Reports-Second-Quarter-2026-Results",
+     "date": "2026-07-29",
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "Cognizant — Q3 2026 실적 보도자료",
+     "url": "https://news.cognizant.com/2026-10-29-Cognizant-Reports-Third-Quarter-2026-Results",
+     "date": "2026-10-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    10
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2024-09 부터 인수한 Belcan 이 들어 있다. 2023-06·2023-09·2024-03 인원은 발표된 증감으로 계산한 값이다. 2026-04 에 'AI 를 갖춘 알맞은 규모의 인력'을 내건 Project Leap 를 밝혔고(2026년 절감 2억~3억 달러, 인원 수는 밝히지 않았다) 2026년 성장률 전망을 4.0~6.5% 에서 4.0~4.4% 로 두 번 내렸다. 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "itsvc-headcount-capgemini",
+   "country": "FR",
+   "city": null,
+   "metric": "Capgemini 인원",
+   "value": 417500,
+   "unit": "명",
+   "asof": "2026-09-30",
+   "basis": "Capgemini 의 기말 인원, Q3 2026",
+   "definition": "회사 전체 인원이다. 개발·운영·상담·지원 인력이 섞여 있고 인수·매각이 들어 있다. 1인당 매출은 분기 매출 × 4 ÷ 기말 인원으로 낸 데스크 계산이고 환율·단가 변화가 들어 있다.",
+   "series": [
+    {
+     "period": "2024-03-31",
+     "value": 337200,
+     "src": 1,
+     "label": "Q1 2024"
+    },
+    {
+     "period": "2024-06-30",
+     "value": 336900,
+     "src": 2,
+     "label": "H1 2024"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 338900,
+     "src": 3,
+     "label": "Q3 2024"
+    },
+    {
+     "period": "2024-12-31",
+     "value": 341100,
+     "src": 4,
+     "label": "FY 2024"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 342700,
+     "src": 5,
+     "label": "Q1 2025"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 349400,
+     "src": 6,
+     "label": "H1 2025"
+    },
+    {
+     "period": "2025-09-30",
+     "value": 354700,
+     "src": 7,
+     "label": "Q3 2025"
+    },
+    {
+     "period": "2025-12-31",
+     "value": 423400,
+     "src": 8,
+     "label": "FY 2025"
+    },
+    {
+     "period": "2026-03-31",
+     "value": 421000,
+     "src": 9,
+     "label": "Q1 2026"
+    },
+    {
+     "period": "2026-06-30",
+     "value": 417600,
+     "src": 10,
+     "label": "H1 2026"
+    },
+    {
+     "period": "2026-09-30",
+     "value": 417500,
+     "src": 11,
+     "label": "Q3 2026"
+    }
+   ],
+   "detail": {
+    "revenue": {
+     "unit": "백만 유로",
+     "values": {
+      "Q1 2024": 5527,
+      "H1 2024": 11138,
+      "Q3 2024": 5377,
+      "FY 2024": 22096,
+      "Q1 2025": 5553,
+      "H1 2025": 11107,
+      "Q3 2025": 5393,
+      "FY 2025": 22465,
+      "Q1 2026": 5943,
+      "H1 2026": 12082,
+      "Q3 2026": 6073
+     }
+    },
+    "growth_yoy_pct": {
+     "basis": "고정환율 전년 대비",
+     "values": {
+      "Q1 2024": -3.3,
+      "H1 2024": -2.6,
+      "Q3 2024": -1.6,
+      "FY 2024": -2,
+      "Q1 2025": -0.4,
+      "H1 2025": 0.2,
+      "Q3 2025": 2.9,
+      "FY 2025": 3.4,
+      "Q1 2026": 11,
+      "H1 2026": 11.3,
+      "Q3 2026": 11.7
+     }
+    }
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "중립"
+   },
+   "side_basis": "인원은 2024-03 337,200명에서 2026-09 417,500명이 됐지만 인수로 범위가 바뀌어 앞뒤를 견줄 수 없다. 방향을 정하지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Capgemini — Q1 2024 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/capgemini-records-q1-2024-revenues-of-e55-billion-in-line-with-expectations/",
+     "date": "2024-04-30",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Capgemini — H1 2024 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/capgemini-h1-2024-results/",
+     "date": "2024-07-26",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Capgemini — Q3 2024 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/capgemini-q3-2024-revenues/",
+     "date": "2024-10-30",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "Capgemini — FY 2024 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/full-year-2024-results/",
+     "date": "2025-02-18",
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "Capgemini — Q1 2025 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/q1-2025-revenues/",
+     "date": "2025-04-29",
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "Capgemini — H1 2025 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/h1-2025-results/",
+     "date": "2025-07-30",
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "Capgemini — Q3 2025 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/capgemini-q3-2025-revenues/",
+     "date": "2025-10-28",
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "Capgemini — FY 2025 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/full-year-2025-results/",
+     "date": "2026-02-13",
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "Capgemini — Q1 2026 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/q1-2026-revenues/",
+     "date": "2026-04-30",
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "Capgemini — H1 2026 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/capgemini-upgrades-its-2026-outlook/",
+     "date": "2026-07-30",
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "Capgemini — Q3 2026 실적 보도자료",
+     "url": "https://www.capgemini.com/news/press-releases/q3-2026-momentum-drives-upgrade-in-capgeminis-2026-outlook/",
+     "date": "2026-10-30",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    11
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "2025-12 말부터 인수한 WNS(업무처리 아웃소싱)가 들어가 인원이 35.5만 명에서 42.3만 명으로 뛰었다. 앞뒤를 견줄 수 없어 1인당 매출은 내지 않았다. 2025-12 말 뒤로는 5,900명 줄었다. 방향은 인원 변화(연 ±1%)와 1인당 매출 변화(연 +3%)로 매겼다."
+  },
+  {
+   "id": "bpo-revenue-growth-genpact",
+   "country": "US",
+   "city": null,
+   "metric": "Genpact 매출 증가율",
+   "value": 7.5,
+   "unit": "%(고정환율 전년 대비)",
+   "asof": "2026-09-30",
+   "basis": "Genpact 순매출의 고정환율 전년 대비 증가율, Q3 2026",
+   "definition": "업무처리 아웃소싱과 데이터·기술 서비스를 함께 하는 회사다. 인원은 2024년 발표문의 '12.5만 명 이상'이라는 문구뿐이고 그 뒤로는 적지 않는다.",
+   "series": [
+    {
+     "period": "2023-03-31",
+     "value": 4,
+     "src": 1,
+     "label": "Q1 2023"
+    },
+    {
+     "period": "2023-06-30",
+     "value": 3,
+     "src": 2,
+     "label": "Q2 2023"
+    },
+    {
+     "period": "2023-09-30",
+     "value": 2,
+     "src": 3,
+     "label": "Q3 2023"
+    },
+    {
+     "period": "2023-12-31",
+     "value": 4,
+     "src": 4,
+     "label": "Q4 2023"
+    },
+    {
+     "period": "2024-03-31",
+     "value": 4,
+     "src": 5,
+     "label": "Q1 2024"
+    },
+    {
+     "period": "2024-06-30",
+     "value": 7,
+     "src": 6,
+     "label": "Q2 2024"
+    },
+    {
+     "period": "2024-09-30",
+     "value": 7,
+     "src": 7,
+     "label": "Q3 2024"
+    },
+    {
+     "period": "2024-12-31",
+     "value": 8.7,
+     "src": 8,
+     "label": "Q4 2024"
+    },
+    {
+     "period": "2025-03-31",
+     "value": 8.3,
+     "src": 9,
+     "label": "Q1 2025"
+    },
+    {
+     "period": "2025-06-30",
+     "value": 6.2,
+     "src": 10,
+     "label": "Q2 2025"
+    },
+    {
+     "period": "2025-09-30",
+     "value": 6,
+     "src": 11,
+     "label": "Q3 2025"
+    },
+    {
+     "period": "2025-12-31",
+     "value": 5,
+     "src": 12,
+     "label": "Q4 2025"
+    },
+    {
+     "period": "2026-03-31",
+     "value": 5.6,
+     "src": 13,
+     "label": "Q1 2026"
+    },
+    {
+     "period": "2026-06-30",
+     "value": 6.9,
+     "src": 14,
+     "label": "Q2 2026"
+    },
+    {
+     "period": "2026-09-30",
+     "value": 7.5,
+     "src": 15,
+     "label": "Q3 2026"
+    }
+   ],
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "반박"
+   },
+   "side_basis": "업무처리 아웃소싱 회사의 매출 증가율이 2023년 2~4% 에서 2026년 3분기 7.5% 로 올랐다. 외주 업무가 AI 로 빠져나간다는 모습은 이 회사 매출에 없다. 데이터·AI 부문이 30% 늘어 전체를 끌었다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Genpact — Q1 2023 실적 보도자료",
+     "url": "https://media.genpact.com/2023-05-10-Genpact-Reports-First-Quarter-2023-Results",
+     "date": "2023-05-10",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Genpact — Q2 2023 실적 보도자료",
+     "url": "https://media.genpact.com/2023-08-09-Genpact-Reports-Second-Quarter-2023-Results",
+     "date": "2023-08-09",
+     "read": "partial"
+    },
+    {
+     "n": 3,
+     "title": "Genpact — Q3 2023 실적 보도자료",
+     "url": "https://media.genpact.com/2023-11-08-Genpact-Reports-Third-Quarter-2023-Results",
+     "date": "2023-11-08",
+     "read": "partial"
+    },
+    {
+     "n": 4,
+     "title": "Genpact — Q4 2023 실적 보도자료",
+     "url": "https://media.genpact.com/2024-02-08-Genpact-Reports-Full-Year-and-Fourth-Quarter-2023-Results",
+     "date": "2024-02-08",
+     "read": "partial"
+    },
+    {
+     "n": 5,
+     "title": "Genpact — Q1 2024 실적 보도자료",
+     "url": "https://media.genpact.com/2024-05-09-Genpact-Reports-First-Quarter-2024-Results",
+     "date": "2024-05-09",
+     "read": "partial"
+    },
+    {
+     "n": 6,
+     "title": "Genpact — Q2 2024 실적 보도자료",
+     "url": "https://media.genpact.com/2024-08-08-Genpact-Reports-Second-Quarter-2024-Results",
+     "date": "2024-08-08",
+     "read": "partial"
+    },
+    {
+     "n": 7,
+     "title": "Genpact — Q3 2024 실적 보도자료",
+     "url": "https://media.genpact.com/2024-11-07-Genpact-Reports-Third-Quarter-2024-Results",
+     "date": "2024-11-07",
+     "read": "partial"
+    },
+    {
+     "n": 8,
+     "title": "Genpact — Q4 2024 실적 보도자료",
+     "url": "https://media.genpact.com/2025-02-06-Genpact-Reports-Full-Year-and-Fourth-Quarter-2024-Results",
+     "date": "2025-02-06",
+     "read": "partial"
+    },
+    {
+     "n": 9,
+     "title": "Genpact — Q1 2025 실적 보도자료",
+     "url": "https://media.genpact.com/2025-05-07-Genpact-Reports-First-Quarter-2025-Results",
+     "date": "2025-05-07",
+     "read": "partial"
+    },
+    {
+     "n": 10,
+     "title": "Genpact — Q2 2025 실적 보도자료",
+     "url": "https://media.genpact.com/2025-08-07-Genpact-Reports-Second-Quarter-2025-Results",
+     "date": "2025-08-07",
+     "read": "partial"
+    },
+    {
+     "n": 11,
+     "title": "Genpact — Q3 2025 실적 보도자료",
+     "url": "https://media.genpact.com/2025-11-06-Genpact-Reports-Third-Quarter-2025-Results",
+     "date": "2025-11-06",
+     "read": "partial"
+    },
+    {
+     "n": 12,
+     "title": "Genpact — Q4 2025 실적 보도자료",
+     "url": "https://media.genpact.com/2026-02-05-Genpact-Reports-Fourth-Quarter-and-Full-Year-2025-Results",
+     "date": "2026-02-05",
+     "read": "partial"
+    },
+    {
+     "n": 13,
+     "title": "Genpact — Q1 2026 실적 보도자료",
+     "url": "https://media.genpact.com/2026-05-07-Genpact-Reports-First-Quarter-2026-Results",
+     "date": "2026-05-07",
+     "read": "partial"
+    },
+    {
+     "n": 14,
+     "title": "Genpact — Q2 2026 실적 보도자료",
+     "url": "https://media.genpact.com/2026-08-06-Genpact-Reports-Second-Quarter-2026-Results",
+     "date": "2026-08-06",
+     "read": "partial"
+    },
+    {
+     "n": 15,
+     "title": "Genpact — Q3 2026 실적 보도자료",
+     "url": "https://media.genpact.com/2026-11-05-Genpact-Reports-Third-Quarter-2026-Results",
+     "date": "2026-11-05",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    15
+   ],
+   "alt": [],
+   "conf": "high",
+   "note": "데이터·기술 부문의 매출은 K3 의 genpact-ats-revenue 에 있다."
+  },
+  {
+   "id": "bpo-revenue-growth-concentrix",
+   "country": "US",
+   "city": null,
+   "metric": "Concentrix 매출 증가율",
+   "value": -0.5,
+   "unit": "%(고정환율 전년 대비)",
+   "asof": "2026-08-31",
+   "basis": "Concentrix 매출의 고정환율 전년 대비 증가율, 2026 회계연도 3분기(2026-08 말)",
+   "definition": "고객 응대 아웃소싱 회사다. 인원은 보도자료에 없다.",
+   "series": [
+    {
+     "period": "2025-11-30",
+     "value": 3.1,
+     "src": 1,
+     "label": "Q4 FY25"
+    },
+    {
+     "period": "2026-08-31",
+     "value": -0.5,
+     "src": 2,
+     "label": "Q3 FY26"
+    }
+   ],
+   "detail": {
+    "fy2026_guidance_cc_pct": {
+     "2026-01-13": "+1.5 ~ +3.0",
+     "2026-09-29": "-0.8 ~ -0.3"
+    },
+    "q4_fy2026_guidance_cc_pct": "-5.0 ~ -3.0",
+    "goodwill_impairment_mn": {
+     "2025-11-30": 1523.3,
+     "2026-08-31": 1050
+    },
+    "fy2025_growth_cc_pct": 2.1
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "고객 응대 아웃소싱 회사의 매출이 +3.1% 에서 −0.5% 로 꺾였고 회사는 연간 전망을 +1.5~+3.0% 에서 −0.8~−0.3% 로, 4분기는 −5.0~−3.0% 로 내렸다. 사람을 대신한다는 쪽과 맞는 방향이다. 그러나 회사는 원인을 AI 라고 적지 않았다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Concentrix — Q4 FY25 실적 보도자료",
+     "url": "https://s21.q4cdn.com/257053467/files/doc_financials/2025/q4/Q4-2025-Earnings-release-Final.pdf",
+     "date": "2026-01-13",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Concentrix — Q3 FY26 실적 보도자료",
+     "url": "https://s21.q4cdn.com/257053467/files/content_files/Exhibit-99-1-Q3-2026_092926-Final.pdf",
+     "date": "2026-09-29",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    2
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "영업권 손상을 두 번 냈다(2025-11 분기 15.2억 달러, 2026-08 분기 10.5억 달러, 사유는 주가). 회사는 매출의 50% 가 AI 가 나온 뒤 3년 안에 따낸 일이라고 밝혔다. 2025·2026 회계연도의 1~2분기 값은 받지 못했다."
+  },
+  {
+   "id": "bpo-revenue-growth-teleperformance",
+   "country": "FR",
+   "city": null,
+   "metric": "Teleperformance 매출 증가율",
+   "value": -1.2,
+   "unit": "%(동일 기준 전년 대비)",
+   "asof": "2026-06-30",
+   "basis": "Teleperformance 매출의 동일 기준 전년 대비 증가율, 2026년 2분기",
+   "definition": "세계에서 가장 큰 고객 응대 아웃소싱 회사다. 인원은 읽은 자료에 없다.",
+   "series": [
+    {
+     "period": "2025-12-31",
+     "value": 1.3,
+     "src": 1,
+     "label": "FY 2025",
+     "note": "연간, 초인플레이션 효과 제외"
+    },
+    {
+     "period": "2026-03-31",
+     "value": -2.2,
+     "src": 2,
+     "label": "Q1 2026"
+    },
+    {
+     "period": "2026-06-30",
+     "value": -1.2,
+     "src": 2,
+     "label": "Q2 2026"
+    }
+   ],
+   "detail": {
+    "h1_2026": {
+     "revenue_eur_mn": 4883,
+     "lfl_pct": -1.7,
+     "reported_pct": -4.5,
+     "excl_trust_safety_lfl_pct": 1.7
+    },
+    "restructuring_2026_eur_mn": "70 ~ 90",
+    "run_rate_savings_eur_mn": "100 초과"
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "2025년 +1.3% 에서 2026년 상반기 −1.7% 로 줄었다. 사람을 대신한다는 쪽과 맞는 방향이다. 그러나 회사는 원인을 콘텐츠 심사 사업의 급감과 해외 이전의 가속으로 적었고, 그 사업을 빼면 +1.7% 라고 밝혔다.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Teleperformance — FY 2025 실적 보도자료",
+     "url": "https://www.tp.com/media/pxmfy4dy/tp-press-release-2025-annual-results.pdf",
+     "date": "2026-02-26",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Teleperformance — Q1 2026 실적 보도자료",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-07/69173398-teleperformance-tp-2026-first-half-results-004.htm",
+     "date": "2026-07-30",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    2
+   ],
+   "alt": [],
+   "conf": "med",
+   "note": "2026-02 에 사내 업무에 AI 를 넣어 수작업을 줄이는 계획을 밝혔다(2026년 인력 조정·구조조정 비용 7,000만~9,000만 유로, 연 절감 1억 유로 초과, 인원 수는 밝히지 않았다). AI 기반 서비스는 '두 자릿수로 강하게' 큰다고만 적었다. 2026년 상반기 자료는 보도자료 사본에서 읽었다."
+  },
+  {
+   "id": "itsvc-revenue-per-employee",
+   "country": "ZZ",
+   "city": null,
+   "metric": "IT서비스 6곳의 인원과 1인당 매출 변화",
+   "value": null,
+   "unit": "%(연율)",
+   "asof": "2026-09",
+   "basis": "계산: 회사마다 구간의 처음과 끝을 견준 기말 인원과 분기 매출 × 4 ÷ 인원의 변화(같은 분기끼리인 곳은 Infosys 와 HCLTech 둘이다). 1인당 매출의 연율 변화는 -0.2~+4.4%(중앙값 +2.1%)",
+   "definition": "달러 명목 매출이고 환율·단가·사업 구성의 변화와 인수가 들어 있다. 회사마다 견준 구간(2.5~3.25년)이 다르고 구간은 회사별 기록의 detail 에 있다. TCS 는 분기 매출을 2024-03 부터 모아 인원 변화(-0.6%)가 2023-06 부터 본 값(-2.8%)과 다르다. Capgemini 는 인수로 앞뒤를 견줄 수 없어 뺐다.",
+   "detail": {
+    "counts": {
+     "지지": 0,
+     "반박": 2,
+     "양쪽": 4,
+     "중립": 0
+    },
+    "firms": {
+     "tcs": {
+      "company": "TCS",
+      "side": "양쪽",
+      "headcount_annualized_pct": -0.9,
+      "years": 2.5,
+      "revenue_change_pct": 3.8,
+      "headcount_change_pct": -0.6,
+      "per_employee_change_pct": 4.4,
+      "per_employee_annualized_pct": 1.7
+     },
+     "infosys": {
+      "company": "Infosys",
+      "side": "양쪽",
+      "headcount_annualized_pct": 0.4,
+      "years": 3,
+      "revenue_change_pct": 9.1,
+      "headcount_change_pct": 1.1,
+      "per_employee_change_pct": 7.8,
+      "per_employee_annualized_pct": 2.5
+     },
+     "wipro": {
+      "company": "Wipro",
+      "side": "양쪽",
+      "headcount_annualized_pct": -1.7,
+      "years": 3.25,
+      "revenue_change_pct": -6,
+      "headcount_change_pct": -5.4,
+      "per_employee_change_pct": -0.7,
+      "per_employee_annualized_pct": -0.2
+     },
+     "hcltech": {
+      "company": "HCLTech",
+      "side": "양쪽",
+      "headcount_annualized_pct": 0.1,
+      "years": 3,
+      "revenue_change_pct": 14.1,
+      "headcount_change_pct": 0.2,
+      "per_employee_change_pct": 13.8,
+      "per_employee_annualized_pct": 4.4
+     },
+     "accenture": {
+      "company": "Accenture",
+      "side": "반박",
+      "headcount_annualized_pct": 3.4,
+      "years": 2.75,
+      "revenue_change_pct": 15.1,
+      "headcount_change_pct": 9.6,
+      "per_employee_change_pct": 5.1,
+      "per_employee_annualized_pct": 1.8
+     },
+     "cognizant": {
+      "company": "Cognizant",
+      "side": "반박",
+      "headcount_annualized_pct": 1.3,
+      "years": 3.25,
+      "revenue_change_pct": 15.9,
+      "headcount_change_pct": 4.1,
+      "per_employee_change_pct": 11.3,
+      "per_employee_annualized_pct": 3.4
+     }
+    }
+   },
+   "range": {
+    "low": -0.2,
+    "high": 4.4
+   },
+   "links": [
+    "spread",
+    "counter"
+   ],
+   "sides": {
+    "H1": "양쪽"
+   },
+   "side_basis": "여섯 곳 가운데 인원이 연 1% 넘게 준 곳은 한 곳(Wipro)이고 그 회사는 매출도 줄었다. 1인당 매출은 연 -0.2~+4.4% 로 통상의 범위다. 이미 과제 단위로 떼어 계약된 일을 하는 회사들에서 사람이 줄면서 매출이 유지되는 모습은 아직 없다. 다만 2023년부터 인원이 거의 늘지 않았고 매출 증가율은 한 자릿수 초중반에 머문다.",
+   "refs": [
+    {
+     "bundle": "K4",
+     "id": "itsvc-headcount-tcs"
+    },
+    {
+     "bundle": "K4",
+     "id": "itsvc-headcount-infosys"
+    },
+    {
+     "bundle": "K4",
+     "id": "itsvc-headcount-wipro"
+    },
+    {
+     "bundle": "K4",
+     "id": "itsvc-headcount-hcltech"
+    },
+    {
+     "bundle": "K4",
+     "id": "itsvc-headcount-accenture"
+    },
+    {
+     "bundle": "K4",
+     "id": "itsvc-headcount-cognizant"
+    }
+   ],
+   "sources": [],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "note": "방향은 AI 의 해석이다. 인원이 멈춘 까닭(수요 둔화, 가동률 관리, 자동화)은 이 값으로 가르지 못한다."
+  }
+ ]
+}

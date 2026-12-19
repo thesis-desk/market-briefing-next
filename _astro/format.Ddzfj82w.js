@@ -1,0 +1,1 @@
+function e(e,t){let n={};for(let r of new Intl.DateTimeFormat(`ko-KR`,{timeZone:`Asia/Seoul`,hourCycle:`h23`,...t}).formatToParts(new Date(e)))n[r.type]=r.value;return n}function t(t){let n=e(t,{year:`numeric`,month:`2-digit`,day:`2-digit`,hour:`2-digit`,minute:`2-digit`});return`${n.year}-${n.month}-${n.day} ${n.hour}:${n.minute}`}export{t};

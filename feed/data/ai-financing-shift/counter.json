@@ -1,0 +1,447 @@
+{
+ "schema": 1,
+ "bundle": "M5",
+ "title": "선례와 반대 증거 — 벤더 금융·임대의 선례, 잔존가치, 가설이 틀리는 쪽의 값",
+ "updated_kst": "2026-12-18T18:26:49+09:00",
+ "measure": null,
+ "notes": [
+  "방향(sides)은 AI 의 해석이다.",
+  "누가 잰 값·한 말인지(당국·회사 자기 보고·시장 추정·보도)는 definition 에, 보도·제안·협상·최대·조건부 같은 단계는 basis 에 밝혔다.",
+  "데스크의 다른 기록(심층 리포트·가격 탭)에서 옮긴 값은 definition 이나 basis 에 그렇다고 적었다."
+ ],
+ "summary": {
+  "records": 11,
+  "with_value": 9,
+  "by_hypothesis": {
+   "H1": {
+    "지지": 1,
+    "반박": 0,
+    "양쪽": 0,
+    "중립": 0
+   },
+   "H2": {
+    "지지": 3,
+    "반박": 0,
+    "양쪽": 3,
+    "중립": 1
+   },
+   "H3": {
+    "지지": 3,
+    "반박": 2,
+    "양쪽": 1,
+    "중립": 1
+   }
+  }
+ },
+ "records": [
+  {
+   "id": "coreweave-expiring-gpus-2027-28",
+   "country": "US",
+   "city": null,
+   "metric": "코어위브에서 계약이 끝나는 GPU — 2027년",
+   "value": 130000,
+   "unit": "개",
+   "asof": "2026-11-24",
+   "basis": "공동창업자의 발언(3분기 실적에서 밝힌 값의 재확인). 2027년 13만 개(Hopper·Ampere·일부 Blackwell), 2028년 17만 개. 재계약률·가격·기간은 공개되지 않았다",
+   "definition": "코어위브 공동창업자의 발언이다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — 브래닌 맥비(TomorrowX Summit 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/tomorrowx-2026-coreweave-s-brannin-mcbee-on-demand-debt-and/",
+     "date": "2026-11-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "CoreWeave's Brannin McBee on Demand, Debt and … (TomorrowX Summit 2026, 영상)",
+     "url": "https://www.youtube.com/watch?v=Y5GZoypfCzs",
+     "date": "2026-11-24",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H2": "중립"
+   },
+   "side_basis": "계약이 끝난 GPU 의 값이 실제로 얼마에 다시 팔리는지가 2027년에 처음 대량으로 시험된다 — 자산을 쥐는 쪽이 지는 잔존가치 위험의 크기를 가늠할 표본이다.",
+   "note": "맥비는 업계가 GPU 를 물량 가중 6년에 상각하지만 A100 을 2029년까지 확정 계약으로 임대 중(약 8년)이라고 했다. 한 세대의 사례이고 물량은 밝히지 않았다.",
+   "detail": {
+    "y2028": 170000
+   }
+  },
+  {
+   "id": "coreweave-recontract-premium",
+   "country": "US",
+   "city": null,
+   "metric": "코어위브의 계약 종료 인프라 재계약 가격 — 원 계약 대비",
+   "value": 30,
+   "unit": "%(하한, +30~50%)",
+   "asof": "2026-12-01",
+   "basis": "CFO 의 발언(제3자 전사본). 첫 계약이 끝나는 Hopper·Ampere 세대에 한정된다. 물량·기간은 공개되지 않았다",
+   "definition": "코어위브 CFO 의 발언이다. 구형 GPU 의 잔존가치가 높다는 것이 회사의 조달 논리의 바닥이다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — 코어위브 CFO(UBS Global Technology and AI Conference 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/ubs-tech-2026-crwv/",
+     "date": "2026-12-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "CoreWeave at 30th Annual UBS Global Technology and AI Conference (제3자 전사본)",
+     "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+     "date": "2026-12-01",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H2": "양쪽"
+   },
+   "side_basis": "구형 GPU 가 더 비싸게 다시 팔린다면 자산을 쥐는 것은 부담이 아니라 이익이다(임대 전환이 위험 떠안기라는 해석에 반박). 다만 공급이 모자란 지금의 값이고, 그 위험을 누가 쥐느냐가 엔비디아로 옮겨 간다는 점은 그대로다.",
+   "note": "데스크 가격 탭에서도 네오클라우드의 H100·A100 정가는 올해 올랐다(desk-gpu-old-gen-rental-2026).",
+   "detail": {
+    "range_pct": [
+     30,
+     50
+    ]
+   }
+  },
+  {
+   "id": "desk-gpu-old-gen-rental-2026",
+   "country": "ZZ",
+   "city": null,
+   "metric": "구세대 GPU 의 네오클라우드 임대 정가 — H100, 연초 대비",
+   "value": 47.46,
+   "unit": "%",
+   "asof": "2026-12-18",
+   "basis": "계산: 데스크 가격 탭의 네오클라우드 채널 기준가(표본 8곳 정가 중앙값) H100 시간당 2.401 → 3.54달러. 같은 기간 A100 80GB 1.553 → 2.09달러(+34.56%, 표본 9곳), H200 2.749 → 5.4달러(+96.43%, 3곳), B200 4.931 → 8.75달러(+77.46%, 4곳)",
+   "definition": "데스크가 사업자들의 공개 가격표에서 날마다 받아 계산한 채널 기준가다(content/market/prices.json 의 gpu.summary). 지난 달의 값은 지금 기준가에 지수의 비율을 곱해 거슬러 올라간 값이다. 계약가·장기 약정가는 잡히지 않는다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 가격 탭 — GPU 임대가(모델 × 채널 기준가)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/prices/",
+     "date": "2026-12-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H2": "양쪽",
+    "H3": "반박"
+   },
+   "side_basis": "3~4년 된 GPU 의 임대가가 내리지 않고 올랐다 — 잔존가치를 쥐는 쪽의 위험이 지금은 작고(H2 의 '위험 떠안기'에 반박), GPU 를 가진 네오클라우드의 담보 가치도 버틴다(H3 에 반박). 다만 공급 부족 국면의 정가다.",
+   "note": "하이퍼스케일러 정가는 같은 기간 그대로다(H100 6.93달러). 최근 한 달은 H100 +3.83%, B200 +6.47%로 금리 인상 뒤에도 꺾이지 않았다. 블룸버그가 전한 수익 배분 안(임대 시간당 첫 5달러)과 견줄 정가는 B200 8.75달러, B300 9.5달러다.",
+   "detail": {
+    "h100": {
+     "jan": 2.401,
+     "now": 3.54,
+     "ytd_pct": 47.46,
+     "m1_pct": 3.83,
+     "n": 8
+    },
+    "a100_80": {
+     "jan": 1.553,
+     "now": 2.09,
+     "ytd_pct": 34.56,
+     "n": 9
+    },
+    "h200": {
+     "jan": 2.749,
+     "now": 5.4,
+     "ytd_pct": 96.43,
+     "n": 3
+    },
+    "b200": {
+     "jan": 4.931,
+     "now": 8.75,
+     "ytd_pct": 77.46,
+     "m1_pct": 6.47,
+     "n": 4
+    },
+    "b300": {
+     "now": 9.5,
+     "n": 3
+    }
+   }
+  },
+  {
+   "id": "lucent-fy2000-customer-financing-commitments",
+   "country": "US",
+   "city": null,
+   "metric": "루슨트 고객 금융 약정 규모(2000-09-30): 대출약정 약 67억달러",
+   "value": 6.7,
+   "unit": "십억달러",
+   "asof": "2000-09-30",
+   "basis": "단계: 약정(최대). 이 중 인출 가능 미인출 약 33억, 인출·잔액 약 13억. 별도 채무보증 약정 약 14억(미인출·가용 6억, 잔액 7.7억). FY2000 매출 338억달러(최초 보고, 이후 재작성 시 289억).",
+   "definition": "루슨트 FY2000 10-K405(2000-12-27 제출). 장비회사의 자기 공시.",
+   "quote": "As of September 30, 2000, Lucent had made commitments or entered into",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Lucent Technologies Form 10-K405 FY2000 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1006240/000095012300011855/y43690e10-k405.txt",
+     "date": "2000-12-27",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "지지",
+    "H2": "지지"
+   },
+   "side_basis": "장비 벤더 금융이 닷컴 정점에 매출 대비 큰 규모였다는 선례.",
+   "note": "결과는 다음 기록: 1년 뒤 총 약정은 53억(대출 46억·보증 7억)으로 줄었으나 충당금 22억달러."
+  },
+  {
+   "id": "lucent-fy2001-customer-finance-losses",
+   "country": "US",
+   "city": null,
+   "metric": "루슨트 FY2001 대손·고객금융 충당 22억달러(Winstar·One.Tel 등 3건이 약 13억달러)",
+   "value": 2.2,
+   "unit": "십억달러",
+   "asof": "2001-09-30",
+   "basis": "단계: 확정 손실 인식(회계). 총 약정 2000-09-30 81억달러→2001-09-30 53억달러(인출 30억달러). FY2001 매출 212.9억달러 대비 충당 약 10%.",
+   "definition": "루슨트 FY2001 10-K405(2001-12-28). 회사 자기 공시.",
+   "quote": "provisions for uncollectibles and customer financings of $2.2 billion, of which",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Lucent Technologies Form 10-K405 FY2001 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1006240/000095011701501896/a31752.txt",
+     "date": "2001-12-28",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "지지",
+    "H2": "지지"
+   },
+   "side_basis": "벤더가 대신 빌려준 고객들(Winstar는 2001-04 파산)에서 대손이 났다.",
+   "note": "충당금 22억 전부가 고객금융 몫은 아니다(매출채권 대손 포함, '대손 및 고객금융 충당'). 약 60%가 3건에서 나왔다고 10-K가 적음."
+  },
+  {
+   "id": "cisco-fy2001-lease-receivables",
+   "country": "US",
+   "city": null,
+   "metric": "시스코 리스채권 총 15.5억달러, 장부가 6.58억달러(FY2001, 2001-07-28)",
+   "value": 1.554,
+   "unit": "십억달러",
+   "asof": "2001-07-28",
+   "basis": "단계: 확정(결산). 총채권 15.54억달러에서 미실현이익·충당 8.96억달러를 빼 순 6.58억달러(전년 11.15억). 매출 222.9억달러 대비 총채권 약 7%. 기간 2~3년, 자산 담보.",
+   "definition": "시스코 FY2001 연차보고서(10-K 부속 EX-13). 장비 벤더 금융의 비교적 작은 사례.",
+   "quote": "Lease receivables represent sales-type and direct-financing leases resulting",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Cisco Systems FY2001 Annual Report (EX-13 to 10-K, SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/858877/000109581101505065/f75710ex13.txt",
+     "date": "2001-09-24",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "중립"
+   },
+   "side_basis": "시스코 벤더 금융은 상대적으로 작았지만 같은 해 충당이 가장 크게 늘었다.",
+   "note": "IBM Global Financing·제록스·GE Capital 사례는 열람 가능한 원문을 못 구해 기록하지 못했다(IBM은 EDGAR 제출 목록 조회 실패)."
+  },
+  {
+   "id": "h100-rental-silicon-index-2026-12",
+   "country": "US",
+   "city": null,
+   "metric": "H100 임대가 Silicon Data 지수(네오클라우드) $2.53/GPU-시간",
+   "value": 2.53,
+   "unit": "달러/GPU-시간",
+   "asof": "2026-12",
+   "basis": "단계: 지수값(일 게시, 페이지 갱신일 12/1 근방). 같은 지수 10/24 $2.88(검색 요약, 원문 미확인). 2025-12-17 H100 $2.10·A100 $1.35(CITP 인용). 2023 정점 8달러 초과.",
+   "definition": "Silicon Data 자체 지수 설명 페이지. 지수 사업자가 이해관계(데이터 판매).",
+   "quote": "The current H100 rental price is $2.53 per GPU-hour",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Silicon Data H100 Rental Price Index",
+     "url": "https://www.silicondata.com/products/silicon-index/h100?segment=hyperscaler",
+     "date": "2026-12-18",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "AI Chip Lifespans: A Note on the Secondary Market (Princeton CITP)",
+     "url": "https://blog.citp.princeton.edu/2025/12/18/ai-chip-lifespans-a-note-on-the-secondary-market/",
+     "date": "2025-12-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 3.54,
+     "basis": "데스크 가격 탭의 네오클라우드 정가 중앙값(표본 8곳, 2026-12-18)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/prices/"
+    }
+   ],
+   "conf": "med",
+   "sides": {
+    "H3": "양쪽"
+   },
+   "side_basis": "3년 된 H100 임대가가 1년 전보다 올라 있어 반박, 정점 대비로는 70% 하락이라 지지.",
+   "note": "페이지 조회일 기준값이고 일자 고정 안 됨(asof 월만). 같은 시기 AIMultiple 온디맨드 중앙값은 3.92달러로 어긋남(검색 요약만). 지수(체결·약정 반영)와 정가 중앙값은 기준이 달라 수준이 다르다."
+  },
+  {
+   "id": "a100-rental-2025-12-silicon",
+   "country": "US",
+   "city": null,
+   "metric": "A100 임대가 $1.35/GPU-시간(Silicon Data, 2025-12-17, CITP 인용)",
+   "value": 1.35,
+   "unit": "달러/GPU-시간",
+   "asof": "2025-12-17",
+   "basis": "단계: 지수값(2차 인용). 같은 글: H100 $2.10, H100 임대가 정점(8달러 초과) 대비 약 70% 하락.",
+   "definition": "Princeton CITP 블로그가 Silicon Data를 인용. 저자는 엔비디아 '재판매 시장' 논리에 비판적.",
+   "quote": "According to Silicon Data as of December 17, 2025, H100 and A100 rental rates are hovering at $2.10 and $1.35, respectively.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AI Chip Lifespans: A Note on the Secondary Market (Princeton CITP)",
+     "url": "https://blog.citp.princeton.edu/2025/12/18/ai-chip-lifespans-a-note-on-the-secondary-market/",
+     "date": "2025-12-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H2": "양쪽"
+   },
+   "side_basis": "2025년 말까지 구형 GPU 임대가는 정점 대비 약 70% 내렸다 — 잔존가치가 한 번 크게 꺾인 전례다. 2026년에는 다시 올랐다(desk-gpu-old-gen-rental-2026). 자산을 쥐는 쪽이 지는 값의 진폭이 크다는 뜻이다.",
+   "note": "데스크 가격 탭의 네오클라우드 A100 정가는 2026-01 1.553달러 → 2026-12 2.09달러다. 지수와 정가 중앙값은 기준이 달라 수준을 직접 견주지 않는다."
+  },
+  {
+   "id": "coreweave-h100-renewal-within-5pct",
+   "country": "US",
+   "city": null,
+   "metric": "CoreWeave: 만기 H100 계약을 직전 가격의 5% 이내로 재계약(2025년 말 시점 보도)",
+   "value": 5,
+   "unit": "%",
+   "asof": "2025-12",
+   "basis": "단계: 경영진 발언(2차 보도, 11월 실적 맥락). 3년 된 칩. 분석가 Rasgon: A100도 거의 완전 예약 상태, 마진 '편안'.",
+   "definition": "Yahoo Finance(Barchart 계열 칼럼). CoreWeave 경영진은 감가상각 방어에 이해관계. Burry는 2026~2028 감가상각 약 1,760억달러 과소계상 주장.",
+   "quote": "demand for older GPUs remains strong, noting it was able to renew an expiring H100 GPU contract (a three-year-old chip) at within 5% of the previous contract price",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How fast does an AI chip depreciate (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/fast-does-ai-chip-depreciate-164511602.html",
+     "date": "2025-12-01",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H3": "반박"
+   },
+   "side_basis": "구세대 GPU가 재계약에서 값을 거의 지켰다는 '이번엔 다르다' 쪽 증거.",
+   "note": "기사 게시일이 본문에 없어 2025-12 추정. 2026년 갱신 사례는 못 찾음."
+  },
+  {
+   "id": "fitch-ai-buildout-dotcom-cycle",
+   "country": "US",
+   "city": null,
+   "metric": "Fitch: AI 구축이 '닷컴 사이클을 닮아 간다', 복잡한 기관투자자 금융의 손실 전이 위험",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-09",
+   "basis": "단계: 신용평가사 의견(보고서, 2차 인용). 본문 날짜 '수요일'로 12/9 추정.",
+   "definition": "Bisnow가 Fitch 보고서를 요약. 평가사 의견이며 정량 값 없음.",
+   "quote": "On Wednesday, Fitch Ratings cautioned in a new report that the AI build-out was “resembling the dot-com cycle” and that potential losses surrounding increasingly complicated financing arrangements with institutional investors posed a greater risk of spreading through the rest of the financial system.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Neocloud company pauses work on Anthropic data center project (Bisnow)",
+     "url": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project",
+     "date": "2026-12-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H1": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "평가사도 금융 구조가 2000년과 비슷한 위험을 가진다고 본다.",
+   "note": "Fitch 원문 보고서는 열지 못함."
+  },
+  {
+   "id": "ecb-debt-maturity-exceeds-chip-life",
+   "country": "ZZ",
+   "city": null,
+   "metric": "하이퍼스케일러 채권 만기와 첨단 칩의 경제적 수명에 대한 ECB 의 서술",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11",
+   "basis": "ECB 금융안정보고서 박스의 서술(그림 B 의 b: 잔존 만기별 채권 잔액)",
+   "definition": "ECB 직원의 분석이다.",
+   "quote": "the maturity of hyperscalers’ outstanding debt exceeds the economic lifetimes of a substantial share of the physical capital funded by this debt, especially in the form of advanced chips",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ECB Financial Stability Review, November 2026 — Box: The debt financing of AI and its implications for financial stability",
+     "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_03~4fd1449eaa.en.html",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지"
+   },
+   "side_basis": "칩의 수명이 예상보다 짧을 위험을 당국이 좌초 자산 위험으로 꼽았다 — 수명 내내 소유권을 쥐는 쪽이 그 위험을 진다.",
+   "note": "ECB 는 수익화가 기대에 못 미치면 부외 부채가 장부에 올라오고 자산 가치가 손상되며 등급이 내려갈 수 있다고 적었다."
+  }
+ ]
+}

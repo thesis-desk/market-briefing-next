@@ -1,0 +1,645 @@
+{
+ "schema": 1,
+ "bundle": "M4",
+ "title": "대신 돈 대는 쪽 — 벤더 금융·사모신용·담보대출·선급금",
+ "updated_kst": "2026-12-18T18:26:49+09:00",
+ "measure": null,
+ "notes": [
+  "방향(sides)은 AI 의 해석이다.",
+  "누가 잰 값·한 말인지(당국·회사 자기 보고·시장 추정·보도)는 definition 에, 보도·제안·협상·최대·조건부 같은 단계는 basis 에 밝혔다.",
+  "데스크의 다른 기록(심층 리포트·가격 탭)에서 옮긴 값은 definition 이나 basis 에 그렇다고 적었다."
+ ],
+ "summary": {
+  "records": 16,
+  "with_value": 13,
+  "by_hypothesis": {
+   "H1": {
+    "지지": 2,
+    "반박": 0,
+    "양쪽": 0,
+    "중립": 0
+   },
+   "H2": {
+    "지지": 11,
+    "반박": 0,
+    "양쪽": 0,
+    "중립": 0
+   },
+   "H3": {
+    "지지": 7,
+    "반박": 5,
+    "양쪽": 3,
+    "중립": 0
+   }
+  }
+ },
+ "records": [
+  {
+   "id": "chip-loan-rate-by-borrower",
+   "country": "US",
+   "city": null,
+   "metric": "같은 칩을 담보로 한 2년 반 대출의 금리 — 차입자·보증에 따른 계층",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11-25",
+   "basis": "크레딧 투자자의 발언(자동 자막에서 옮긴 어림값): 엔비디아·브로드컴 보증 7.5~8%, SpaceX 8.5%, 튼튼한 네오클라우드 약 12%, 네오랩·추론 클라우드 15% 이상(워런트·현금 담보 포함). 칩 담보 대출은 원가 대비 약 80%, 3년 안에 상환",
+   "definition": "Oaktree 쪽 발언이다. 고자본비용 사업자에 부정적으로 포지션을 잡아 왔다고 스스로 밝혔다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — Diameter·Oaktree 대담(TomorrowX Summit 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/tomorrowx-2026-who-pays-for-the-ai-build-out-diameter-and/",
+     "date": "2026-11-25",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Who Pays for the AI Build-Out? Diameter and Oaktree (TomorrowX Summit 2026, 영상)",
+     "url": "https://www.youtube.com/watch?v=YncbdhUL4cQ",
+     "date": "2026-11-25",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H3": "지지",
+    "H2": "지지"
+   },
+   "side_basis": "칩 회사의 보증이 붙으면 같은 담보의 금리가 4%p 넘게 내려간다 — 조달이 칩 회사의 신용에 기대는 쪽으로 기울 유인이고, 칩 회사가 아예 자산을 들면 그 격차를 통째로 없앤다.",
+   "note": "같은 대담은 SemiAnalysis 를 인용해 네오클라우드가 자본비용 때문에 같은 칩으로 하이퍼스케일러보다 GW 당 30~40%를 더 벌어야 한다고 했다.",
+   "detail": {
+    "vendor_guaranteed_pct": [
+     7.5,
+     8
+    ],
+    "spacex_pct": 8.5,
+    "strong_neocloud_pct": 12,
+    "neolab_pct_min": 15,
+    "ltv_pct": 80
+   }
+  },
+  {
+   "id": "coreweave-prepay-20-25pct",
+   "country": "US",
+   "city": null,
+   "metric": "코어위브 고객 선지급 — 계약액 대비 표준 비율",
+   "value": 20,
+   "unit": "%(하한, 20~25%)",
+   "asof": "2026-11-24",
+   "basis": "공동창업자의 발언. 선지급 20~25%가 사업의 표준 조건이 됐고 2027년까지 이어질 것으로 본다고 했다",
+   "definition": "코어위브 공동창업자의 발언이다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — 브래닌 맥비(TomorrowX Summit 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/tomorrowx-2026-coreweave-s-brannin-mcbee-on-demand-debt-and/",
+     "date": "2026-11-24",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "CoreWeave's Brannin McBee on Demand, Debt and … (TomorrowX Summit 2026, 영상)",
+     "url": "https://www.youtube.com/watch?v=Y5GZoypfCzs",
+     "date": "2026-11-24",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "양쪽"
+   },
+   "side_basis": "빌려서 짓는 쪽이 차입 대신 고객 돈으로 짓는다(반박). 그러나 그 돈을 내는 쪽은 현금 많은 하이퍼스케일러·랩이라 증설의 돈줄이 그쪽 대차대조표로 옮겨 가는 것이기도 하다(지지).",
+   "note": "네비우스도 2027년 CAPEX 의 절반 가까이를 고객 선결제로 잡았다(nebius-2027-prepay-floor).",
+   "detail": {
+    "range_pct": [
+     20,
+     25
+    ]
+   }
+  },
+  {
+   "id": "nebius-2027-prepay-floor",
+   "country": "NL",
+   "city": null,
+   "metric": "네비우스 2027년 CAPEX 조달 — 고객 선결제 기대액",
+   "value": 17,
+   "unit": "십억달러(하한, 170억~200억)",
+   "asof": "2026-12-02",
+   "basis": "회사 제시 계획. 2027년 CAPEX 400억~450억달러 가운데 고객 선결제 170억~200억달러, 마이크로소프트·메타 계약과 연계한 투자등급 자산유동화 금융 100억~150억달러. 회사는 선결제를 '바닥'이라 했다",
+   "definition": "네비우스 IR 총괄의 발언(제3자 전사본)이다. 2027년 전체의 조달 환경은 예단하지 않는다고 했다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — 네비우스 IR 총괄(UBS Global Technology and AI Conference 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/ubs-tech-2026-nbis/",
+     "date": "2026-12-04",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Nebius at 30th Annual UBS Global Technology and AI Conference (제3자 전사본)",
+     "url": "https://stockanalysis.com/stocks/nbis/transcripts/821453-30th-annual-ubs-global-technology-and-ai-conference/",
+     "date": "2026-12-02",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "양쪽"
+   },
+   "side_basis": "네오클라우드가 무담보 차입 없이 증설 자금의 4분의 3쯤을 댄다(반박). 그 돈의 출처는 하이퍼스케일러의 선결제와 하이퍼스케일러 신용에 기댄 유동화다 — 증설이 자기 돈 있는 쪽의 대차대조표에 매달린다(지지).",
+   "note": "데스크 계산으로 선결제와 유동화를 더한 확보 경로는 270억~350억달러, 미충당액은 50억~180억달러다.",
+   "detail": {
+    "capex_bn": [
+     40,
+     45
+    ],
+    "prepay_bn": [
+     17,
+     20
+    ],
+    "ig_abs_bn": [
+     10,
+     15
+    ]
+   }
+  },
+  {
+   "id": "broadcom-rvg-exposure-fy27",
+   "country": "US",
+   "city": null,
+   "metric": "브로드컴의 잔존가치보증 노출 — FY27 말 예상",
+   "value": 50,
+   "unit": "십억달러",
+   "asof": "2027-10",
+   "basis": "회사 예상(제3자 전사본에서만 확인 — 공식 자료 대조 전). 2026-11-01 기준 15억달러 → FY27 말 약 500억달러. 두 고객·계약 2건, 용량 배치 때 효력이 생기고 5년 리스 기간에 걸쳐 줄어든다",
+   "definition": "브로드컴 CFO 의 준비 발언이다. 회사는 노출이 순전히 우발적이고 실제 메울 금액은 미미할 것이라 한다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — Broadcom 4Q26 실적발표",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/broadcom-4q26-earnings/",
+     "date": "2026-12-10",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "Broadcom Q4 2026 Earnings Call (제3자 전사본)",
+     "url": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/",
+     "date": "2026-12-09",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "지지",
+    "H2": "지지"
+   },
+   "side_basis": "칩 회사가 고객 컴퓨트 자산의 잔존가치를 받쳐 주는 규모가 1년에 약 33배가 된다 — 엔비디아만의 일이 아니라 칩 회사 전반이 고객의 조달 위험을 떠안는 방향이다.",
+   "note": "FY26 잉여현금흐름(453억달러)을 넘는 규모다. 500억달러라는 합계는 제3자 전사본에서만 확인되지만, 10-K 의 계약별 추정(기존 건 최대 약 280억달러·FY27 3분기, 신규 건 최대 약 400억달러·FY28 2분기 — avgo-rvg-existing-29b, avgo-rvg-spe-43b)과 어긋나지 않는다. CFO 는 두 고객에게 제한적인 직접 대출과 리스도 제공했다고 했다.",
+   "detail": {
+    "asof_2026_11_01_bn": 1.5
+   },
+   "refs": [
+    {
+     "bundle": "M4",
+     "id": "avgo-rvg-existing-29b"
+    },
+    {
+     "bundle": "M4",
+     "id": "avgo-rvg-spe-43b"
+    }
+   ]
+  },
+  {
+   "id": "avgo-rvg-spe-43b",
+   "country": "US",
+   "city": null,
+   "metric": "브로드컴 SPE 리스(2026-10)에 대한 잔존가치보증(RVG) 상한 430억달러",
+   "value": 43,
+   "unit": "십억달러",
+   "asof": "2026-11-01",
+   "basis": "단계: 체결된 보증. 상한(cap). 우발 채무는 랙 배치에 따라 늘어 FY28 2분기 최대 약 400억달러로 추정. 2026-11-01 현재 랙 미배치로 RVG 부채 0. 리스 차주 채무불이행 시 미상환 리스액의 72.5%에서 랙 회수가치를 뺀 값.",
+   "definition": "브로드컴 FY2026 10-K(2026-12-16 제출) 주석. 브리핑이 '10-Q'라 한 건 10-K임. 이해관계: 자사 XPU 판매 확대.",
+   "quote": "The maximum potential liability under the RVGs is capped at $ 43 billion.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Broadcom Form 10-K FY2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "고객이 못 구하는 돈을 벤더가 보증으로 떠안는 구조다.",
+   "note": "SPE는 AI 랙을 사서 5년 리스, 브로드컴은 SPE 금융의 대주에게 RVG와 최대 15억달러 대출 한도, 금리스왑 신용보증(최대 55억달러)도 제공. 연결 안 함. 같은 10-K의 앞 문장은 고객이 '자본이 제약된' 경우 RVG 등을 요구한다고 적음."
+  },
+  {
+   "id": "avgo-rvg-existing-29b",
+   "country": "US",
+   "city": null,
+   "metric": "브로드컴 기존 리스 법인 대상 RVG(2026-06) 상한 290억달러",
+   "value": 29,
+   "unit": "십억달러",
+   "asof": "2026-11-01",
+   "basis": "단계: 체결된 보증. 상한. 우발 채무 최대 약 280억달러(FY27 3분기). 2026-11-01 현재 최대 잠재 부채 15억달러. 채무불이행 시 미상환액의 85%에서 회수가치를 뺌.",
+   "definition": "브로드컴 FY2026 10-K 주석. 2026-09-10 10-Q(8월 2일 분기)도 같은 290억달러를 적음(ctol 보도, 10-Q 원문은 SEC에서 내려받아 확인).",
+   "quote": "The maximum potential liability under the RVGs is capped at $ 29 billion.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Broadcom Form 10-K FY2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "date": "2026-12-16",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Broadcom Form 10-Q quarter ended 2026-08-02 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+     "date": "2026-09-10",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "벤더가 잔존가치 위험을 직접 보증한다.",
+   "note": "브리핑의 '85%·72.5%'는 서로 다른 두 계약(기존 리스 법인 85%, 신규 SPE 72.5%)의 값이다. 한 고객이 누구인지 브로드컴은 밝히지 않는다(ctol은 Anthropic으로 보도, 공시 자체는 미명시)."
+  },
+  {
+   "id": "avgo-delayed-draw-loan-15-7b",
+   "country": "US",
+   "city": null,
+   "metric": "브로드컴 고객 대상 담보부 지연인출 대출 약정 157억달러(AI 랙 구매용)",
+   "value": 15.7,
+   "unit": "십억달러",
+   "asof": "2026-10-30",
+   "basis": "단계: 체결된 약정(최대). 인출 가능 기간 2026-10-30~2029-03-29, 트랜치별 5년 만기, AI 랙 1순위 담보. 2026-11-01 현재 인출 0.",
+   "definition": "브로드컴 FY2026 10-K 주석.",
+   "quote": "In October 2026, we entered into a secured delayed draw term loan credit agreement with a customer that provides for aggregate commitments of up to $ 15.7 billion to facilitate the customer’s AI rack purchases for its data center deployments.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Broadcom Form 10-K FY2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "칩 벤더가 직접 대출자가 된다.",
+   "note": "아직 인출되지 않아 현금 회수 지연은 미발생."
+  },
+  {
+   "id": "avgo-lessee-convertible-notes-42b",
+   "country": "US",
+   "city": null,
+   "metric": "리스 차주가 브로드컴에 발행할 수 있는 전환사채 한도 420억달러",
+   "value": 42,
+   "unit": "십억달러",
+   "asof": "2026-11-01",
+   "basis": "단계: 조건부 권리(최대). 리스료 납부 자금 조달 목적에만 쓸 수 있고, 2026-11-01 현재 발행 0, 랙 미배치로 인출 불가.",
+   "definition": "브로드컴 FY2026 10-K 주석.",
+   "quote": "In addition, the lessee, under certain circumstances and if needed, may issue to us convertible promissory notes up to an aggregate principal amount of $ 42 billion solely to fund its lease payments .",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Broadcom Form 10-K FY2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "date": "2026-12-16",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지"
+   },
+   "side_basis": "고객의 리스료마저 벤더가 전환사채로 받아주는 구조라, 현금 회수 지연 위험이 벤더로 간다.",
+   "note": "Anthropic이라는 고객 식별은 공시에 없다."
+  },
+  {
+   "id": "hyperion-beignet-27-3b-bond",
+   "country": "US",
+   "city": null,
+   "metric": "Meta Hyperion SPV(Beignet Investor) 채권 약 273억달러, 수익률 6.58%, S&P A+",
+   "value": 27.3,
+   "unit": "십억달러",
+   "asof": "2025-10",
+   "basis": "단계: 발행 완료(2025-10). Blue Owl 80%·Meta 20% JV, Meta가 개발·운영·임차인. Meta 비연결 구조. 10월 이후 기록이 아니므로 구조 선례로만 사용.",
+   "definition": "Fortune(2025-10-31)과 DCF 보도. 273억달러·6.581%는 fourweekmba 보도(미개방)와 Fortune의 '6.58%'가 일치.",
+   "quote": "Yet the debt had a yield of 6.58% at issue, a level closer to high-yield, or “junk,” bond territory.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Meta's $27 billion bet turns AI compute into Wall Street's hottest new investment (Fortune)",
+     "url": "https://fortune.com/2025/10/31/metas-27-billion-bet-turns-ai-compute-into-wall-streets-hottest-new-investment/",
+     "date": "2025-10-31",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "양쪽"
+   },
+   "side_basis": "자기 현금이 많은 하이퍼스케일러도 SPV·사모신용을 쓰지만 A+ 등급으로 조달이 됐다.",
+   "note": "채권 규모 '270억달러 vs 273억달러' 표기 차이는 검색 요약의 보도 간 어긋남. 잔존가치보증 여부는 확인하지 못함."
+  },
+  {
+   "id": "semianalysis-nvidia-central-bank-backstop",
+   "country": "US",
+   "city": null,
+   "metric": "SemiAnalysis: 엔비디아가 네오클라우드 GPU 금융의 '중앙은행' 역할(백스톱), 선급금 최대 100%",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-07-06",
+   "basis": "단계: 업계 분석(유료 뉴스레터 공개 부분). 하이퍼스케일러 보증 5년 대출 약 SOFR+225bp(약 5.9%), CoreWeave 5년 무담보 약 10%, CoreWeave DDTL 4.0(85억달러, Meta 백스톱) 고정 트랜치 5.9%.",
+   "definition": "SemiAnalysis(독립 리서치, 컨설팅 판매 이해관계). 값은 추정·인용 혼재.",
+   "quote": "Readers may notice the huge gap between CoreWeave 5y unsecured bonds at ~10% and the 5.9% that CoreWeave paid for the fixed-rate tranche of their DDTL 4.0 $8.5B delayed-draw term loan, which was backstopped by Meta.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How to price a GPU loan (SemiAnalysis)",
+     "url": "https://newsletter.semianalysis.com/i/204512487/how-to-price-a-gpu-loan",
+     "date": "2026-07-06",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "신용이 좋은 오프테이커가 있으면 싸게, 없으면 비싸게 조달된다.",
+   "note": "같은 글: 일부 네오클라우드는 1년 임대에 계약금 최대 100% 선급을 요구해 장비 비용을 전액 충당(고객 선급금의 구체 사례)."
+  },
+  {
+   "id": "semianalysis-prepay-100pct",
+   "country": "US",
+   "city": null,
+   "metric": "네오클라우드 1년 임대 고객 선급금 최대 100%(클러스터 비용 전액 충당 가능)",
+   "value": 100,
+   "unit": "%",
+   "asof": "2026-07-06",
+   "basis": "단계: 업계 관찰(일부 네오클라우드의 계약 조건). 계약금 대비 선급 비율의 상한.",
+   "definition": "SemiAnalysis 서술. 표본 규모·이름 비공개.",
+   "quote": "At this point, we are only aware of a few Neoclouds that are still offering 1y rentals, and they are setting aggressive terms for rental – sometimes requiring prepays of up to 100% of the total contract value.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How to price a GPU loan (SemiAnalysis)",
+     "url": "https://newsletter.semianalysis.com/i/204512487/how-to-price-a-gpu-loan",
+     "date": "2026-07-06",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H3": "반박"
+   },
+   "side_basis": "수요가 강한 구간에선 고객이 선급금으로 개발사의 장비 조달을 대신 대는 경로가 있다(7월 시점).",
+   "note": "12월 현재도 유효한지 확인 못 함."
+  },
+  {
+   "id": "ecb-big-tech-off-balance-4tn",
+   "country": "ZZ",
+   "city": null,
+   "metric": "빅테크의 부외 약정 총액",
+   "value": 4,
+   "unit": "조달러(초과)",
+   "asof": "2026-06",
+   "basis": "ECB 추정(2026년 2분기 기준, 회사 SEC 공시에서 추출). 고정 약정(리스·구매)과 조건부 약정(백스톱 등)을 더한 값. 대상: 알파벳·아마존·메타·마이크로소프트·엔비디아·오라클·브로드컴·Anthropic",
+   "definition": "ECB 직원의 추정이다. 공시에서 AI 모델로 뽑고 사람이 대조했다고 밝혔다.",
+   "quote": "Big tech firms are estimated to have total off-balance-sheet commitments of more than USD 4 trillion as of the second quarter of 2026",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ECB Financial Stability Review, November 2026 — Box: The debt financing of AI and its implications for financial stability",
+     "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_03~4fd1449eaa.en.html",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "반박",
+    "H2": "지지"
+   },
+   "side_basis": "자기 돈으로 사는 쪽이라 여긴 하이퍼스케일러도 장부 밖 약정으로 남의 차입에 기대어 짓는다 — '자기 돈 대 빌린 돈'의 구분이 생각보다 흐리다(H3 에 반박). 칩 회사의 백스톱이 이 약정에 들어 있다는 점은 H2 와 같은 방향이다.",
+   "note": "ECB 는 이 약정이 경제적으로는 부채와 같지만 미국 회계기준에서 하이퍼스케일러의 부채로 잡히지 않고, 장부상 부채 잔액을 크게 웃돈다고 적었다."
+  },
+  {
+   "id": "ecb-chipmaker-financed-purchases",
+   "country": "ZZ",
+   "city": null,
+   "metric": "칩 구매·임대를 칩 회사가 금융해 주는 순환 구조에 대한 ECB 의 서술",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11",
+   "basis": "ECB 금융안정보고서 박스의 서술",
+   "definition": "ECB 직원의 분석이다.",
+   "quote": "These purchases are often financed by the chipmakers. Such mutual finance commitments inflate the expected revenues of both the chipmaker and the service provider",
+   "sources": [
+    {
+     "n": 1,
+     "title": "ECB Financial Stability Review, November 2026 — Box: The debt financing of AI and its implications for financial stability",
+     "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_03~4fd1449eaa.en.html",
+     "date": "2026-11-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "칩 회사가 고객의 구매를 금융해 주는 구조가 임대 전환 이전부터 자리 잡았다고 당국이 적었다 — 임대 전환은 그 연장선에 있고, 증설이 벤더 금융에 기댄다는 방향과 맞는다.",
+   "note": "ECB 는 이런 상호 약정이 칩 회사와 서비스 사업자 양쪽의 기대 매출을 부풀리고, 충격이 오면 산업 안에서 번질 수 있다고 봤다."
+  },
+  {
+   "id": "naver-brookfield-asset-co-9bn",
+   "country": "KR",
+   "city": null,
+   "metric": "브룩필드가 네이버 AI 팩토리용 특수목적법인(Asset Co., 가칭)에 넣는 돈",
+   "value": 9,
+   "unit": "십억달러(최대)",
+   "asof": "2026-10-27",
+   "basis": "발표(최대 금액). 브룩필드가 자본 100%를 대는 법인이 GPU·데이터센터를 사서 네이버클라우드에 컴퓨팅을 공급한다. 네이버는 자회사 네이버클라우드의 사용료 채무에 최대 8년 지급보증을 선다",
+   "definition": "네이버의 보도자료다. 회사는 지급보증이 신뢰 확보 수단이고 그 자체로 현금 유출이나 비용 부담을 일으키지 않는다고 설명한다.",
+   "quote": "Although Asset Co. (tentative name) will be established with 100 percent of its capital contributed by Brookfield, it is expected to become a subsidiary of NAVER because NAVER is recognized as having control under the Korean International Financial Reporting Standards (K-IFRS).",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NAVER 보도자료 — NAVER, NVIDIA and Brookfield: AI factory (Asset Co. 설립과 지급보증)",
+     "url": "https://navercorp.com/en/media/pressReleasesDetail?seq=10034796",
+     "date": "2026-10-27",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "한국경제 — 브룩필드 \"GPU 가진 곳은 금광 깔고 앉은 셈\"(브룩필드 한국 대표 간담회)",
+     "url": "https://www.hankyung.com/article/202612149609r",
+     "date": "2026-12-14",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "반박",
+    "H2": "지지"
+   },
+   "side_basis": "현금 많은 플랫폼 회사도 GPU 를 자기 돈으로 사지 않고 남의 법인에 지급보증을 서서 짓는다 — '자기 돈으로 사는 쪽'의 경계가 흐리다(H3 에 반박). 보증을 선 쪽이 자산의 위험을 진다는 구조는 엔비디아·브로드컴의 보증과 같다(H2 와 같은 방향).",
+   "note": "한국경제(12/14)에 따르면 약 12조원 가운데 10조원은 KB국민은행을 필두로 한 4대 시중은행 등 국내 금융권 대출이고 나머지를 브룩필드가 지분으로 넣는다. 같은 기사는 고객을 찾지 못하면 위험은 네이버가 진다고 적었다. 대출이 어느 법인에 실렸는지와 금리는 공개되지 않았다."
+  },
+  {
+   "id": "naver-gpu-fee-guarantee-18-7tn",
+   "country": "KR",
+   "city": null,
+   "metric": "네이버가 네이버클라우드의 GPU 사용료 지급에 선 보증 한도",
+   "value": 18.7,
+   "unit": "조원(최대)",
+   "asof": "2026-10-27",
+   "basis": "체결된 보증의 최대 한도(명목 총액). 보도자료에는 기간(최대 8년)만 있고 금액은 기사·공시 인용에서 확인했다. 특수목적법인은 이 사용료로 배당과 유상감자를 해 브룩필드에 투자금을 돌려준다",
+   "definition": "신용평가사 보고서를 옮긴 기사의 값이다. 공시(DART) 원문은 열지 않았다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "인베스트조선 — S&P, 네이버 수익성 전망 낮춰…12조 부채 반영에 등급 하향 근접",
+     "url": "https://www.investchosun.com/m/article.html?contid=2026121880215",
+     "date": "2026-12-18",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "NAVER 보도자료 — NAVER, NVIDIA and Brookfield: AI factory (Asset Co. 설립과 지급보증)",
+     "url": "https://navercorp.com/en/media/pressReleasesDetail?seq=10034796",
+     "date": "2026-10-27",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "반박",
+    "H2": "지지"
+   },
+   "side_basis": "출자금 약 12.4조원에 보증 18.7조원 — 명목으로 약 1.5배를 갚겠다는 약속이다. 형식은 남의 출자지만 실질은 네이버의 차입이라는 평가의 근거다.",
+   "note": "2차 출처에는 18.74조원(자기자본의 약 64.73%)이라는 값이 있다(원문 미확인). 증권사 전언으로 연 사용료는 약 3조원으로 짐작된다(미확인).",
+   "detail": {
+    "spv_funding_trn_krw": 12.4,
+    "guarantee_to_funding": 1.51
+   }
+  },
+  {
+   "id": "sp-naver-spv-counted-as-debt",
+   "country": "KR",
+   "city": null,
+   "metric": "S&P 가 본 네이버의 2028년 조정 차입금/EBITDA 전망 — 브룩필드 출자금을 차입금으로 반영한 뒤",
+   "value": 1.4,
+   "unit": "배",
+   "asof": "2026-12-18",
+   "basis": "신용평가사 전망(Credit FAQ, 기사 인용). 기존 전망 1.2배 → 1.4배, 등급 하향 검토 기준 1.5배. 2028년 조정 EBITDA 마진 전망은 33% → 29%. 장기 등급 A-, 전망 안정적은 유지. 브룩필드의 실제 집행액만큼 차입금을 늘리고 감자대금 지급만큼 뺀다",
+   "definition": "S&P 의 판단을 옮긴 기사다(유료 서비스 기사, 수치만 옮김). S&P 보고서 원문은 열지 않았다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "인베스트조선 — S&P, 네이버 수익성 전망 낮춰…12조 부채 반영에 등급 하향 근접",
+     "url": "https://www.investchosun.com/m/article.html?contid=2026121880215",
+     "date": "2026-12-18",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "반박",
+    "H2": "지지"
+   },
+   "side_basis": "신용평가사가 지급보증으로 받친 출자를 차입금으로 센다 — 장부 밖 구조로 짓는 쪽도 차입 여력이 닳는다. 금융여건이 금리가 아니라 등급 한도로 조여 오는 경로이고(H1), 자기 돈 있는 쪽이 여유롭다는 전제를 깎으며(H3), 보증을 선 쪽이 위험을 진다는 판정은 칩 회사의 보증에도 같은 잣대가 될 수 있다(H2).",
+   "note": "S&P 는 리스로 보더라도 리스료의 현재가치가 출자금과 비슷해 재무지표에 미치는 영향이 같다고 봤다. 기사에 따르면 S&P 는 추가 차입으로 사업을 넓힐 여력이 전보다 줄 것으로 본다. 11월에는 같은 구조를 반영하고도 등급을 유지했다(텔레그램 채널 전언).",
+   "detail": {
+    "leverage_prev": 1.2,
+    "downgrade_trigger": 1.5,
+    "ebitda_margin_2028_pct": [
+     33,
+     29
+    ],
+    "rating": "A-"
+   }
+  }
+ ]
+}

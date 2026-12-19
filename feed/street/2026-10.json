@@ -1,0 +1,1813 @@
+{
+ "schema": 1,
+ "month": "2026-10",
+ "updated_kst": "2026-11-16T20:16:43+09:00",
+ "items": [
+  {
+   "id": "boldstart-what-s-in-ai-infra-vc-522",
+   "group": "벤처캐피털",
+   "org": "Ed Sim (boldstart ventures)",
+   "person": "Ed Sim",
+   "kind": "publication",
+   "title": "AI/인프라/VC에서 뜨는 것 #522",
+   "title_orig": "What’s 🔥 in AI/Infra/VC #522",
+   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-522",
+   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
+   "published_kst": "2026-10-31T21:28:48+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "쏠림",
+    "밸류에이션",
+    "자금 조달·신용"
+   ],
+   "summary": "AI 거래가 공개 시장에서 빠르게 풀리는 가운데, 벤처 자금이 소수 대형 딜과 대형 펀드로 쏠리고 초기 라운드 밸류에이션이 급등했다고 진단한다. 매출 성장은 전례 없지만 모든 회사가 대박을 낼 것처럼 가격이 매겨진 점이 문제라고 본다. 자금 조달이 빡빡해질수록 초기 단계에서 적정 규모와 진입가로 투자하는 전략이 유리하다고 주장한다.",
+   "points": [
+    "벤처 자금이 Anthropic과 OpenAI 등 소수 딜에 극단적으로 쏠려 있다.",
+    "매출 성장은 전례 없는 수준이지만 모든 기업이 대박을 낼 것처럼 가격이 매겨지는 것이 문제다.",
+    "초기 라운드 상위권 밸류에이션이 2023년 이후 몇 배로 뛰었다.",
+    "AI 거래가 풀리면서 막대한 자본이 계속 필요한 기업들에 대한 자금 공급 지속 가능성이 의심받고 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 9개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "apollo-businesses-outside-tech-are-seeing-zero-financia",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "Apollo 이코노미스트 \"기술 업종 밖 기업은 AI에서 '재무적 성과 전무'\"",
+   "title_orig": "Businesses outside tech are seeing 'zero financial payoff' from AI, Apollo economist says",
+   "url": "https://www.thecooldown.com/green-business/ai-payoff-businesses-outside-tech-economist",
+   "outlet": "The Cool Down",
+   "published_kst": "2026-10-31T19:09:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "Apollo의 수석 이코노미스트 Torsten Slok은 기술 업종 밖 기업들이 AI에서 재무적 이득을 거의 얻지 못하고 있다고 주장했다. 매그니피센트 7은 근로자당 매출과 이익률이 오르지만 나머지 S&P 493은 정체이며, AI가 생산성 증가율을 높인다는 징후도 아직 없다고 했다. AI의 성패는 S&P 493에서 가려질 것이라고 결론지었다.",
+   "points": [
+    "Apollo Global Management의 수석 이코노미스트 Torsten Slok은 기술 업종 밖의 기업들이 AI에서 '재무적 성과가 전혀 없는' 상태라고 말했다.",
+    "Slok은 노트에서 매그니피센트 7은 근로자당 매출이 늘고 있지만 S&P 493은 정체 상태이고, 이익률도 매그니피센트 7은 오르는 반면 S&P 493은 정체라고 썼다.",
+    "Slok은 AI가 생산성 증가율을 끌어올리고 있다는 징후가 여전히 전혀 없다고 덧붙였다.",
+    "Slok은 미국 주류 기업들이 토큰 지출을 성장의 원천이 아니라 이익률을 짓누르는 비용 센터로 보기 시작하며 물러서고 있다고 썼다.",
+    "Slok은 노트를 마무리하며, 결국 AI 이야기의 승패는 매그니피센트 7이 아니라 S&P 493에서 결정될 것이고, 지금까지는 기술 업종 밖에서 매출 성장이나 이익률이 개선되고 있다는 증거가 없다고 결론지었다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "goldman-what-happens-when-ai-spend-peaks",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Dominic, Josh",
+   "kind": "publication",
+   "title": "AI 지출이 정점에 이르면 어떤 일이 벌어질까?",
+   "title_orig": "What Happens When AI Spend Peaks?",
+   "url": "https://www.youtube.com/watch?v=-_IASIF7OeI",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-10-31T18:30:06+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "summary": "AI 투자 테마는 3년간의 초강세 국면을 지나 투자 증가율 정점이 가까워졌고, 신용 조달과 수익화 경로에 의문이 남아 위험이 더 양면적이고 전형적인 이야기가 됐다고 본다. 지수는 6개월째 7,700 부근에서 횡보 중이며, 가장 큰 위험은 중동 갈등 확대와 에너지 가격 상승이라고 본다.",
+   "points": [
+    "AI 설비투자 확대의 정점이 멀지 않았고, 성장은 이어지겠지만 성장률의 정점은 가까이 와 있다고 본다.",
+    "AI 투자에 필요한 자금을 신용시장이 소화하는 과정에서 부진이 나타나고 있다.",
+    "AI 테마는 초강세 국면에서 위험 균형이 양면적인 전형적 국면으로 바뀌었다고 본다.",
+    "실적은 지수를 지탱하기엔 충분하지만 시장이 위로 돌파하게 할 만큼은 아니며, 가장 큰 위험은 중동 갈등 확대에 따른 에너지 가격 상승이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bofa-tech-bonds-are-diamonds-in-the-rough-bank-of-ame",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "기술주 채권은 '진흙 속의 다이아몬드': Bank of America 하트넷",
+   "title_orig": "Tech Bonds Are 'Diamonds in the Rough': Bank of America's Hartnett Says",
+   "url": "https://finance.yahoo.com/markets/options/articles/tech-bonds-diamonds-rough-bank-113004075.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-10-31T13:29:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "BofA의 마이클 하트넷은 AI 하이퍼스케일러의 주식 발행이 늘고 자사주 매입이 줄면서 기술주 채권이 매력적인 구간에 들어섰다고 봤다. AI 설비투자 확대로 잉여현금흐름이 음수로 돌아서 채권시장이 AI 붐을 감시하는 역할을 한다고 말했다. 금리 인상 사이클이 끝날 때까지 위험 회피 국면이 이어질 것으로 예상했다.",
+   "points": [
+    "AI 하이퍼스케일러가 주식 발행을 늘리고 자사주 매입을 줄이고 있으므로, 기술주 채권이라는 '진흙 속의 다이아몬드'를 사라고 권했다.",
+    "매그니피센트 7과 기타 AI 선도 기업의 장기채는 현재 수익률이 6~8%이며, 하트넷은 이 수준을 매력적이라고 본다.",
+    "Meta의 최근 주식 매각은 채권 투자자를 새롭게 존중하게 되었다는 신호라고 그는 말했다.",
+    "하트넷에게 이는 대규모 자사주 매입의 시대가 끝났다는 의미다.",
+    "BofA는 AI 설비투자가 2024년 2,400억 달러에서 2027년 1조 2,000억 달러로 늘어날 것으로 추정한다. 같은 기간 잉여현금흐름은 2,400억 달러에서 마이너스 1,800억 달러로 바뀔 것으로 본다.",
+    "이런 이유로 채권시장이 이제 AI 붐을 감시하고 있다고 하트넷은 말했다.",
+    "하트넷은 전 세계적인 금리 인상 사이클이 끝날 때까지 위험 회피 국면이 이어질 것으로 예상한다.",
+    "연말 랠리가 나오려면 그 전에 Roundhill Magnificent Seven ETF는 70달러, VanEck Semiconductor ETF는 520달러, 두 지지선이 유지되어야 한다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 하이퍼스케일러가 주식 발행을 늘리고 자사주 매입을 줄이고 있으므로, 기술주 채권이라는 '진흙 속의 다이아몬드'를 사라고 권했다.",
+     "orig": "Buy tech bond 'diamonds-in-rough' as AI hyperscalers up equity issuance, cut buybacks"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "greylock-linkedin-cofounder-reid-hoffman-defends-ai-datac",
+   "group": "벤처캐피털",
+   "org": "Greylock",
+   "person": null,
+   "kind": "report",
+   "title": "Reid Hoffman, AI 데이터센터 비판에 반박하며 기술 기업에 조언",
+   "title_orig": "LinkedIn cofounder Reid Hoffman defends AI datacenters; his advice to tech companies ‘make sure the…’",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/linkedin-cofounder-reid-hoffman-defends-ai-datacenters-his-advice-to-tech-companies-make-sure-the/articleshow/135396402.cms",
+   "outlet": "The Times of India",
+   "published_kst": "2026-10-31T11:40:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "전력·공급 제약"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "damodaran-dan-ives-says-anthropic-ipo-faces-a-perfect-stor",
+   "group": "투자 거장",
+   "org": "NYU Stern",
+   "person": "Aswath Damodaran",
+   "kind": "report",
+   "title": "Dan Ives, Anthropic IPO가 '퍼펙트 스톰'에 직면했다고 말해 — Aswath Damodaran은 '하나가 무너지면 나머지도 끌려 내려간다'고 경고",
+   "title_orig": "Dan Ives Says Anthropic IPO Faces A ‘Perfect Storm’ — Aswath Damodaran Warns ‘If One Falls, They Drag The Others Down’",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-aswath-damodaran-anthropic-ipo-warning-credit-rating/cZUKHu7R9cZ",
+   "outlet": "Stocktwits",
+   "published_kst": "2026-10-31T09:58:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "쏠림",
+    "투자 회수"
+   ],
+   "summary": "Damodaran은 IPO는 분위기와 모멘텀에 좌우되며, 지금의 분위기가 이어지면 Anthropic의 초기 시장 반응이 기대만큼 좋지 않을 것이라고 봤다. AI 인프라 구축 기업, 칩 같은 공급 기업, Anthropic·OpenAI 같은 기업이 서로 얽혀 있어 하나가 무너지면 나머지도 끌려 내려간다고 경고했다. 신용등급 문제는 주식 투자자보다 대출 쪽에 더 중요하며, 젊은 AI 기업들의 계약상 약정은 처음부터 말이 되지 않았다고 말했다.",
+   "points": [
+    "IPO는 전적으로 분위기와 모멘텀에 달려 있다.",
+    "Anthropic에 일어날 수 있는 가장 나쁜 일은 분위기가 지금 흘러가는 대로 계속되는 것이다. 그러면 적어도 초기 시장 반응이 그들이 바랐던 만큼 긍정적이지는 않게 될 것이기 때문이다.",
+    "AI 인프라를 짓는 기업, 칩 기업 같은 공급업체, Anthropic과 OpenAI 같은 기업이 모두 밀접하게 연결돼 있어서, 하나가 무너지면 나머지도 함께 끌려 내려간다. 그는 이런 상호 연결이 이미 시장에서 나타나고 있다고 덧붙였다.",
+    "등급 문제는 주식 쪽보다 대출 쪽 사람들에게 아마 더 중요한 이야기일 것이다.",
+    "Anthropic처럼 AI 인프라 구축을 위해 이런 계약상 약정을 맺는 기업들의 행태는 한 번도 말이 된 적이 없다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 인프라를 짓는 기업, 칩 기업 같은 공급업체, Anthropic과 OpenAI 같은 기업이 모두 밀접하게 연결돼 있어서, 하나가 무너지면 나머지도 함께 끌려 내려간다. 그는 이런 상호 연결이 이미 시장에서 나타나고 있다고 덧붙였다.",
+     "orig": "They’re all connected at the hip. If one falls, they drag the others down with them,"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "chamath-chamath-palihapitiya-warns-ai-boom-has-a-borrowi",
+   "group": "벤처캐피털",
+   "org": "Social Capital",
+   "person": "Chamath Palihapitiya",
+   "kind": "report",
+   "title": "Chamath Palihapitiya, AI 붐에 차입 문제가 있다고 경고: 빅테크 부채가 4,000억 달러에 육박해 미 국채 수요를 밀어낼 우려 — '미국 경제 전체가 AI 복합체에 레버리지로 묶여 있다'",
+   "title_orig": "Chamath Palihapitiya warns AI boom has a borrowing problem as big tech debt nears $400 billion, threatening to crowd out US Treasury demand: The entire US economy is levered to ...",
+   "url": "https://www.msn.com/en-us/news/other/chamath-palihapitiya-warns-ai-boom-has-a-borrowing-problem-as-big-tech-debt-nears-400-billion-threatening-to-crowd-out-us-treasury-demand-the-entire-us-economy-is-levered-to-the-ai-complex/ar-AA2gsEVe",
+   "outlet": "Benzinga on MSN",
+   "published_kst": "2026-10-31T09:50:39+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "Palihapitiya는 AI 기업들의 부채가 약 3,400억~4,000억 달러에 달해 미 국채 수요를 밀어낼(crowding out) 수 있다고 경고했다. 미국 경제 전체가 7~8개 기업이 주도하는 AI 복합체에 레버리지로 묶여 있으며, 과거 현금 창출 기업들이 AI에 '대규모 지출 폭주'를 벌이며 현금이 줄고 차입이 늘었다고 봤다. 마이크로소프트만 부채를 절반으로 줄인 예외로 평가했다.",
+   "points": [
+    "AI 기업들의 부채가 추정 3,400억~4,000억 달러에 이르렀으며, 7~8개 기업이 대규모 지출을 주도하고 있어 미 국채 수요를 밀어낼(crowd out) 위험이 있다.",
+    "'7~8개 기업'이 이제 나라 전체의 분위기를 좌우한다.",
+    "미국 경제 전체가 AI 복합체에 레버리지로 묶여 있다.",
+    "이들 기업은 한때 수익성이 매우 높고 현금을 창출했으나, 지금은 AI에 그가 '대규모 지출 폭주(massive spending binge)'라 부른 상태에 들어서 있다.",
+    "과도한 지출이 현금을 소진시키고 있어 기업들이 부채를 조달할 수밖에 없다.",
+    "마이크로소프트는 예외이며, 동종 기업들이 훨씬 더 많이 빌리는 동안 CEO 사티아 나델라가 회사 부채를 절반으로 줄인 점을 높이 평가했다.",
+    "더 큰 우려는 '구축 효과(crowding out)'로, 한 집단의 대규모 차입이 다른 곳으로 갔을 투자자 자금을 흡수하는 현상이다.",
+    "2027년 말까지 AI 기업들의 자금 수요는 같은 기간 예상 미 국채 발행량의 약 30%에 해당하며, 이 기업들이 투자자 수요를 두고 국채와 경쟁하게 될 것이다."
+   ],
+   "evidence": [
+    {
+     "ko": "이들 기업은 한때 수익성이 매우 높고 현금을 창출했으나, 지금은 AI에 그가 '대규모 지출 폭주(massive spending binge)'라 부른 상태에 들어서 있다.",
+     "orig": "They are now in what he called a \"massive spending binge\" on AI."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "doubleline-equities-tricky-fixed-income-treats-during-busy",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Eric Dahl, Ryan Kimmel",
+   "kind": "publication",
+   "title": "주식은 까다롭고 채권은 호조, 연준 주간의 시장 정리",
+   "title_orig": "Equities Tricky, Fixed Income Treats During Busy Fed Week",
+   "url": "https://www.youtube.com/watch?v=ZuGC3zCrOTo",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-10-31T09:31:46+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "AI 설비투자에 대한 회의가 커지면서 기술주가 약세이고 반도체지수는 약세장에 들어섰다. 저등급 크레딧 스프레드도 벌어지고 있다. 반면 등가중 지수와 다른 업종은 오르고 VIX도 크게 높지 않아 위험자산 전반의 매도는 아니라고 본다. 연준은 인플레이션 때문에 인상 가능성을 열어 두고 있다.",
+   "points": [
+    "데이터센터 건설에 수천억~수조 달러가 필요하고 건설 비용까지 올라 AI 투자 서사에 부담이 된다.",
+    "AI 테마와 자금 조달 비용에 민감한 저등급 크레딧에서 스프레드가 크게 벌어지고 있다.",
+    "업종별 차별화는 주식 전체의 매도가 아니라 AI 종목에서 광범위한 주식 배분으로의 자금 이동을 뜻한다고 본다.",
+    "반도체지수가 약세장인 만큼 투자 심리가 안정됐다고 말하기는 어렵다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bridgewater-writing-the-next-textbook-nir-bar-dea-on-meritoc",
+   "group": "PE·대체투자",
+   "org": "Bridgewater Associates",
+   "person": "Nir Bar Dea",
+   "kind": "publication",
+   "title": "차세대 교과서 쓰기: Nir Bar Dea가 말하는 능력주의, AI, 그리고 탐험가들의 회사 만들기",
+   "title_orig": "Writing the Next Textbook: Nir Bar Dea on Meritocracy, AI, and Building a Firm of Explorers",
+   "url": "https://www.youtube.com/watch?v=ZSe1aIhViAk",
+   "outlet": "Bridgewater (유튜브)",
+   "published_kst": "2026-10-31T09:00:07+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "summary": "Bridgewater CEO는 미국의 큰 재정적자와 부채, 정책 여력이 매우 작은 상태에서 낙관적 전망이 깔린 점을 위험으로 본다. 세계화에서 민족주의로 거시 패러다임이 바뀌었다고 진단한다. AI는 크게 낙관하지만 안전·재정·지정학 한계에 부딪힐 수 있어 규제와 사회 대비가 필요하다고 주장한다.",
+   "points": [
+    "미국 부채·적자는 여러 조건과 얽혀 미래에 큰 위험을 만든다고 본다.",
+    "전망은 거의 최선의 시나리오인데 정책 당국의 완충 여력은 매우 작아, 문제가 생기면 정부·가계·기업에 충격이 커진다고 한다.",
+    "거시 패러다임이 세계화에서 민족주의로 완전히 바뀌었고 투자자는 이를 감안해야 한다고 한다.",
+    "AI는 훌륭할 수 있지만 안전·재정·지정학 한계에 걸릴 수 있어 결과가 크게 갈릴 수 있고, 안전 규제가 필요하다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "morgan-stanley-the-curious-calm-of-credit-markets",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Andrew Sheets",
+   "kind": "publication",
+   "title": "신용시장의 묘한 고요",
+   "title_orig": "The Curious Calm of Credit Markets",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-10-31T05:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "Andrew Sheets는 AI 설비투자 자금 조달로 기술 업종의 우량 채권 공급이 사상 최대이고 금리·스프레드가 높아졌지만, 이는 크레딧 투자자가 오랫동안 바라던 조건이 갖춰진 건강한 변화라고 본다. 금리 상승과 종목 간 격차 확대로 불안이 있으나 이번 상황은 공포담이 아니며 예전보다 덜 두렵다고 말한다.",
+   "points": [
+    "AI 설비투자는 올해 약 9천억 달러, 내년 하이퍼스케일러 기준 약 1.5조 달러로 늘어날 것으로 본다.",
+    "기술 업종의 대규모 채권 발행이 금리와 스프레드를 끌어올리며 신용 간 격차를 키웠다.",
+    "현재 조건은 투자자가 바라던 바를 충족하므로 건강한 변화라고 평가한다.",
+    "경로가 순탄하진 않지만 지금은 이 상황을 덜 두려워한다고 밝힌다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "pimco-fed-pauses-as-rate-recalibration-continues",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Tiffany Wilding, Graham Westwood",
+   "kind": "publication",
+   "title": "연준, 금리 재조정 속에 동결",
+   "title_orig": "Fed Pauses as Rate Recalibration Continues",
+   "url": "https://www.youtube.com/watch?v=yGXuXNzldKY",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-10-31T00:06:24+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "PIMCO는 연준이 10월에 정책금리를 3.75~4.0%로 동결했지만 긴축 기조는 유지했다고 본다. 12월 25bp 추가 인상을 기본 시나리오로 두고 2027년 초 한 차례 더 인상할 위험이 있다고 본다. 이후 장기간 동결이 이어질 것이며, 이번 조정은 장기 인상 사이클의 시작이 아니라 정책 재조정이라는 입장이다.",
+   "points": [
+    "12월 25bp 추가 인상을 예상하며, 2027년 초 한 차례 더 인상할 위험 뒤에 장기간 동결이 이어질 것으로 본다.",
+    "이번 인상은 장기 인상 사이클의 시작이 아니라 정책 재조정으로 본다.",
+    "저품질 차입자와 AI 밸류체인 일부에서 신용 스프레드가 확대돼 연준이 추가 인상을 서두르지 않을 여지가 생겼다.",
+    "장기금리 상승은 기간 프리미엄이 아니라 정책금리 기대 상승이 주도했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "a16z-charts-of-the-week-job-fud-fades",
+   "group": "벤처캐피털",
+   "org": "Andreessen Horowitz (a16z)",
+   "person": null,
+   "kind": "publication",
+   "title": "이번 주의 차트: 고용 공포(FUD)가 옅어진다",
+   "title_orig": "Charts of the Week: Job FUD Fades",
+   "url": "https://www.a16z.news/p/charts-of-the-week-job-fud-fades",
+   "outlet": "a16z",
+   "published_kst": "2026-10-30T23:09:49+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "a16z는 AI 일자리 종말론이 잦아들고 기술직 채용 수요가 늘고 있다고 본다. 지금은 AI 설비투자 회수 우려가 시장을 지배하지만, 그 근거인 토큰 가격·지출 지표는 표본이 작고 편향돼 있다고 지적한다. 곰과 황소 어느 쪽의 손도 들지 않는다고 밝힌다.",
+   "points": [
+    "저자는 AI 설비투자 회수 논쟁에서 어느 쪽 견해도 취하지 않고, 현재는 비관론이 우세하다고만 관찰한다.",
+    "AI 확산이 인프라 구축 인력과 AI 활용 인력 양쪽의 수요를 늘렸다고 본다.",
+    "토큰 가격·지출 지표는 작고 편향된 표본에서 나온 것이어서 실제 수요를 대변하지 못한다고 지적한다.",
+    "AI를 거쳐 유입된 이커머스 트래픽은 전환율과 매출 기여가 높아 AI의 초기 소비자 단계 성과를 보여 준다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 19개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "air-street-state-of-ai-2026-my-conversation-with-matt-turck",
+   "group": "벤처캐피털",
+   "org": "Air Street Capital",
+   "person": "Nathan Benaich",
+   "kind": "publication",
+   "title": "2026년 AI 현황: 맷 터크와의 대화",
+   "title_orig": "State of AI 2026: My conversation with Matt Turck",
+   "url": "https://press.airstreet.com/p/state-of-ai-2026-mad-podcast",
+   "outlet": "Air Street Press",
+   "published_kst": "2026-10-30T22:24:39+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "Nathan Benaich는 지식노동에서 AI가 빠르게 발전하고 있다는 점을 근거로 2027년 AGI를 예측한다. 이미지·영상·음성이 월드 모델로 수렴하고 있고, 물류 현장 로봇과 고객 응대 에이전트가 이미 규모 있게 쓰이고 있다고 본다. 에이전트가 늘수록 사이버 공격이 더 시급한 위험이라 보고, 정부 국방 예산 일부를 AI 기반 방어에 쓰자고 제안한다.",
+   "points": [
+    "자신의 지식노동에서 본 AI의 빠른 진전을 근거로 2027년 AGI를 예측한다.",
+    "물리적 AI가 물류 현장에서 이미 규모 있게 실용적 성과를 내고 있다고 본다.",
+    "에이전트 도입 사례의 이용량이 몇 달 만에 세 배로 늘어 채택이 빠르게 확대되고 있다고 제시한다.",
+    "AI 확산에 따른 위험 가운데 사이버 공격을 인류 멸종보다 더 임박한 위험으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 2개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "altimeter-clouded-judgement-10-30-26-dispelling-the-myths",
+   "group": "벤처캐피털",
+   "org": "Altimeter Capital",
+   "person": "Jamin Ball",
+   "kind": "publication",
+   "title": "Clouded Judgement 10.30.26 - Anthropic S-1에 대한 오해 바로잡기",
+   "title_orig": "Clouded Judgement 10.30.26 - Dispelling the Myths of the Anthropic S-1",
+   "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-103026-dispelling",
+   "outlet": "Clouded Judgement (Jamin Ball)",
+   "published_kst": "2026-10-30T22:04:38+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "Anthropic S-1을 둘러싼 부채 1,000억 달러 초과, 상반기 순손실 810억 달러 같은 비관론은 전환사채 평가 회계를 오해한 것이라고 반박한다. 실제로는 총 조달 1,410억 달러에 현금 1,340억 달러, 총이익률 85%로 수익성이 강하다고 본다. 다만 향후 컴퓨트 확대기에는 수익성이 적자로 돌아설 것으로 예상한다.",
+   "points": [
+    "대차대조표의 전환사채 약 1,080억 달러는 실제 차입이 아니며, 회사는 부채를 인출한 적이 없다.",
+    "상반기 810억 달러 순손실은 과거 전환사채·노트의 공정가치 평가 변동 때문이며 영업 실적이 나빠서가 아니다.",
+    "Anthropic은 2분기에 GAAP 기준 영업이익률 8%의 흑자를 냈다.",
+    "컴퓨트를 다시 늘리는 시기에는 수익성이 감소해 적자로 전환할 것으로 예상한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 13개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "goldman-brookfield-s-connor-teskey-on-the-real-bottlenec",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Connor Teskey",
+   "kind": "publication",
+   "title": "Brookfield의 Connor Teskey가 말하는 AI 구축의 진짜 병목",
+   "title_orig": "Brookfield’s Connor Teskey on the Real Bottleneck in the AI Buildout",
+   "url": "https://www.youtube.com/watch?v=eG0tQN5gqiI",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-10-30T20:42:54+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "정책·지정학"
+   ],
+   "summary": "Brookfield의 Connor Teskey는 AI 인프라와 에너지 수요가 압도적이며, 시장이 말하는 수요의 취약성은 현장 펀더멘털과 동떨어졌다고 주장한다. 병목은 자본이나 수요가 아니라 부지·전력망·전력 공급을 실제로 완공할 수 있는 운영 역량이라고 본다. 유럽 등에서는 국가가 첫 수요처가 되는 '소버린 AI'가 과소평가된 수요 동인이라고 말한다.",
+   "points": [
+    "수요 증가세가 둔화·정체·감소하더라도 공급이 수요에 크게 못 미쳐 수급 불균형은 이어진다고 본다.",
+    "AI 구축의 병목은 자본이나 수요가 아니라 프로젝트를 실제로 완공할 수 있는 역량이다.",
+    "기업 수요가 촉매가 되지 못하는 지역에서는 국가가 AI 인프라 구축의 첫 수요처로 나서고 있으며 이는 과소평가된 수요 동인이다.",
+    "에너지·인프라의 자본 수요는 역사상 최대 수준이며 수익률도 매력적이고 이 흐름이 2020년대 말 이후까지 이어질 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ubs-house-view-daily-build-resilience-as-tech-volati",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": null,
+   "kind": "publication",
+   "title": "House View Daily | 기술주 변동성 확대 속에서 회복력 있는 포트폴리오 구축",
+   "title_orig": "House View Daily | Build resilience as tech volatility rises",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261030_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-10-30T20:01:22+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택",
+    "쏠림"
+   ],
+   "summary": "UBS는 AI 수요가 견조하고 클라우드 매출과 선주문이 늘고 있다고 보면서도, 설비투자 소화 부담과 자금 조달·실행 위험이 커지고 있다고 지적한다. 변동성이 커져도 시장에서 빠지는 것은 대안이 아니며, 주식은 여전히 오를 여지가 있으므로 기술주 밖으로 분산한 탄탄한 포트폴리오를 구축하라고 권고한다.",
+   "points": [
+    "AI 수요는 견조하지만 사이클 중반의 설비투자 소화 부담 위험이 커지고 있다.",
+    "하이퍼스케일러의 AI 투자 재원이 현금흐름에서 부채·지분·리스·공급업체 금융으로 옮겨가고 있다.",
+    "클라우드 매출 가속과 선주문 증가가 AI 인프라 수요의 지속을 시사하나, 자본집약적 구간에서는 자금 조달·실행 위험이 나타난다.",
+    "변동성이 커져도 시장에서 이탈하는 것은 효과적 방어책이 아니며 주식 상승 여지가 남아 있어 기술주 외로 분산해야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "goldman-bullish-options-trades-slow-amid-ai-uncertainty",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Lee Coppersmith",
+   "kind": "publication",
+   "title": "AI 불확실성 속에 강세 옵션 거래 둔화",
+   "title_orig": "Bullish Options Trades Slow amid AI Uncertainty",
+   "url": "https://www.youtube.com/watch?v=4vOo8HxxC38",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-10-30T13:00:10+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자",
+    "자금 조달·신용"
+   ],
+   "summary": "AI 수요는 여전히 매우 강하지만 경쟁이 심해져 실적 발표 후 주가 반응의 편차가 커졌고, 시장의 초점이 수요에서 자금 조달과 승자·패자로 옮겨갔다고 본다. 올해 발행 급증으로 AI 관련 신용 스프레드가 벌어졌고 콜옵션 매수는 줄었다. 옵션 내재 분포는 양쪽 모두 적정하며 변동성 수준이 높지 않아 연말까지 옵션 활용이 유효하다고 말한다.",
+   "points": [
+    "AI 수요는 매우 강하지만 경쟁이 심해져 실적 발표에 대한 시장 반응의 편차가 크게 늘었다.",
+    "2026년 발행량이 2025년의 약 세 배에 달해 공급 과잉이 AI 관련 신용 스프레드 확대로 이어지고 있다.",
+    "기관과 개인 모두 콜옵션 매수가 줄어 상승 꼬리 기대에 따른 수요가 약해졌다.",
+    "옵션이 내재한 분포가 양쪽 모두 적정하고 변동성 절대 수준이 낮아 연말까지 옵션으로 자본을 투입하기 좋은 시점이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "fidelity-fidelity-s-timmer-warns-rising-rates-can-hurt-st",
+   "group": "자산운용",
+   "org": "Fidelity",
+   "person": null,
+   "kind": "report",
+   "title": "Fidelity의 Timmer, 이익 성장이 따라가지 못하면 금리 상승이 주식에 타격을 줄 수 있다고 경고",
+   "title_orig": "Fidelity's Timmer Warns Rising Rates Can Hurt Stocks Unless Earnings Keep Pace",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fidelitys-timmer-warns-rising-rates-065833074.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-10-30T08:58:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "Timmer는 금리 상승이 이익 성장으로 상쇄되지 않으면 주식 밸류에이션에 큰 타격이 될 수 있다고 주장했다. 다만 이익 마진과 신용 스프레드가 유지되는 한 현재는 거품이 아니라고 보았다. 9월 보고서에서는 선행 PER이 약 19배, 예상 이익 성장률이 약 20%이며, 금리가 6% 근처로 오르면 PER이 16배에 가까워질 수 있다고 짚었다.",
+   "points": [
+    "이 차트의 요점은 금리 상승이 이익 성장으로 상쇄되지 않을 경우 얼마나 해로울 수 있는지를 보여 주는 것이다.",
+    "1987년, 2000년, 2021년에는 모형의 세 변수로 PER 배수를 설명할 수 없었다. Timmer는 마진과 스프레드가 유지되는 한 지금은 다르다고 말했다.",
+    "Timmer는 지난주 별도 게시물에서 올해 금리 상승의 원인으로 끈질긴 인플레이션과 재정 위험을 지목했다.",
+    "Fidelity의 9월 보고서는 선행 PER을 약 19배, 예상 이익 성장률을 약 20%로 제시했다. Timmer는 예측이 아닌 가능성으로서 금리가 6% 근처까지 오르면 PER이 16배에 가까워질 수 있다고 말했다.",
+    "마진과 스프레드가 유지된다면 Timmer의 분석 틀상 거품은 없다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "pimco-is-ai-crowding-out-the-rest-of-the-economy",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Tiffany Wilding",
+   "kind": "publication",
+   "title": "AI가 나머지 경제를 밀어내고 있는가?",
+   "title_orig": "Is AI Crowding Out the Rest of the Economy?",
+   "url": "https://www.youtube.com/watch?v=Thx8YGt51iI",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-10-30T07:16:54+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수",
+    "자금 조달·신용",
+    "전력·공급 제약"
+   ],
+   "summary": "AI 투자 붐이 미국 수요의 큰 축이지만 전체 성장률은 연 2~2.5% 수준에 그쳐, 다른 부문이 자리를 내주는 경제 재배분(구축효과)이 진행 중이라고 본다. 금리 상승의 부담은 주택·중소기업·고레버리지 기업·기존 설비투자가 지고, 하이퍼스케일러는 금리에 둔감하다. AI 붐 지속 여부보다 누가 그 자리를 만들어주는지와 조정이 질서 있게 이뤄지는지가 핵심 질문이라고 한다.",
+   "points": [
+    "AI 투자는 금리에 둔감해서 금리 상승의 조정 부담이 AI 밖의 부문으로 넘어간다.",
+    "수입 의존, 인프라 병목, 신용 선별이 재배분의 속도와 금리 압박 정도를 좌우한다.",
+    "생산성 향상과 공급 능력이 확대되기 전까지 핵심 질문은 AI 붐의 지속 여부가 아니라 누가 자리를 내주고 조정이 질서 있게 이뤄지는가이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bridgewater-managing-cio-greg-jensen-shares-our-global-outlo",
+   "group": "PE·대체투자",
+   "org": "Bridgewater Associates",
+   "person": "Greg Jensen",
+   "kind": "publication",
+   "title": "Bridgewater 운용총괄 CIO Greg Jensen이 말하는 글로벌 전망",
+   "title_orig": "Managing CIO Greg Jensen Shares Our Global Outlook",
+   "url": "https://www.youtube.com/watch?v=57XYIdLlUqk",
+   "outlet": "Bridgewater (유튜브)",
+   "published_kst": "2026-10-29T21:46:24+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Jensen은 AI 설비투자가 전형적인 capex 사이클의 공급 대응 단계에 있다고 본다. 현재 주가는 2028년까지 막대한 이익 성장과 생산성 도약을 전제하는데, 그 조건은 달성하기 어렵다고 말한다. 채권, 통화, 이익 등 시장 전반도 파괴적 변화를 반영하지 않았다고 지적한다.",
+   "points": [
+    "AI 인프라 주가는 작년의 극단적 저평가에서 2028년까지 이익이 크게 늘고 그것이 지속된다는 전제를 반영하는 수준으로 바뀌었다.",
+    "현 가격이 정당화되려면 기업의 추론 비용 지출이 이익 대비 2028년에 약 22%까지 올라야 한다.",
+    "AI 주가를 뒷받침하려면 GDP의 9% 수준 자산 발행이 필요한데, 시장은 이를 반영하지 않고 있다.",
+    "채권·통화·이익 전반에서 시장은 AI와 중상주의가 가져올 파괴적 변화를 가격에 넣지 않았다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ubs-house-view-daily-ai-delivers-despite-volatility",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Belinda Ulander",
+   "kind": "publication",
+   "title": "House View Daily | 변동성 속에서도 성과를 내는 AI",
+   "title_orig": "House View Daily | AI delivers despite volatility",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261029_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-10-29T20:15:31+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "쏠림",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "UBS CIO는 클라우드 매출 성장 가속과 AI 제품 수익화 신호를 근거로 AI 기초 체력이 견조하며 AI 트레이드에 대한 건설적 시각을 유지한다고 본다. 하이퍼스케일러와 우량 반도체·하드웨어 기업에 기회가 있다고 보지만, 특화 AI 클라우드의 자금 압박과 집중 포지션은 경계하라고 한다. 연준은 12월과 3월 각 25bp 인상을 예상하며 완만한 긴축이 주식·채권·금에 우호적이라고 본다.",
+   "points": [
+    "클라우드 성장 가속은 하이퍼스케일러가 AI 투자에서 수익을 낼 수 있음을 보여준다.",
+    "AI 지출 증가가 우량 반도체·하드웨어 기업에 유리하고 업종 이익 성장을 이끌 것으로 본다.",
+    "특화 AI 클라우드 업체는 자금 압박과 실행 위험으로 경계가 필요하지만, GPU 임대료 상승은 수요가 강함을 시사한다.",
+    "연준의 점진적 긴축 경로는 주식·채권·금에 우호적인 환경을 유지시킨다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "jpmorgan-sponsors-spreads-and-stress-testing-navigating-2",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": "Brian Trumantozzi",
+   "kind": "publication",
+   "title": "스폰서, 스프레드, 스트레스 테스트: 2026년 금리 재설정 헤쳐나가기",
+   "title_orig": "Sponsors, spreads and stress testing: Navigating 2026’s rate reset",
+   "url": "https://www.youtube.com/watch?v=Eyt4P-NvazY",
+   "outlet": "JPMorgan (유튜브)",
+   "published_kst": "2026-10-29T14:16:51+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "JPMorgan 레버리지 금융 책임자는 장기 금리 급등과 변동성 확대로 재무·헤징 환경이 달라졌고, 트리플C 스프레드가 300bp 넘게 벌어진 점을 경고 신호로 본다. 현재 시장을 떠받치는 것은 경기침체 부재와 AI·에너지 인프라 투자인데, 이 투자가 꺾이면 스프레드가 더 벌어질 수 있어 그 어느 때보다 신중하다고 말한다.",
+   "points": [
+    "하이일드 금리가 9월 초 이후 100bp 상승했으며, 비침체기에는 보기 드문 움직임이다.",
+    "BB·B 스프레드는 안정적인 반면 트리플C 스프레드만 300bp 넘게 확대돼, 저품질 신용에 대한 경고 신호일 수 있다.",
+    "시장의 강세는 경기침체가 없었기 때문이며, 이는 AI·에너지 인프라 투자에 크게 기댄다고 본다.",
+    "AI·인프라 투자가 의미 있게 약화되면 스프레드가 확대될 수 있으며, 화자는 오랜만에 가장 신중한 상태다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "gundlach-jeffrey-gundlach-ready-aim-aim-aim-aim-cnbc",
+   "group": "투자 거장",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Gundlach",
+   "kind": "publication",
+   "title": "Jeffrey Gundlach: 준비, 조준, 조준, 조준, 조준 | CNBC",
+   "title_orig": "Jeffrey Gundlach: Ready, Aim, Aim, Aim, Aim | CNBC",
+   "url": "https://www.youtube.com/watch?v=RuCjUIjM8mo",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-10-29T08:52:35+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "밸류에이션",
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "Gundlach는 연준이 행동을 미루고 있어 12월 금리 인상이 필요하다고 본다. AI 및 AI 연관 기업의 대규모 채권 발행에 대한 시장의 신용등급 불신과 스프레드 확대를 위기의 초기 신호로 보고, 주식 비중 30%를 등가중 S&P로만 담는 방어적 배분을 권한다.",
+   "points": [
+    "AI 및 AI 연관 기업의 대규모 채권 발행이 채권시장에서 호응을 얻지 못하고, 시장이 부여된 신용등급을 받아들이지 않고 있다.",
+    "스프레드 확대는 일시적 등락이 아니라 추세의 시작이며, 2006~2007년 서브프라임 BBB 국면을 연상시킨다고 본다.",
+    "국가 부채 증가와 AI 차입 수요가 금리에 실질적 압력을 주고 있다.",
+    "밸류에이션이 매우 높고 채권 스프레드가 벌어지고 있어 주식 비중을 30%로 낮추고 등가중 S&P만 권한다."
+   ],
+   "evidence": [
+    {
+     "ko": "밸류에이션이 매우 높고 채권 스프레드가 벌어지고 있어 주식 비중을 30%로 낮추고 등가중 S&P만 권한다.",
+     "orig": "I don't want all this exposure to the epicenter of the blast radius of the AI uh problems or developing problems."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-property-stocks-bonds-blackrock-sees-4-fold-jump",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "부동산·주식·채권: BlackRock, 2035년까지 인도 가계 투자가 4배 늘 것으로 전망",
+   "title_orig": "Property, stocks & bonds: BlackRock sees 4-fold jump in Indian household investments by 2035",
+   "url": "https://www.msn.com/en-in/money/economy/property-stocks-bonds-blackrock-sees-4-fold-jump-in-indian-household-investments-by-2035/ar-AA2gjzTM",
+   "outlet": "Business Today on MSN",
+   "published_kst": "2026-10-29T07:59:13+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "BlackRock Investment Institute는 인도 가계가 2026~2035년 새로 취득하는 자산 중 자본시장 상품 비중이 100달러당 약 5달러에서 20달러로 4배 늘 수 있다고 시나리오를 제시했다. 장기적으로는 인도 주식 비중 확대 근거가 있다고 보면서도, 높은 밸류에이션과 불균등한 실적 전망 탓에 단기적으로는 중립을 유지한다.",
+   "points": [
+    "BlackRock은 2016~2025년 인도 가계가 실물·금융자산을 새로 취득할 때 100달러당 약 5달러가 자본시장 상품으로 들어갔다고 추정한다. 2026~2035년 시나리오에서는 이 수치가 20달러로 올라 자본시장에 배분되는 비중이 4배가 된다고 본다.",
+    "인도 가계가 2016~2025년에 취득한 실물·금융자산은 약 7.2조 달러로 추정되며, BlackRock의 시나리오는 2026~2035년 같은 수치를 15.8조 달러로 제시한다. 이는 부채를 차감하기 전 취득 자산 규모이며 가계 순자산을 뜻하지 않는다.",
+    "2016~2025년에는 부동산 등 실물자산이 가계 자산 취득의 거의 절반을 차지했다. BlackRock은 향후 10년간 예금·보험·퇴직상품을 포함한 금융자산이 신규 가계 자산 취득의 약 62%를 차지해, 과거 약 51%에서 높아질 것으로 예상한다.",
+    "BlackRock은 더 깊어진 주식·채권 시장이 특히 인프라, 혁신, 확장을 위한 자금이 필요한 기업의 조달 기회를 넓힐 것으로 본다. 보험·퇴직 자산이 늘면 장기 회사채와 인프라채 발행도 더 늘어날 수 있다고 본다.",
+    "BlackRock의 분석은 두 가지 투자 기회를 제시한다. 하나는 가계 저축이 금융시장으로 흘러들어가도록 돕는 기업이고, 다른 하나는 추가로 조달한 자금을 생산적으로 쓰는 기업이다.",
+    "BlackRock은 Aadhaar, UPI, 계좌 통합 조회 같은 인도의 디지털 금융 인프라가 금융 서비스 접근성을 높였다고 본다. 소득 증가와 투자 상품 확대가 금융시장 참여를 더 넓힐 수 있다고 본다.",
+    "BlackRock은 국내 기관이 38개월 연속 인도 주식을 순매수했으며 2026년 9월에도 외국인이 매도로 돌아선 가운데 약 80억 달러를 샀다고 짚었다. 이 지속적인 국내 매수를 시장을 떠받치는 현지 자본의 역할이 커지고 있다는 증거로 본다.",
+    "BlackRock은 2026년 인도 주식이 높은 밸류에이션과 불균등한 실적 전망 탓에 글로벌 및 신흥국 주식보다 부진했다고 말했다. 5년 이상의 기간으로는 인도 주식 비중을 늘릴 근거가 있다고 보지만 단기적으로는 중립을 유지하며, 개별 종목의 성과는 실적 성장 능력에 점점 더 좌우될 것으로 예상한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "ark-anthropic-s-s-1-meta-s-90b-and-elon-s-warning-ca",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": null,
+   "kind": "publication",
+   "title": "Anthropic의 S-1, Meta의 900억 달러, 그리고 일론의 경고 | The Brainstorm 155",
+   "title_orig": "Anthropic’s S-1, Meta’s $90B, And Elon’s Warning Call | The Brainstorm 155",
+   "url": "https://www.youtube.com/watch?v=JHKjP8yIZMg",
+   "outlet": "ARK Invest (유튜브)",
+   "published_kst": "2026-10-29T05:00:30+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "Anthropic S-1에서 확인된 수익성과 현물 컴퓨트 가격 상승을 근거로 AI 수요가 강하다고 본다. 반면 Meta 등 소비자 에이전트는 수익화까지 수년이 걸리고, 거액 자금 조달과 신규 클라우드 업체의 전력 연결 차질이 위험이라고 짚는다.",
+   "points": [
+    "Anthropic S-1은 높은 매출총이익률과 R&D 효율을 갖춘 기업사상 가장 인상적인 12개월 매출 성장을 보여준다.",
+    "기업용과 달리 소비자 에이전트 시장은 수익성을 입증하기까지 수십억 달러를 쓰게 될 것이다.",
+    "컴퓨트 한계 수요가 강해 현물 임대 가격이 계속 오르고 있다.",
+    "수익성이 뚜렷한 한 영역이 스택 전반에서 다른 참여자의 수익 구조를 압박하고 있다."
+   ],
+   "evidence": [
+    {
+     "ko": "수익성이 뚜렷한 한 영역이 스택 전반에서 다른 참여자의 수익 구조를 압박하고 있다.",
+     "orig": "kind of like at all layers of the stack, the compelling returns in this one very pointy part of the market are just squeezing everybody else's economics."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "damodaran-the-anthropic-prospectus-arrives-my-but-not-the",
+   "group": "투자 거장",
+   "org": "NYU Stern",
+   "person": "Aswath Damodaran",
+   "kind": "publication",
+   "title": "Anthropic 투자설명서 도착: 나의(시장이 아닌) IPO 가치평가!",
+   "title_orig": "The Anthropic Prospectus Arrives: My (but not the) IPO valuation!",
+   "url": "https://aswathdamodaran.blogspot.com/2026/10/the-anthropic-prospectus-arrives-ipo.html",
+   "outlet": "Aswath Damodaran (Musings on Markets)",
+   "published_kst": "2026-10-29T03:07:02+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "Damodaran은 Anthropic S-1을 바탕으로 낙관적인 시나리오(2036년 매출 1조 달러, 영업마진 27.5%, 자본비용 9.74%)에서 지분가치를 1조 4,750억 달러로 추정하며, 이는 공모가 범위(1.5~2조 달러)의 하단이다. 최악(-3,730억 달러)과 최선(4.04조 달러)의 범위가 매우 넓고, 가격이 가치보다 크게 높으면 매도하지 않고 관망하겠다는 입장이다. 거버넌스 구조는 강하게 비판한다.",
+   "points": [
+    "낙관적 시나리오를 전제로 한 Anthropic 지분가치 추정치는 공모가 범위의 하단에 해당한다.",
+    "수천억 달러 규모의 컴퓨트 약정이 고정비와 부실 위험을 만들지만, 현금 보유와 자본 접근성이 단기적으로 이를 억제한다고 본다.",
+    "IPO 직후 거래는 가치평가가 아니라 가격 결정이며, 공모가가 자신의 추정치를 크게 웃돌면 공매도 없이 관망하겠다고 밝힌다.",
+    "의결권 구조와 공익법인 형태가 일반 투자자의 권한을 크게 약화시킨다고 비판한다."
+   ],
+   "evidence": [
+    {
+     "ko": "의결권 구조와 공익법인 형태가 일반 투자자의 권한을 크게 약화시킨다고 비판한다.",
+     "orig": "the voting structure, with a benefit trust picking the board and the founders controlling 50.1% of voting, no matter how many more shares may be issued in the futur, effectively emasculates public investors."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "a16z-the-new-security-agenda",
+   "group": "벤처캐피털",
+   "org": "Andreessen Horowitz (a16z)",
+   "person": null,
+   "kind": "publication",
+   "title": "새로운 보안 의제",
+   "title_orig": "The New Security Agenda",
+   "url": "https://www.a16z.news/p/the-new-security-agenda",
+   "outlet": "a16z",
+   "published_kst": "2026-10-29T01:00:31+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자"
+   ],
+   "summary": "a16z는 AI가 공격과 방어 양쪽의 속도를 높이면서 2027년 보안 예산과 구매 수요가 늘어난다고 본다. 다만 도입은 아직 초기이고 기존 플랫폼이 먼저 선택받는 경향이 있어, 플랫폼이 풀지 못하는 새 영역에서 스타트업의 기회가 크다고 주장한다.",
+   "points": [
+    "CISO 설문에서 대다수가 AI 위협과 AI 도입으로 늘어난 공격 표면 때문에 보안 지출이 늘 것으로 본다.",
+    "AI 보안 기능의 실제 운영 도입은 아직 적지만 구매 평가와 도입의 물결이 다가오고 있다.",
+    "구매자는 AI 보안 기능을 먼저 기존 보안 플랫폼에서 찾으며 AI 네이티브 업체는 그다음이다.",
+    "새로운 AI 보안 영역에서는 기존 업체가 따라잡지 못해 스타트업에 기회가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 24개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "ubs-house-view-daily-measured-fed-tightening-should",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Belinda Ulander",
+   "kind": "publication",
+   "title": "House View Daily | 완만한 연준 긴축이 시장을 흔들지는 않을 것",
+   "title_orig": "House View Daily | Measured Fed tightening should not derail markets",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261028_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-10-28T22:51:57+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "수요·채택",
+    "금리·거시",
+    "투자 회수",
+    "전력·공급 제약"
+   ],
+   "summary": "UBS CIO는 최근 실적이 AI 수요가 이익 성장의 핵심 동력으로 남으리라는 견해와 부합한다고 본다. 시장이 연준 긴축을 과도하게 반영했으며 완만한 긴축은 경기를 꺾지 않으므로 S&P 500이 6~12개월 더 오를 것으로 전망한다. 다만 한국 증시는 메모리 공급 확대와 변동성 우려로 중립을 유지한다.",
+   "points": [
+    "연준 긴축에 대한 시장 가격 반영은 지나치게 매파적이며, 탄탄한 이익 성장이 통화 긴축을 상쇄해 주식에 우호적이다.",
+    "최근 실적은 AI가 이익 성장의 핵심 동력으로 남으리라는 견해와 부합하며, 곧 나올 빅테크 실적이 AI 수요의 지속성과 수익화를 확인해 줄 것이다.",
+    "연준이 소폭 긴축하는 동안에도 S&P 500은 6~12개월 계속 오를 것으로 본다.",
+    "한국 증시는 메모리·AI 구조적 수요가 받치지만 향후 공급 확대와 변동성 때문에 중립 입장을 유지한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ubs-ubs-on-air-paul-donovan-daily-audio-the-fed-mime",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Paul Donovan",
+   "kind": "publication",
+   "title": "UBS 온에어: 폴 도노번 데일리 오디오 '연준 – 흉내 대 밈'",
+   "title_orig": "UBS On-Air: Paul Donovan Daily Audio 'The Fed – mime versus meme'",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/261028-the-fed-mime-versus-meme.mp3",
+   "outlet": "UBS Paul Donovan Daily",
+   "published_kst": "2026-10-28T18:19:38+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "summary": "연준이 통제할 수 없는 공급 충격발 일시적 인플레이션에 대응해 금리를 중립 범위 상단까지 올리는 것은 성장 전망을 해치지 않는 상징적 조치라고 본다. 다만 연준이 중립금리를 잘못 판단할 위험과, 시장이 매파적 기조를 유가 충격에 대한 긴축 대응으로 읽을 위험을 함께 짚는다. 중동 전쟁 재개 가능성 등 지정학 위험도 언급한다.",
+   "points": [
+    "현재 인플레이션은 연준이 통제할 수 없는 공급 충격에서 비롯된 일시적 현상으로, 정책 효과가 나오기 전에 사그라든다고 본다.",
+    "연준이 금리를 중립 범위 상단까지만 올리므로 성장 전망은 영향받지 않아야 한다고 본다.",
+    "연준이 중립금리를 잘못 판단하거나, 시장이 매파적 기조를 유가 충격 속 긴축으로 해석하는 것이 두 가지 위험이다.",
+    "금리 인상을 월시 연준의 '밈이 아닌 흉내'에 비유하며, 무언가 하고 있다는 신호를 주고 인플레이션 하락의 공을 챙기게 해 주는 수행적 행위로 본다."
+   ],
+   "evidence": [
+    {
+     "ko": "금리 인상을 월시 연준의 '밈이 아닌 흉내'에 비유하며, 무언가 하고 있다는 신호를 주고 인플레이션 하락의 공을 챙기게 해 주는 수행적 행위로 본다.",
+     "orig": "gesture rate rises, a form of performative art, and in the case of the Walsh Fed, a mime rather than a meme."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ackman-bill-ackman-is-permanent-capital-an-investor-s-b",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "publication",
+   "title": "Bill Ackman: 영구 자본이 투자자의 가장 큰 강점인가? | 팟캐스트 | In Good Company",
+   "title_orig": "Bill Ackman: Is Permanent Capital an Investor’s Biggest Edge? | Podcast | In Good Company",
+   "url": "https://www.youtube.com/watch?v=T8nHLUlRGkg",
+   "outlet": "NBIM In Good Company (유튜브)",
+   "published_kst": "2026-10-28T15:00:38+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "정책·지정학"
+   ],
+   "summary": "Ackman은 AI 설비투자 확대 발표로 주가가 빠진 Meta, Microsoft, Amazon을 매수했다고 밝히며, 이들이 포트폴리오의 약 3분의 1이라고 말한다. AI가 기업가 정신과 GDP·글로벌 성장의 폭발적 확대를 가져올 수 있다고 보며, 경쟁국 때문에 AI 속도를 늦추기 어렵다고 말한다.",
+   "points": [
+    "설비투자 확대로 실망을 안긴 Meta와 Microsoft를 주가 하락 국면에서 매수했다.",
+    "수요가 막대해 설비투자를 늘린다고 밝힌 기업의 주가가 오히려 하락한 것이 Microsoft 투자의 계기였다.",
+    "이들 AI 관련 종목이 Pershing Square 포트폴리오의 약 3분의 1을 차지한다.",
+    "AI가 기업가 정신과 전 세계 성장의 폭발적 확대를 이끌 수 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "pimco-seeking-resilience-in-ai-related-credit",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": null,
+   "kind": "publication",
+   "title": "AI 관련 신용에서 회복력 찾기",
+   "title_orig": "Seeking Resilience in AI-Related Credit",
+   "url": "https://www.youtube.com/watch?v=2tgTd4sG_KM",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-10-28T07:33:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "PIMCO는 AI 승자를 맞히기보다 AI 호황과 'AI 겨울' 시나리오 모두에서 현금흐름이 견조한 기업을 매력적인 조건에 골라 투자한다고 밝힌다. AI 자금 수요로 스프레드와 금리가 오르며 기회가 생기지만, 투자 속도에 비해 수요와 현금흐름이 늦어질 위험도 함께 본다.",
+   "points": [
+    "AI 데이터센터·칩·에너지 인프라의 대규모 자금 수요가 스프레드와 금리를 끌어올려 투자 기회를 만든다.",
+    "승자 몇 곳을 고르기보다 여러 시나리오에서 현금흐름이 견조한 기업에 유리한 조건으로 투자하는 것이 목표다.",
+    "검토하는 거래 100건 중 기준에 맞는 것은 2건 정도로, 현금흐름·구조·보호장치를 엄격히 따진다.",
+    "핵심 쟁점은 AI가 세상을 바꾸느냐가 아니라 투자 속도를 정당화할 만큼 빠르게 바꾸느냐이며, 수요가 더디면 투자자에게 부정적 결과가 나올 수 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "goldman-goldman-sachs-chairman-and-ceo-david-solomon-on",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "David Solomon",
+   "kind": "publication",
+   "title": "Goldman Sachs 회장 겸 CEO 데이비드 솔로몬이 말하는 AI: 도입, 책임, 일자리",
+   "title_orig": "Goldman Sachs Chairman and CEO David Solomon on AI: Implementation, Accountability, and Jobs",
+   "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges",
+   "outlet": "Goldman Sachs Exchanges",
+   "published_kst": "2026-10-28T04:28:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "솔로몬은 AI가 장기적으로 큰 사회·경제적 이익을 가져올 것이라며 낙관하고, 지속가능성도 장기적으로는 우려하지 않는다고 말한다. 다만 투자 확대 규모는 아무도 모르고 자본비용·금리 상승 속에 어느 시점에 시장 재조정이 올 수 있다고 본다. 일자리는 파괴보다 생산성 향상과 새 일자리 창출 쪽에 더 무게를 두되, 단기 충격에는 정책 대응이 필요할 수 있다고 한다.",
+   "points": [
+    "장기 관점에서 AI 투자 사이클의 지속가능성은 우려하지 않으며, 효과가 온전히 드러나는 데는 10~30년이 걸린다고 본다.",
+    "현재 컴퓨트 수요가 공급을 웃돌지만 인프라 투자 규모가 5조 달러일지 10조 달러일지는 아무도 모른다고 한다.",
+    "자본비용과 금리 상승이 AI 사업 모델을 압박하며, 컴퓨트 수요를 재평가하는 시장 재조정이 어느 시점에 올 것으로 전망한다.",
+    "AI는 일자리를 자동화하고 교란하겠지만 똑똑한 인력의 생산성을 높이고 새 일자리를 만들 것이라며 일자리 종말론보다 대도약 진영에 가깝다고 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기관이 회차 페이지에 낸 공식 대본(PDF) 기준. 화자 이름이 대본에 적혀 있음"
+  },
+  {
+   "id": "pimco-what-lies-beneath-your-stock-or-bond-index-with",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Liz Ann Sonders",
+   "kind": "publication",
+   "title": "주식·채권 지수 아래에 숨은 것 — Liz Ann Sonders와 함께",
+   "title_orig": "What Lies Beneath (your stock or bond index) with Liz Ann Sonders",
+   "url": "https://www.youtube.com/watch?v=Vqv7F3Ky9qc",
+   "outlet": "PIMCO (유튜브)",
+   "published_kst": "2026-10-28T00:03:45+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "쏠림",
+    "투자 회수",
+    "자금 조달·신용",
+    "밸류에이션"
+   ],
+   "summary": "Liz Ann Sonders는 S&P 500이 사실상 AI 베팅으로 변했고 2026년 이익 증가분이 소수 종목에 쏠려 있다고 짚는다. 다만 지금의 약세는 종목별 문제이지 전체의 문제는 아니며, AI 이야기는 끝나지 않고 창작자에서 도입 기업으로 관심이 옮겨 가는 중이라고 본다. 진행자는 하이퍼스케일러의 채권 발행 비중이 커졌으니 신용을 엄선해야 한다고 덧붙인다.",
+   "points": [
+    "S&P 500은 상위 10개 종목이 약 40%를 차지해 사실상 AI에 베팅하는 지수가 되었다.",
+    "2026년 S&P 500 이익 증가 전망의 상당 부분이 엔비디아와 마이크론 두 종목에서 나온다.",
+    "AI 설비투자 호황이라는 이유만으로 관련주를 사는 시기는 지났고, 이제는 투자 여력과 수익화를 종목별로 따져야 한다.",
+    "채권 쪽에서도 하이퍼스케일러 발행 비중이 커져, 주식과 채권에서 AI 노출이 겹치지 않도록 주의해야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "a16z-databricks-the-future-of-the-firm",
+   "group": "벤처캐피털",
+   "org": "Andreessen Horowitz (a16z)",
+   "person": null,
+   "kind": "publication",
+   "title": "Databricks와 기업의 미래",
+   "title_orig": "Databricks & the Future of the Firm",
+   "url": "https://www.a16z.news/p/databricks-and-the-future-of-the",
+   "outlet": "a16z",
+   "published_kst": "2026-10-27T23:02:28+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자",
+    "투자 회수"
+   ],
+   "summary": "a16z는 에이전트 자동화와 직원 권한 확대가 기업의 일하는 방식을 바꾸며, 에이전트용 기록 시스템(SoR)을 갖춘 Databricks가 그 기반이 된다고 주장한다. 조정 비용이 줄어 소수 인력으로 더 많은 일을 하게 되고, 모델이 아닌 자사 데이터와 학습 루프가 지속 가능한 해자가 된다고 본다.",
+   "points": [
+    "Databricks에서는 에이전트가 사람보다 많은 쿼리를 내고 매일 1,700만 개가 넘는 데이터베이스를 만들어, 에이전트 수요가 이미 나타나고 있다.",
+    "Databricks는 연환산 매출 70억 달러, 전년 대비 80% 성장, 기업가치 1,900억 달러에 도달했다.",
+    "AI 모델은 모두가 빌려 쓸 수 있으므로, 새 모델이 기업 고유의 정의·권한·사례를 물려받는 구조가 경쟁우위의 기반이다.",
+    "조정 비용이 낮아져 기업은 같은 인원으로 더 많은 일을 하고, 이전에는 성립하지 않던 새 기업이 생길 것이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 10개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "blackstone-axios-co-founders-jim-vandehei-and-mike-allen-on",
+   "group": "PE·대체투자",
+   "org": "Blackstone",
+   "person": "John Watson",
+   "kind": "publication",
+   "title": "Axios 공동창업자 Jim VandeHei·Mike Allen이 말하는 2026 중간선거, AI, 삶 단순화",
+   "title_orig": "Axios Co-Founders Jim VandeHei and Mike Allen on the 2026 Midterms, AI, and Simplifying Your Life",
+   "url": "https://www.blackstone.com/insights/article/axios-co-founders-jim-vandehei-and-mike-allen-on-the-2026-midterms-ai-and-simplifying-your-life",
+   "outlet": "Blackstone Insights",
+   "published_kst": "2026-10-27T22:01:59+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "자금 조달·신용"
+   ],
+   "summary": "Blackstone의 John Watson은 컴퓨트·네오클라우드 수요가 폭증하고 가격이 오르는 중이며, 컴퓨트의 경제적 중요성에 대한 의문은 이미 해소됐다고 말한다. 컴퓨트를 투자적격 고객 계약에만 의존하지 않고 자체로 금융 가능한 자산군으로 봐야 한다고 주장한다. 게스트 VandeHei도 AI가 모든 산업에 스며들었고 더 강해질 것이라고 본다.",
+   "points": [
+    "컴퓨트 수요가 폭발적이며 컴퓨트를 파는 사업 전반에서 가격이 오르고 있다.",
+    "가속 컴퓨트가 경제에 중요한가라는 질문은 이미 답이 나왔다고 본다.",
+    "컴퓨트 자체를 자산군으로 보고 그것이 만드는 경제적 가치에 걸맞게 조달해야 한다고 주장한다.",
+    "VandeHei는 AI가 이미 모든 산업에 스며들었고 속도가 더 붙을 것이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "ubs-house-view-daily-diversify-beyond-the-ai-rally",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Christopher Swan",
+   "kind": "publication",
+   "title": "House View Daily | AI 랠리를 넘어 분산하라",
+   "title_orig": "House View Daily | Diversify beyond the AI rally",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261027_HV_Daily.mp3",
+   "outlet": "UBS House View Daily",
+   "published_kst": "2026-10-27T21:10:31+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "쏠림",
+    "수요·채택",
+    "전력·공급 제약"
+   ],
+   "summary": "UBS CIO는 AI 수요가 핵심 성장 동력으로 남을 것이라며 AI의 구조적 성장에 건설적이지만, 높은 기대와 기업별 성과 격차 때문에 개별 종목 집중은 위험하다고 본다. 주식 포트폴리오는 폭넓게 분산하고, 전력·자원과 장수(longevity) 테마, 미국 외 지역(유로존·아시아·일본)으로 배분을 넓히라고 권고한다.",
+   "points": [
+    "AI 수요는 핵심 성장 엔진으로 남겠지만 높은 기대와 기업별 격차 때문에 개별 종목 집중은 위험하다.",
+    "AI와 전기화 투자가 데이터센터·발전·전력망 수요를 키우므로 전력·자원 테마의 구조적 수요가 견고하다.",
+    "미국 밖 이익 성장이 강해 유로존·아시아·일본 주식으로 선택지가 넓어지고 있다.",
+    "핵심 주식 노출은 분산하되 AI 보유분에 전력·자원, 장수 테마를 보완하고 섹터·지역을 넓히라고 권고한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-ai-corporate-bonds-beat-treasurys-blackrock-s-bo",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock 채권 총괄 \"AI 회사채가 국채보다 낫다\"…7% 수익률 제시",
+   "title_orig": "AI corporate bonds beat Treasurys, BlackRock's bond chief says, citing 7% yields",
+   "url": "https://biz.heraldcorp.com/article/10916396",
+   "outlet": "Herald Business",
+   "published_kst": "2026-10-27T17:06:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "summary": "Rick Rieder는 AI 인프라 자금 조달을 위해 발행되는 투자등급 회사채가 장기 미국 국채보다 매력적이라고 주장했다. 단기 single-A 회사채만으로 연 7% 안팎의 수익률을 얻으면서 듀레이션 위험도 피할 수 있다고 봤다. 반도체·컴퓨팅 주식의 밸류에이션도 합리적으로 보인다고 말했다.",
+   "points": [
+    "채권과 주식 시장 양쪽에서 이 정도 규모의 자본 형성은 본 적이 없다고 말했다. 현재 환경은 자신이 경험한 가장 흥미로운 투자 배경이라고 평가했다.",
+    "GPU와 데이터센터 등 AI 인프라 자금 조달을 위해 발행되는 투자등급 회사채에 특히 주목하고 있다고 밝혔다.",
+    "주말 내내 딜을 검토했고 실제로 상당한 규모로 참여했다고 말했다. AI 기업의 대규모 채권 발행이 진짜 투자 기회라는 확신을 보인 것이다.",
+    "10년물 국채 금리가 5%를 웃돌지만 시장의 다른 상품들에 밀려 우선순위 뒤로 밀려났다고 했다. 국채는 핵심 투자 대상이라기보다 주식의 바로미터에 가까워졌다고 평가했다.",
+    "단기 single-A 등급 회사채만 사도 연 7% 안팎의 수익률을 얻을 수 있고, 장기 국채에 따르는 듀레이션 위험도 피할 수 있다고 덧붙였다.",
+    "커리어의 상당 기간을 7% 금리 환경을 기다리며 보냈다고 말하며, 현재 채권 시장을 한 세대에 한 번 있을 투자 기회로 묘사했다.",
+    "우량 기업이 발행한 담보부 채권과 안정적인 현금흐름을 만드는 자산을 특히 선호한다고 말했다.",
+    "AI 투자 전반에 대해서는 반도체와 컴퓨팅 관련 주식의 밸류에이션도 합리적으로 보인다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "10년물 국채 금리가 5%를 웃돌지만 시장의 다른 상품들에 밀려 우선순위 뒤로 밀려났다고 했다. 국채는 핵심 투자 대상이라기보다 주식의 바로미터에 가까워졌다고 평가했다.",
+     "orig": "The 10-year Treasury is above 5%, but it's been pushed to the back of the line by other products in the market,\" he said. \"It's become more of a barometer for equities than a core investment."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "morgan-stanley-the-next-stage-of-the-market-correction",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Mike Wilson",
+   "kind": "publication",
+   "title": "시장 조정의 다음 단계",
+   "title_orig": "The Next Stage of the Market Correction",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-10-27T05:30:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "summary": "Mike Wilson은 6월부터 이어진 조정이 막바지 단계이지만 마지막 구간은 불편할 수 있다고 본다. AI 투자 회수와 자금 조달 우려, 중간선거, 유동성 긴축을 세 가지 해소 사건으로 꼽으며, 반도체지수가 11월 중순까지 10~15% 더 하락할 수 있다고 본다. 급락이 오면 위험 회피보다 매수 기회로 보겠다는 입장이다.",
+   "points": [
+    "AI에 대해 투자자들이 자본 수익률, 자본 비용, 신용시장의 자금 조달 능력을 의심하고 있다고 본다.",
+    "반도체지수가 11월 중순까지 10~15% 추가 하락할 것으로 전망한다.",
+    "금융 여건 긴축이 2018년과 비슷하며 가장 중요한 해소 사건이라고 본다.",
+    "조정이 막바지에 있으며 급락이 오면 위험 회피보다 매수 기회로 보겠다고 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "doubleline-sherman-says-show-me-the-math-on-ai",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Sherman",
+   "kind": "publication",
+   "title": "Sherman Says: AI에 대한 계산을 보여 달라",
+   "title_orig": "Sherman Says: Show Me the Math on AI",
+   "url": "https://www.youtube.com/watch?v=ONUuQavWVF0",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-10-26T22:56:57+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Sherman은 AI 설비투자 확대가 아직 수익으로 연결되지 않았고, 부채 조달 급증으로 기술 업종 스프레드가 벌어졌다고 본다. AI 트레이드가 시험대에 오르겠지만 당장 무너지지는 않는다고 본다. 시장 전반은 금리 재평가가 상당 부분 끝나 박스권이 예상되며 캐리와 우량 단기 채권이 매력적이라고 말한다.",
+   "points": [
+    "AI 설비투자 확대가 어떤 투자수익률(ROI)로 정당화되는지 제시된 바가 거의 없다.",
+    "현재 지출 규모와 순환 금융 구조에서 AI 부채 확대의 수익 계산이 아직 맞아떨어지지 않는다.",
+    "기술 업종 회사채가 발행 급증을 소화하지 못해 투자등급 스프레드가 벤치마크보다 벌어졌다.",
+    "AI 트레이드와 설비투자는 시험대에 오르겠지만 아직 무너지지는 않는다고 본다."
+   ],
+   "evidence": [
+    {
+     "ko": "현재 지출 규모와 순환 금융 구조에서 AI 부채 확대의 수익 계산이 아직 맞아떨어지지 않는다.",
+     "orig": "no, I can't pencil out the math right yet."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "chanos-jim-chanos-spacex-s-40-billion-chip-debt-raises",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": null,
+   "kind": "report",
+   "title": "Jim Chanos: SpaceX의 400억 달러 칩 부채, '상당히 중대한 5,000억 달러짜리 질문' 제기",
+   "title_orig": "Jim Chanos: SpaceX’s $40 Billion Chip Debt Raises “a Pretty Material $500B Question”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-chanos-spacex-40-billion-183136278.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-10-26T20:31:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Chanos는 SpaceX가 2027년에 구축하는 10GW 용량 중 지상 데이터센터 비중이 얼마인지 물으며 이를 약 5,000억 달러 규모의 중대한 문제라고 짚었다. 또한 SpaceX를 '세계 최대 네오클라우드'라고 불렀다. 우주 데이터센터 구상보다 지상 컴퓨팅 임대 사업이 실질이라는 시각을 드러냈다.",
+   "points": [
+    "SpaceX가 2027년에 구축하는 10GW 용량 중 지상 데이터센터가 차지하는 비율이 얼마인지 물었다. 그는 이것이 상당히 중대한 5,000억 달러짜리 질문이라고 말했다.",
+    "지난주 Chanos는 SpaceX를 '세계 최대 네오클라우드'라고 불렀다."
+   ],
+   "evidence": [
+    {
+     "ko": "지난주 Chanos는 SpaceX를 '세계 최대 네오클라우드'라고 불렀다.",
+     "orig": "That's the business behind Chanos calling SpaceX \"the largest global neocloud\" last week."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "burry-michael-burry-backs-ken-griffin-s-warning-that-g",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry, GPU 가격이 폭락할 수 있다는 Ken Griffin의 경고를 지지",
+   "title_orig": "Michael Burry backs Ken Griffin’s warning that GPU prices could crash",
+   "url": "https://cryptobriefing.com/michael-burry-ken-griffin-gpu-overcapacity",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-10-26T10:56:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "전력·공급 제약"
+   ],
+   "summary": "Burry는 GPU 가격이 공급 과잉으로 붕괴할 수 있다는 Ken Griffin의 경고에 공개적으로 동조하며, 그 위험이 누구에게나 뻔히 보인다고 말했다. 대형 하이퍼스케일러가 하드웨어 감가상각 기간을 늘리고 있어 2026~2028년 감가상각비가 약 1,760억 달러 과소계상됐다고 추정했다. 하이퍼스케일러의 AI 투자와 얽힌 순환 금융 구조에 대해서도 거듭 경고해 왔다.",
+   "points": [
+    "Burry는 2026년 10월 26일, GPU 가격 붕괴 위험이 '머리가 제대로 돌아가는 사람이라면 대부분 뻔히 알 수 있는 것'이라고 말했다.",
+    "Burry는 가장 큰 하이퍼스케일러들이 칩 자체는 기술적으로 빠르게 구식이 되는데도 하드웨어의 감가상각 기간을 늘리고 있는 것으로 보인다고 주장한다.",
+    "Burry는 과소계상된 감가상각비가 2026~2028년에 약 1,760억 달러에 이를 것으로 추정한다.",
+    "Burry는 하이퍼스케일러의 AI 투자와 연결된 잠재적 순환 금융 구조에 대해 여러 차례 경고해 왔다."
+   ],
+   "evidence": [
+    {
+     "ko": "Burry는 2026년 10월 26일, GPU 가격 붕괴 위험이 '머리가 제대로 돌아가는 사람이라면 대부분 뻔히 알 수 있는 것'이라고 말했다.",
+     "orig": "On October 26, 2026, he said the risk is “obvious to most with a working brain cell.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "blackstone-market-views-compute-scarcity-higher-rates-and-w",
+   "group": "PE·대체투자",
+   "org": "Blackstone",
+   "person": "Jon Gray",
+   "kind": "publication",
+   "title": "시장 전망: 컴퓨트 희소성, 금리 상승, 그리고 우리의 투자처",
+   "title_orig": "Market Views: Compute Scarcity, Higher Rates, and Where We’re Investing",
+   "url": "https://www.blackstone.com/insights/article/market-views-compute-scarcity-higher-rates-and-where-were-investing",
+   "outlet": "Blackstone Insights",
+   "published_kst": "2026-10-25T22:30:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": 0
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "Jon Gray는 AI 거품 우려를 반박하며, 철도·통신 거품과 달리 수요가 폭발하는데 공급이 뒤처져 AI 인프라가 희소하다고 주장한다. 에너지 가격 상승과 금리 상승으로 자본비용이 오르고 있어 성장이 빠른 섹터를 고르고 장기적·규율 있는 투자를 해야 한다고 본다. 부동산과 사모신용은 고금리 부담에도 펀더멘털이 양호하다고 평가한다.",
+   "points": [
+    "과거 철도·통신 거품은 미래 수요를 추정해 레버리지로 용량을 지은 것이지만, 현재 AI 인프라는 수요가 폭발하고 공급이 뒤처진 정반대 상황이다.",
+    "전력·터빈·칩 부족과 인허가 난관으로 공급이 수요를 따라가지 못하고 있어 이 병목에 투자한다.",
+    "AI의 자본 수요와 전쟁·인플레이션이 전 세계 자본비용을 끌어올려 자산가치와 멀티플에 영향을 주므로 성장이 빠른 섹터가 중요하다.",
+    "연초의 사모신용 우려는 현실화되지 않았고, 변동금리 대출자는 금리 상승기에 수익이 늘어 신용이 매력적인 대안으로 보인다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "bofa-bank-of-america-warns-of-2027-stock-market-risk",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "Bank of America, 소수만 예상하는 2027년 주식시장 위험을 경고",
+   "title_orig": "Bank of America warns of 2027 stock market risk few expect",
+   "url": "https://www.aol.com/articles/bank-america-warns-2027-stock-134700000.html",
+   "outlet": "AOL",
+   "published_kst": "2026-10-25T15:47:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "쏠림"
+   ],
+   "summary": "하트넷은 AI 호황이 칩·데이터센터·전력에 대한 막대한 지출과 채권시장 차입에 기대고 있는데, 투자자들이 자금 조달이 어려워질 경우를 간과한다고 경고했다. 하이퍼스케일러 채권 스프레드가 200bp를 넘으면 강제 매도와 금융 불안이 올 수 있다고 봤다. 2027년 시나리오 중 신용 경색에 따른 디플레이션형 붕괴를 가장 우려한다.",
+   "points": [
+    "하트넷은 AI 투자에 필요한 자금을 조달하기 어려워질 경우 어떤 일이 벌어질지를 투자자들이 간과하고 있다고 우려한다.",
+    "BofA 반도체 애널리스트 비벡 아리아는 주요 클라우드 기업의 지출이 2026년 8,600억 달러에서 2027년 1조 2,000억 달러로 약 40% 늘어날 수 있다고 추정한다.",
+    "하트넷은 하이퍼스케일러 채권 스프레드가 기준 수익률보다 200bp(2%포인트) 넘게 벌어지면 강제 매도와 더 넓은 금융 스트레스를 촉발할 수 있다고 경고한다.",
+    "BofA 10월 펀드매니저 설문에서 90%가 연착륙 또는 무착륙을 예상했고 경착륙을 예상한 비중은 6%에 그쳤으며, 기술주 비중 확대는 2020년 8월 이후 가장 높았다.",
+    "하트넷이 가장 우려하는 시나리오는 디플레이션형 붕괴다. 신용이 비싸지고 약한 AI 차입자들이 어려움을 겪으며, 프로젝트 지연이 칩 제조사·건설업체 등 공급업체를 타격한다.",
+    "BofA는 투자자들이 이런 하방 위험을 제대로 인식하는지 의문을 제기하며, 단서가 채권 스프레드, 설비투자 가이던스, 현금흐름, 이익 추정 수정, 시장 참여 확산 여부에서 나타날 것이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "tudor-jones-billionaire-paul-tudor-jones-warns-a-flood-of-ne",
+   "group": "투자 거장",
+   "org": "Paul Tudor Jones",
+   "person": null,
+   "kind": "report",
+   "title": "억만장자 폴 튜더 존스, 2027년 신규 주식 공급 홍수가 증시를 덮칠 수 있다고 경고",
+   "title_orig": "Billionaire Paul Tudor Jones Warns a Flood of New Shares Could Hit Stocks in 2027",
+   "url": "https://ceoworld.biz/2026/10/24/billionaire-paul-tudor-jones-warns-a-flood-of-new-shares-could-hit-stocks-in-2027",
+   "outlet": "CEOWORLD magazine",
+   "published_kst": "2026-10-25T01:28:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -2
+   },
+   "args": [
+    "자금 조달·신용"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "boldstart-what-s-in-ai-infra-vc-521",
+   "group": "벤처캐피털",
+   "org": "Ed Sim (boldstart ventures)",
+   "person": "Ed Sim",
+   "kind": "publication",
+   "title": "AI/인프라/VC에서 뜨는 것 #521",
+   "title_orig": "What’s 🔥 in AI/Infra/VC #521",
+   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-521",
+   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
+   "published_kst": "2026-10-24T21:26:29+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약"
+   ],
+   "summary": "AI가 만드는 사이버 위협이 급격히 커지고 있고, 방어도 에이전트와 컴퓨팅을 상시 돌리는 방식으로 가야 한다고 주장한다. 버블 논쟁에서는 AWS 용량이 매진됐다는 Andy Jassy의 말을 믿는다고 밝히고, 자신의 포트폴리오 기업들도 컴퓨팅 부족을 체감한다고 본다. 앞으로 컴퓨팅이 훨씬 더 필요해질 것이라는 입장이다.",
+   "points": [
+    "버블 논쟁에서 저자는 Jassy의 말을 믿으며, 포트폴리오 기업들이 컴퓨팅 확보의 어려움을 몸소 겪고 있다고 본다.",
+    "저자가 인용한 Jassy의 발언에 따르면 데이터센터·전력·메모리 부족은 2027년 이후에도 이어질 수 있다.",
+    "사이버 보안도 갈수록 컴퓨팅 규모가 승패를 가르는 영역이 되고 있다고 본다.",
+    "AI 공격에 맞서려면 방어 쪽도 컴퓨팅을 대규모로 투입해야 한다고 주장한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 1개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "citadel-billionaire-ken-griffin-says-we-may-be-in-a-bubb",
+   "group": "PE·대체투자",
+   "org": "Citadel",
+   "person": null,
+   "kind": "report",
+   "title": "억만장자 켄 그리핀, 우리가 버블 속에 있을 수 있다고 말하다. 역사가 말해주는 다음 국면은",
+   "title_orig": "Billionaire Ken Griffin Says We May Be in a Bubble. Here’s What History Says Happens Next.",
+   "url": "https://www.fool.com/investing/2026/10/24/billionaire-ken-griffin-says-we-may-be-in-a-bubble-here-s-what-history-says-happens-next",
+   "outlet": "The Motley Fool",
+   "published_kst": "2026-10-24T12:10:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "쏠림"
+   ],
+   "summary": "Ken Griffin은 Bloomberg 인터뷰에서 현재 시점에 거의 확실히 버블이 존재한다고 말했다. 동시에 경제의 급진적 변화에는 대체로 버블이 얽혀 있으며, 버블 반대편에 있는 기업들이 수십 년간 시장 주도 기업이 된다고 보았다.",
+   "points": [
+    "현재 시점에는 거의 확실히 버블이 존재한다.",
+    "경제의 모든 급진적 변화는 대체로 버블과 얽혀 있다.",
+    "버블의 반대편에 서 있는 기업들, 즉 버블 이후에 살아남은 기업들이 수십 년간 시장 주도 기업이 된다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "doubleline-fairly-choppy-markets-light-macro-heading-into-f",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Jeff Mayberry",
+   "kind": "publication",
+   "title": "등락이 큰 시장, 연준 회의를 앞둔 가벼운 거시 일정",
+   "title_orig": "Fairly Choppy Markets, Light Macro Heading Into Fed Day",
+   "url": "https://www.youtube.com/watch?v=tmqQq4iE2Z4",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-10-24T09:21:24+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "쏠림"
+   ],
+   "summary": "진행자들은 이번 주 증시가 대형주 약세와 중소형·가치주 강세로 엇갈렸고, 10년물 금리는 5% 부근에서 등락한다고 짚는다. 10월 미국 PMI는 매우 강했지만 물가 압력도 매우 강했다고 평가한다. 다음 주 연준 회의에서는 금리 인상 확률이 10~20%이며 반대표 수가 관건이라고 본다.",
+   "points": [
+    "10월 S&P 글로벌 PMI는 성장이 매우 강했지만 물가 압력도 그만큼 강했다.",
+    "다음 주 발표될 근원·헤드라인 PCE 물가 전망치가 연준에 불리한 방향으로 움직이고 있다.",
+    "10년물 금리는 5% 부근에서 박스권을 보일 것으로 본다.",
+    "시장은 다음 주 연준 회의에서 금리 인상 가능성을 10~20% 정도로 반영하고 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "doubleline-jeffrey-sherman-on-ai-debt-issuance-and-the-stre",
+   "group": "자산운용",
+   "org": "DoubleLine Capital",
+   "person": "Jeffrey Sherman",
+   "kind": "publication",
+   "title": "제프리 셔먼, AI 채권 발행과 트리플 C 등급의 압박을 말하다 | Bloomberg",
+   "title_orig": "Jeffrey Sherman on AI Debt Issuance and the Stress in Triple C | Bloomberg",
+   "url": "https://www.youtube.com/watch?v=o8HokvTKlzw",
+   "outlet": "DoubleLine (유튜브)",
+   "published_kst": "2026-10-24T01:31:44+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "하이퍼스케일러는 차입 비용이 오르기 전에 더 많이 발행할 유인이 있고, 수요도 받쳐 주어 발행이 소화되고 있다고 본다. 스프레드가 넓어진 만큼 일부 하이퍼스케일러·네오클라우드 채권을 조금씩 담기 시작했지만 큰 베팅은 아니라고 한다. CCC 등급은 약세이며 설비투자·자금 조달 의문이 이어지면 압박이 커질 것으로 보고, 아직 전이는 없다고 평가한다.",
+   "points": [
+    "하이퍼스케일러 채권은 수요가 받쳐 주어 지금까지 발행 물량이 시장에 소화되고 있다.",
+    "가격이 내려 매력이 생긴 하이퍼스케일러와 네오클라우드 채권을 소규모로 매수하기 시작했다.",
+    "CCC 등급 스프레드가 크게 넓어졌지만 낮은 등급 단일 B로는 번지지 않아 전이는 아직 없다고 본다.",
+    "설비투자와 자금 조달 필요에 대한 의문이 커지면 CCC 자산에 압박이 더 커질 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "blackrock-larry-fink-says-americans-retirement-savings-nee",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "Larry Fink, 미국인의 퇴직 저축이 10조 달러 규모 AI 인프라 수요를 뒷받침해야 한다고 말해... 자산을 지켜라",
+   "title_orig": "Larry Fink says Americans’ retirement savings need to fund $10 trillion AI infrastructure needs. Protect your wealth",
+   "url": "https://finance.yahoo.com/technology/ai/articles/larry-fink-says-americans-retirement-104500238.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-10-23T12:44:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "Larry Fink는 더 많은 미국인이 미국과 함께 성장한다는 생각을 갖게 되면 AI 인프라에 투자할 자금이 충분하고도 남을 것이라고 주장했다. 그는 향후 10년간 미국 내 데이터센터와 에너지 인프라 구축 규모를 약 10조 달러로 추산했다.",
+   "points": [
+    "더 많은 미국인이 미국과 함께 성장한다는 생각을 하도록 만들 수 있다면, 이 인프라에 투자하고도 남을 만큼 충분한 자금이 생길 것이다.",
+    "Fink는 당시 미국 전역의 데이터센터와 에너지 인프라 구축 규모가 향후 10년간 총 10조 달러에 이를 수 있다고 추산했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "damodaran-from-eyeballs-to-annual-run-rates-arr-buzzy-pric",
+   "group": "투자 거장",
+   "org": "NYU Stern",
+   "person": "Aswath Damodaran",
+   "kind": "publication",
+   "title": "관심에서 연환산 매출(ARR)까지: 화제의 가격 지표와 Anthropic 트레이드!",
+   "title_orig": "From Eyeballs to Annual Run Rates (ARR): Buzzy Pricing Metrics and the Anthropic Trade!",
+   "url": "https://aswathdamodaran.blogspot.com/2026/10/from-eyeballs-to-annual-run-rates-arr.html",
+   "outlet": "Aswath Damodaran (Musings on Markets)",
+   "published_kst": "2026-10-23T07:02:13+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "Damodaran은 이익과 현금흐름이 없는 Anthropic·OpenAI 같은 초기 기업이 ARR 같은 매출 지표로 가격이 매겨지는 이유를 설명한다. 어떤 지표를 써도 두 회사 모두 고평가일 수 있다고 보지만, 강세와 약세 논리를 모두 열어 두고 내재가치 평가는 상장 서류가 나온 뒤로 미룬다.",
+   "points": [
+    "이익이 없는 초기 기업은 매출 배수에 의존할 수밖에 없다.",
+    "ARR은 표준화되어 있지 않아 쉽게 조작될 수 있으므로 기업 간·시점 간 비교에 한계가 있다.",
+    "어느 가격 지표를 써도 두 회사가 모두 고평가일 수 있으며, 둘을 비교해 봐야 덜 고평가인 쪽을 찾을 뿐이다.",
+    "강세·약세 어느 쪽에도 서지 않고, 상장 서류가 공개된 뒤 내재가치 평가로 판단하겠다고 밝힌다."
+   ],
+   "evidence": [
+    {
+     "ko": "이익이 없는 초기 기업은 매출 배수에 의존할 수밖에 없다.",
+     "orig": "Put simply, desperation drives you up the income statement until you find a positive number."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "morgan-stanley-economic-roundtable-what-s-keeping-global-growth",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "publication",
+   "title": "경제 원탁회의: 세계 성장을 떠받치는 것은 무엇인가?",
+   "title_orig": "Economic Roundtable: What’s Keeping Global Growth Going?",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-10-23T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "모건스탠리 이코노미스트들은 AI 설비투자가 금리와 지정학 충격에도 미국·유럽·아시아의 성장을 떠받치고 있다고 본다. 다만 먼 시점에는 AI 과잉투자 사이클이 가장 큰 위험이고, 단기에는 금리 상승과 유가가 부담이라고 말한다.",
+   "points": [
+    "AI 관련 지출은 금리와 지정학에 둔감해 성장의 핵심 동력이라고 본다.",
+    "미국에서 AI 하이퍼스케일러 설비투자는 분기 성장에 큰 비중으로 기여한다.",
+    "경제 회복력이 AI 투자 사이클에 달려 있다면 장기적으로는 과잉투자가 더 큰 위험이다.",
+    "고유가와 미국 AI 투자 위축이 겹치면 아시아 성장에 큰 충격이 된다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "boe-bank-of-england-chief-sounds-alarm-over-ai-borro",
+   "group": "중앙은행·국제기구",
+   "org": "영란은행",
+   "person": null,
+   "kind": "report",
+   "title": "AI 차입 열풍이 시장 붕괴를 촉발할 수 있다며 영란은행 총재가 경고",
+   "title_orig": "Bank of England chief sounds alarm over AI borrowing binge that could trigger market crash",
+   "url": "https://www.thisismoney.co.uk/money/markets/article-16229061/Bank-England-chief-sounds-alarm-AI-borrowing-binge-trigger-market-crash.html",
+   "outlet": "This is Money",
+   "published_kst": "2026-10-22T11:00:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -2
+   },
+   "args": [
+    "자금 조달·신용"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "morgan-stanley-inside-the-biggest-bond-boom-in-years",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Anish Shah, Rehan Latif, Samer Oweida",
+   "kind": "publication",
+   "title": "올해 들어 가장 큰 채권 붐의 내막",
+   "title_orig": "Inside the Biggest Bond Boom in Years",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-10-22T05:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "모건스탠리 채권·트레이딩 책임자들은 AI 설비투자와 M&A로 투자등급 채권 발행이 사상 최대 수준이지만 수요가 충분히 받쳐 준다고 본다. 투자등급은 매력적이고 스프레드도 위험에 걸맞게 형성됐다고 보며, 부실 위험은 CCC 등급 일부에 몰려 있다고 말한다. 다만 금리·에너지·재정 불확실성이 있어 승자와 패자가 갈릴 것이라고 덧붙인다.",
+   "points": [
+    "현재 금리 수준에서 투자등급 채권은 매우 매력적인 투자처라고 본다.",
+    "신용시장의 취약함은 CCC 등급 구간에 집중되어 있고 차별화가 뚜렷하다.",
+    "AI 투자 주체들은 장기 수익에 대한 낙관 속에 금리 수준에 크게 민감하지 않게 자금을 조달하고 있다.",
+    "대규모 자금 조달이 경제에 미칠 영향은 아직 불확실해 기대와 우려가 함께 있다고 말한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  }
+ ]
+}

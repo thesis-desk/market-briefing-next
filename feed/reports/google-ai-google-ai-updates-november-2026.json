@@ -1,0 +1,277 @@
+{
+ "schema": 1,
+ "slug": "google-ai-google-ai-updates-november-2026",
+ "type": "article",
+ "title": "Google AI 블로그 : Gemini 4 세 모델을 내놓고 검색·기기·TPU 발표를 한 달에 묶었다",
+ "summary": "11월 정리 글의 핵심은 Gemini 4 Neon·Carbon·Hydrogen 세 모델입니다. Hydrogen은 Search와 무료 Tasks에, Neon은 Workspace에 바로 들어갔고, 같은 달 Pixel·CarPlay·스마트 안경의 Gemini 기능과 8세대 TPU 2종도 함께 발표됐습니다(기기·TPU가 Gemini 4와 연결된다는 내용은 글에 없음). 그러나 사용량·매출·가격표·벤치마크 수치가 없습니다. 배포 속도는 확인되지만 수익화를 판단할 근거로는 약한 자료입니다.",
+ "companies": [
+  {
+   "name": "Google",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-04T08:17:09+09:00",
+ "revised_kst": "2026-12-04T08:17:09+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google AI 블로그 — The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+   "date": "2026-12-04",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 기준(게시 시각 2026-12-03 17:00 UTC). 그림 6개 속 글자와 수치는 확인하지 못함(캡션만 확인). 각 항목이 링크하는 개별 발표문은 읽지 않았음"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "11월 발표의 중심은 Gemini 4 시리즈 확장(Neon·Carbon·Hydrogen)입니다. 생성 쪽에는 Genie 4와 Gemini Omni 1.2 Flash가 더해졌습니다. Search·Workspace·Pixel 10·Apple CarPlay·새 스마트 안경에서는 Gemini 기능이 넓어졌습니다(기기·차량 쪽에 Gemini 4가 쓰였는지는 밝히지 않음). 8세대 TPU 라인업 확장과 AlphaGenome 2는 인프라와 과학 쪽 성과로 묶였습니다.",
+     "src": 1,
+     "loc": "도입 요약 단락"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Google (News from Google Team)",
+     "text": "이번 달의 헤드라인은 확장되는 Gemini 4 시리즈다. Gemini 4 Neon, Carbon, Hydrogen을 내놓았다.",
+     "orig": "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen.",
+     "src": 1,
+     "loc": "도입 요약 단락"
+    },
+    {
+     "kind": "explain",
+     "text": "읽은 범위는 블로그 본문 전체입니다. 본문 사이에 들어간 그림 6개의 내용은 확인하지 못했습니다. 이 글은 한 달 치 발표를 모은 회사의 자체 정리이며, 항목마다 따로 연결된 개별 발표문은 읽지 않았습니다. 그래서 아래 수치는 모두 이 정리 글에 적힌 것만 옮겼습니다."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "Gemini 4는 '최고 성능·빠른 프런티어·고속 효율' 세 갈래로 짜였다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "Gemini 4 세 모델의 포지셔닝과 배포 경로",
+     "head": [
+      "모델",
+      "회사가 밝힌 역할",
+      "원문 수치·기능",
+      "배포 경로"
+     ],
+     "rows": [
+      [
+       "Gemini 4 Carbon",
+       "가장 강력한 모델. 어려운 장기(long-horizon) 프로젝트와 딥 리서치용",
+       "Google Antigravity의 /swarm 프리뷰(프롬프트 하나로 협업 에이전트 팀을 조율)와 함께 공개",
+       "개발자·기업·과학자·소비자 모두. 개발은 Google AI Studio·Android Studio"
+      ],
+      [
+       "Gemini 4 Neon",
+       "'최신 모델'. 프런티어급 지능에 빠른 엔드투엔드 작업 완수를 결합",
+       "컨텍스트 100만 토큰. 스프레드시트·PDF·고해상도 이미지 처리",
+       "Google AI Studio의 Gemini API, Gemini for Google Workspace, Gemini 앱·Antigravity(Google AI Pro·Ultra 구독자)"
+      ],
+      [
+       "Gemini 4 Hydrogen",
+       "일상 코딩·에이전트 작업용 속도·효율 모델. 동급 모델보다 많은 개발자·기업 작업에서 앞선다고 주장",
+       "설정 가능한 사고 수준 4단계. 단독으로 쓰거나 Carbon 같은 프런티어 모델과 병행",
+       "Google Search(전 세계), Gemini의 Tasks 등 소비자 제품"
+      ]
+     ],
+     "src": 1,
+     "loc": "Gemini 4 Neon·Carbon·Hydrogen 단락"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Neon은 '더 느린 시스템을 기다리지 않고' 코딩·딥 리서치·과학 작업을 처리한다고 소개됐습니다. 정밀도는 'unmatched'라고 표현했지만 비교 수치는 없습니다.",
+      "Hydrogen은 속도와 지능 모두에서 '상당한 도약'을 했고 동급 모델을 앞선다고 했지만, 비교 대상과 벤치마크는 본문에 없습니다.",
+      "Carbon은 다섯 빌더의 활용 사례를 따로 소개한다고만 적었고, 본문에 그 사례는 실리지 않았습니다."
+     ],
+     "src": 1,
+     "loc": "Gemini 4 Neon·Carbon·Hydrogen 단락"
+    },
+    {
+     "kind": "view",
+     "text": "세 모델의 위계는 Carbon이 '가장 강력하다'는 것만 명시됐습니다. Neon과 Hydrogen의 상대적 위치(가격·지연·성능)는 글에 없습니다. 배포 경로에는 차이가 있습니다. Neon은 API·Workspace와 유료 구독(Pro·Ultra)에, Hydrogen은 무료 대량 트래픽(Search·무료 Tasks)에 붙었습니다. Carbon은 소비자에게도 열렸다고만 했고 어느 제품으로인지는 밝히지 않았습니다. 서빙 단가가 낮은 모델로 무료 면을 덮고 상위 모델로 구독과 API를 채우는 배치일 가능성이 있습니다(확신 중간. 가격 정보 없이 배포 위치만으로 추론한 것입니다)."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "생성 모델은 실시간 월드와 더 긴 영상으로 넓어졌다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Genie 4(실시간 월드 생성): 자격을 갖춘 Google AI Ultra 구독자에게 업데이트된 Project Genie로 공개됐습니다. 자연어로 날씨 변경·캐릭터 추가가 가능하고, 적응형 네이티브 오디오, Project Genie 에이전트, 커뮤니티 갤러리를 지원합니다.",
+      "Genie 4는 Gemini API와 Google AI Studio에서 개발자에게도 열렸습니다. 텍스트나 참조 이미지로 720p, 초당 24프레임의 연속 월드를 생성합니다.",
+      "Gemini Omni 1.2 Flash: Gemini API와 Gemini for Google Workspace에서 정식 출시(GA)됐습니다. 네이티브 15초 영상 생성, 시각적 일관성 강화, 멀티턴 대화형 편집을 지원하며, 비용은 30% 낮아졌다고 밝혔습니다(비교 기준은 명시되지 않음).",
+      "Google 계정이나 Workspace 구독이 있으면 Google Vids에서 Omni 1.2 Flash로 15초 영상을 매달 최대 3개까지 무료로 만들 수 있습니다."
+     ],
+     "src": 1,
+     "loc": "Genie 4·Gemini Omni 1.2 Flash 단락"
+    },
+    {
+     "kind": "view",
+     "text": "영상 생성 쪽에서 이 글이 준 유일한 경제성 수치는 '30% 저렴'입니다. 무엇과 비교한 값인지(직전 Omni 버전인지, 초당 단가인지 건당 단가인지)는 빠져 있습니다. 무료 할당을 월 3개로 묶은 것은 유입용 맛보기로 보이며, 수익은 API와 Workspace 사용량에서 내겠다는 구조입니다. Genie 4는 아직 Ultra 구독자 일부와 개발자에게만 열린 단계라 매출 기여를 말할 근거가 없습니다(확신 낮음)."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "Gemini 기능이 검색·지도·안드로이드·차량·안경으로 한꺼번에 넓어졌다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Search: Gemini 4 Hydrogen이 전 세계에 적용됐으며, 회사는 이를 'Google 검색 사상 최대의 모델 업그레이드'라고 불렀습니다. 의도 파악(오타 포함)과 쿼리 팬아웃을 개선해 차트·표와 더 넓은 범위의 직접 링크를 담은 시각적 응답을 낸다고 했습니다.",
+      "Tasks in Gemini: Hydrogen 기반으로 미국·일본·한국·캐나다·호주·인도 6개국에 무료로 출시 중입니다. 미국에서는 Gemini가 사용자 대신 전화를 걸고 결제하는 기능이 추가됐습니다.",
+      "미국에서는 Google Wallet을 Gemini에 연결해 지출·예산 분석을 받을 수 있습니다. Android·iOS의 Gemini 앱에는 지역 음성 66종이 새로 추가됩니다.",
+      "Ask Maps: 로드트립 일정 설계, 지역 예약, 저장 목록에서 바로 예약 가능한 장소 검색 기능이 생겼고, 유럽 30여 개국으로 확대됩니다. AI 쇼핑 도구로 가격 하락 추적과 최저가 탐색을 함께 소개했습니다.",
+      "Pixel 10: November Pixel Drop으로 Gemini Intelligence가 들어갔습니다. 음성을 다듬은 메시지로 바꾸는 Rambler, 선제적 제안, 음식 주문·차량 호출 같은 다단계 작업 지원, 맞춤 위젯, Google Messages의 HiLight 알림, 새 Pixel Tag가 포함됩니다. 모토로라의 새 motorola signature 27 등 더 많은 안드로이드 기기로 확대 중입니다.",
+      "Apple CarPlay: Gemini Live를 쓸 수 있게 됐습니다. 음성으로 이메일 확인, 일정 검토, 발표 연습, 아이디어 브레인스토밍이 가능합니다."
+     ],
+     "src": 1,
+     "loc": "Search·Tasks·Ask Maps·Pixel Drop·CarPlay 단락"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "스마트 안경: Gentle Monster·Warby Parker와 함께 디자인하고 Samsung이 엔지니어링한 경량 컬렉션입니다. 사전 주문을 받고 있으며 12월 10일 출시됩니다.",
+      "사양은 12MP 카메라, 최대 9시간 배터리입니다. 실시간 번역, 길 안내, 이동 중 시각 지원을 제공합니다.",
+      "프라이버시 장치로 바깥을 향한 LED 표시등, 자동 얼굴 가림(face redaction), 물리 전원 스위치를 갖췄습니다."
+     ],
+     "src": 1,
+     "loc": "intelligent eyewear 단락"
+    },
+    {
+     "kind": "view",
+     "text": "이번 달 발표에서 경쟁사가 따라 하기 어려운 부분은 모델보다 배치 범위로 보입니다. 새 모델 Hydrogen은 한 달 안에 전 세계 검색과 6개국 무료 에이전트(Tasks)에 올라갔습니다. 같은 달 유럽 30여 개국 지도, 자사 휴대폰, 경쟁사 차량 플랫폼, 신규 웨어러블로도 AI 기능이 넓어졌습니다. 다만 지도·Pixel·CarPlay·안경에 Gemini 4가 쓰였는지는 글에 없어서, '같은 모델 세대의 동시 배치'로 볼 근거는 Search와 Tasks까지입니다. 미국에서 대신 결제하는 기능과 Wallet 연동은 에이전트가 거래 흐름에 들어가는 첫 단계로 읽힙니다. 장기적으로 검색 광고 밖에서 수수료형 수익이 생길 가능성은 열렸지만, 이 글에는 그 수익 모델이 전혀 나오지 않습니다(확신 낮음)."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "에이전트 작업을 내놓으면서 그것을 받칠 TPU 라인업도 채웠다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "8세대 TPU 포트폴리오에 TPU 8tx(하드웨어 수준 기밀 추론)와 TPU 8i Max(대규모 컨텍스트 윈도우)가 추가됐습니다. 기존의 TPU 8t(대규모 학습), TPU 8i(실시간 추론)와 합쳐 '한 해에 TPU 시스템 4종'이라고 밝혔습니다.",
+      "이 라인업은 에이전트 작업의 모든 단계를 위한 특화 인프라로 소개됐고, PyTorch와 오픈소스 생태계 지원을 넓혔다고 했습니다. 성능·전력·가격·출시 시점 수치는 본문에 없습니다.",
+      "Stitch Loop(Google Labs 실험): 코드베이스와 실시간 지표에 직접 연결되는 상시 가동 제품 에이전트입니다. 버그 탐지, 보안 수정 제시, 성능 개선, 검토용 풀 리퀘스트 생성을 24시간 수행합니다.",
+      "AlphaGenome 2: DNA 서열과 그 변이가 특정 인간 세포 유형에 미치는 영향을 예측해 질병의 세포 수준 원인을 찾는 데 쓰는 모델입니다. 인간 유전체 30억 염기쌍을 배경 수치로 들었습니다."
+     ],
+     "src": 1,
+     "loc": "Stitch Loop·TPU·AlphaGenome 단락"
+    },
+    {
+     "kind": "view",
+     "text": "TPU 신제품 두 종의 용도는 이번 달 모델 발표와 맞물려 보입니다. 8i Max(긴 컨텍스트)는 Neon의 100만 토큰과, 8tx(기밀 추론)는 기업 대상 Carbon·Workspace 판매와 연결될 수 있습니다. 다만 글은 이 연결을 직접 말하지 않습니다. PyTorch 지원 확대를 명시한 것은 TPU를 Google 자체 모델 전용이 아니라 외부 고객 워크로드로 넓히려는 신호로 읽힙니다. 성능·단가 수치가 전혀 없어 GPU 대비 경쟁력이나 외부 판매 규모는 이 글로 판단할 수 없습니다(확신 낮음)."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "글쓴이의 근거는 어디서 왔나",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "explain",
+     "items": [
+      "검증 가능한 근거: 출시 여부와 경로(API·앱·국가), 무료 할당(Vids 월 3개), 기술 사양(100만 토큰, 720p·24fps, 15초 영상, 12MP·9시간, 사고 수준 4단계), 일정(안경 12월 10일 출시). 이 항목들은 제품을 직접 써 보면 확인할 수 있습니다.",
+      "회사만 가진 근거(본문에서는 검증 불가): 'unmatched precision', '동급 모델 능가', '30% 낮은 비용', '검색 사상 최대 모델 업그레이드' 같은 비교 주장. 비교 대상·벤치마크·측정 방법이 제시되지 않았습니다.",
+      "전혀 없는 근거: 사용자 수, 쿼리 수, 토큰 처리량, 매출, API 가격표, TPU 성능·전력 수치. 이 글은 투자 판단에 필요한 정량 지표를 하나도 담지 않은 제품 홍보 요약입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "누가 언급됐나",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Samsung: 스마트 안경의 엔지니어링 담당.",
+      "Gentle Monster·Warby Parker: 스마트 안경 공동 디자인.",
+      "Apple: CarPlay에 Gemini Live 탑재.",
+      "Motorola: Gemini Intelligence가 확대 적용되는 기기 제조사(motorola signature 27).",
+      "경쟁 모델사·칩 회사는 이름이 나오지 않으며, 'other models in its class'라는 표현만 있습니다."
+     ],
+     "src": 1,
+     "loc": "eyewear·Pixel Drop·CarPlay·Hydrogen 단락"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "말하는 자리: 회사가 자사 제품을 알리는 월간 정리 글입니다. 좋은 소식을 고른 글이라 출시 지연·사용량 부진 같은 반대 정보는 들어 있지 않습니다. 지역·대상 제한(미국 한정 기능, 일부 Ultra 구독자 대상)은 적혀 있지만, 장점 소개 속에 섞여 있어 제약으로 읽히지 않습니다.",
+      "무료 확대의 비용이 빠졌습니다. Search 전 세계 적용, 6개국 무료 Tasks, Vids 무료 할당은 모두 추론 비용을 늘립니다. 그런데 Hydrogen의 단가 효율이나 TPU 원가 이점이 수치로 제시되지 않아, 이 확대가 마진에 주는 영향을 글로는 알 수 없습니다.",
+      "'더 풍부하고 시각적인 검색 응답'과 '더 넓은 범위의 직접 링크'가 광고 노출·클릭에 어떤 영향을 주는지는 언급이 없습니다. 검색 수익화에 대한 시장의 핵심 질문에 이 글은 답하지 않습니다.",
+      "세 모델의 이름 체계와 역할 구분(Neon과 Hydrogen의 경계)이 글만으로는 모호합니다. 기업 고객이 어느 모델을 언제 써야 하는지는 가격표가 나와야 판단할 수 있습니다.",
+      "TPU '한 해 4종'은 출시 속도를 보여 주지만, 실제 가용 시점과 Cloud 고객 공급 여부는 적혀 있지 않습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "투자자 관점의 정리",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "확인된 것: Google은 새 모델 Hydrogen을 발표한 달에 바로 전 세계 Search와 6개국 무료 Tasks에 붙였습니다. 같은 달 휴대폰·차량·안경의 Gemini 기능과 TPU 신제품도 함께 내놓았습니다. 모델 성능 순위보다 이 배포 속도와 범위가 Google의 구조적 강점이라는 전제는 이번 글로 강화됩니다. 다만 기기·TPU가 Gemini 4와 직접 연결된다는 내용은 글에 없습니다(확신 중간).",
+      "새로 나온 것: 미국에서 Gemini가 대신 통화·결제하는 기능, Wallet 연동, Ask Maps의 예약 기능. 에이전트가 거래 단계까지 들어간 것은 검색 광고 외 수익원의 씨앗일 수 있지만, 수수료 구조나 파트너가 공개되지 않아 실적 추정에 넣을 단계는 아닙니다(확신 낮음).",
+      "답하지 않은 것: 무료 확대에 드는 추론 비용과 TPU 원가 효과, 새 검색 응답 형식의 광고 단가 영향, API 가격과 사용량. 밸류에이션의 핵심 전제인 검색 마진과 Cloud 성장에 대해 이 글은 정보를 더하지 않습니다.",
+      "다음에 확인할 것: 분기 실적에서 Search 매출 성장과 유료 클릭 추이, Cloud 매출·백로그 중 TPU 기반 외부 고객 비중, 그리고 Gemini 4 API 가격 대비 이전 세대 가격. 이 셋이 나오면 이번 배포 확대가 마진을 깎는지 넓히는지 판단이 바뀝니다."
+     ]
+    },
+    {
+     "kind": "view",
+     "items": [
+      "Google: 약한 호재. 근거는 새 모델을 Search·Tasks에 곧바로 붙이고 기기·칩 발표를 같은 달에 묶어 내는 배포 능력입니다. 사용량·가격·마진 수치가 없어 강도는 낮습니다. 검색 응답 변화가 유료 클릭을 줄이는 신호가 나오면 중립 이하로 바뀝니다. 확신 낮음~중간. 주가·배수 자료는 원문에 없어 이미 반영된 정도는 판단하지 않습니다.",
+      "Samsung: 약한 호재(스마트 안경 엔지니어링 수주). 출하 규모가 공개되지 않아 실적 영향은 미미할 가능성이 큽니다. 12월 10일 출시 이후 판매 반응이 확인되면 재판정합니다. 확신 낮음.",
+      "Warby Parker: 약한 호재 또는 중립. 공동 디자인 파트너로 이름이 나왔지만 수익 배분이나 판매 채널 역할은 원문에 없습니다. 확신 낮음.",
+      "Apple·Motorola: 중립. Apple은 CarPlay 탑재, Motorola는 Gemini Intelligence 기기 확대에서 유통 접점으로 언급됐을 뿐 손익 영향의 근거가 없습니다.",
+      "경쟁 모델사·GPU 공급사 등 그 밖의 종목: 원문에 근거가 없어 판정하지 않습니다. TPU 라인업 확대를 GPU 수요 악재로 연결하려면 TPU 외부 판매 규모 자료가 필요한데, 이 글에는 없습니다."
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-04T08:15:24+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-04T08:17:09+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토는 Gemini 4가 기기·차량·안경·TPU까지 들어갔다는 과장을 고쳤습니다. Gemini 4가 바로 붙은 곳은 Search·Tasks(Hydrogen)와 Workspace(Neon)로 좁혔고, 같은 달의 기기·TPU 발표는 따로 적었습니다. 이번 확인에서 제목·요약·주장 한 줄·배포 해석·투자자 정리의 수정 문장을 원문과 대조했고, 새 오류나 남은 반복은 없었습니다.",
+  "history": []
+ }
+}

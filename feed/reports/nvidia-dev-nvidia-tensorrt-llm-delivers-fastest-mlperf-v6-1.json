@@ -1,0 +1,354 @@
+{
+ "schema": 1,
+ "slug": "nvidia-dev-nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1",
+ "type": "article",
+ "title": "NVIDIA Technical Blog : TensorRT LLM을 쓴 Vera Rubin이 세 가지 GPU 규모에서 모두 GRPO 학습 최단 시간을 기록했다",
+ "summary": "Nebius의 GPU 64개 구성은 NVIDIA의 56개 구성보다 목표 정확도에 도달하는 시간이 12.8% 짧았지만, GPU 수와 학습 시간을 곱한 값은 0.37% 차이에 그쳤다. 이번 결과는 NVIDIA의 RL 소프트웨어 경쟁력을 뒷받침하며, 학습 속도 향상이 GPU 판매량 증가로 이어지려면 고객의 학습량도 늘어야 한다.",
+ "companies": [
+  {
+   "name": "NVIDIA",
+   "ticker": null
+  }
+ ],
+ "event": "MLPerf Training v6.1",
+ "prev_slug": null,
+ "published_kst": "2026-12-15T02:17:52+09:00",
+ "revised_kst": "2026-12-15T02:17:52+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "NVIDIA Technical Blog — NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+   "date": "2026-12-15",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문과 그림·표 7개의 캡션을 읽었다. 이미지 내부의 글자와 수치, MLCommons 제출 자료 원본은 별도로 확인하지 않았다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "MLPerf Training v6.1의 Qwen3.5 397B GRPO에서 훈련기의 스텝 시간에 맞춰 TensorRT LLM의 롤아웃 구성을 달리한 Vera Rubin 제출 결과가 GPU 56개·64개·1,024개 규모에서 각각 가장 빨랐다.",
+     "src": 1,
+     "loc": "도입부 / MLPerf Training v6.1 results"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "목표 정확도까지 GPU 56개로 28.47분, 64개로 24.82분이 걸렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "MLCommons가 이번 버전에 추가한 Qwen3.5 397B GRPO는 에이전트 AI의 대규모 강화학습 성능을 측정한다. 약 10번의 학습 스텝에 걸쳐 목표 정확도에 도달하는 시간을 재며 검증 시간은 제외한다.",
+     "src": 1,
+     "loc": "MLPerf Training v6.1 results"
+    },
+    {
+     "kind": "fact_table",
+     "title": "Vera Rubin과 TensorRT LLM을 사용한 제출 결과",
+     "head": [
+      "GPU 수",
+      "제출 주체",
+      "학습 시간",
+      "비교 결과"
+     ],
+     "rows": [
+      [
+       "56개",
+       "NVIDIA",
+       "28.47분",
+       "같은 수의 GPU를 사용한 그림 1의 GB300·GB200 제출 결과보다 빨랐다."
+      ],
+      [
+       "64개",
+       "Nebius",
+       "24.82분",
+       "NeMo RL과 TensorRT LLM을 함께 사용한 사례다."
+      ],
+      [
+       "1,024개",
+       "본문에 명시하지 않았다.",
+       "본문에 명시하지 않았다.",
+       "Vera Rubin의 롤아웃 엔진별 비교에서 TensorRT LLM이 가장 빨랐다."
+      ]
+     ],
+     "note": "그림 2는 Vera Rubin 제출 결과를 GPU 수별로 나누고 각 롤아웃 엔진의 가장 빠른 기록을 비교했다.",
+     "src": 1,
+     "loc": "MLPerf Training v6.1 results / Figure 1–2"
+    },
+    {
+     "kind": "calc",
+     "text": "목표 정확도에 도달할 때까지 제출 GPU 수에 측정 시간을 곱하면 NVIDIA의 56개 구성은 1,594.32 GPU·분, Nebius의 64개 구성은 1,588.48 GPU·분이다. 64개 구성의 GPU·분이 약 0.37% 적다.",
+     "inputs": [
+      {
+       "name": "NVIDIA GPU 수",
+       "value": "56"
+      },
+      {
+       "name": "NVIDIA 학습 시간(분)",
+       "value": "28.47"
+      },
+      {
+       "name": "Nebius GPU 수",
+       "value": "64"
+      },
+      {
+       "name": "Nebius 학습 시간(분)",
+       "value": "24.82"
+      }
+     ],
+     "formula": "((64 × 24.82) / (56 × 28.47) − 1) × 100 ≈ −0.37%"
+    },
+    {
+     "kind": "view",
+     "text": "두 제출 결과에서 **완료 시간은 12.8% 차이가 나지만 GPU·분은 사실상 같다.** GPU당 시간 비용이 같다면 64개 구성의 경제적 가치는 한 번의 학습 비용을 낮추는 것보다 다음 실험을 일찍 시작하는 데 있다. 제출 주체와 구성이 달라 GPU 8개를 추가한 효과만 분리한 비교로 해석할 수는 없다. 두 기록의 산술적 비교에는 확신이 높고 실제 비용에 대한 해석에는 확신이 낮다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "훈련기는 512번째 궤적이 도착해야 다음 스텝을 시작한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "NeMo Gym은 소프트웨어 엔지니어링 문제마다 에이전트를 실행한다. 에이전트가 모델을 호출하고 샌드박스에서 도구를 사용해 문제를 푸는 한 번의 시도가 롤아웃이다. NeMo Gym이 결과를 채점하면 훈련기는 완료된 궤적을 리플레이 버퍼에서 가져온다. 롤아웃 생성과 학습은 병행하며 매 스텝이 끝날 때 추론 엔진의 가중치를 갱신한다.",
+     "src": 1,
+     "loc": "Decode latency dominates rollout in the training step"
+    },
+    {
+     "kind": "fact",
+     "text": "GPU 64개 구성에서 롤아웃 한 건에 약 140초가 걸렸다. decode만으로 전체 시간의 절반 이상을 차지했고 도구 실행은 약 5%였다. 그림 3은 학습용 롤아웃 7,000건의 시간 구성 평균과 중앙값에 해당하는 롤아웃의 진행 과정을 제시한다.",
+     "src": 1,
+     "loc": "Decode latency dominates rollout in the training step / Figure 3"
+    },
+    {
+     "kind": "fact",
+     "text": "글로벌 배치는 스텝당 궤적 512개다. 모두 모여야 학습을 시작하므로 생성이 느리면 훈련기가 기다리고, 지나치게 빨라도 생성 결과가 대기한다.\n\n동시 실행 건수를 늘리면 각 롤아웃에 허용할 수 있는 시간이 길어진다. 이번 구성에서는 롤아웃이 훈련기보다 최대 4스텝 앞서갈 수 있어 실행 중이거나 대기 중인 궤적의 이론상 상한은 2,560개다. 상한을 높이려면 배치를 키우거나 최신 모델 가중치와 더 큰 시차를 허용해야 한다.",
+     "src": 1,
+     "loc": "RL rollout vs. online serving / Step 1: Derive the latency budget from the trainer"
+    },
+    {
+     "kind": "quote",
+     "speaker": "NVIDIA 기술 블로그 공동 저자진",
+     "text": "우리의 목표는 훈련기를 계속 가동하는 데 필요한 최소한의 GPU를 사용하면서, 훈련기의 스텝 시간이 정하는 지연 한도 안에 롤아웃을 끝낼 수 있는 가장 높은 처리량으로 각 GPU를 가동하는 것이었다.",
+     "src": 1,
+     "loc": "RL rollout vs. online serving"
+    },
+    {
+     "kind": "view",
+     "text": "이 벤치마크에서 추론 성능 개선의 가치는 훈련기의 대기 시간을 얼마나 없애는지에 달려 있다. 평균 decode 속도가 빨라져도 마지막 몇 개의 궤적이 늦게 도착하면 학습 시간 단축 폭은 작아진다. 반대로 이미 512개를 제때 공급하는 구성에서는 추론 성능 개선분을 롤아웃용 GPU를 줄이는 데 쓸 수 있다. 같은 배치와 가중치 시차 제한을 유지하는 조건에서 확신이 높다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "GPU 56개·64개에서는 prefill과 decode를 나누고 1,024개에서는 합쳤다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "먼저 훈련기의 스텝 시간과 단일 롤아웃의 지연 시간을 측정한다. 이어 동시 실행 건수를 고려해 훈련기가 기다리지 않아도 되는 롤아웃 시간의 상한을 구한다. 롤아웃용 GPU를 늘리면 지연 시간은 짧아지지만 GPU당 처리량은 낮아진다. 각 배치 방식이 허용 시간을 충족하는 지점에서 GPU당 처리량을 비교한다.",
+     "src": 1,
+     "loc": "Step 1: Derive the latency budget from the trainer / Step 2: Plot curves for candidate deployments"
+    },
+    {
+     "kind": "fact_table",
+     "head": [
+      "전체 GPU 수",
+      "롤아웃 구성",
+      "유리한 조건"
+     ],
+     "rows": [
+      [
+       "56개·64개",
+       "prefill과 decode 서버를 분리하고 data-parallel attention과 expert parallelism을 결합한 DEP를 사용한다.",
+       "허용 시간이 넉넉해 GPU 한 개가 많은 요청을 동시에 decode할 때 처리량이 높다."
+      ],
+      [
+       "1,024개",
+       "같은 복제본에서 prefill과 decode를 처리하고 tensor-parallel attention과 expert parallelism을 결합한 TEP를 사용한다.",
+       "허용 시간이 짧을 때 지연 시간을 낮출 수 있으나 훨씬 많은 GPU가 필요하다."
+      ]
+     ],
+     "src": 1,
+     "loc": "Step 2: Plot curves for candidate deployments"
+    },
+    {
+     "kind": "fact",
+     "text": "분리 구성의 prefill 서버에는 모델 가중치와 진행 중인 세션의 KV cache가 함께 들어가야 한다. 이를 충족하는 최소 규모는 GPU 4개였다. 같은 GPU 8개를 서버 한 대에 넣었을 때와 비교해 4개씩 두 대로 나누면 대기 시간이 줄고 prefill이 빨라져 문맥 처리 시간이 35% 짧아졌다.\n\n이 구성에서는 개별 요청의 prefill을 GPU 한 개가 담당해 서버를 키우면 통신 부담이 늘었다. 대기열을 짧게 유지하기 위해 prefill과 decode 양쪽의 이용률을 각각 70% 미만으로 유지하고, GPU를 한 개 더 배치할 때마다 롤아웃 시간을 더 많이 줄이는 쪽을 선택했다.",
+     "src": 1,
+     "loc": "Step 3: Size the prefill servers and balance the load"
+    },
+    {
+     "kind": "view",
+     "text": "같은 GPU 8개로 문맥 처리 시간을 35% 줄인 실험은 이번 글에서 소프트웨어와 배치 설계의 가치를 가장 잘 보여 준다. 서버당 GPU를 늘려도 개별 요청의 처리 속도가 개선되지 않는 조건에서는 서버를 나눠 대기열을 줄이는 편이 유리하다. 이 결론은 해당 prefill 구성에 한해 확신이 높다. 단일 요청을 여러 GPU로 효율적으로 처리하거나 KV cache가 더 커져 GPU 4개에 들어가지 않으면 최적 구성이 달라진다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "가중치 갱신은 21초에서 2.5초로 줄었고 대규모 구성에서는 호스트 부담을 낮췄다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "최적화별 적용 범위와 측정 결과",
+     "head": [
+      "적용 대상",
+      "변경 내용",
+      "측정 결과"
+     ],
+     "rows": [
+      [
+       "Attention data parallelism",
+       "PyExecutor의 스케줄링 동기화 작업을 두 번으로 통합하고 응답을 구성하는 빈도를 낮췄다.",
+       "반복당 처리 속도가 약 16% 빨라졌다."
+      ],
+      [
+       "통합형 TEP",
+       "piecewise CUDA graphs로 모델을 실행했다.",
+       "GPU 64개를 쓰는 통합형 실험에서 전체 실행 시간이 약 24% 줄었다."
+      ],
+      [
+       "통합형 TEP",
+       "Ray에서 multi-node all-reduce를 활성화했다.",
+       "통합형 롤아웃 시간이 약 11% 줄었다."
+      ],
+      [
+       "Gated DeltaNet",
+       "여러 연산을 합치고 혼합 배치의 decode 토큰에 전용 처리 경로를 마련했다.",
+       "prefill과 decode가 섞인 반복의 호스트 시간 중앙값이 약 16~19% 줄었다."
+      ],
+      [
+       "NeMo RL과 TensorRT LLM의 가중치 갱신",
+       "nccl_reshard로 각 expert를 담당 GPU에 직접 보내고 로딩과 설정을 최적화했다.",
+       "소규모 구성에서 갱신 시간이 약 21초에서 2.5초로 약 88% 줄었다."
+      ]
+     ],
+     "note": "각 행은 측정 대상과 실행 조건이 다르다. 24% 단축을 측정한 GPU 64개 통합형 실험과 최종 64개 분리형 구성은 서로 다르다.",
+     "src": 1,
+     "loc": "Optimizations / Reducing host synchronization in attention data parallelism / Reducing host overhead in the TEP path / Faster GDN decode and prefill / Shard-to-shard weight refit in NeMo RL"
+    },
+    {
+     "kind": "fact",
+     "text": "대규모 TEP에서는 GPU 한 개가 소수의 요청만 decode해 스텝이 짧고 호스트 오버헤드가 실행 시간에 직접 영향을 준다. Qwen3.5-397B 레이어의 4분의 3을 차지하는 Gated DeltaNet도 작은 연산이 많아 GPU 연산보다 호스트의 작업 실행 부담에 더 크게 제약받는다.\n\n모든 규모에서 롤아웃 엔진은 매 학습 스텝이 끝날 때 생성을 잠시 멈추고 새 가중치를 읽는다. 최적화한 구성에서 가중치 갱신은 학습 스텝 시간의 약 4%를 차지한다.",
+     "src": 1,
+     "loc": "Reducing host overhead in the TEP path / Faster GDN decode and prefill / Shard-to-shard weight refit in NeMo RL"
+    },
+    {
+     "kind": "view",
+     "text": "가중치 갱신의 88% 단축은 이미 상당 부분 실현된 개선이다. 현재 스텝 시간에서 차지하는 비중이 약 4%이므로 같은 구성에서 이 경로를 더 최적화해 얻을 수 있는 직접적인 시간 절감 폭도 그 안에 머문다. 다음 성능 개선의 여지는 시간 비중이 큰 decode와 짧은 반복마다 발생하는 호스트 작업 쪽이 더 크다고 본다. 확신은 중간이다. 다른 모델에서 레이어 구성이나 가중치 갱신 빈도가 달라지면 우선순위도 바뀐다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "학습 순위는 MLCommons 제출 결과에서, 병목과 개선 폭은 NVIDIA 자체 실험에서 나왔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "성능 비교에 사용한 자료는 2026년 11월 23일 조회한 MLPerf Training v6.1 Closed 부문 결과다. 그림 1은 GPU 56개로 규모를 맞췄고 그림 2는 Vera Rubin에서 엔진별 최고 기록을 골랐다.",
+      "최종 구성과 재현 절차는 MLPerf 제출 저장소에 있으며 GPU 56개·64개·1,024개에 해당하는 제출 번호는 각각 6.1-0119·6.1-0121·6.1-0117이다.",
+      "세 구성 모두 TensorRT LLM의 feat/rl_rc 브랜치에서 커밋 6c6303b를 사용했다. NeMo RL은 26.09-beta 브랜치에서 56개 구성에 4c823cd를, 64개와 1,024개 구성에 34116c2를 사용했다."
+     ],
+     "src": 1,
+     "loc": "Figure 1–2 / Deriving the recipe from a latency budget / How to reproduce / Resources"
+    },
+    {
+     "kind": "fact",
+     "text": "롤아웃 시간의 구성, 서버 배치별 차이, 개별 최적화의 개선 폭은 NVIDIA 개발진이 수행한 실험에서 나왔다. 저자들은 TensorRT LLM의 추론 성능 개선과 RL 프레임워크 통합, NeMo RL 개발에 참여하고 있다.",
+     "src": 1,
+     "loc": "Figure 3–5 / Optimizations / About the Authors"
+    },
+    {
+     "kind": "view",
+     "text": "성능 순위를 재검토할 때는 그림 2의 비교 대상과 재현용 제출 번호를 구분해야 한다. 재현용 64개 구성인 6.1-0121은 그림 2의 출처 목록에 들어 있지 않다. 따라서 이 구성의 설정을 Nebius의 24.82분 기록에 그대로 적용해 성능 원인을 설명하면 서로 다른 제출 결과를 섞을 위험이 있다. 이 구분에는 확신이 높다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "NVIDIA는 자사 GPU 세대와 추론 엔진을 비교했고 Nebius는 64개 구성의 기록을 제시했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "NVIDIA의 Vera Rubin·NeMo RL·TensorRT LLM 조합은 GPU 56개 비교에서 NVIDIA GB300과 GB200을 사용한 제출 결과를 앞섰다.",
+      "Nebius는 Vera Rubin GPU 64개에서 NeMo RL과 TensorRT LLM을 사용해 목표 정확도에 24.82분 만에 도달했다.",
+      "롤아웃 엔진 간 성능 비교는 Vera Rubin을 사용한 제출 결과를 대상으로 했다."
+     ],
+     "src": 1,
+     "loc": "MLPerf Training v6.1 results / Figure 1–2"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "GPU 수를 맞춘 비교에서도 하드웨어와 소프트웨어의 기여는 함께 들어간다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "NVIDIA 개발진은 자신들이 개발한 추론 엔진과 학습 프레임워크의 채택을 늘릴 이해관계가 있다. 엔진별 최고 기록을 비교하는 방식은 충분히 최적화했을 때 도달할 수 있는 성능을 보여 주는 데 적합하다. 고객이 일반적인 배포 환경에서 얻을 평균 개선 폭을 추정하려면 같은 조건의 반복 실행 결과에 더 큰 비중을 둬야 한다. 이 구분에는 확신이 높다."
+    },
+    {
+     "kind": "view",
+     "text": "56개 비교에서 Vera Rubin이 앞선 결과를 GPU 세대 교체만의 효과로 해석하면 하드웨어의 기여를 과대평가할 수 있다. 같은 수의 GPU에서도 prefill 서버 구성에 따라 문맥 처리 시간이 35% 달라졌기 때문이다. 반대로 소프트웨어와 하드웨어를 묶어 도입하는 고객에게는 이렇게 조정된 시스템 전체의 기록이 구매 판단에 더 직접적이다. 확신은 중간이다. 동일한 엔진과 배치 조건에서도 세대별 격차가 유지된다면 하드웨어 자체의 기여를 더 높게 평가할 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "원문을 직접 읽을 가치는 훈련기의 스텝 시간에서 출발해 허용 지연과 GPU 배치를 정하는 절차에 있다. 특히 롤아웃 동시 실행 수를 늘릴 때 최신 가중치와의 시차를 얼마나 허용해야 하는지까지 연결한 부분이 유용하다. 이 설계 원칙의 활용도에는 확신이 높다. 다만 도구 실행 비중이 약 5%였던 이번 과제와 달리 외부 작업을 기다리는 시간이 긴 에이전트에서는 decode 최적화의 효과가 작아질 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "투자자 관점의 정리",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**학습 속도와 GPU 수요를 분리해 추정해야 한다.** 이번에 추가된 GRPO 벤치마크는 대규모 RL에서 추론 성능이 훈련기 가동까지 좌우하는 구조를 보여 준다. 동시에 56개와 64개 구성의 GPU·분 차이는 0.37%에 그쳤다. 고객이 단축된 시간으로 더 많은 실험을 수행하면 총 GPU 사용량이 늘고, 학습량을 고정하면 롤아웃용 GPU 절감이 먼저 나타날 수 있다. 이번 기록만으로 GPU 출하량 추정을 높이지 않는 판단에 확신이 높다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 성능 우위가 고객의 비용과 공급자의 이익으로 얼마나 이어지는가다.** 1,024개 구성의 실제 학습 시간, 비교 엔진과의 격차, 같은 정확도를 달성하는 데 드는 전력·비용, 상용 환경의 반복 성능이 다음 검증 대상이다. 주가와 배수, 고객 계약 및 주문량도 제시되지 않아 실적과 밸류에이션에 반영된 정도를 추정할 근거가 없다. 다른 GPU 업체와 공급망 기업은 직접적인 비교나 물량 배분 단서가 없어 판정할 근거가 없다."
+    },
+    {
+     "kind": "view",
+     "text": "**NVIDIA의 Vera Rubin 기반 RL 플랫폼 사업에는 약한 호재다. 확신은 중간이다.** 세 가지 규모에 맞춰 서로 다른 추론 구성을 제공하고 모두 최단 기록을 낸 점은 GPU와 학습 소프트웨어를 함께 채택할 이유를 강화한다. 기존 GB300·GB200 대비 우위는 자사 제품 간 세대 전환을 뒷받침하지만 경쟁사에서 가져올 점유율까지 설명하지는 못한다. 여러 모델과 고객 환경에서도 목표 정확도당 비용 우위가 반복되면 호재의 강도를 높이고, 다른 엔진이 같은 하드웨어에서 격차를 좁히면 중립으로 낮춘다."
+    },
+    {
+     "kind": "view",
+     "text": "**Nebius의 RL 학습 인프라 사업에는 약한 호재다. 확신은 낮다.** 64개 구성의 기록은 학습 완료 시간을 중시하는 고객에게 제시할 수 있는 성능 근거다. 다만 56개 구성과 GPU·분이 비슷해 같은 시간당 단가를 적용하면 비용 차별화 폭은 작다. 상용 환경에서도 완료 시간 우위를 유지하면서 GPU 이용률이나 고객의 반복 사용량이 높아지면 수익성에 대한 평가를 높일 수 있다. 고객이 작업당 가격을 우선하고 실제 비용 우위가 작으면 중립으로 낮춘다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-15T02:17:35+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-15T02:17:52+09:00",
+   "result": "통과"
+  },
+  "summary": "주요 벤치마크 기록과 최적화 수치, 인용문이 원문과 일치한다. GPU·분 비교 계산도 정확하며 서로 다른 제출 구성의 비교 한계와 실제 비용에 대한 불확실성을 구분했다.",
+  "history": []
+ }
+}

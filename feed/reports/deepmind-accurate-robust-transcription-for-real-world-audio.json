@@ -1,0 +1,383 @@
+{
+ "schema": 1,
+ "slug": "deepmind-accurate-robust-transcription-for-real-world-audio",
+ "type": "article",
+ "title": "Google DeepMind : 실시간 음성과 장시간 녹음을 두 전사 모델로 나눠 정확도를 끌어올렸다",
+ "summary": "구글이 음성인식을 실시간용(Gemini Transcribe Live 1)과 일괄 처리용(Gemini Transcribe 1)으로 나눠 새 이름 체계로 다시 냈다. 공개 벤치마크에서 전작보다 오류가 줄었지만 모든 평가에서 1위는 아니다. 가격·지연시간·경쟁 모델 이름이 빠져 있어 매출 영향은 원문으로 계량할 수 없다. 투자자가 읽을 차별점은 모델 성능보다 YouTube 전 영상 자동 자막, Gemini 앱, 외부 음성 플랫폼으로 동시에 퍼지는 배포망이다.",
+ "companies": [
+  {
+   "name": "Google",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-11T23:31:55+09:00",
+ "revised_kst": "2026-12-11T23:31:55+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google DeepMind — Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+   "date": "2026-12-11",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "블로그 본문 전문을 읽었다. 본문에 끼워 넣은 시연 영상, 파트너·초기 사용자 인용은 텍스트로 추출되지 않아(소개 문장 뒤가 비어 있음) 확인하지 못했다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Gemini Transcribe Live 1(실시간)과 Gemini Transcribe 1(일괄)은 잡음 섞인 전화 음성, 고유명사·영숫자, 최대 8시간 녹음 같은 실제 조건에서 이전 전사 모델보다 정확하다고 주장하며, 발표 당일부터 개발자·기업·소비자 제품으로 배포를 시작한다(Chrome·Google Antigravity는 배포 진행 중).",
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Parisa Haghani·Anton Beckerman",
+     "role": "Google DeepMind 글쓴이(Principal Software Engineer·Research Product Manager)",
+     "text": "이 두 모델은 새 이름 체계를 쓰는 첫 Gemini Audio 모델이며, 이 분야 연구가 계속 빨라지면서 오디오 모델의 새 시대를 연다.",
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "fact",
+     "text": "전작은 Gemini 3.5 Transcribe Live와 Gemini 3.5 Transcribe이며, 전작 대비 달라진 점은 다음과 같다.",
+     "items": [
+      "새 이름 체계를 쓰는 첫 Gemini Audio 모델이다(Gemini 3.5 Transcribe → Gemini Transcribe 1).",
+      "Gemini Transcribe 1의 Artificial Analysis 비스트리밍 WER이 2.6%에서 2.2%로 내려갔다.",
+      "Gemini Transcribe 1의 사전 녹음 오디오 처리 속도가 Gemini 3.5 Transcribe보다 약 30% 빨라졌다."
+     ],
+     "src": 1,
+     "loc": "도입부; Higher precision across real-world audio; Up to 8-hour transcription with word-level timestamps"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "실시간 대화와 장시간 녹음을 다른 모델이 맡는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "두 모델의 역할과 사양",
+     "head": [
+      "항목",
+      "Gemini Transcribe Live 1",
+      "Gemini Transcribe 1"
+     ],
+     "rows": [
+      [
+       "용도",
+       "실시간 스트리밍 캐스케이드 음성 에이전트, 실시간 전화 통화(8kHz 전화 음성)",
+       "최대 8시간 오디오의 일괄 전사"
+      ],
+      [
+       "강조 기능",
+       "짧고 잡음 섞인 대답과 영숫자 인식 강화",
+       "단어 단위 타임스탬프, 15분 미만 녹음에서 최대 8명 화자 구분"
+      ],
+      [
+       "지원 언어",
+       "88개",
+       "93개"
+      ],
+      [
+       "사용자 지정 용어",
+       "요청당 최대 1,000개",
+       "요청당 최대 1,000개"
+      ],
+      [
+       "전작",
+       "Gemini 3.5 Transcribe Live",
+       "Gemini 3.5 Transcribe"
+      ]
+     ],
+     "src": 1,
+     "loc": "도입부; Consistent accuracy across languages and accents"
+    },
+    {
+     "kind": "fact",
+     "text": "두 모델 모두 발화 언어를 자동으로 판별해 언어 태그를 돌려준다. 원문이 드는 활용처는 수동 언어 선택 생략, 통화 자동 라우팅, 지역별 서식 선택, 지역 규제 대응 절차 실행이다.",
+     "src": 1,
+     "loc": "Consistent accuracy across languages and accents"
+    },
+    {
+     "kind": "explain",
+     "text": "캐스케이드 음성 에이전트는 음성을 글로 옮기고, 언어모델이 응답을 만든 뒤, 다시 음성으로 합성하는 구조다. 첫 단계인 전사의 오류와 지연은 뒤 단계로 그대로 넘어간다. 실시간 모델이 짧은 대답, 영숫자, 말 끊김 문제를 따로 내세우는 것도 이 때문이다."
+    },
+    {
+     "kind": "view",
+     "text": "이름에서 'Gemini 3.5' 같은 세대 번호를 뺀 것은 전사 모델을 본체 LLM과 다른 주기로 갱신하는 별도 제품 라인으로 관리하겠다는 신호로 읽힌다. 원문은 이유를 '새 시대'라고만 말하므로 이 해석의 확신은 낮다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "외부 벤치마크에서 전작보다 오류가 줄었지만 모든 평가에서 1위는 아니다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "원문이 제시한 벤치마크 결과",
+     "head": [
+      "벤치마크",
+      "대상",
+      "결과",
+      "비교 기준"
+     ],
+     "rows": [
+      [
+       "Voice Arena",
+       "Live 1",
+       "스트리밍 WER·개체 정확도 1위(배경 잡담 속에서도 정확)",
+       "사전 녹음 부문 3위"
+      ],
+      [
+       "Voice Arena",
+       "Live 1",
+       "평가한 억양 7개 모두에서 WER·개체 정확도 최고",
+       "—"
+      ],
+      [
+       "Artificial Analysis",
+       "Live 1",
+       "스트리밍 WER 2.6%",
+       "전체 3위"
+      ],
+      [
+       "Artificial Analysis",
+       "Transcribe 1",
+       "비스트리밍 WER 2.2%",
+       "전작 2.6%"
+      ],
+      [
+       "Simple Voice Queries(SVQ) 스트리밍, 12개 로케일",
+       "Live 1",
+       "경쟁 모델 앞섬, 잡음 조건에서도 깨끗한 음성 수준의 정확도에 근접",
+       "전작 Gemini 3.5 Transcribe Live 대비 우위, 수치 미공개"
+      ],
+      [
+       "FLEURS, 주요 25개 언어",
+       "두 모델",
+       "19개 언어에서 WER/CER 5% 미만",
+       "언어별 수치 미공개"
+      ]
+     ],
+     "src": 1,
+     "loc": "Higher precision across real-world audio; Consistent accuracy across languages and accents"
+    },
+    {
+     "kind": "view",
+     "items": [
+      "실시간 모델의 순위는 평가마다 다르다. Voice Arena 스트리밍에서는 1위지만 Artificial Analysis 스트리밍 WER에서는 3위이고, Voice Arena 사전 녹음에서도 3위다. 원문이 뒷받침하는 수준은 '공개 평가 상위권과 전작 대비 확실한 개선'까지이고, '확실한 업계 최고'까지는 아니다.",
+      "Artificial Analysis에서 Live 1보다 앞선 모델이 무엇인지, 순위를 언제 측정했는지는 밝히지 않았다. 'Overall 3위'가 스트리밍 모델끼리의 순위인지 전체 모델 순위인지도 문장만으로는 분명하지 않다.",
+      "일괄 모델의 개선 폭(WER 2.6%→2.2%, 오류 약 15% 감소)은 구체적이다. 반면 SVQ와 FLEURS는 경쟁 모델 수치가 없어 '경쟁사를 앞선다'는 주장을 독자가 크기로 따져 볼 수 없다. FLEURS 25개 언어 중 6개는 5% 미만에 들지 못했는데, 어느 언어인지는 나오지 않는다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "잡음 섞인 8kHz 전화선에서도 대화 순서를 놓치지 않는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "원문은 콜센터·실시간 지원센터를 실시간 전사의 시험대로 꼽는다. 압축된 8kHz 전화 음성, 배경 잡담, '네'처럼 짧게 답하는 통화자가 그 조건이다.",
+      "Live 1은 잡음 섞인 전화선에서 음성 에이전트가 빠르게 발화를 주고받는 속도를 따라가며, 화자의 말을 일찍 끊지 않는다고 주장한다.",
+      "말로 불러 주는 영숫자 계좌 코드를 정확하게 받아 적는다고 주장한다."
+     ],
+     "src": 1,
+     "loc": "Real-time voice agents on noisy phone lines"
+    },
+    {
+     "kind": "view",
+     "text": "콜센터는 이 발표에서 가장 직접적으로 돈이 되는 시장으로 보인다. 그런데 이 절에는 수치가 하나도 없다. 응답 지연, 말 끊김 빈도, 영숫자 오류율은 모두 시연 영상에 맡겨져 있다. 계약을 가르는 지표가 빠져 있다는 점에서 이 절의 주장은 마케팅 수준으로 읽어야 한다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "8시간 녹음을 한 번에 받아 적지만 화자 구분은 15분 미만 녹음에서만 밝혔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Transcribe 1은 최대 8시간 연속 오디오를 녹음 흐름을 놓치지 않고 처리하며, 사전 녹음 오디오를 Gemini 3.5 Transcribe보다 약 30% 빠르게 처리한다.",
+      "단어 단위 타임스탬프를 쓰면 동기화 캡션, 자막 정렬, 규제 검토 도구를 별도 작업 없이 만들 수 있다고 한다. 원문이 드는 장시간 녹음의 예는 회의, 실적 발표 콜, 팟캐스트다.",
+      "시연에서는 6시간 37분짜리 녹음을 요청 한 번으로 전사했다.",
+      "15분 미만 녹음에서 최대 8명의 화자를 요청 한 번으로 깔끔하게 구분한다."
+     ],
+     "src": 1,
+     "loc": "Up to 8-hour transcription with word-level timestamps; Upgraded multi-speaker recognition for up to 8 speakers"
+    },
+    {
+     "kind": "view",
+     "text": "장시간 처리와 화자 구분의 조건이 서로 맞지 않는다. 원문이 장시간 녹음의 예로 드는 회의와 실적 발표 콜은 대부분 15분을 넘는데, 8명 화자 구분은 15분 미만 녹음에서만 약속했다. 긴 녹음에서 화자 구분이 어떻게 되는지는 나오지 않는다. 약 30% 속도 개선도 측정 조건이 공개되지 않았다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "용어 1,000개를 넣으면 들릴 때만 정확히 적는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "금융·법률·고객지원에서는 약품명, 티커, 법령 인용처럼 철자 하나가 기록의 뜻을 바꾼다고 짚는다.",
+      "요청 한 번에 분야별 용어를 최대 1,000개까지 넘길 수 있다. 두 모델 모두 그 용어가 발화되면 정확한 철자로 적고, 발화되지 않으면 적지 않는다고 주장한다.",
+      "시연에서는 의료 용어집을 넣어 Transcribe 1이 복잡한 약품명을 정확히 적었다."
+     ],
+     "src": 1,
+     "loc": "Custom vocabulary for contextual biasing for up to 1,000 terms"
+    },
+    {
+     "kind": "view",
+     "text": "용어 편향 기능의 핵심 위험은 넣어 둔 용어를 발화되지 않은 자리에 끼워 넣는 오탐이다. 원문은 이 위험을 직접 언급하지만 오탐률 수치는 없다. 규제 산업에서 실제로 채택될지는 이 수치에 달려 있다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "구글 제품과 외부 음성 플랫폼에 동시에 깔린다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "개발자: 발표 당일부터 Gemini API와 Google AI Studio에서 쓸 수 있다.",
+      "기업: Gemini for business에서 API와 콘솔로 정식 출시(GA)됐다.",
+      "소비자: 발표 당일부터 Gemini 앱과 YouTube 자동 자막(Shorts를 포함한 모든 동영상)에 적용됐다. Chrome과 Google Antigravity에는 배포가 진행 중이다.",
+      "실시간 음성 플랫폼 Pipecat, Agora, LiveKit, Stream이 Live 1을 통합하는 중이다.",
+      "초기 사용 팀은 다국어 언어치료, 오디오북 품질 검수, 콜센터, 실시간 음성 에이전트 자막에 두 모델을 쓰고 있다. 사용 팀의 이름과 성과 수치는 추출된 본문에 없다."
+     ],
+     "src": 1,
+     "loc": "Early results from partners, developers, and enterprises; Start using our latest transcription models"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "근거는 어디서 왔나",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "explain",
+     "items": [
+      "독자가 대조해 볼 수 있는 근거: 원문이 외부 벤치마크로 소개한 Voice Arena와 Artificial Analysis 순위. 해당 평가가 결과를 공개한다면 순위와 비교 대상을 직접 대조할 수 있다. 데스크는 이를 확인하지 않았다.",
+      "확인할 수 없는 근거: FLEURS 결과(25개 언어 중 19개가 5% 미만이라는 요약만 있고 언어별 수치 미공개), SVQ 결과(경쟁 모델과 수치 미공개), 약 30% 처리 속도 개선(측정 조건 미공개), 시연 영상, 초기 사용 팀 사례(인용이 추출되지 않았고 수치 없음).",
+      "파트너 통합은 이름만 나와 있어 사실 여부는 각 플랫폼 공지로 확인해야 한다. 데스크는 이를 확인하지 않았다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "누가 득을 보고 누가 손해를 보는가",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "원문이 배포·통합처로 명시한 곳은 구글 자체 채널(Gemini API·AI Studio·Gemini for business·Gemini 앱·YouTube·Chrome·Antigravity)과 Live 1을 통합 중인 실시간 음성 플랫폼(Pipecat, Agora, LiveKit, Stream)이다. 원문이 이들을 수혜처로 규정하지는 않는다.",
+      "겨냥하는 업무는 콜센터, 실시간 음성 에이전트, 미디어 전사, 회의·실적 콜·팟캐스트 전사, 금융·법률·의료 용어 전사다.",
+      "원문은 손해 보는 쪽을 지목하지 않고, 비교 대상 경쟁 모델의 이름도 밝히지 않는다."
+     ],
+     "src": 1,
+     "loc": "Real-time voice agents on noisy phone lines; Up to 8-hour transcription with word-level timestamps; Custom vocabulary for contextual biasing for up to 1,000 terms; Early results from partners, developers, and enterprises; Start using our latest transcription models"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "말하는 자리: 글쓴이는 이 API를 파는 회사의 엔지니어와 PM이다. 어느 벤치마크를 싣고 어느 것을 뺄지 고를 수 있는 위치에 있고, 실린 결과는 대체로 우위가 나온 항목이다. 그래도 Artificial Analysis 3위, Voice Arena 사전 녹음 3위를 함께 적은 것은 신뢰도를 높이는 대목이다.",
+      "빠진 것: 가격, 처리 단가, 스트리밍 지연시간, 경쟁 모델 이름과 수치, 15분 넘는 녹음의 화자 구분 성능, 6개 언어의 FLEURS 수치. 기업 구매 판단의 핵심 변수인 가격과 지연이 없다.",
+      "성립 전제: '현실 조건에서 강하다'는 주장은 주로 SVQ와 시연 영상에 기대고 있는데, 둘 다 외부에서 재현할 수 없는 근거다. 콜센터 성과 주장은 독립 사례가 나오기 전까지 유보하는 것이 맞다.",
+      "출시 표현의 차이: 기업용은 정식 출시(GA), Chrome·Antigravity는 배포 진행 중이다. '오늘부터 전면 배포'를 모든 채널에 같은 수준으로 적용해 읽으면 안 된다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "h": "투자자 관점의 정리",
+   "layer": "investor",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "확인된 것: 구글의 전사 품질이 전작보다 측정 가능한 폭으로 좋아졌고(공개 평가 기준 비스트리밍 WER 2.6%→2.2%), 실시간 부문에서는 적어도 한 공개 평가에서 1위다. 다만 평가마다 순위가 갈려 품질만으로 시장을 가져갈 만큼 격차를 벌렸다고 보기는 어렵다. 확신 중간.",
+      "새로 나온 것: 경쟁력의 축은 모델보다 배포다. YouTube 전 영상 자동 자막과 Gemini 앱에 바로 들어갔고, 외부 실시간 음성 플랫폼 네 곳이 통합 중이다. 독립 전사 API는 이런 규모의 실사용 피드백 경로를 갖기 어렵다는 점에서 구조적 우위로 본다. 확신 중간.",
+      "답하지 않은 것: 가격과 지연시간이 없어 Google Cloud·Gemini API 매출 기여를 추정할 수 없다. 이 발표를 Alphabet 실적 추정에 숫자로 반영할 근거는 없고, 밸류에이션 전제를 바꿀 사안도 아니다. 확신 높음.",
+      "위험: 원문이 앞세운 콜센터 시장의 주장에는 수치가 없다. 실제 채택은 지연, 말 끊김, 영숫자 오류율, 용어 편향 오탐률에 달려 있는데 넷 다 공개되지 않았다.",
+      "다음 확인 지표: ① Voice Arena·Artificial Analysis 순위가 몇 달 뒤에도 유지되는지, Artificial Analysis에서 앞선 두 모델이 무엇인지 ② 가격표와 스트리밍 지연 공개 여부 ③ Pipecat·Agora·LiveKit·Stream이 Live 1을 기본 선택지로 두는지 ④ 콜센터 고객 사례에 오류율·처리량 수치가 붙는지."
+     ]
+    },
+    {
+     "kind": "view_table",
+     "title": "종목·종목 묶음 판정",
+     "head": [
+      "대상",
+      "판정",
+      "강도",
+      "근거",
+      "판정을 바꾸는 조건"
+     ],
+     "rows": [
+      [
+       "Alphabet(Google)",
+       "호재",
+       "약함",
+       "전작 대비 개선이 수치로 확인되고, YouTube·Gemini 앱·외부 플랫폼으로 배포망이 넓다. 다만 가격·매출 정보가 없어 실적 영향은 계량할 수 없다.",
+       "가격·지연 공개 후 경쟁 대비 열위가 드러나거나, 공개 평가 순위가 밀리면 중립으로 낮춘다."
+      ],
+      [
+       "실시간 음성 플랫폼(Pipecat, Agora, LiveKit, Stream)",
+       "중립",
+       "—",
+       "Live 1 통합은 선택지가 하나 늘어나는 것이다. 원문에 이들의 사업 구조나 수치가 없어 득실을 판단할 수 없다.",
+       "통합이 이들 플랫폼의 이용량 증가나 고객 사례로 이어지는지 확인되면 다시 본다."
+      ],
+      [
+       "독립 음성인식 API 업체·경쟁 전사 모델 제공자",
+       "판정하지 않음",
+       "—",
+       "원문에 이름과 비교 수치가 없어 판정 근거가 없다.",
+       "가격 공개와 경쟁 모델 이름이 들어간 비교 자료가 나오면 판정한다."
+      ]
+     ],
+     "note": "원문에 주가·배수 자료가 없어 이미 반영된 정도는 판단하지 않았다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-11T23:30:04+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-11T23:31:55+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토는 FLEURS를 확인할 수 없는 근거로 옮기고, Voice Arena·Artificial Analysis는 결과가 공개돼 있다면 대조할 수 있다고 유보해 적었다. 함께 고친 것은 수혜처 표현을 배포·통합처로 바꾼 일, 주장 한 줄의 배포 표현을 '배포 시작'으로 낮춘 일, 해석 블록에 섞여 있던 전작 대비 수치를 모델을 밝힌 fact로 분리한 일이다. 이번 확인에서 고친 곳을 원문과 대조했고 수치·조건·출처가 맞으며 새 오류는 없다.",
+  "history": []
+ }
+}

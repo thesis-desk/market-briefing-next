@@ -1,0 +1,334 @@
+{
+ "schema": 1,
+ "slug": "nvidia-dev-nvidia-nemotron-3-5-decision-brings-fast-accurate",
+ "type": "article",
+ "title": "NVIDIA Technical Blog : Nemotron 3.5 Decision으로 AI 에이전트의 반복 판단에 드는 시간과 연산량을 줄인다",
+ "summary": "Thoughtworks의 은행 업무용 벤치마크에서 메시지당 보안 검사 시간이 14.2초에서 0.48초로 줄고 탐지 건수도 늘었다. NVIDIA의 에이전트 추론 소프트웨어 확산에는 약한 호재지만, GPU 수요는 건당 연산량 감소를 신규 검사와 에이전트 사용량 증가가 얼마나 상쇄하느냐에 달려 있다.",
+ "companies": [
+  {
+   "name": "NVIDIA",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-16T02:27:43+09:00",
+ "revised_kst": "2026-12-16T02:27:43+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "NVIDIA Technical Blog — NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+   "date": "2026-12-16",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문과 그림 4개의 캡션을 확인했다. 그림 속 글자와 수치, 외부 리더보드 및 파트너사의 평가 원자료는 직접 확인하지 않았다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "NVIDIA는 에이전트가 정해진 선택지 중 하나를 고르는 일을 공개형 8B 모델인 Nemotron 3.5 Decision에 맡기고 확신도가 낮은 판단을 더 큰 모델이나 사람에게 넘기면, 보안 검사까지 포함한 에이전트의 처리 효율을 높일 수 있다고 본다.",
+     "src": 1,
+     "loc": "도입부"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "의사결정 모델이 등장한 지 한 달여 만에 OpenRouter 요청의 20%를 넘었다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "OpenRouter에서 의사결정 모델이라는 범주가 2026년 9월 중순에 등장해 10월 말까지 전체 요청의 20%를 넘어섰다. 10월 말 요청 건수는 텍스트 모델에 이어 두 번째였다. Nemotron 3.5 Decision은 NVIDIA가 처음 내놓은 의사결정 모델이다.",
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "fact",
+     "text": "입력은 판단 근거가 되는 텍스트나 JSON, 질문, 선택지로 구성된다. 선택지는 목록이나 예·아니요, 순서가 있는 평가 척도가 될 수 있다. 모델은 답변 문장을 생성하지 않고 각 선택지의 확률을 반환한다.",
+     "src": 1,
+     "loc": "What is Nemotron 3.5 Decision?"
+    },
+    {
+     "kind": "quote",
+     "speaker": "NVIDIA",
+     "text": "이 확률을 이용하면 애플리케이션이 확신도가 낮은 판단을 더 큰 모델이나 사람에게 넘길 수 있다.",
+     "src": 1,
+     "loc": "도입부"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "**fast mode**는 판단 근거를 한 번 읽고 같은 입력에 관한 여러 질문을 한 번의 연산으로 처리한다.",
+      "**accurate mode**는 질문마다 판단 근거를 함께 읽는다. 긴 입력에서 같은 구절의 중요도가 질문에 따라 달라질 때 유리하다."
+     ],
+     "src": 1,
+     "loc": "One model, two modes"
+    },
+    {
+     "kind": "view",
+     "text": "20%는 새 모델이 진입할 업무의 빈도를 보여주는 지표다. 짧은 판단을 여러 번 호출하는 구조에서는 요청 비중이 커도 연산량이나 매출 비중은 작을 수 있다. 특히 동일한 입력에 대한 여러 판단을 fast mode로 묶으면 판단 건수와 실제 추론 호출 수의 차이가 더 벌어진다. OpenRouter의 요청 비중을 GPU 시장 규모로 해석하기에는 근거가 약하다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "동급 모델 중 지연시간이 가장 짧고, 정확도를 더 높이려면 시간이 더 든다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Hugging Face의 Decision Index에서 Nemotron 3.5 Decision은 NVIDIA RTX PRO 6000 한 대로 판단당 중앙 지연시간 약 18ms를 기록했다. 파라미터 5B~10B 모델 중 가장 짧았다. 비슷한 크기에서 점수가 더 높은 모델은 판단 시간이 더 길었고, 더 빠른 모델은 크기가 훨씬 작고 점수도 크게 낮았다.",
+     "src": 1,
+     "loc": "How accurate and fast is it?"
+    },
+    {
+     "kind": "fact",
+     "text": "EXO Labs의 local.ai는 NVIDIA DGX Spark에서 네 가지 평가의 평균 점수와 과제별 전체 처리시간을 측정했다. 이 평가에서도 Nemotron 3.5 Decision은 속도와 정확도를 동시에 개선하기 어려운 경계에 위치했다.",
+     "src": 1,
+     "loc": "How accurate and fast is it? / Figure 2 캡션"
+    },
+    {
+     "kind": "view",
+     "text": "두 하드웨어 환경에서 속도와 정확도의 조합이 경쟁력 있다는 주장에는 중간 수준의 확신을 둔다. 특히 매 단계마다 검사를 거쳐야 하는 에이전트에는 지연시간이 짧다는 장점이 크다. 반면 오판 한 건의 비용이 큰 업무에서는 동급의 더 정확한 모델이 유리할 수 있다. 이때 우선순위를 가르는 지표는 평균 점수보다 허용 가능한 미탐률에서의 처리시간이다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "은행 업무용 보안 검사에서는 처리시간을 줄이면서 탐지 건수도 늘렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "Thoughtworks의 은행 업무용 에이전트 벤치마크",
+     "head": [
+      "평가 항목",
+      "Nemotron 3.5 Lightning",
+      "Nemotron 3.5 Decision"
+     ],
+     "rows": [
+      [
+       "메시지당 전체 검사 시간",
+       "14.2초",
+       "0.48초"
+      ],
+      [
+       "숨겨진 프롬프트 인젝션 탐지",
+       "Decision보다 적음",
+       "66건 중 59건"
+      ],
+      [
+       "고객의 민감정보 입력 탐지",
+       "Decision보다 적음",
+       "72건 중 72건"
+      ]
+     ],
+     "note": "Lightning이 같은 검사를 추론으로 수행한 결과와 비교했다. Lightning의 항목별 탐지 건수는 제시하지 않았다.",
+     "src": 1,
+     "loc": "Where does it fit in an agent? — Secure"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "**CrowdStrike**는 보안 탐지 결과의 분류에 맞춰 모델을 미세조정했다. 평가 데이터셋에서 약 5분의 1의 연산량으로 정확도를 상대 기준 15% 높였다.",
+      "**SAP**는 청구서 접수부터 지급까지의 업무 규칙을 프롬프트에 명시했다. 학습에서 제외한 판단 사례 4,062건의 정답률은 98.7%였고, 중복 청구서는 거의 100% 탐지했다."
+     ],
+     "src": 1,
+     "loc": "Where does it fit in an agent? — Secure / Triage"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Harvey",
+     "text": "비교한 모델 가운데 오탐이 가장 적었다.",
+     "src": 1,
+     "loc": "Where does it fit in an agent? — Secure"
+    },
+    {
+     "kind": "view",
+     "text": "가장 설득력 있는 사례는 Thoughtworks다. 같은 검사 묶음에서 처리시간이 약 30분의 1로 줄고 두 항목의 탐지 건수도 늘었다. 다만 숨겨진 프롬프트 인젝션 66건 중 7건은 놓쳤다. 이 결과는 매 메시지에 검사를 적용할 수 있다는 주장에는 힘을 싣지만, 보안 판단을 전부 자동화할 근거로는 약하다. Harvey의 오탐 감소와 Thoughtworks의 미탐 결과는 서로 다른 업무에서 나온 수치여서 하나의 모델이 두 위험을 동시에 낮췄다고 합쳐 읽을 수 없다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "파트너사 데이터로 추가 학습했을 때 개선 폭은 과제별로 크게 갈렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "기업은 자체 분류 기준과 평가 척도, 판단 임계값에 맞춰 NVIDIA NeMo AutoModel 또는 PyTorch의 공개 레시피로 추가 학습할 수 있다. 사전 접근 파트너들은 각자 다른 과제에서 학습 전후를 비교했다.",
+     "src": 1,
+     "loc": "Post-train it on your own decisions"
+    },
+    {
+     "kind": "fact_table",
+     "title": "파트너별 추가 학습 결과",
+     "head": [
+      "기업",
+      "과제와 지표",
+      "학습 전",
+      "학습 후",
+      "학습 조건"
+     ],
+     "rows": [
+      [
+       "Docusign",
+       "문서 분류 F1",
+       "약 66%",
+       "82%",
+       "짧은 LoRA 학습"
+      ],
+      [
+       "Docusign",
+       "법률 벤치마크 기준 판정과의 일치율",
+       "약 93%",
+       "94%",
+       "GPU 한 대로 약 3시간 미세조정"
+      ],
+      [
+       "Plurai",
+       "자체 의사결정 벤치마크 점수",
+       "37.6%",
+       "52.3%",
+       "자체 벤치마크로 추가 학습"
+      ],
+      [
+       "WRITER",
+       "잠재고객 평가와 후속 행동 선택 정확도",
+       "미제시",
+       "17%p 개선",
+       "Palmyra Signal 개발용 추가 학습"
+      ]
+     ],
+     "note": "Docusign의 두 결과는 별개 과제에서 나왔다. 기업마다 평가 지표와 데이터셋이 다르다.",
+     "src": 1,
+     "loc": "Post-train it on your own decisions"
+    },
+    {
+     "kind": "view",
+     "text": "같은 Docusign에서도 문서 분류 F1은 약 16%p 올랐지만 법률 판정 일치율은 약 1%p 올랐다. Plurai는 14.7%p 개선된 뒤에도 자체 점수가 52.3%다. 초기 도입에서 추가 학습의 경제성이 가장 클 후보는 기존 성능이 낮으면서도 개선 후 자동 처리 기준을 넘길 수 있는 과제다. 개선 폭만으로 적용 범위를 예상하면 도입 효과를 과대평가할 위험이 크다. 확신은 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "ServiceNow는 모델 선택과 로컬 추론을 기업용 에이전트에 결합했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "NVIDIA NeMo Switchyard는 Nemotron 3.5 Decision 같은 의사결정 모델을 분류기로 사용해 과제별 처리 모델을 선택할 수 있다. ServiceNow는 이 조합을 기업용 개인 AI 에이전트 Arc에 적용했다. Arc는 ServiceNow Super Intelligence Control Tower와 NVIDIA OpenShell을 사용하며, NVIDIA RTX Spark에서는 가능한 업무를 Switchyard로 로컬 모델에 배정한다.",
+     "src": 1,
+     "loc": "Where does it fit in an agent? — Route"
+    },
+    {
+     "kind": "fact",
+     "text": "Factory는 기업용 코딩 에이전트 Droid에서 도구와 스킬 선택, 팀 채팅 메시지 분류에 Nemotron 3.5 Decision을 시험했다.",
+     "src": 1,
+     "loc": "Where does it fit in an agent? — Route"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Hugging Face에서 NVFP4와 BF16 모델을 받을 수 있으며, NVIDIA가 권장하는 형식은 NVFP4다.",
+      "OpenRouter와 BLACKBOX.AI에서 호스팅 모델을 이용하거나 Amazon SageMaker JumpStart, Google Cloud, Microsoft Foundry에 배포할 수 있다.",
+      "Baseten, Crusoe, DeepInfra, Lambda 등의 GPU 클라우드와 추론 서비스에서도 실행할 수 있다.",
+      "NVIDIA NIM을 통한 배포와 vLLM, SGLang, llama.cpp를 이용한 로컬·자체 GPU 실행을 지원한다."
+     ],
+     "src": 1,
+     "loc": "Get started with Nemotron 3.5 Decision"
+    },
+    {
+     "kind": "view",
+     "text": "NVIDIA가 확보하려는 사업 기회는 작은 모델 자체를 넘어 에이전트가 어떤 모델을 어디에서 실행할지 정하는 과정까지 이어진다. ServiceNow는 이 구상이 실제 제품 구성에 들어간 사례다. 다만 공개 모델을 다양한 런타임에서 실행할 수 있어 모델 채택이 곧바로 NVIDIA 배포 소프트웨어 채택으로 이어지지는 않는다. Switchyard와 NIM의 동반 채택이 늘어날수록 NVIDIA가 얻는 전략적 가치가 커진다는 판단이다. 확신은 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "근거는 OpenRouter의 요청 통계, Hugging Face의 Decision Index와 EXO Labs의 local.ai 평가, 파트너사의 업무별 실험으로 나뉜다. 글을 쓴 세 사람은 NVIDIA에서 각각 제품 관리, 딥러닝 개발자 지원, AI 소프트웨어 제품 마케팅을 담당한다.",
+     "src": 1,
+     "loc": "도입부 / How accurate and fast is it? / Where does it fit in an agent? / Post-train it on your own decisions / About the Authors"
+    },
+    {
+     "kind": "view",
+     "text": "외부 리더보드는 모델 간 비교를 재검토하기에 가장 좋은 출발점이다. 실제 업무에 가까운 파트너 실험은 도입 가능성을 보여주지만, NVIDIA가 자사 모델을 소개하면서 선별한 사례라는 점을 감안해야 한다. 특히 CrowdStrike의 연산량 절감과 SAP의 높은 정답률을 한 기업이 동시에 달성할 수 있는 성과로 간주하면 기대 수익을 과대평가하게 된다."
+    },
+    {
+     "kind": "view",
+     "text": "원문을 직접 읽을 가치는 에이전트를 설계하거나 기업용 AI의 추론 비용을 추정하는 독자에게 높다. 두 실행 모드의 차이, Switchyard와의 결합, 파트너별 평가 조건을 한곳에서 비교할 수 있다. 투자자가 가장 주의할 대목은 RTX PRO 6000의 판단당 18ms와 은행 업무의 메시지당 0.48초가 서로 다른 단위라는 점이다. 전자는 모델 선택에, 후자는 업무 처리시간 추정에 더 적합하다."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "투자자 관점의 정리",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**1. 에이전트의 비용을 추정할 때 반복 판단과 복잡한 추론을 분리할 근거가 생겼다.** 정형 보안 검사에서 속도와 탐지 성과가 함께 개선된 사례는 반복 판단을 대형 모델에서 떼어낼 수 있다는 주장에 힘을 싣는다. 앞으로 에이전트의 단계 수가 늘어나는 만큼 고비용 추론 수요도 비례해 증가한다고 가정하면 수요를 과대평가할 수 있다. 낮은 확신도 때문에 대형 모델이 같은 판단을 자주 다시 수행하면 절감 효과는 작아진다. 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "**2. 답하지 않은 것은 실제 운영에서 자동으로 끝나는 판단의 비중과 그 비용이다.** 선택지별 확률이 실제 정답률과 얼마나 일치하는지, 같은 미탐률을 유지할 때 대형 모델과 사람에게 넘기는 비중이 얼마인지, 추가 학습과 재검토까지 포함한 업무당 비용이 얼마인지는 공개되지 않았다. 파트너별 운영 물량과 유료 사용 규모, NVIDIA의 매출 기여도, 주가에 반영된 기대 수준도 원문에서 확인할 수 없다. 후속 평가에서는 같은 품질 기준에서 자동 처리율이 오르면서 업무당 총비용이 내려가는지를 우선 보겠다. 이 두 지표가 실적 추정에 중요하다는 판단의 확신은 높다."
+    },
+    {
+     "kind": "view",
+     "text": "**3. NVIDIA에서는 소프트웨어 채택과 GPU 판매의 방향이 갈릴 수 있다.**",
+     "items": [
+      "**NVIDIA의 에이전트 추론 소프트웨어에는 약한 호재다. 확신은 중간이다.** ServiceNow처럼 모델 선택과 실행 환경에 NVIDIA 도구를 함께 적용하는 고객이 늘면 새로운 업무가 추가될 때마다 NVIDIA 소프트웨어가 쓰일 기회가 커진다. 고객이 공개 모델만 가져가 자체 라우팅과 배포 환경을 구축하면 수혜는 줄어든다.",
+      "**NVIDIA의 GPU 사업에는 단기 중립이다. 확신은 낮다.** 기존 검사의 연산량 감소와 더 많은 검사 및 로컬 추론 도입이 서로 상쇄될 수 있다. 업무당 총 GPU 사용시간과 전체 처리 업무량을 함께 측정해 총연산 수요가 증가하는 추세가 나타날 때 매출 추정 상향을 검토할 수 있다. 현재 사례만으로 GPU 사업의 밸류에이션 배수를 높일 근거는 약하다.",
+      "**NVIDIA의 Nemotron 3.5 Lightning에는 정형 보안 검사 용도에 한해 약한 악재다. 확신은 중간이다.** Thoughtworks와 유사한 업무에서는 판단 전용 모델에 호출을 넘길 유인이 크다. 복잡한 맥락 해석이 필요하거나 확신도가 낮은 작업의 재처리가 많아지면 대체 폭은 줄어든다."
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "**4. 파트너사 중에서는 제품에 이미 결합했거나 연산량 감소를 측정한 기업의 수혜 근거가 더 강하다.**",
+     "items": [
+      "**ServiceNow의 Arc와 CrowdStrike의 보안 탐지 분류 사업에는 약한 호재다. 확신은 중간이다.** 각각 비용을 고려한 모델 배정과 평가 환경에서의 연산량 절감이라는 구체적인 근거가 있다. 운영 환경에서도 품질을 유지하며 추론비를 줄이고 절감분을 고객사에 전부 이전하지 않는다면 수익성 개선 효과가 커진다.",
+      "**SAP의 청구서 처리, Docusign의 문서 분류, WRITER의 마케팅 에이전트에는 약한 호재다. 확신은 중간 이하이다.** 규칙에 따른 판단이나 추가 학습이 사람의 검토 업무를 줄일 가능성이 있다. 예외 처리 비용이 높거나 개선된 점수가 자동 처리 기준에 미달하면 수혜가 사라진다.",
+      "**Harvey의 법률 안전 검사와 Factory의 코딩 에이전트에는 약한 호재다. 확신은 낮다.** 각각 불필요한 검토와 도구 선택에 드는 시간을 줄일 여지가 있다. 실제 업무에서 미탐과 잘못된 도구 선택으로 재작업이 늘면 중립으로 바뀐다.",
+      "**Plurai의 의사결정 모델 활용에는 단기 중립이다. 확신은 낮다.** 추가 학습 후에도 자체 점수가 52.3%여서 개선 폭을 곧바로 상용화 효과로 연결하기 어렵다. 실제 업무의 허용 오류율을 충족하는 사례가 나오면 긍정적으로 바뀐다."
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "**5. 추론 서비스 공급사에는 신규 호출 확보와 고비용 호출 감소가 동시에 발생할 수 있다.**",
+     "items": [
+      "**Amazon, Google, Microsoft의 클라우드 AI 사업과 Baseten, Crusoe, DeepInfra, Lambda의 추론 인프라 사업에는 단기 중립이다. 확신은 낮다.** 새 모델을 배포할 기회가 생기지만 사용량에 따라 과금되는 계약에서는 건당 연산량 감소와 로컬 이전이 매출에 불리하다. 신규 업무가 늘어 유료 GPU 사용량이 순증하면 호재로, 기존 클라우드 업무의 로컬 이전이 더 크면 악재로 바뀐다.",
+      "**OpenRouter와 BLACKBOX.AI의 모델 호스팅 사업에는 약한 호재다. 확신은 낮다.** 반복 호출이 많은 신규 모델을 제공해 사용량을 늘릴 기회가 있다. 저비용 모델로의 전환에 따른 건당 수익 감소가 호출 증가분을 웃돌면 중립 이하로 바뀐다.",
+      "Thoughtworks와 Hugging Face는 각각 평가 사례와 모델 유통 경로로 등장한다. 두 회사의 개별 사업 실적이나 원문에서 특정하지 않은 경쟁 모델·반도체 공급사의 수혜와 피해를 판정할 근거는 없다."
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-16T02:27:00+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-16T02:27:43+09:00",
+   "result": "통과"
+  },
+  "summary": "원문에 근거가 없는 Lightning과 Decision의 모델 크기 비교를 삭제하고, 확신도가 낮은 판단의 이관 조건과 파트너사 관계, NVFP4 권장 여부를 명확히 했다. 수정된 다섯 곳을 원문과 대조한 결과 지적사항이 모두 해소됐으며, 새로운 사실 오류나 다른 절과의 불일치는 발견되지 않았다.",
+  "history": []
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "schema": 1,
+ "slug": "deepmind-introducing-gemini-live-duplex-1-and-gemini-live-1",
+ "type": "article",
+ "title": "Google DeepMind : Gemini Live 1은 다국어 작업 완수율을 높이고 Gemini Live Duplex 1은 말하면서도 보고 듣는다",
+ "summary": "Google의 음성 에이전트 사업에는 당장 Gemini Live 1의 다국어 작업 완수율 개선과 캐시 할인이 더 큰 의미를 갖는다. Gemini Live Duplex 1은 실시간 영상 협업으로 시장을 넓힐 가능성을 보여줬지만, 종합 평가 1위를 상용 서비스의 비용 경쟁력으로 해석하기에는 이르다.",
+ "companies": [
+  {
+   "name": "Google DeepMind",
+   "ticker": null
+  },
+  {
+   "name": "Google",
+   "ticker": null
+  }
+ ],
+ "event": "Gemini Live 1 및 Gemini Live Duplex 1 발표",
+ "event_date": "2026-12-16",
+ "prev_slug": null,
+ "published_kst": "2026-12-17T05:16:57+09:00",
+ "revised_kst": "2026-12-17T05:16:57+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google DeepMind — Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+   "date": "2026-12-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "Google DeepMind의 발표문 전문을 읽었다. 원문 게시일은 UTC 기준 2026년 12월 16일이며 한국 시각으로는 12월 17일이다. 벤치마크 검토 범위는 발표문에 수록된 수치와 설명까지다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "Google은 대규모 음성 서비스와 실시간 영상 협업에 각각 다른 모델을 투입한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Gemini 4 Live를 개선한 공통 기반 위에서 Gemini Live 1은 다국어 음성 에이전트의 작업 수행 능력을 높이고, Gemini Live Duplex 1은 사용자의 말과 화면을 계속 받아들이면서 동시에 응답하는 실시간 협업을 구현한다.",
+     "src": 1,
+     "loc": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    {
+     "kind": "fact_table",
+     "title": "두 모델은 지원 범위와 배포 경로가 다르다",
+     "head": [
+      "구분",
+      "Gemini Live 1",
+      "Gemini Live Duplex 1"
+     ],
+     "rows": [
+      [
+       "주요 용도",
+       "글로벌 상용 음성 에이전트",
+       "실시간 음성·영상 협업"
+      ],
+      [
+       "언어",
+       "70개 이상 지원",
+       "영어 중심으로 최적화"
+      ],
+      [
+       "음성",
+       "2,000개 이상",
+       "2,000개 이상"
+      ],
+      [
+       "주요 개선점",
+       "다국어 작업 완수와 다단계 도구 호출 중 대화 유지",
+       "발화 중에도 사용자 음성과 영상을 계속 처리"
+      ],
+      [
+       "발표 시점의 배포 경로",
+       "Google AI Studio, Live Interactions API, 모바일 Gemini 앱의 Gemini Live",
+       "Google AI Studio, Live Interactions API"
+      ]
+     ],
+     "note": "모바일 Gemini 앱 업데이트는 발표 시점부터 순차 배포한다.",
+     "src": 1,
+     "loc": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 / Getting started"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "Gemini Live 1은 다국어 작업 완수율을 79.2%에서 88.0%로 높였다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Sierra Tau-Bench 3.0 Voice의 다국어 작업 완수율은 이전 모델 79.2%에서 Gemini Live 1 88.0%로 상승했다. Google DeepMind는 이 평가에서 Gemini Live 1이 주요 음성 모델 가운데 선두라고 소개한다.",
+     "src": 1,
+     "loc": "Scaling voice agents with Gemini Live 1"
+    },
+    {
+     "kind": "fact",
+     "text": "여러 단계의 함수를 호출하는 동안 반복적인 안내 문구를 줄이고 대화를 이어가도록 개선했다. 모바일 Gemini 앱에서는 사용자가 보여준 내용을 바탕으로 작업을 수행하고, 통화가 끝난 뒤에도 일을 마치거나 여러 요청을 비동기로 처리하는 기능을 지원한다.",
+     "src": 1,
+     "loc": "Scaling voice agents with Gemini Live 1 / Getting more done with Gemini Live in the Gemini app"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Google DeepMind",
+     "text": "이제 두 모델 모두 암묵적 컨텍스트 캐싱을 지원하며, 캐시된 입력 토큰에 95% 할인을 적용해 여러 차례 대화가 오가는 장시간 음성 에이전트 세션의 비용을 낮추는 데 도움을 준다.",
+     "src": 1,
+     "loc": "Frontier-level real-time conversation models"
+    },
+    {
+     "kind": "view",
+     "text": "상용 서비스에서 눈여겨볼 변화는 작업 미완료 비율이 20.8%에서 12.0%로 줄었다는 점이다. 실제 업무에서도 같은 개선이 나타난다면 재시도와 사람에게 넘기는 작업을 줄일 여지가 크다. 다만 평가에서 실패한 작업과 현장에서 비용이 많이 드는 작업이 서로 다르면 절감 효과는 작아진다. 작업 수행 능력 개선에 대한 확신은 높고, 운영비 절감 규모에 대한 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "**95% 할인은 캐시된 입력 토큰에만 적용된다.** 이전 대화와 공통 지시문을 반복해서 처리하는 긴 세션일수록 유리하다. 새로 들어오는 음성·영상과 출력이 비용의 대부분을 차지하는 서비스라면 총비용 절감 폭은 제한적일 수 있다. 도입 초기에는 분당 요금과 함께 작업 하나를 끝내는 데 드는 총비용을 비교하는 편이 적절하다. 확신은 높다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "Gemini Live Duplex 1은 답변하는 도중에도 화면의 변화를 따라간다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Gemini Live Duplex 1은 사용자가 짧게 맞장구를 치면 답변을 이어가고 대화 방향을 바꾸려 하면 발언권을 넘긴다. 사용자가 말하는 중에도 짧은 반응을 보내거나 실수를 지적하고 반론을 제기할 수 있다.",
+     "src": 1,
+     "loc": "Sharing the conversational floor"
+    },
+    {
+     "kind": "fact",
+     "text": "두 모델 모두 사용자가 허용하면 카메라와 화면을 볼 수 있다. Gemini Live Duplex 1은 사용자 영상, 사용자 음성, 모델 자신의 음성을 하나의 연속된 흐름으로 처리해 발화 중에도 시각 정보를 갱신한다. 시연에서는 사용자가 그림을 그려 나가는 동안 모델이 계속 말하면서 새로 나타난 단서에 맞춰 추측을 바꾼다.",
+     "src": 1,
+     "loc": "Seeing, listening, and talking all at once"
+    },
+    {
+     "kind": "fact",
+     "text": "짧은 맞장구가 유해한 내용을 긍정하는 반응으로 들릴 위험과 연속적인 음성·영상의 실시간 감시 문제를 고려해 안전성 평가와 보호 장치를 조정했다. 두 모델이 생성하는 모든 오디오 스트림에는 사람이 감지하기 어려운 SynthID 워터마크를 넣는다.",
+     "src": 1,
+     "loc": "Building safely"
+    },
+    {
+     "kind": "view",
+     "text": "실시간 화면 피드백에서 가장 큰 변화는 사용자가 화면을 수정하는 동안 모델도 직전 답변을 고칠 수 있다는 점이다. 설명을 듣는 사이 화면이 바뀌는 업무에서는 이미 지나간 상황을 설명하는 시간을 줄일 수 있다. 반면 잘못 끼어들거나 화면 변화를 오인했을 때 복구하는 시간이 길면 이점이 사라진다. 초기 수요는 화면 공유와 즉석 피드백이 잦은 업무에서 먼저 나타날 가능성이 크다. 확신은 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "음성 대화의 경쟁력은 여러 평가가 뒷받침하지만 실시간 영상 평가에는 Google의 자체 기준이 들어간다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "평가마다 측정하는 능력과 대상 모델이 다르다",
+     "head": [
+      "평가",
+      "측정 대상",
+      "발표문에 제시된 결과"
+     ],
+     "rows": [
+      [
+       "Artificial Analysis Speech-to-Speech Index",
+       "작업 완수, 추론, 사용자 선호도",
+       "Gemini Live Duplex 1 종합 1위, Gemini Live 1 종합 3위"
+      ],
+      [
+       "Hume Real World VoiceEQ",
+       "어려운 대화 조건에서 음성 자연스러움과 감정 이해 등을 5개 항목으로 평가",
+       "두 모델 모두 종합 순위 선두권"
+      ],
+      [
+       "Full-Duplex-Bench v1.5",
+       "사용자 개입, 맞장구, 배경 발화, 주변 대화의 4개 과제",
+       "Gemini Live Duplex 1 평균 88.4%로 1위"
+      ],
+      [
+       "Sierra Tau-Bench 3.0 Voice",
+       "다국어 음성 작업 완수율",
+       "이전 모델 79.2% → Gemini Live 1 88.0%"
+      ],
+      [
+       "LiveAV-Bench",
+       "영상 스트리밍 중 대화 순서와 개입 처리, 시각 질의응답, 화면 이해, 시각적 환각 억제",
+       "Google DeepMind가 이번에 평가 방법을 소개하고 상세 결과는 연구 논문으로 안내"
+      ]
+     ],
+     "note": "발표문이 인용한 평가 결과다. Full-Duplex-Bench v1.5와 Sierra Tau-Bench 3.0 Voice의 백분율은 서로 다른 과제에서 나온 값이다.",
+     "src": 1,
+     "loc": "Frontier-level real-time conversation models / Sharing the conversational floor / Scaling voice agents with Gemini Live 1 / Introducing LiveAV-Bench"
+    },
+    {
+     "kind": "fact",
+     "text": "Google DeepMind는 영어 Tau 2.0 작업 정확도와 Arena Elo 사용자 선호도를 함께 비교해 Gemini Live Duplex 1이 높은 선호도와 작업 정확도를 양립했다고 평가한다. 기존 전이중 대화 평가가 주로 음성만 다룬다는 이유로 실시간 영상을 포함하는 LiveAV-Bench도 개발했다.",
+     "src": 1,
+     "loc": "Frontier-level real-time conversation models / Introducing LiveAV-Bench"
+    },
+    {
+     "kind": "view",
+     "text": "**두 모델의 가장 좋은 점수를 한 제품의 성능으로 합쳐 읽으면 도입 효과를 과대평가한다.** Gemini Live Duplex 1의 종합 1위와 Gemini Live 1의 다국어 작업 완수율 88.0%는 서로 다른 구매 기준에 답한다. 영어 중심의 실시간 협업에서 얻은 우위가 여러 언어로 복잡한 업무를 처리할 때도 유지되려면 같은 모델을 같은 업무와 언어 조건에서 비교해야 한다. 이 구분에 대한 확신은 높다."
+    },
+    {
+     "kind": "view",
+     "text": "Artificial Analysis와 Hume의 평가는 음성 대화 품질을 교차 검토할 근거가 된다. 실시간 영상에서는 모델과 평가 방법을 함께 내놓은 Google DeepMind가 API 공급자이기도 하다. 자체 평가의 과제 구성이 실제 고객 업무와 얼마나 닮았느냐에 따라 경쟁력의 크기가 달라진다. 영상 협업에서의 우위에 대한 확신은 중간 이하이며, 외부 평가에서도 영상 활성화 상태의 응답 속도와 오류율이 우세하면 높아진다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "Google은 자체 앱과 외부 개발 플랫폼을 통해 음성 에이전트 채택을 늘리려 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Gemini Live Duplex 1은 Live Interactions API에서 WebRTC와 WebSocket을 지원하며 비동기 도구 호출과 Google Search 기반의 응답 근거 제공 기능을 쓸 수 있다. Gemini Live 1은 Google AI Studio와 Gemini API를 통한 상용 음성 에이전트 업그레이드 경로를 제공한다.",
+     "src": 1,
+     "loc": "Getting started"
+    },
+    {
+     "kind": "fact",
+     "text": "Gemini Live API를 통합하고 실시간 미디어 스트리밍 인프라를 제공하는 개발 플랫폼으로 Agora, Fishjam, LiveKit, Pipecat, Stream Agents, Vercel을 소개한다.",
+     "src": 1,
+     "loc": "Getting started"
+    },
+    {
+     "kind": "view",
+     "text": "Google은 모바일 앱에서 자체 서비스의 활용 범위를 넓히는 동시에 외부 플랫폼을 통해 개발자가 기존 미디어 인프라에서 Gemini를 채택할 경로를 마련했다. 초기에는 모델 교체에 드는 개발 부담을 줄이는 효과가 기대된다. 다만 기존 음성 서비스가 같은 플랫폼 안에서 모델만 바꾸면 인프라 업체의 처리량은 늘지 않는다. 유통 확대 효과에 대한 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "화면 공유 기능을 설계하는 팀이라면 원문의 그림 맞히기와 실시간 비평 시연을 직접 볼 가치가 높다. 모델이 언제 말을 이어가고 언제 사용자에게 발언권을 넘기는지는 종합 순위로 드러나지 않는 제품 선택 기준이다. 상용 도입을 검토하는 팀에는 자체 업무로 같은 상황을 재현해 보는 편이 더 중요하다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "투자자 관점에서는 작업당 비용과 신규 사용량이 실적 기여를 가른다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**Google의 음성 에이전트 API 사업에는 중간 강도의 호재다. 확신은 중간이다.** 단기에는 이미 모바일 앱에 투입한 Gemini Live 1의 작업 완수율 개선이 상용 채택을 뒷받침한다. 캐시 할인은 고객의 도입 부담을 낮추는 동시에 같은 사용량에서 Google이 받는 입력 요금을 줄인다. 신규 유료 사용량 증가가 할인 효과를 상쇄하고 작업당 처리 원가도 내려가면 실적 기여에 대한 평가를 높일 수 있다. 기존 고객의 요금 절감에 그치면 중립으로 낮춘다."
+    },
+    {
+     "kind": "view",
+     "text": "**Agora·LiveKit·Vercel의 실시간 미디어 처리 및 배포 사업에는 약한 호재다. 확신은 낮다.** 중기적으로 음성 서비스에 영상 공유가 추가되고 세션이 길어지면 처리 수요가 늘어날 수 있다. 각사의 과금 구조가 추가 사용량을 매출로 연결하는 조건에서다. 기존 세션 안에서 모델 교체만 일어나거나 Google 자체 앱에 이용이 집중되면 중립이다."
+    },
+    {
+     "kind": "view",
+     "text": "**장시간 다국어 음성 에이전트를 운영하는 고객사에는 중간 강도의 호재이며, 순차적으로만 대화를 처리하는 경쟁 모델 공급사에는 약한 악재다.** 고객사의 비용 절감 가능성에 대한 확신은 중간이다. 캐시 재사용률이 낮고 재시도가 줄지 않으면 수혜는 작아진다. 경쟁사에 대한 확신은 낮다. 화면 공유가 구매 기준으로 자리 잡을수록 대응 부담이 커지지만, 기존 음성 업무에서 비용과 정확도가 우선하면 경쟁 압력은 제한된다. 개별 고객사·경쟁사와 반도체 공급사별 판정은 원문에 사업 관계와 물량을 연결할 근거가 없다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 성능 개선이 어느 정도의 유료 수요와 이익으로 이어지느냐다.** 발표문에는 실제 고객의 캐시 적중률, 음성·영상별 작업당 총비용, 유료 세션 증가율, Google의 추론 원가와 수익성, 주가에 반영된 기대 수준이 제시되지 않았다. 현 단계에서는 Google의 실적 추정치와 밸류에이션 배수를 유지하는 판단에 무게를 둔다. 확신은 중간이다. 다음 판단을 바꿀 지표는 다국어 상용 업무의 재시도율, 영상 사용 시 응답 지연과 오류율, 할인 적용 후 유료 사용량과 매출총이익의 동반 증가다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-17T05:16:43+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-17T05:16:57+09:00",
+   "result": "통과"
+  },
+  "summary": "두 모델의 기능과 배포 경로, 벤치마크 수치, 캐시 할인 적용 범위를 원문 전문과 대조한 결과 사실 오류는 없었다. 자체 평가의 한계와 상용 서비스의 비용 절감 가능성을 구분했으며, 투자 판단과 그 판단을 바꿀 조건도 명확히 제시했다.",
+  "history": []
+ }
+}

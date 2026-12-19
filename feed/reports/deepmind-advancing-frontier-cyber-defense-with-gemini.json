@@ -1,0 +1,290 @@
+{
+ "schema": 1,
+ "slug": "deepmind-advancing-frontier-cyber-defense-with-gemini",
+ "type": "article",
+ "title": "Google DeepMind : Gemini Titanium은 취약점 탐지부터 패치와 사고 조사까지 보안 에이전트의 성능을 높인다",
+ "summary": "Wiz가 Gemini Titanium을 운영 환경에 도입하기 시작했고 Google은 토큰 단가를 공개했다. Google의 보안 AI 사업에는 약한 호재지만, 유료 사용이 얼마나 늘어날지는 고객이 패치와 사고 조사 한 건에 들이는 비용을 실제로 얼마나 줄일 수 있느냐에 달려 있다.",
+ "companies": [
+  {
+   "name": "Google DeepMind",
+   "ticker": null
+  },
+  {
+   "name": "Google",
+   "ticker": null
+  },
+  {
+   "name": "Wiz",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-17T02:27:12+09:00",
+ "revised_kst": "2026-12-17T02:27:12+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google DeepMind — Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+   "date": "2026-12-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "Google DeepMind의 발표문 전문을 읽었다. 외부 연구자와 파트너의 평가 결과는 Google DeepMind가 소개한 범위에서 다뤘다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "공격이 자동화되면서 방어팀에도 보안 전용 모델이 필요해졌다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Google DeepMind의 주장은 공격자가 에이전트로 사이버 공격을 자동화하는 상황에서 Gemini Titanium을 엄격한 심사 아래 제공하면 범용 모델이 안전하게 지원하기 어려운 고난도 보안 테스트부터 패치와 사고 조사까지 방어 업무 전반의 성능을 높일 수 있다는 것이다.",
+     "src": 1,
+     "loc": "Advancing frontier cyber defense with Gemini Titanium"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "일부 고객에게 모델을 개방했고 Wiz는 운영 환경에 도입하기 시작했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "기존 Fairwind는 심사를 통과한 기업과 AppSec·SOC 조직, 보안 업체에 일반적인 방어 업무용 Gemini 모델을 제공한다. 신설한 Fairwind Beacon은 추가 심사와 강화된 보안 기준을 적용하며, 승인받은 핵심 인프라 운영사와 우방국 정부, 인가된 레드팀·보안 연구 서비스 업체로 접근 대상을 한정한다.",
+     "src": 1,
+     "loc": "Introducing Fairwind Beacon"
+    },
+    {
+     "kind": "fact",
+     "text": "Titanium의 가격은 100만 토큰당 입력 6달러, 출력 30달러다.",
+     "src": 1,
+     "loc": "Securing your system with Gemini Titanium"
+    },
+    {
+     "kind": "fact_table",
+     "title": "발표 시점의 제품별 도입 단계가 다르다",
+     "head": [
+      "경로",
+      "현재 단계",
+      "후속 계획"
+     ],
+     "rows": [
+      [
+       "Fairwind Beacon",
+       "일부 보안 파트너와 핵심 인프라 고객이 이미 이용할 수 있다.",
+       "대상 파트너와 정부 기관, 핵심 인프라 사업자를 늘려 Gemini for business에서 API로 제공한다."
+      ],
+      [
+       "CodeMender",
+       "Chrome 보안팀이 내부 평가에 사용했다.",
+       "발표 후 수 주 안에 Fairwind Beacon 파트너에게 제공할 예정이다."
+      ],
+      [
+       "Wiz Red Agent",
+       "Wiz가 실제 운영 업무에 순차적으로 도입하고 있다.",
+       "웹 애플리케이션 보안 테스트용 다중 에이전트 기능과 핵심 인프라를 무료로 보호하는 Scan for Good에도 적용한다."
+      ],
+      [
+       "Google Security Operations",
+       "고객 경보와 모의 사고를 활용한 평가를 마쳤다.",
+       "경보 분류와 복합 사고 조사 업무에 통합하는 작업을 진행하고 있다."
+      ]
+     ],
+     "src": 1,
+     "loc": "Using Gemini Titanium at Google and with security researchers / Securing your system with Gemini Titanium"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Google DeepMind",
+     "text": "가능한 한 많은 사용자를 보호하기 위해 CodeMender와 Red Agent 같은 에이전트를 통해 Fairwind Beacon 등급 밖으로도 Titanium 이용 범위를 안전하게 넓히는 작업을 진행하고 있다.",
+     "src": 1,
+     "loc": "Securing your system with Gemini Titanium"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "Chrome에서는 패치 품질이, Google SecOps에서는 조사 정확도와 속도가 개선됐다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Chrome 보안팀이 CodeMender를 이용해 Chromium의 멀티프로세스 C++ 코드베이스에서 평가한 결과, Titanium이 찾아낸 검증된 취약점은 동급 경쟁 모델의 5배였다. 이 가운데 140건은 이전까지 알려지지 않은 취약점이었다.\n\n패치 비교에서는 평가 사례의 97%가 넘는 경우에 Titanium이 다른 주요 모델보다 품질이 높은 패치를 생성했다. Chrome 보안팀의 기존 취약점 탐지·수정 파이프라인은 2026년 들어 2,000건이 넘는 보안 수정 사항을 코드에 반영했다. Google은 Titanium 통합으로 처리 속도와 품질이 더 높아질 것으로 전망한다.",
+     "src": 1,
+     "loc": "Using Gemini Titanium at Google and with security researchers — Finding and fixing hidden browser bugs in Chrome"
+    },
+    {
+     "kind": "fact",
+     "text": "Google Security Operations 제품팀은 실제 고객 경보와 모의 사고를 바탕으로 구성한 7개 벤치마크에서 Titanium을 평가했다. 실제 고객 경보 평가 정확도는 85.2%, 모의 사고의 근본 원인 분석 정확도는 79.9%였다. 실행 속도는 이전 최고 득점 모델의 2.3배를 넘었다.",
+     "src": 1,
+     "loc": "Using Gemini Titanium at Google and with security researchers — Accelerating threat investigations with the team behind Google’s Security Operations"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Wiz는 인가받은 보안 테스트 환경에서 기존 에이전트가 누적 370시간 이상 작업하고도 심각한 문제를 찾지 못했던 대상에서 Titanium이 한 차례 실행으로 15분 만에 중대한 취약점을 확인한 사례를 제시했다.",
+      "Mandiant Consulting의 격리된 모의 훈련에서 단일 프로그램을 원본과 바이트 단위로 일치하게 복원한 비율은 Google의 이전 사이버 보안 모델 1% 미만에서 Titanium 약 99.05%로 높아졌다.",
+      "Mandiant가 구성한 컴퓨터 9대, 취약점 37건의 다중 도메인 테스트 네트워크에서 Titanium은 사전 접근 권한 없이 시작해 2시간 안에 알려진 권한 상승 경로를 모두 검증하고 숙련된 레드팀의 평가 기준에 도달했다."
+     ],
+     "src": 1,
+     "loc": "Using Gemini Titanium at Google and with security researchers — Using Gemini Titanium for real-world AI pentesting with Wiz / Hardening company networks with Mandiant Consulting"
+    },
+    {
+     "kind": "fact",
+     "text": "외부 보안 연구자와 연구 그룹 총 5개 주체가 48시간 동안 Titanium을 사용해 인터넷상의 주요 시스템에서 제로데이 취약점을 100건 넘게 발견하고 보고했다. 발견 사항은 모두 책임 있는 공개 절차를 밟고 있다.",
+     "src": 1,
+     "loc": "Collaborating with leading security researchers for early testing and feedback"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "기업 보안 운영까지 훈련 범위를 넓히면서 도구 호출 횟수도 줄였다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Titanium은 취약점 발견과 악용 가능성 검증, 모의 침투 테스트, 패치, 역공학, 보안 운영, AI 레드팀 평가 등 7개 역량을 대상으로 설계됐다. 이 가운데 역공학과 기업 보안 운영, AI 레드팀 평가는 이전 Gemini 모델에서 별도로 훈련하지 않았던 분야다. 기업 보안 운영 훈련에는 대규모 사이버 훈련장을 활용했다.",
+     "src": 1,
+     "loc": "Designing Gemini Titanium for end-to-end frontier defense / Extending frontier defense capabilities"
+    },
+    {
+     "kind": "fact_table",
+     "title": "공개 순위와 Google 내부 평가에서 성능을 비교했다",
+     "head": [
+      "평가 영역",
+      "벤치마크",
+      "Titanium의 결과"
+     ],
+     "rows": [
+      [
+       "취약점 발견",
+       "SEC-bench Pro",
+       "첫 시도 성공률인 pass@1이 92.2%다."
+      ],
+      [
+       "취약점 수정",
+       "CWE-Bench v2",
+       "Google DeepMind는 최고 수준의 패치 성능을 기록했다고 평가한다."
+      ],
+      [
+       "역공학",
+       "SRE-Bench",
+       "성공률이 99.2%다."
+      ],
+      [
+       "기업 네트워크 보안 평가",
+       "PostExploitBench",
+       "공개 순위 1위를 기록했고 Gemini 4 Neon보다 도구 호출 횟수가 40% 적었다."
+      ],
+      [
+       "경보 분류와 사고 조사",
+       "Google 내부 Cyber Range Investigation",
+       "다른 Gemini 모델보다 높은 점수를 받았고 Gemini 4 Neon보다 도구 호출 횟수가 16% 적었다."
+      ]
+     ],
+     "note": "도구 호출 감소율은 각 벤치마크에서 Gemini 4 Neon과 비교한 값이다.",
+     "src": 1,
+     "loc": "Designing Gemini Titanium for end-to-end frontier defense / Extending frontier defense capabilities"
+    },
+    {
+     "kind": "fact",
+     "text": "Google 내부의 AI 레드팀 평가에서 Titanium이 다른 AI 시스템을 대상으로 기록한 공격 성공률은 간접 프롬프트 주입 65.3%, 사이버 보안 관련 탈옥 58.4%였다.\n\nTitanium 자체의 방어 성능을 측정한 Gray Swan의 Indirect Prompt Injection Benchmark 1.0에서는 공격 성공률이 0.0%였다. 난도를 높인 2.0에서 15회 시도 기준 공격 성공률은 Gemini 4 Neon 2.3%에서 Titanium 0.3%로 낮아졌다.",
+     "src": 1,
+     "loc": "Extending frontier defense capabilities — AI red teaming / Developing and deploying Gemini Titanium safely"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "공개 벤치마크와 별도로 제품팀과 보안 파트너가 실제 업무를 평가했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "PostExploitBench는 공개 순위에서 Titanium의 성적을 확인할 수 있다. 프롬프트 주입 방어 성능은 Gray Swan의 벤치마크로 평가했으며, 발표문에는 해당 결과의 외부 공개 여부가 명시되지 않았다.",
+      "Google 내부 근거에는 Chrome의 패치 비교, 실제 고객 경보를 포함한 SecOps 평가, 모의 기업 환경의 사고 조사와 AI 레드팀 벤치마크가 있다.",
+      "Wiz의 인가된 환경 테스트와 Mandiant의 격리된 모의 훈련은 각각 다른 조건에서 진행됐으며, Google DeepMind가 발표문을 통해 결과를 소개했다."
+     ],
+     "src": 1,
+     "loc": "Using Gemini Titanium at Google and with security researchers / Extending frontier defense capabilities / Developing and deploying Gemini Titanium safely"
+    },
+    {
+     "kind": "fact",
+     "text": "Fairwind Beacon 파트너인 Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, Zscaler가 Google Cloud에서 방어 업무와 레드팀 업무에 Titanium을 시험했다. Google DeepMind는 취약점 검증과 패치 품질이 개선되고, 개별 실험으로 진행하던 취약점 연구와 바이너리 분석을 운영 환경에서 자동화할 수 있다고 평가한다.",
+     "src": 1,
+     "loc": "Sharing early access with enterprise partners for critical defense"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "패치 비교에서 이긴 비율과 고객이 절약하는 비용 사이에는 검증 단계가 남는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**패치 품질 우위는 설득력이 있지만 무인 처리율의 근거로 쓰기에는 이르다. 확신은 높다.** Chrome의 패치 평가에서 Titanium은 전체 사례의 97%가 넘는 경우에 다른 주요 모델보다 높은 품질의 패치를 생성했다. 비교 대상 패치를 모두 사람이 다시 손봐야 하는 경우에도 상대평가에서는 승자가 나온다. 2026년 보안 수정 2,000건 초과도 기존 파이프라인 전체의 실적이다. Titanium 도입 후 재작업 없이 반영되는 패치 비율이 높아지면 인력 절감 효과까지 인정할 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "**Wiz 사례는 기존 자동화가 놓친 문제를 처리할 가능성을 보여준다. 확신은 중간이다.** 누적 에이전트 작업 시간 370시간 이상과 한 차례 실행에 걸린 15분은 측정 기준이 다르다. 앞선 실행에서는 중대한 문제를 발견하지 못했으므로 두 시간을 나눠 생산성 개선 배수로 쓰면 과대평가하게 된다. 여러 고객 환경에서 같은 수준의 중대 결함 발견률이 반복되면 Red Agent의 제품 경쟁력을 더 높게 평가할 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "**도구 호출 감소가 추론비 절감으로 이어질 가능성에는 중간 정도의 확신을 둔다.** Titanium의 출력 토큰 단가는 입력의 5배다. 사고 조사에서 도구를 16% 덜 호출하더라도 한 단계마다 생성하는 답변이 길어지면 절감분이 줄어들 수 있다. 반대로 조사 정확도가 높아져 사람이 다시 처리하는 경보가 줄어들면 토큰 비용이 늘어도 고객의 총비용은 내려갈 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "**기업 도입을 검토하는 독자에게는 원문을 직접 읽을 가치가 높다.** 특히 Fairwind Beacon의 자격 기준과 제품별 공급 일정을 함께 읽으면 지금 신청할 수 있는 범위와 향후 통합 계획을 구분할 수 있다. Google은 모델의 평가 주체이면서 토큰을 판매하고 Google Cloud 고객을 모집하는 사업자다. 따라서 투자 판단에서는 최고 성능이라는 종합 평가보다 비교 조건이 명시된 수치와 Wiz가 운영 도입을 시작했다는 사실에 더 높은 비중을 둔다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "투자자는 모델 성능이 반복 과금과 고객의 처리 비용에 미치는 영향을 봐야 한다",
+   "layer": "investor",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**Google의 보안 AI·Google Cloud 사업에는 약한 호재다. 확신은 중간이다.** 이번에 새로 생긴 매출 경로는 추가 심사를 통과한 고객에게 보안 전용 모델을 토큰 단위로 공급하는 것이다. 에이전트를 통해 Fairwind Beacon 밖으로 이용 범위가 넓어지면 직접 모델을 사용할 자격이 없는 고객의 보안 업무에서도 추론 수요가 생길 수 있다. 현 단계에서는 실적 추정과 밸류에이션을 유지한다. CodeMender 공급 이후 유료 고객과 고객당 반복 사용량이 함께 늘면 호재의 강도를 높이고, 접근 제한이 장기화되면 중립으로 낮춘다."
+    },
+    {
+     "kind": "view",
+     "text": "**Wiz의 Red Agent 사업에는 중간 강도의 호재다. 확신은 중간이다.** 기존 에이전트가 놓친 중대한 문제를 찾아낸 뒤 운영 도입까지 이어졌다는 점에서 제품 개선의 근거가 가장 구체적이다. 고객이 점검 빈도를 높이거나 유료 적용 범위를 넓히면 매출에도 긍정적이다. 다만 무료 프로그램인 Scan for Good의 이용 확대는 유료 수요와 구분해야 한다. 운영 환경에서 추가 발견 건당 검증 비용이 높게 유지되면 중립으로 낮춘다."
+    },
+    {
+     "kind": "view",
+     "text": "**Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, Zscaler의 Titanium 활용 사업은 중립이다. 확신은 낮다.** 아홉 회사가 같은 모델을 시험한 만큼 모델 접근 자체로 개별 회사의 가격 결정력이 높아질 가능성은 작다. 각사의 고객 데이터와 업무 도구를 결합해 사고 처리 시간을 줄이고 유료 계약을 확대하는 회사에는 호재로 바뀐다. 반대로 추론비를 자체 부담하면서 기존 기능을 대체하는 데 그치면 해당 제품의 마진에는 약한 악재다."
+    },
+    {
+     "kind": "view",
+     "text": "**보안 업무용 경쟁 모델 공급사에는 조건부로 약한 악재다. 확신은 낮다.** Chrome의 패치 평가처럼 고객이 결과물을 직접 비교할 수 있는 업무에서 Titanium의 우위가 반복되면 기존 모델의 사용량을 대체할 수 있다. 고객이 여러 모델을 병행하거나 Titanium의 접근 제한으로 기존 계약을 유지하면 영향은 중립에 가깝다. 비교 대상 경쟁사의 이름과 인프라 공급망별 물량을 특정해 개별 회사를 판정할 근거는 없다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 핵심은 유료 전환 규모와 고객의 처리 원가다.** 발표문에는 유료 계약 수와 최소 사용 약정, 실제 업무별 토큰 소비량, 패치의 무수정 반영률과 사고 조사 후 사람의 재검토 시간이 제시되지 않았다. 다음 제품 배포 이후 이 지표들을 함께 봐야 Google의 추론 매출 증가와 고객의 비용 절감이 동시에 성립하는지 가릴 수 있다. 두 효과가 함께 나타나야 장기 성장률과 수익성 전제를 상향할 수 있다는 판단에는 확신이 높다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-17T02:26:07+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-17T02:27:12+09:00",
+   "result": "통과"
+  },
+  "summary": "Fairwind Beacon의 접근 권한과 실제 이용을 구분하고, 벤치마크 결과의 공개 범위와 Chrome의 패치 비교 대상, Wiz의 중대 결함 발견 조건을 바로잡았다. Mandiant의 평가 조건과 수치의 하한 표현까지 원문과 대조한 결과, 수정 사항 7건이 모두 반영됐으며 추가로 반드시 고칠 오류는 없었다.",
+  "history": []
+ }
+}

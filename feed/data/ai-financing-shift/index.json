@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "updated_kst": "2026-12-18T18:26:49+09:00",
+ "question": "금융여건 긴축과 엔비디아의 임대 전환은 AI 인프라의 돈줄과 위험 부담을 어떻게 바꾸는가 — 누가 덜 짓고, 누가 자산과 잔존가치 위험을 지며, 누가 대신 돈을 대는가",
+ "bundles": [
+  {
+   "id": "M1",
+   "file": "conditions.json",
+   "title": "금융여건 — 정책금리·금융여건 지수·스프레드와 AI 차입자만의 값",
+   "status": "collecting",
+   "records": 34,
+   "verified_share": 0.912,
+   "updated_kst": "2026-12-18T18:26:49+09:00"
+  },
+  {
+   "id": "M2",
+   "file": "lease.json",
+   "title": "엔비디아 임대 전환 — 발표 내용·조건·재무 영향·약정과 보증",
+   "status": "collecting",
+   "records": 30,
+   "verified_share": 1,
+   "updated_kst": "2026-12-18T18:26:49+09:00"
+  },
+  {
+   "id": "M3",
+   "file": "events.json",
+   "title": "조달 사건 — 중단·재협상·연기와 성사된 조달",
+   "status": "collecting",
+   "records": 16,
+   "verified_share": 0.938,
+   "updated_kst": "2026-12-18T18:26:49+09:00"
+  },
+  {
+   "id": "M4",
+   "file": "funders.json",
+   "title": "대신 돈 대는 쪽 — 벤더 금융·사모신용·담보대출·선급금",
+   "status": "collecting",
+   "records": 16,
+   "verified_share": 1,
+   "updated_kst": "2026-12-18T18:26:49+09:00"
+  },
+  {
+   "id": "M5",
+   "file": "counter.json",
+   "title": "선례와 반대 증거 — 벤더 금융·임대의 선례, 잔존가치, 가설이 틀리는 쪽의 값",
+   "status": "collecting",
+   "records": 11,
+   "verified_share": 1,
+   "updated_kst": "2026-12-18T18:26:49+09:00"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "text": "금융여건은 전체 지수·정책 당국의 말보다 AI 인프라 차입자에게 훨씬 조여 있다 — AI 관련 스프레드·CDS·발행 중단이 전체 지수보다 먼저, 더 크게 움직였다.",
+   "verdict": "판단 보류",
+   "basis": "아직 판정하지 않았다. 판정 기준은 REQUEST.md 의 '틀렸다고 볼 조건'이다.",
+   "updated_kst": null
+  },
+  {
+   "id": "H2",
+   "text": "엔비디아의 임대(소유권 유지) 전환은 규제 대응이면서 동시에 고객이 못 구하는 돈을 엔비디아 대차대조표로 옮기는 변화다 — 자산·잔존가치 위험과 현금 회수 지연이 엔비디아로 간다.",
+   "verdict": "판단 보류",
+   "basis": "아직 판정하지 않았다. 판정 기준은 REQUEST.md 의 '틀렸다고 볼 조건'이다.",
+   "updated_kst": null
+  },
+  {
+   "id": "H3",
+   "text": "둘이 겹치면 AI 설비 증설의 속도와 몫이 자기 돈으로 사는 쪽(하이퍼스케일러·현금 많은 랩)과 벤더 금융으로 기울고, 빌려서 짓는 쪽(네오클라우드·개발사·GPU 담보대출)은 줄어든다.",
+   "verdict": "판단 보류",
+   "basis": "아직 판정하지 않았다. 판정 기준은 REQUEST.md 의 '틀렸다고 볼 조건'이다.",
+   "updated_kst": null
+  }
+ ],
+ "docs": [
+  "REQUEST.md",
+  "STATUS.md"
+ ]
+}

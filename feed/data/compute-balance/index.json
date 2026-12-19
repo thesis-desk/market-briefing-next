@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "updated_kst": "2026-11-20T16:16:38+09:00",
+ "question": "누가 AI 컴퓨팅을 얼마나 갖고 있고, 누가 얼마나 쓰며 얼마를 치르는가",
+ "bundles": [
+  {
+   "id": "S1",
+   "file": "supply.json",
+   "title": "공급 — 설계사의 매출·물량·전력",
+   "status": "draft",
+   "records": 9,
+   "verified_share": 1,
+   "updated_kst": "2026-11-19T22:53:22+09:00"
+  },
+  {
+   "id": "S2",
+   "file": "holders.json",
+   "title": "보유 — 누가 깔아 두었는가",
+   "status": "draft",
+   "records": 14,
+   "verified_share": 1,
+   "updated_kst": "2026-11-19T22:53:22+09:00"
+  },
+  {
+   "id": "S3",
+   "file": "users.json",
+   "title": "사용·소모 — 누가 얼마나 쓰고 얼마를 치르는가",
+   "status": "draft",
+   "records": 20,
+   "verified_share": 1,
+   "updated_kst": "2026-11-19T22:53:22+09:00"
+  },
+  {
+   "id": "S5",
+   "file": "china.json",
+   "title": "중국과 우회 경로 — 직수입·동남아·밀반입 추정",
+   "status": "draft",
+   "records": 15,
+   "verified_share": 0.933,
+   "updated_kst": "2026-11-20T16:16:38+09:00"
+  },
+  {
+   "id": "S4",
+   "file": "bridge.json",
+   "title": "맞추기 — 달러와 GW 를 잇는 계산",
+   "status": "draft",
+   "records": 27,
+   "verified_share": 1,
+   "updated_kst": "2026-11-20T16:16:38+09:00"
+  }
+ ],
+ "hypotheses": [],
+ "docs": [
+  "REQUEST.md",
+  "STATUS.md"
+ ]
+}

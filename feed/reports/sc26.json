@@ -1,0 +1,1006 @@
+{
+ "schema": 1,
+ "slug": "sc26",
+ "type": "event",
+ "title": "SC26 : HPC 교체 수요는 2027년 차세대 칩까지 멈췄고, 그 사이 FP64 입찰은 AMD 몫",
+ "summary": "SC26의 수치로 보면 HPC 구매는 2027~2028년 차세대 칩을 기다리며 멈춘 공백기일 가능성이 크다(새 하드웨어가 AI 팩토리로 갔다는 해석도 맞선다). 그 사이 네이티브 FP64가 필요한 입찰은 AMD가 가져갈 가능성이 크다. 엔비디아는 HPC 전용 GPU를 2028년에야 내놓지만 CPU 전용 HPC와 광 네트워킹으로 영역을 넓히고 있다. 인텔은 CPU 전용 HPC에서도 밀려나고 있다.",
+ "companies": [
+  {
+   "name": "엔비디아",
+   "ticker": null
+  },
+  {
+   "name": "AMD",
+   "ticker": null
+  },
+  {
+   "name": "델",
+   "ticker": null
+  }
+ ],
+ "event": "SC26",
+ "event_date": "2026-11-15",
+ "prev_slug": null,
+ "published_kst": "2026-11-18T15:00:30+09:00",
+ "revised_kst": "2026-11-21T02:44:49+09:00",
+ "revision": 3,
+ "sources": [
+  {
+   "n": 1,
+   "title": "top500.org — TOP500 2026년 11월 목록",
+   "url": "https://top500.org/lists/top500/2026/11/",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 2,
+   "title": "Dell Technologies — Dell Technologies Delivers the Trusted Data and AI Infrastructure Foundation Needed to Scale Agentic Enterprise AI",
+   "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1663/dell-technologies-delivers-the-trusted-data-and-ai-infrastructure-foundation-needed-to-scale-agentic-enterprise-ai",
+   "date": "2026-11-16",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 3,
+   "title": "AMD — AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 4,
+   "title": "NVIDIA Newsroom — NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Pla",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laboratory-to-launch-quantum-classical-codesign-platform-plus-error-correction-breakthrough-to-advance-practical-quantum-computing",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 5,
+   "title": "NVIDIA Newsroom — NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
+   "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 6,
+   "title": "NVIDIA Newsroom — NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
+   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 7,
+   "title": "NVIDIA Newsroom — NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
+   "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 8,
+   "title": "TOP500 — TOP500 Leadership Holds Steady as New System Turnover Falls to a Historic Low",
+   "url": "https://top500.org/news/top500-leadership-holds-steady-new-system-turnover-falls-historic-low",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 9,
+   "title": "NVIDIA Newsroom — Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-sc26",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 10,
+   "title": "NVIDIA Newsroom — NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
+   "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 11,
+   "title": "NVIDIA Newsroom — NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
+   "url": "https://blogs.nvidia.com/blog/rubin-hpc",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 12,
+   "title": "NVIDIA Newsroom — CUDA at 20: How the Platform Transformed Scientific Computing",
+   "url": "https://blogs.nvidia.com/blog/20-years-cuda",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 13,
+   "title": "NVIDIA Newsroom — Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
+   "url": "https://blogs.nvidia.com/blog/lambda-photonics",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 14,
+   "title": "Tom's Hardware — Phison Pascari X201P 15.36TB SSD Review: Fast PCIe 5.0 write performance for AI and ingest servers",
+   "url": "https://www.tomshardware.com/pc-components/ssds/phison-pascari-x201p-15-36tb-ssd-review",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "일부",
+   "note": "길어서 앞 24,000자만 읽음"
+  },
+  {
+   "n": 15,
+   "title": "Blocks & Files — Storage News Ticker - 19 November",
+   "url": "https://www.blocksandfiles.com/ai-ml/2026/11/19/storage-news-ticker-19-november/5311097",
+   "date": "2026-11-20",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 16,
+   "title": "ServeTheHome — November 2026 Top500 New Systems Are Few and Far Between",
+   "url": "https://www.servethehome.com/november-2026-top500-new-systems-analysis",
+   "date": "2026-11-20",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 17,
+   "title": "The Next Platform — Supercomputer Installs Take A Dive In The Second Half Of 2026",
+   "url": "https://www.nextplatform.com/hpc/2026/11/16/supercomputer-installs-take-a-dive-in-the-second-half-of-2026/5310221",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 18,
+   "title": "Blocks & Files — Dell AI Factory news blast headlined by liquid-cooled storage",
+   "url": "https://www.blocksandfiles.com/flash/2026/11/16/dell-ai-factory-news-blast-headlined-by-liquid-cooled-storage/5310114",
+   "date": "2026-11-16",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 19,
+   "title": "ServeTheHome — NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028",
+   "url": "https://www.servethehome.com/nvidia-announces-rubin-hpc-science-focused-server-gpu-to-arrive-in-2028",
+   "date": "2026-11-18",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 20,
+   "title": "Tom's Hardware — Power and cooling limits push 100,000+ accelerator AI clusters past single data centers",
+   "url": "https://www.tomshardware.com/tech-industry/supercomputers/power-and-cooling-limits-push-100-000-accelerator-ai-clusters-past-single-data-centers-google-cisco-and-marvell-target-scale-across-networking-across-regions",
+   "date": "2026-11-20",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 21,
+   "title": "Tom's Hardware — Nvidia says it’s ‘absurd’ to assume it predicted the agentic moment during Vera’s development",
+   "url": "https://www.tomshardware.com/pc-components/cpus/nvidia-says-its-absurd-to-assume-it-predicted-the-agentic-moment-during-veras-development-product-intuition-helped-drive-cpu-design-superior-memory-bandwidth-will-play-critical-role-in-future-ai-agents-cpu-boss-claims",
+   "date": "2026-11-19",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 22,
+   "title": "Tom's Hardware — Researchers ‘recognize that AI will never replace HPC,’ says AMD executive — high-precision workloads will ‘exist for a ver",
+   "url": "https://www.tomshardware.com/tech-industry/supercomputers/researchers-recognize-that-ai-will-never-replace-hpc-says-amd-executive-high-precision-workloads-will-exist-for-a-very-long-time-even-as-ai-usage-expands",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 23,
+   "title": "Tom's Hardware — China retains fastest supercomputer in the world crown as AI data centers soak up new hardware",
+   "url": "https://www.tomshardware.com/tech-industry/supercomputers/china-retains-fastest-supercomputer-in-the-world-crown-as-ai-data-centers-soak-up-new-hardware-top500-records-fewest-new-systems-in-33-years",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 24,
+   "title": "Tom's Hardware — Silicon Motion demos SM8466 PCIe 6.0 SSD controller, expected to ship by 2028 — controller boasts improved quality of servi",
+   "url": "https://www.tomshardware.com/pc-components/ssds/silicon-motion-demos-sm8466-pcie-6-0-ssd-controller-expected-to-ship-by-2028-controller-boasts-improved-quality-of-service-samples-imminent",
+   "date": "2026-11-19",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 25,
+   "title": "ServeTheHome — Bull Shows Intel Xeon Diamond Rapids Package at SC26",
+   "url": "https://www.servethehome.com/bull-shows-intel-xeon-diamond-rapids-package-at-sc26",
+   "date": "2026-11-19",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 26,
+   "title": "Tom's Hardware — AMD grabs over 40% of new TOP500 list for supercomputers, up 14% since last year",
+   "url": "https://www.tomshardware.com/tech-industry/supercomputers/amd-grabs-over-40-percent-of-new-top500-list-for-supercomputers-up-14-percent-since-last-year-new-lux-system-developed-between-amd-and-department-of-energy-debuts-at-no-14-with-epyc-cpus-and-instinct-mi355x-gpus",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 27,
+   "title": "Blocks & Files — VAST Data solves job-level noisy neighbor problem",
+   "url": "https://www.blocksandfiles.com/flash/2026/11/18/vast-data-solves-job-level-noisy-neighbor-problem/5310759",
+   "date": "2026-11-18",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 28,
+   "title": "ServeTheHome — NVIDIA and Lambda Disclose First Production Co-Packaged Optics Cluster… It is FINALLY real",
+   "url": "https://www.servethehome.com/nvidia-and-lambda-disclose-first-production-co-packaged-optics-cluster-it-is-finally-real",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 29,
+   "title": "Tom's Hardware — Nvidia announces Rubin HPC GPU with 'record number of CUDA cores' at Supercomputing 2026",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-announces-rubin-hpc-gpu-with-record-number-of-cuda-cores-at-supercomputing-2026-new-chip-accelerates-agentic-hpc-workloads-arrives-in-2028",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 30,
+   "title": "remio.ai — SK hynix SC26 Shows Memory-Centric AI Rack Demos",
+   "url": "https://www.remio.ai/post/sk-hynix-sc26-shows-memory-centric-ai-rack-demos",
+   "date": "2026-11-20",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 31,
+   "title": "SiliconANGLE — Nvidia at SC26: Agents are the new scientists, and they need a lab",
+   "url": "https://siliconangle.com/2026/11/17/nvidia-at-sc26-agents-are-the-new-scientists-and-they-need-a-lab",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도(외부 애널리스트 기고). Vera CPU 랙 사양·출하 시점은 이 리포트가 확보한 기업 자료에 없고 여기에만 있다"
+  },
+  {
+   "n": 32,
+   "title": "xenospectrum — China's LineShine Holds No. 1 on TOP500 as New Entries Hit a Record Low",
+   "url": "https://xenospectrum.com/en/top500-november-2026-supercomputers",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 33,
+   "title": "note — NVIDIA's SC26 Talk: What Was Announced for Science Agents?",
+   "url": "https://note.com/prodready_ai/n/necf08a6d166a?hl=en",
+   "date": "2026-11-18",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 34,
+   "title": "storagenewsletter — SC26: Hammerspace Unveils the Data System for the AI Era",
+   "url": "https://www.storagenewsletter.com/2026/11/17/sc26-hammerspace-unveils-the-data-system-for-the-ai-era",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 35,
+   "title": "데스크 투자 가설 (이 사이트의 가설 탭)",
+   "url": "https://thesis-desk.github.io/market-briefing-next/theses/",
+   "access": "public",
+   "kind": "desk",
+   "read": "요약만",
+   "note": "사실의 근거가 아니라 견줄 기준"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "핵심",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "SC26의 수치로 보면 공공·연구 HPC 구매는 2027~2028년 차세대 칩을 기다리며 멈춘 공백기일 가능성이 크다(확신 중간, AI 팩토리로 수요가 옮겨 갔다는 해석이 맞선다). 그 공백에서 네이티브 FP64 입찰은 AMD가, CPU 전용 HPC·광 네트워킹·스케줄링 층으로의 확장은 엔비디아가 가져가는 쪽으로 판단을 옮긴다."
+    },
+    {
+     "kind": "view",
+     "items": [
+      "HPC 신규 설치는 TOP500 집계 이래 최저다 — 교체 수요는 사라졌다기보다 2027년 차세대 칩 출하로 밀렸다",
+      "2027년 네이티브 FP64 HPC 입찰은 AMD 몫이다 — 엔비디아 Rubin HPC는 2028년이고 FP64 수치를 내놓지 않았다",
+      "CPU 전용 HPC는 AMD와 엔비디아 Vera의 싸움이 됐다 — 인텔은 신규 CPU 전용 시스템이 한 대도 없고 Diamond Rapids는 2027년으로 밀렸다",
+      "공동 패키징 광학(CPO)은 '몇 년 뒤'가 아니라 이미 1만 GPU 규모로 상용 운영 중이다 — 엔비디아의 네트워킹 우위가 광학 층으로 넓어진다",
+      "Vera Rubin의 '10배' 에이전트 추론 효율은 잠정치이고 비교 조건이 다르다 — 확인된 세대 간 격차는 학습 GPU당 최대 2배다"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "HPC 신규 설치는 TOP500 집계 이래 최저다 — 교체 수요는 사라졌다기보다 2027년 차세대 칩 출하로 밀렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "2026년 11월(68회차) TOP500의 신규 시스템은 27대(전체의 5.4%)로 1993년 집계 이래 가장 적다. 상위 10위와 Green500 상위 10위는 6월 목록과 같다.",
+      "전체 HPL 합계는 6개월 사이 4.4% 늘어 19.57EF가 됐다. 500위 문턱은 2.662PF → 2.857PF(+7.3%), 가속기 탑재 시스템은 275대 → 291대다.",
+      "TOP500 측은 Epoch AI 추정을 인용한다: 세계 AI 연산의 분기 증설분은 해마다 약 2.5배로 늘었고, 2025년 4분기 기준 미국 하이퍼스케일러 5곳이 세계 AI 연산의 약 71%를 보유한다. 이를 근거로 성장이 AI 팩토리로 옮겨 갔다고 해석한다."
+     ],
+     "src": 8,
+     "loc": "Only 27 Systems Are New; Where the New Hardware Is Going"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "첫 등장 회차로 목록을 거르면 신규는 28대로, 공식 발표(27대)와 한 대 다르다. 신규 수는 2018년 6월 133대·11월 153대 → 2026년 6월 43대 → 11월 28대다. 이전 최저는 2022년 6월 39대였다.",
+      "신규 28대의 Rmax 합은 약 1.0EF/s로 목록 전체의 약 5.1%다. 2021년 11월 이후 가장 낮은 비중이다.",
+      "목록 평균 재임 기간은 약 3.2년으로 집계 구간 최고다(2021년 11월 약 2.2년).",
+      "빠진 28대 가운데 24대가 CPU 전용(대부분 2017~2019년 Skylake·Cascade Lake)이고, 17대가 산업 부문, 17대가 레노버 제작, 14대가 중국 설치분이다.",
+      "신규 28대 중 23대가 가속기 탑재다. 부문은 연구 12대·학술 12대·정부 2대·산업 2대다.",
+      "중국 시스템은 2021년 11월 173대 → 18대, 산업 부문은 258대 → 146대로 줄었다."
+     ],
+     "src": 16,
+     "loc": "New System Counts Hit a Series Low; The List Is Aging Rapidly; China and Industry Submissions Have Collapsed"
+    },
+    {
+     "kind": "fact",
+     "text": "공식 발표의 합계 19.57EF·500위 2.857PF와 공식 데이터 파일의 19.70EF·2.868PF가 다르다. 데이터 파일 기준 6월 대비 증가분은 약 0.97EF(약 5.2%)이고, 그 가운데 약 95%가 목록 진입·이탈 교체에서 나왔다. 기존 472대의 Rmax 합 증가는 약 0.046EF에 그쳤다.",
+     "src": 32,
+     "loc": "System turnover drove the TOP500's performance gain"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Timothy Prickett Morgan",
+     "role": "The Next Platform 공동 편집인",
+     "text": "그래도 나는 이 정체가 클라우드로 작업을 옮기는 것보다는 로드맵 시점 문제라고 본다 — 특히 세상이 1.6Tb/s 포트를 기대하는데 800Gb/s 포트에 멈춰 있는 네트워킹이 그렇다.",
+     "orig": "I still believe the stall is more about roadmap timing – particularly with networking, which is stalled at 800 Gb/sec ports when the world is expecting 1.6 Tb/sec ports – than it is moving workloads to the cloud",
+     "src": 17,
+     "loc": "본문 중반"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Next Platform은 엔비디아 Rubin·Vera, AMD MI400·Venice가 2027년에 출하되기 전이라 구매자들이 지금 설치 중인 장비를 아직 시험하지 못했을 수 있다고 본다.",
+      "2027년 6월~2028년 6월 목록에서 이번에 빠진 몫을 메울 추가 설치가 약 두 다스(24대) 나올 것으로 예상한다.",
+      "TOP500은 HPC 시스템 전수가 아니다. 세계 HPC 사이트는 3,000곳 안팎으로 추정된다."
+     ],
+     "src": 17
+    },
+    {
+     "kind": "view",
+     "text": "두 설명이 맞선다. TOP500 측은 하드웨어가 AI 팩토리로 빠졌다고 보고, Next Platform은 차세대 칩·네트워킹을 기다리는 타이밍 문제라고 본다. 수치를 쪼개 보면 둘은 서로 다른 부문을 설명한다.\n\n줄어든 것은 주로 중국 서비스 사업자와 산업 부문의 제출이다(중국 173대 → 18대, 산업 258대 → 146대). 이 감소는 수요보다 제출 관행의 변화일 수 있다. 반면 신규 28대 가운데 24대가 연구·학술 기관이다. 공공 연구 HPC의 구매는 끊기지 않았고, 규모가 줄어 다음 세대로 밀린 쪽에 가깝다고 본다(확신 중간).\n\n크기는 '정상 수준 대비 절반'(Next Platform), 목록 기준 약 20대 남짓의 부족분으로 가늠한다. 매출로 환산할 수치는 원문에 없다. 시점은 2027년 상·하반기 목록이 판정한다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게: HPC 시스템 통합 1위 HPE가 가장 직접적이다. 이번 신규 8대·신규 Rmax 약 615PF로 선두지만, 공백이 길어지면 HPC 시스템 매출이 2026년 하반기~2027년 상반기에 비는 구간이 생긴다. 공백이 타이밍이라면 2027년 하반기부터 Rubin·Vera·MI400·Venice 기반 교체가 몰린다. 엔비디아·AMD의 전체 실적에는 HPC 비중이 작아 영향이 미미하다. 2017~2019년 CPU 전용 상업 클러스터가 교체 없이 목록에서 빠지는 흐름(빠진 17대가 레노버 제작)은 x86 CPU 전용 교체 수요가 약하다는 신호이기도 하다."
+    },
+    {
+     "kind": "view",
+     "text": "틀리는 경우: TOP500은 자발적 제출 목록이라 HPC 수요를 직접 재지 않는다. 신규 수(27 대 28)와 합계(19.57 대 19.70EF)도 발표와 데이터가 어긋난다. Epoch AI 수치는 2025년 4분기까지의 과거 집계여서 앞으로의 배분을 말해 주지 않는다. 2027년 6월 목록도 신규가 40대를 밑돌면 타이밍 설명은 약해지고, 공공 HPC 예산이 AI 연산으로 옮겨 간다는 구조적 설명이 강해진다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "2027년 네이티브 FP64 HPC 입찰은 AMD 몫이다 — 엔비디아 Rubin HPC는 2028년이고 FP64 수치를 내놓지 않았다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Rubin HPC는 Vera Rubin 플랫폼의 과학·공학·분석용 신규 GPU다. GPU 하나에 CUDA 코어가 5만 개를 넘고(엔비디아 GPU 중 최다), 희소 데이터 가속 기능과 7세대 NVLink를 갖춘다.",
+      "출시 예정은 2028년이다."
+     ],
+     "src": 11
+    },
+    {
+     "kind": "fact",
+     "text": "Rubin HPC는 FP64부터 FP4까지 지원하고, CUDA 코어 수가 Hopper의 약 3배다. 같은 발표에서 성능·메모리 수치는 나오지 않았다.",
+     "src": 9,
+     "loc": "A New GPU for Science"
+    },
+    {
+     "kind": "fact",
+     "text": "엔비디아는 Rubin HPC의 HBM 용량·대역폭도, 네이티브 FP64 쪽으로 연산 자원을 재배분했는지도 밝히지 않았다. 같은 행사에서 AMD와 인텔은 자사 GPU의 네이티브 FP64를 내세웠다. 현행 Rubin은 SM 224개·CUDA 코어 28,672개다.",
+     "src": 29
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Rubin HPC는 Hopper 이후 약 4년 만에 나오는 엔비디아의 본격 HPC 칩이다. ServeTheHome은 엔비디아가 Blackwell 세대에서 HPC 시장을 사실상 비웠다고 평가한다.",
+      "엔비디아의 FP64 성능은 Hopper 이후 40TFLOPS 아래에서 정체했고, Blackwell Ultra는 2TFLOPS에도 못 미친다.",
+      "경쟁 일정: AMD는 HPC용 Instinct MI430X를 2027년에 출시하고, 인텔은 PCIe 방식 GPU D-Series를 준비 중이다."
+     ],
+     "src": 19,
+     "loc": "Rubin HPC: 50K+ CUDA Cores, Coming In 2028; Final Words"
+    },
+    {
+     "kind": "fact",
+     "text": "기사가 전한 FP64 성능: 엔비디아 Rubin 33TFLOPS, H100 34TFLOPS, AMD MI355X 78.6TFLOPS, MI430X(출시 예정) 288TFLOPS. 엔비디아는 에뮬레이션으로 FP64 성능을 끌어올리는 방식을 쓰고 있고, AMD는 이에 반박하는 입장이다.",
+     "src": 22,
+     "loc": "An awful lot of numbers"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Scott Tease",
+     "role": "AMD HPC·소버린 AI 담당 부사장",
+     "text": "(대부분의 HPC 사이트는) AI가 결코 HPC를 대체하지 못한다는 것을 인식하고 있다.",
+     "src": 22,
+     "loc": "도입부"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "이번 목록에서 AMD 탑재 시스템은 202대로 1년 전 177대에서 늘었다(목록의 40%).",
+      "Lux는 DOE와 AMD의 10억 달러 계약으로 짓는 슈퍼컴퓨터 두 대 가운데 첫 번째다. MI355X 4,000개 이상, FP64 317PF를 갖췄고 14위로 진입했다.",
+      "후속 플래그십 엑사스케일 Discovery도 DOE·AMD·HPE가 함께 개발하며 2028년 가동 예정이다."
+     ],
+     "src": 26
+    },
+    {
+     "kind": "fact",
+     "text": "목록의 가속기 시스템 FP64 피크 합계 가운데 AMD GPU 시스템이 37.7%, 엔비디아 GPU 시스템이 52.9%다. Next Platform은 진짜 FP64 성능이 높은 MI430X가 앞으로 1년 반 동안 출하를 늘리며, 행렬 엔진 위의 소프트웨어 에뮬레이션 FP64를 쓰는 엔비디아 GPU와 맞붙는다고 본다.",
+     "src": 17
+    },
+    {
+     "kind": "fact",
+     "text": "신규 28대 가운데 엔비디아 Blackwell 탑재가 14대(B200 12대, GB200 2대), Hopper가 6대다. AMD 가속기 시스템은 2대(Lux, 인도 C-DAC의 PARAM KAVERI)뿐이다. 목록 전체의 Blackwell 시스템은 6월 18대 → 32대로 늘었다.",
+     "src": 16,
+     "loc": "Accelerators: NVIDIA Blackwell Arrives, but Hopper Is Still the Installed Base"
+    },
+    {
+     "kind": "view",
+     "text": "엔비디아가 HPC 전용 GPU를 내겠다고 한 것은 시장 복귀 신호다. 그러나 출시가 2028년이고 FP64 수치는 공개하지 않았다. 나와야 했는데 빠진 숫자다. 그래서 2027년에 네이티브 FP64를 요구하는 국가 연구소·소버린 HPC 입찰에서 플래그십 후보는 사실상 MI430X 하나다.\n\n칩 하나의 FP64 성능은 기사가 전한 값 기준 MI430X가 Rubin의 약 8.7배다. ORNL은 Lux에 이어 Discovery(2028)까지 이미 AMD로 정했다. 공백 구간은 2027년부터 Rubin HPC가 실제로 납품되는 2028년 중 어느 시점까지 1년 남짓이다. 입찰 건수나 금액은 원문으로 가늠할 수 없다. 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게: AMD에 호재다. FP64 중심 플래그십 입찰의 단독 후보가 되고, '진짜 FP64 대 에뮬레이션' 구도를 영업 논리로 쓸 수 있다. HPE는 El Capitan·Frontier·Lux·Discovery로 이어지는 AMD 계열 국가 시스템의 통합사여서 함께 득을 본다. 엔비디아는 순수 FP64 입찰에서 2028년까지 빈다. 다만 HPC가 매출에서 차지하는 비중이 작아 실적 영향은 작다. 인텔은 D-Series가 PCIe 방식이라 플래그십 입찰에서는 약하다."
+    },
+    {
+     "kind": "view",
+     "text": "틀리는 경우: 실제로 이번 신규 시스템은 엔비디아가 압도했다(Blackwell 14대 대 AMD 2대). 연구·학술 구매자 상당수가 혼합 정밀도나 에뮬레이션 FP64로 충분하다고 판단하고 있다는 뜻이다. 이 흐름이 이어지면 'FP64 공백'은 플래그십 몇 건에만 해당하는 좁은 이야기가 된다. MI430X의 288TFLOPS는 기사가 전한 출시 전 사양이고, 2027년 출하 일정이 밀리면 공백 자체가 줄어든다. Rubin HPC가 4다이 구성(Tom's Hardware의 추정)으로 FP64를 크게 늘려 나오면 2028년 이후 판도는 다시 열린다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "CPU 전용 HPC는 AMD와 엔비디아 Vera의 싸움이 됐다 — 인텔은 신규 CPU 전용 시스템이 한 대도 없고 Diamond Rapids는 2027년으로 밀렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "신규 28대의 CPU는 AMD 13대, 엔비디아 Grace 7대, 인텔 7대, China Telecom C86 1대다.",
+      "신규 CPU 전용 시스템 5대는 모두 AMD이고, 그중 4대가 Turin Dense(Zen 5c)다. 인텔 신규 7대는 모두 GPU 호스트로, CPU 전용 시스템은 한 대도 없다.",
+      "Venice·Vera 직전 세대만 보면 인텔 Granite Rapids 시스템은 1대, AMD Turin은 11대다.",
+      "목록 전체의 CPU 점유율은 인텔이 2021년 11월 82% → 50.2%, AMD가 39.8%, 엔비디아 Grace가 6.4%(32대)다."
+     ],
+     "src": 16,
+     "loc": "CPUs: Grace Ties Intel as AMD Leads x86"
+    },
+    {
+     "kind": "fact",
+     "text": "16채널 메모리 Diamond Rapids는 샘플 출하 중이고, 8채널 주력 Diamond Rapids는 취소됐다. 업계 소문대로 2027년 하반기에 나오면 약 1년 늦은 출시가 된다.",
+     "src": 17
+    },
+    {
+     "kind": "fact",
+     "text": "Bull이 행사장에서 Diamond Rapids 패키지를 실물로 보였다. ServeTheHome은 출시 시점을 2027년 2분기로 가장 유력하게 보고, 6월을 넘기거나 1P·2P 분할 출시가 되면 다음 창은 2027년 9월 초라고 본다.",
+     "src": 25,
+     "loc": "Final Words"
+    },
+    {
+     "kind": "fact",
+     "text": "엔비디아는 SC26 특별 연설에서 HPC용 Vera CPU 플랫폼 확대를 발표했다. 독일 기후연산센터(DKRZ)가 2028년 초 가동 예정인 HLRE-5에 Vera CPU를 골랐고, 앞서 발표된 텍사스 첨단컴퓨팅센터(TACC)의 Vera 시스템에 이은 사례다.",
+     "src": 9,
+     "loc": "CPUs for the Agent Loop"
+    },
+    {
+     "kind": "fact",
+     "text": "보도에 따르면 Vera CPU 랙은 Vera CPU 192개, 메모리 약 300TB, Quantum-X800 InfiniBand를 담은 액체 냉각 랙이다. 기후·분자 모델링 같은 비가속 작업용이고, 델·HPE·레노버·슈퍼마이크로가 2027년 초부터 출하한다. 엔비디아 자체 시험 기준으로 OpenFOAM 기류 시뮬레이션에서 x86 대비 성능 1.9배, 와트당 성능 2.4배다. WRF 기상 모델에서는 에너지 효율 2배이고, Fortran 컴파일러 베타도 함께 나왔다.",
+     "src": 31,
+     "loc": "The news in brief; Theme 3"
+    },
+    {
+     "kind": "fact",
+     "text": "Vera는 모든 작업에서 앞서지는 않는다. 최근 벤치마크에서는 AMD EPYC Venice가 여러 항목의 1위를 되찾았다. 엔비디아 데이터센터 CPU 책임자 Ian Finder는 에이전트 작업이 성숙할수록 Vera의 메모리 대역폭 우위가 커진다고 주장한다.",
+     "src": 21
+    },
+    {
+     "kind": "view",
+     "text": "CPU 전용 HPC는 수십 년간 x86, 그중에서도 인텔의 영역이었다. 이번 목록은 그 영역의 신규 수요가 이미 AMD로 넘어갔음을 보여 준다(직전 세대 Turin 11대 대 Granite Rapids 1대, 신규 CPU 전용 5대 전부 AMD). 인텔의 반격 카드인 Diamond Rapids는 빨라야 2027년 2분기다.\n\n그 사이 엔비디아가 Vera CPU 랙으로 처음 이 시장에 들어온다(2027년 초 출하는 보도 기준). 2027년 CPU 전용 HPC 입찰은 AMD Venice와 엔비디아 Vera의 경쟁이 되고, 인텔은 출시 시점에서 반년 이상 뒤진다. 엔비디아가 같은 행사에서 Slurm에 양자 프로세서 스케줄링을 넣은 것(s10)도 같은 방향이다. 가속기 밖의 연산과 그 연산을 배분하는 층까지 잡겠다는 움직임이다. 크기는 원문으로 가늠할 수 없다. 방향에 대한 확신은 높고, 엔비디아 진입의 성과에 대한 확신은 낮다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게: AMD가 당장의 수혜자다. 인텔에게는 악재다. GPU 호스트 자리마저 Grace가 신규 7대로 인텔과 같아졌다. 엔비디아에게는 CPU 전용 HPC라는 새 시장이지만, 첫 확정 사례(DKRZ)의 가동이 2028년이라 매출 기여는 2027년 후반 이후다. 델·HPE·레노버·슈퍼마이크로는 어느 CPU가 이기든 랙을 출하하는 위치라 중립이다."
+    },
+    {
+     "kind": "view",
+     "text": "틀리는 경우: Vera CPU 랙의 사양·출하 시점·x86 대비 성능은 이 리포트가 확보한 기업 자료에 없고 외부 애널리스트 기고(s31)에만 있다. 성능 수치도 엔비디아 자체 시험이다. 과학 코드는 x86 최적화 Fortran이 많아 Arm으로의 이전 비용이 걸림돌이다. Diamond Rapids가 2027년 2분기에 16채널 메모리로 제때 나오면, 메모리 대역폭에 묶인 HPC 작업에서 인텔이 일부 되찾을 여지가 있다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "공동 패키징 광학(CPO)은 '몇 년 뒤'가 아니라 이미 1만 GPU 규모로 상용 운영 중이다 — 엔비디아의 네트워킹 우위가 광학 층으로 넓어진다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Lambda는 엔비디아 Photonics CPO 스위치로 GB300 NVL72 랙, GPU 1만 개 이상을 연결해 운영 중이다. 스위치당 800Gb/s 포트 144개, 교체 가능한 외부 광원 18개, 액체 냉각 구성이다.",
+      "Lambda 시험 기준 네트워크 지연은 랙 규모에서 약 4%, 포드 규모에서 최대 약 10% 줄었고, 처리량은 기존 플러거블 광학과 같았다. 광학부 온도 중앙값은 36°C로 플러거블의 51°C보다 낮다.",
+      "엔비디아 주장 기준으로 플러거블 대비 전력 효율이 최대 5배, 신뢰성이 최대 15배이고 레이저 수가 4배 적다. 리타이머 칩도 필요 없다."
+     ],
+     "src": 13
+    },
+    {
+     "kind": "fact",
+     "text": "ServeTheHome은 이를 첫 상용 CPO 클러스터로 평가한다. 몇 주 전 OCP Summit 2026에서는 다른 업체가 기조연설에서 CPO 상용화가 아직 몇 년 남았다고 말했다. 1세대 CPO는 InfiniBand용 Quantum-X 스위치에 들어갔고, 2세대가 Spectrum-X(이더넷)에 들어간다.",
+     "src": 28
+    },
+    {
+     "kind": "quote",
+     "speaker": "ServeTheHome",
+     "text": "이제 CPO가 언제 배치되느냐는 묻지 않아도 된다. 큰 질문은 채택 곡선이 어떻게 될 것인가다.",
+     "orig": "We no longer have to ask if or when CPO will finally be deployed. The big question now is what the adoption curve will be.",
+     "src": 28,
+     "loc": "Final Words"
+    },
+    {
+     "kind": "fact",
+     "text": "신규 28대 중 19대가 InfiniBand(NDR 14대, XDR 2대), 4대가 이더넷이다. 목록 전체에서 InfiniBand는 302대(60%)이고, 이더넷은 2021년 11월 45% → 18%로 줄었다. 신규의 절반이 포트당 400Gb/s, 2대가 800Gb/s XDR이다.",
+     "src": 16,
+     "loc": "Interconnect: InfiniBand Keeps Taking Share"
+    },
+    {
+     "kind": "view",
+     "text": "CPO는 오랫동안 '로드맵 항목'이었다. 이번에 1만 GPU 규모의 상용 운영 사례가 나오면서 질문이 '언제'에서 '얼마나 빨리'로 바뀌었다. 이전 판단과 달라지는 점은 두 가지다.\n\n첫째, 엔비디아의 네트워킹 차별화가 스위치 칩에서 광학 부품 층까지 내려왔다. 둘째, 전력에 묶인 AI 팩토리에서 네트워크 전력 절감분이 GPU에 돌아간다는 논리가 처음으로 실운영 수치(온도, 지연)로 뒷받침됐다.\n\n시점은 지금(InfiniBand)이고 다음은 Spectrum-X다. 채택 규모와 매출은 원문에 수치가 없어 가늠할 수 없다. 확신은 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게: 엔비디아 네트워킹에 호재다. HPC 신규 시스템에서 InfiniBand가 이미 19/28을 차지한 데 더해 광학 신뢰성까지 차별점이 생긴다. 스위치 쪽 플러거블 트랜시버 수요는 장기적으로 압박을 받는다. 다만 원문에 트랜시버 공급사 이름이 없어 종목 판정은 하지 않는다. Lambda 같은 네오클라우드는 운영 비용·가동률에서 득을 보지만 비상장사다."
+    },
+    {
+     "kind": "view",
+     "text": "틀리는 경우: 성능·신뢰성 수치는 모두 Lambda와 엔비디아의 자체 시험이고 사례는 하나다. '15배 신뢰성'은 비교 조건이 공개되지 않았다(s9 연설에서도 비교 대상 없이 제시). 원문은 스위치 쪽만 다룬다. GPU·NIC 쪽 링크까지 CPO로 바뀌는지는 나오지 않았다. 광원도 여전히 광학 부품이라, 트랜시버 수요가 사라진다기보다 형태가 바뀌는 것일 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "Vera Rubin의 '10배' 에이전트 추론 효율은 잠정치이고 비교 조건이 다르다 — 확인된 세대 간 격차는 학습 GPU당 최대 2배다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "MLPerf Training v6.1에서 엔비디아는 모든 벤치마크에 결과를 낸 유일한 플랫폼이다. Vera Rubin NVL72는 GB300 NVL72 대비 GPU당 최대 2배 성능을 보였다.",
+      "DeepSeek-V3 벤치마크에서 Vera Rubin NVL72는 GPU 256개 → 1,024개로 늘릴 때 확장 효율이 약 97%였고, 학습 시간은 16분 → 약 4분으로 줄었다."
+     ],
+     "src": 5,
+     "loc": "NVIDIA Sweeps MLPerf Training v6.1"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "MLPerf Endpoints v1.0 Kimi K3에서 Vera Rubin NVL72의 와트당 처리량이 GB300 NVL72의 10배를 넘는다고 주장한다. Vera Rubin 결과는 MLCommons 검증 전 잠정치이고, GB300 결과는 검증을 마쳤다.",
+      "Vera Rubin NVL72: 가속기 32개, 동시 요청 1,024건, 시스템 처리량 초당 41,414.2토큰, 사용자당 초당 50.4토큰, 운영 전력 100.89kW.",
+      "GB300 NVL72: 가속기 48개, 동시 요청 48건, 시스템 처리량 초당 2,210.4토큰, 사용자당 초당 56.2토큰, 운영 전력 60kW.",
+      "비교 기준은 사용자당 초당 50토큰 이상을 공통 하한으로 둔 kW당 처리량이다."
+     ],
+     "src": 5,
+     "loc": "NVIDIA Vera Rubin Leads Agentic Inference on MLPerf Endpoints(그림 주석)"
+    },
+    {
+     "kind": "calc",
+     "text": "주석 수치로 풀면 kW당 처리량은 약 11.1배다. 같은 주석에서 가속기당 처리량은 약 28배, 동시 요청 수는 약 21배 차이가 나, 두 결과는 동시성 지점이 크게 다르다. 가속기당 운영 전력은 Vera Rubin 약 3.15kW, GB300 약 1.25kW다.",
+     "inputs": [
+      {
+       "name": "Vera Rubin 처리량(토큰/초)",
+       "value": "41414.2"
+      },
+      {
+       "name": "Vera Rubin 운영 전력(kW)",
+       "value": "100.89"
+      },
+      {
+       "name": "Vera Rubin 가속기 수",
+       "value": "32"
+      },
+      {
+       "name": "Vera Rubin 동시 요청",
+       "value": "1024"
+      },
+      {
+       "name": "GB300 처리량(토큰/초)",
+       "value": "2210.4"
+      },
+      {
+       "name": "GB300 운영 전력(kW)",
+       "value": "60"
+      },
+      {
+       "name": "GB300 가속기 수",
+       "value": "48"
+      },
+      {
+       "name": "GB300 동시 요청",
+       "value": "48"
+      }
+     ],
+     "formula": "kW당 처리량 = 처리량 ÷ 전력 (410.5 대 36.8 → 약 11.1배); 가속기당 처리량 = 처리량 ÷ 가속기 수 (1,294 대 46.1 → 약 28배); 가속기당 전력 = 전력 ÷ 가속기 수 (3.15 대 1.25kW)"
+    },
+    {
+     "kind": "view",
+     "text": "검증된 세대 간 격차는 학습에서 GPU당 최대 2배다. 행사 메시지의 중심인 '10배 이상'은 아직 MLCommons 검증을 거치지 않았고, GB300의 결과 하나(동시 요청 48건)와 맞댄 값이다. GB300이 더 높은 동시성에서 사용자당 50토큰을 지키지 못해 그 지점에만 결과를 냈다면 10배는 실제 운영 격차에 가깝다. 단순히 낮은 동시성으로 제출한 결과라면 과장이다. 원문으로는 어느 쪽인지 가를 수 없다.\n\n이 수치가 판단을 바꾸려면 검증과 같은 조건의 재비교가 필요하다. 지금은 판단을 바꾸지 않는다(확신 중간). 엔비디아가 '인프라 가치가 시간이 갈수록 오른다'며 소프트웨어 최적화를 강조한 것도, 현재 수치가 초기값임을 스스로 인정한 셈이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게: 10배가 검증되면 엔비디아의 에이전트 추론 경제성 주장이 강해지고, 전력에 묶인 고객에게 AMD·TPU 등 대안 가속기를 고를 이유가 약해진다. 다만 원문에는 AMD나 구글 TPU의 같은 벤치마크 결과가 없다. 대안 대비 우위는 이번 자료로 판정할 수 없다."
+    },
+    {
+     "kind": "view",
+     "text": "틀리는 경우: MLCommons 검증에서 Vera Rubin 수치가 유지되고, GB300이 높은 동시성에서 기준을 못 맞춘다는 것이 확인되면 이 절의 유보는 틀린다. 가속기당 운영 전력(약 3.15kW 대 1.25kW)도 동시성 지점이 크게 다른 두 결과에서 나온 값이다. 그래서 이 값만으로 세대 간 전력·냉각 요구가 커졌다고 말할 수는 없다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "데스크 가설에 미치는 영향",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "가설",
+      "영향",
+      "근거가 된 시사점",
+      "까닭"
+     ],
+     "rows": [
+      [
+       "엔비디아 외 가속기 비중 확대 지속",
+       "엇갈림",
+       "t2, t5",
+       "HPC에서는 AMD 우위가 이어진다(TOP500 AMD 탑재 202대, 2027년 MI430X, Discovery 2028). 그러나 신규 시스템은 Blackwell이 14대 대 AMD 2대로 앞섰고, Vera Rubin은 학습 GPU당 2배·추론 잠정 10배를 내세웠다. 가설의 대상인 프론티어 랩 연산 계약에 대한 정보는 이번 행사에 없다."
+      ],
+      [
+       "FCF 마이너스에도 하이퍼스케일러 2027년 CAPEX 증가",
+       "강화(약)",
+       "t1",
+       "TOP500 측이 새 하드웨어가 하이퍼스케일러의 AI 팩토리로 몰린다고 해석했다(Epoch AI: 분기 증설 연 2.5배, 5곳이 71% 보유). 다만 2025년 4분기까지의 과거 집계이고 2027년 계획에 대한 새 정보는 아니다."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "종목 판정",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "종목",
+      "판정",
+      "강도",
+      "근거가 된 시사점",
+      "판정을 바꾸는 조건"
+     ],
+     "rows": [
+      [
+       "AMD",
+       "호재",
+       "중간",
+       "t2, t3",
+       "MI430X 2027년 출하 지연. Rubin HPC가 높은 네이티브 FP64로 공개. 2027년 CPU 전용 입찰에서 Vera가 Venice를 이기는 사례가 나옴"
+      ],
+      [
+       "엔비디아",
+       "호재",
+       "약함",
+       "t3, t4 (t2는 악재 요소)",
+       "CPO 채택이 Lambda 한 곳에 그침. Vera CPU 랙 2027년 초 출하 지연. Vera Rubin Endpoints 잠정치가 검증에서 크게 낮아짐. HPC는 매출 비중이 작아 t2 공백의 실적 영향은 작음"
+      ],
+      [
+       "인텔",
+       "악재",
+       "중간",
+       "t3, t2",
+       "Diamond Rapids가 2027년 2분기에 제때 출시되고 16채널 메모리로 HPC 입찰을 따냄. 다음 TOP500에 인텔 CPU 전용 신규 시스템 등장"
+      ],
+      [
+       "HPE",
+       "중립",
+       "약함",
+       "t1, t2",
+       "2027년 6월 목록에서 신규 시스템이 반등하면 호재(HPC 통합 1위, AMD 국가 시스템 통합사). 2027년에도 신규가 40대를 밑돌면 악재"
+      ],
+      [
+       "델",
+       "중립",
+       "약함",
+       "t1, t3",
+       "이번 신규 TOP500 시스템은 3대뿐이고 HPC 매출 수치가 원문에 없음. Vera CPU 랙 출하사(보도 기준)·액체 냉각 스토리지 출하(2027년 초)가 수주로 확인되면 호재 쪽으로 이동"
+      ]
+     ],
+     "note": "플러거블 광 트랜시버 공급사는 t4의 잠재 피해자지만 원문에 회사 이름이 없어 판정하지 않는다. SK하이닉스(MARS 시연·Phison SSD 탑재 낸드)와 레노버는 행사 자료에 실적으로 이어질 근거가 없어 판정하지 않는다."
+    },
+    {
+     "kind": "view",
+     "items": [
+      "2027년 6월 TOP500(ISC 2027): 신규 시스템이 50대 안팎으로 반등하면 t1의 타이밍 설명이 맞고, 40대를 밑돌면 공공 HPC 예산이 AI로 옮겨 간다는 구조적 설명으로 바꾼다.",
+      "AMD MI430X 출하 시점(2027년)과 엔비디아의 Rubin HPC FP64·메모리 사양 공개: MI430X가 2027년 상반기에 출하되고 Rubin HPC FP64가 공개되지 않은 채 남으면 t2를 강화한다.",
+      "Vera CPU 랙의 실제 출하(보도상 2027년 초)와 Diamond Rapids 출시(2027년 2분기 또는 9월): Vera 출하와 함께 DKRZ 외 확정 사례가 나오면 t3에서 엔비디아 판정을 올리고, Diamond Rapids가 2분기를 지키면 인텔 판정을 완화한다.",
+      "MLCommons의 Vera Rubin Endpoints 검증 결과와 같은 동시성 조건의 재비교: 10배가 유지되면 엔비디아 외 가속기 가설을 약화로 돌린다.",
+      "Spectrum-X(이더넷) CPO 배치 사례와 두 번째 CPO 고객: 나오면 t4의 채택 곡선이 가팔라진다고 본다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "발표 목록",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "head": [
+      "기업",
+      "발표",
+      "핵심 사양·수치",
+      "시점",
+      "출처"
+     ],
+     "rows": [
+      [
+       "TOP500",
+       "2026년 11월(68회차) 목록",
+       "1위 LineShine 2.198EF, 상위 10위 불변, 신규 27대(데이터상 28대), 합계 19.57EF, 최고 신규 HANGANG 12위 342.6PF",
+       "2026-11-16",
+       "s8, s1, s16"
+      ],
+      [
+       "엔비디아",
+       "Rubin HPC GPU",
+       "CUDA 코어 5만 개 이상, 희소 데이터 가속, NVLink 7, FP64~FP4",
+       "2028년",
+       "s11, s9"
+      ],
+      [
+       "엔비디아",
+       "Vera CPU HPC 플랫폼 확대",
+       "DKRZ HLRE-5 채택(2028년 초). 보도상 192 CPU·약 300TB 랙, 2027년 초 출하",
+       "2027~2028년",
+       "s9, s31"
+      ],
+      [
+       "엔비디아",
+       "Nemotron for Science",
+       "Nemotron 3.5 Super VL + 화학 데이터셋 + 사후 학습 레시피, 로컬 실행",
+       "공개",
+       "s9, s31"
+      ],
+      [
+       "엔비디아",
+       "CUDA-X 과학 라이브러리",
+       "cuPhoton(EHT 상관 분석 한 달 이상 → 8분), cuPotential(최대 3배), cuSpa(CPU 대비 900배), Daviator(최대 22배)",
+       "발표",
+       "s6"
+      ],
+      [
+       "엔비디아",
+       "DGX Spark HPC 개발자 키트",
+       "DGX Spark 4노드 링, 메모리 512GB·NVMe 16TB, 최대 700B 파라미터(NVFP4)",
+       "판매 중(HPC SDK 플레이북 예정)",
+       "s7"
+      ],
+      [
+       "엔비디아·IBM·페르미랩",
+       "양자-고전 공동설계 플랫폼",
+       "DGX B200 + IBM Quantum Nighthawk",
+       "계획",
+       "s4"
+      ],
+      [
+       "엔비디아",
+       "TCBP-JOBS 디코더(CUDA-Q QEC 0.9.0)",
+       "오류정정 연구 디코딩 최대 13,000배, 12주 → 45분",
+       "공개",
+       "s4"
+      ],
+      [
+       "엔비디아",
+       "Slurm 양자 확장",
+       "QPU 스케줄링, QRMI·QDMI 지원. 슈퍼컴 센터 약 30곳이 QPU 50개 이상 배치 중",
+       "Slurm 26.11 11월 중",
+       "s10"
+      ],
+      [
+       "엔비디아",
+       "CUDA 20주년",
+       "개발자 1,100만 명 이상, CUDA-X 라이브러리 1,000개 이상",
+       "행사 중",
+       "s12"
+      ],
+      [
+       "엔비디아·Lambda",
+       "CPO 스위치 상용 배치",
+       "GPU 1만 개 이상, 800G×144포트, 지연 -4%(랙)~-10%(포드)",
+       "운영 중",
+       "s13, s28"
+      ],
+      [
+       "엔비디아",
+       "MLPerf Training v6.1·Endpoints",
+       "학습 GPU당 최대 2배(GB300 대비), Endpoints 와트당 처리량 10배 이상(잠정)",
+       "2026-11-16",
+       "s5"
+      ],
+      [
+       "AMD·ORNL·HPE",
+       "Lux 개방",
+       "MI355X 4,000개 이상, TOP500 14위(220.79PF), 연 350만 노드시간 중 절반이 Genesis Mission",
+       "2026-11-16",
+       "s3, s26, s16"
+      ],
+      [
+       "델",
+       "AI Factory with NVIDIA 확장",
+       "제품 420개 이상·고객 6,500곳 이상. AI Data Platform(2026년 12월~), OpenManage Rack Scale(최대 10만 장치, 출시)",
+       "2026년 12월~2027년 1분기",
+       "s2"
+      ],
+      [
+       "델",
+       "Exascale 액체 냉각 스토리지",
+       "2-OU 100% DLC, NVMe 최대 32개. 1U 모델은 랙 유닛당 드라이브 밀도 67% 향상",
+       "2027년 초",
+       "s2, s18"
+      ],
+      [
+       "델",
+       "AMD 기반 AI 플랫폼",
+       "MI350P PCIe 구성, Helios 랙(MI455X 72개, 최대 2.9EF)",
+       "발표",
+       "s18"
+      ],
+      [
+       "Bull(Eviden)",
+       "Diamond Rapids 패키지 실물 전시",
+       "BullSequana XH31600, 2소켓 노드·16채널 메모리",
+       "Diamond Rapids 2027년 2분기 추정",
+       "s25"
+      ],
+      [
+       "Phison",
+       "Pascari X201P SSD",
+       "PCIe 5.0, 순차 쓰기 약 12GB/s, 1 DWPD, SK하이닉스 321단 TLC로 추정",
+       "출시",
+       "s14"
+      ],
+      [
+       "Silicon Motion",
+       "SM8466 PCIe 6.0 컨트롤러 시연",
+       "최대 28GB/s, 4K 700만 IOPS, PerformaShape 2(QoS 512세트)",
+       "2027년 말~2028년 초",
+       "s24"
+      ],
+      [
+       "VAST Data",
+       "Job-Level QoS",
+       "Slurm·PBS·LSF 작업 단위 대역폭·IOPS 제어",
+       "2027년 1월 말~2월 초(AI OS 5.6)",
+       "s27"
+      ],
+      [
+       "Hammerspace",
+       "Data System·Open Flash Platform",
+       "랙 유닛당 읽기 250GB/s·쓰기 350GB/s, SSD 40개(자사 주장), KV 캐시 Tier 0",
+       "발표",
+       "s34"
+      ],
+      [
+       "SK하이닉스",
+       "MARS 메모리 중심 AI 랙 시연(보도)",
+       "CXL 기반 KV 캐시 공유·오프로딩, SK텔레콤과 추론 검증",
+       "시연",
+       "s30"
+      ],
+      [
+       "Panmnesia",
+       "CXL 스위치 후속 칩 예고",
+       "PCIe 6.4-CXL 3.2 Fusion Switch 후속",
+       "2027년",
+       "s15"
+      ]
+     ],
+     "note": "출처가 여러 곳이라 행마다 출처 열에 근거를 적었다. 표의 ref는 대표 출처다.",
+     "src": 8
+    },
+    {
+     "kind": "explain",
+     "text": "이 리포트가 읽지 못한 것: 한도에 걸려 언론 보도 27건을 원문에서 뺐고, 원천이 막아 본문을 받지 못한 글이 7건 있다. 엔비디아 특별 연설의 전사본·영상은 없어 블로그 요약(s9)과 보도로만 다뤘다. Nemotron for Science와 Vera CPU 랙의 공식 보도자료는 확보하지 못했다. 그래서 Vera 랙 사양·출하 시점은 SiliconANGLE 기고(s31)에만 근거한다. AMD MI430X와 인텔 GPU의 행사 발표 자료도 없어 기사가 전한 값으로만 썼다. Phison 리뷰(s14)는 앞 24,000자만 읽었다. 메모리·스토리지 발표(SK하이닉스 MARS, Hammerspace 등)는 수치가 회사 주장이거나 시연뿐이어서 시사점으로 세우지 않았다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-11-21T02:42:39+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-11-21T02:44:49+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토는 Lux 계약 당사자를 DOE와 AMD로 바로잡았다. 또 계산 블록에서 인과 해석을 빼고, 요약·핵심에 확신 정도와 맞서는 해석을 붙였으며, 동시성 지점이 다른 전력 비교에 유보를 달았다. 이번 확인에서 고친 문장과 계산값(kW당 약 11.1배, 가속기당 약 28배, 3.15kW 대 1.25kW)이 원문 수치와 맞고, 같은 오류가 다른 절에 남아 있지 않음을 확인했다.",
+  "history": [
+   {
+    "at_kst": "2026-11-18T15:35:31+09:00",
+    "text": "발표 나열 대신 시사점 중심으로 다시 씀(작성 기준 변경), 데스크 가설과 견줌"
+   },
+   {
+    "at_kst": "2026-11-21T02:44:49+09:00",
+    "text": "행사가 끝난 뒤 모인 자료를 더해 다시 씀"
+   }
+  ]
+ }
+}

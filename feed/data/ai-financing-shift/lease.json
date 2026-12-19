@@ -1,0 +1,1137 @@
+{
+ "schema": 1,
+ "bundle": "M2",
+ "title": "엔비디아 임대 전환 — 발표 내용·조건·재무 영향·약정과 보증",
+ "updated_kst": "2026-12-18T18:26:49+09:00",
+ "measure": null,
+ "notes": [
+  "방향(sides)은 AI 의 해석이다.",
+  "누가 잰 값·한 말인지(당국·회사 자기 보고·시장 추정·보도)는 definition 에, 보도·제안·협상·최대·조건부 같은 단계는 basis 에 밝혔다.",
+  "데스크의 다른 기록(심층 리포트·가격 탭)에서 옮긴 값은 definition 이나 basis 에 그렇다고 적었다."
+ ],
+ "summary": {
+  "records": 30,
+  "with_value": 18,
+  "by_hypothesis": {
+   "H2": {
+    "지지": 13,
+    "반박": 4,
+    "양쪽": 6,
+    "중립": 7
+   },
+   "H3": {
+    "지지": 14,
+    "반박": 2,
+    "양쪽": 4,
+    "중립": 6
+   }
+  }
+ },
+ "records": [
+  {
+   "id": "nvda-lease-ownership-statement",
+   "country": "US",
+   "metric": "젠슨 황 서면 발언: 지역 클라우드에 완성 시스템을 공급하되 소유권을 유효 수명 내내 엔비디아가 유지",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-10",
+   "basis": "미 하원 정보위 비공개 청문회용 준비 발언(계획 단계, '계획한다'). 가격·계약기간 없음. 발언 전문은 열지 못했고 톰스하드웨어가 옮긴 인용만 확인",
+   "definition": "엔비디아 CEO 본인의 서면 발언(회사 입장). 규제 압박 아래 낸 발언이라 자기 방어 이해관계가 있음",
+   "quote": "For regional cloud providers, we plan to adopt an end- to-end compliance business model for delivering NVIDIA AI infrastructure. Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Tom's Hardware: Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+     "date": "2026-12-11",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Khaleej Times (Reuters): Nvidia trades chip sales for rentals",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "med",
+   "sides": {
+    "H2": "지지",
+    "H3": "중립"
+   },
+   "side_basis": "소유권 유지는 시스템 자산·잔존가치 위험을 구매자에서 엔비디아로 옮기는 구조의 출발점이다.",
+   "note": "인용은 2차 매체가 옮긴 것이며 서면 발언 전문(하원 정보위·엔비디아 뉴스룸)은 열지 못했다. 12/1 발언 전문(Reuters TEXT, devdiscourse)은 다른 청문회라 이 건과 무관하다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-lease-scope-vera-rubin-only",
+   "country": "US",
+   "metric": "적용 범위: 베라 루빈을 지역 클라우드에는 이 틀에서만 공급(즉시 시작)",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-10",
+   "basis": "계획 단계 서술. 이미 출하된 블랙웰에 소급 적용하는지는 발언에 없음",
+   "definition": "엔비디아 CEO 서면 발언을 옮긴 보도",
+   "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework,",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+     "date": "2026-12-11",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "AIStockWire: Nvidia plans to own AI systems at regional clouds",
+     "url": "https://aistockwire.com/blog/nvidia-nvda-keeps-ownership-regional-cloud-systems-huang-house-december-2026",
+     "date": "2026-12-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "med",
+   "sides": {
+    "H2": "중립",
+    "H3": "반박"
+   },
+   "side_basis": "적용이 신세대(루빈) 신규 공급과 '지역 클라우드'에 한정돼 있어 당장의 규모는 제한적일 수 있다.",
+   "note": "'블랙웰은 이전 세대'라고만 했고 적용 여부는 말하지 않았다(AIStockWire). 이미 루빈을 받은 CoreWeave·Nebius 등은 소급 여부가 불명(TechInsider 추정).",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "regional-cloud-definition-missing",
+   "country": "ZZ",
+   "metric": "'지역 클라우드 사업자'의 정의 여부",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-12",
+   "basis": "정의가 없음(공식 발표 부재). 블룸버그·FT가 동남아·호주·인도 사업자를 대상으로 열거했으나 엔비디아가 확인한 바 없음",
+   "definition": "AIStockWire(매체)가 발언 문구를 읽고 쓴 설명; 대상 열거는 블룸버그 보도를 인용한 Certified Strategic",
+   "quote": "The statement doesn't define a regional cloud provider. It also doesn't say how those providers would pay for systems that Nvidia still owns.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AIStockWire",
+     "url": "https://aistockwire.com/blog/nvidia-nvda-keeps-ownership-regional-cloud-systems-huang-house-december-2026",
+     "date": "2026-12-10",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Certified Strategic: Huang apologises as NVIDIA moves to renting its newest chips",
+     "url": "https://certifiedstrategic.com/insights/huang-apologises-nvidia-rent-vera-rubin-regional-cloud-providers",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "med",
+   "sides": {
+    "H2": "중립",
+    "H3": "양쪽"
+   },
+   "side_basis": "대상이 미국 네오클라우드까지 닿는지에 따라 H3의 영향 크기가 갈린다.",
+   "note": "블룸버그는 동남아 데이터센터 사업자·YTL AI Cloud(말레이시아)·GMI Cloud(대만)·Yotta·Neysa(인도)·호주 Firmus를 영향 가능 대상으로, 엔비디아가 투자자 통화에서 'regional cloud partners'로 CoreWeave·Nebius·Nscale을 언급했다고 전함(Certified Strategic 요약). 나중 블룸버그 보도는 일부 미국 시장 적용도 검토 중이라 함. 청문회 날짜는 대부분의 출처가 12/10(현지 목요일)로 적고, 일부 매체는 게재일(12/11·12/12)로 적었다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "hyperscalers-excluded",
+   "country": "US",
+   "metric": "하이퍼스케일러(구글·아마존 등)는 임대 전환 대상에서 빠지는지",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-14",
+   "basis": "발언에는 하이퍼스케일러 언급이 없고, 매체·애널리스트가 '해당 없음'으로 해석. 공식 확인 없음",
+   "definition": "Motley Fool 기고자의 해석(엔비디아 공식 아님); TrendForce는 FT 인용",
+   "quote": "To be clear, this doesn't apply to the major hyperscalers that make up the lion's share of Nvidia's revenue",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Motley Fool: Buried in Jensen Huang's Testimony",
+     "url": "https://www.fool.com/investing/2026/12/14/buried-in-jensen-huang-s-testimony-nvidia-plans-to-stop-selling-its-newest-ai-systems-to-some-customers/",
+     "date": "2026-12-14",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "TrendForce",
+     "url": "https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "med",
+   "sides": {
+    "H2": "반박",
+    "H3": "지지"
+   },
+   "side_basis": "하이퍼스케일러가 빠지면 엔비디아 대차대조표 이전 규모가 매출의 일부로 제한돼(H2 약화), 자기 돈으로 사는 쪽은 그대로 구매를 이어간다(H3 지지).",
+   "note": "TrendForce도 'major U.S. technology companies에는 적용 안 한다'고 FT를 인용. 서면 발언 전문으로 직접 확인하지 못했다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "enforcement-end-user-inspection",
+   "country": "ZZ",
+   "metric": "조건: 최종 사용자 공개·상무부 수출허가 선취득·정기 현장 점검·GPU 신원·위치 확인",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-10",
+   "basis": "계획 단계. 점검 주기·비용 부담 주체는 미공개",
+   "definition": "로이터가 준비 발언을 요약한 보도(Khaleej Times 전재)",
+   "quote": "Cloud providers would have to disclose their end users and secure necessary US export licenses before granting access, while Nvidia would share intelligence with authorities to help detect unauthorized use.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Khaleej Times (Reuters)",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+     "date": "2026-12-11",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "IBTimes: Nvidia Floats Chip Export Overhaul",
+     "url": "https://www.ibtimes.com/nvidia-ai-systems-chip-diversion-china-3810765",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H2": "중립",
+    "H3": "중립"
+   },
+   "side_basis": "규제 대응 조건이며 자금 구조와는 별개의 요건이다.",
+   "note": "IBTimes는 '소유권 유지로 클라우드 사업자가 합법적으로 되팔 수 없게 된다'고 설명. 황은 이 틀이 있었다면 메가스피드 건의 위치·이용자를 확인했을 것이라 말했다고 함.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "fleet-intelligence-requirement",
+   "country": "ZZ",
+   "metric": "Fleet Intelligence(5월 공개 관측 소프트웨어)를 루빈 서버에 설치 의무화",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-10",
+   "basis": "계획 단계. 설명 페이지 원문은 열지 못함",
+   "definition": "SiliconANGLE 기자의 설명(원 소프트웨어는 클러스터 상태·활용도 모니터링용)",
+   "quote": "The software is primarily designed to monitor artificial intelligence clusters’ health and hardware utilization.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "SiliconANGLE: Jensen Huang pledges Nvidia will tackle chip smuggling",
+     "url": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/",
+     "date": "2026-12-10",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "AI Weekly (오픈소스·10만 GPU 언급)",
+     "url": "https://aiweekly.co/alerts/huang-apologizes-to-congress-nvidia-to-own-regional-cloud-gpus",
+     "date": "2026-12-11",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [
+    {
+     "value": null,
+     "basis": "AI Weekly는 '오픈소스 모니터링 도구, 이미 10만 개 넘는 GPU 대상'이라 서술(2차)",
+     "url": "https://aiweekly.co/alerts/huang-apologizes-to-congress-nvidia-to-own-regional-cloud-gpus"
+    }
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "중립"
+   },
+   "side_basis": "규제용 추적 수단이라 자금 이전과는 직접 관계가 없다.",
+   "note": "엔비디아 공식 Fleet Intelligence 페이지는 열어 확인하지 못했다.",
+   "city": null
+  },
+  {
+   "id": "bloomberg-rev-share-first-5-per-hour",
+   "country": "ZZ",
+   "metric": "수익 배분 제안: 엔비디아가 임대 GPU 시간당 처음 약 5달러를 가져가는 안",
+   "value": 5,
+   "unit": "달러/GPU시간",
+   "asof": "2026-12-17",
+   "basis": "제안 단계(협상 중, 변경 가능), 익명 취재원 기반 블룸버그 보도의 2차 전언. 적용 대상은 미국 밖 베라 루빈 배치, 일부 미국 시장도 검토. 엔비디아는 논평 거부",
+   "definition": "블룸버그 보도를 Seeking Alpha·TradingView·ZeroHedge·Oninvest가 인용. 협상 당사자 쪽 취재원이라 협상용 수치일 수 있음",
+   "quote": "Nvidia proposed taking the first $5 per hour, according to the report, which cited unnamed sources close to the matter.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TradingView/Seeking Alpha: Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan",
+     "url": "https://www.tradingview.com/news/seekingalpha:dcfd592a8094b:0-nvidia-considers-revenue-sharing-with-cloud-firms-under-its-new-gpu-leasing-plan-report/",
+     "date": "2026-12-17",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "ZeroHedge (Bloomberg 인용)",
+     "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour",
+     "date": "2026-12-17",
+     "read": "full"
+    },
+    {
+     "n": 3,
+     "title": "Oninvest (Bloomberg 인용)",
+     "url": "https://en.oninvest.com/article/nvidia-has-begun-offering-customers-pricing-plans-for-ai-chips-as-part-of-a-new-business-model",
+     "date": "2026-12-17",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1,
+    2,
+    3
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "엔비디아가 시간당 수익을 먼저 가져가는 구조는 GPU 가동·가격 위험과 현금 회수 시차를 엔비디아가 떠안는다는 뜻이고, 빌려 짓는 쪽의 몫을 줄인다.",
+   "note": "날짜는 ZeroHedge 화면(12/17 목요일)과 Seeking Alpha 항목 기준 추정이며 블룸버그 원문은 열지 못했다(유료·403). Seeking Alpha 페이지 자체는 403.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "bloomberg-rev-share-8-threshold",
+   "country": "ZZ",
+   "metric": "수익 배분 제안: 5~8달러 구간은 클라우드가 보유, 8달러 초과분은 양측 분할",
+   "value": 8,
+   "unit": "달러/GPU시간",
+   "asof": "2026-12-17",
+   "basis": "제안 단계(협상 중). 8달러는 분할 시작 문턱 값. 초과분 분할 비율은 보도에 없음",
+   "definition": "블룸버그 익명 취재원 보도를 옮긴 Oninvest·ZeroHedge·JKN",
+   "quote": "If the rental cost exceeds $8 per hour, Nvidia and the cloud provider will again split the additional revenue between them.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Oninvest (Bloomberg 인용)",
+     "url": "https://en.oninvest.com/article/nvidia-has-begun-offering-customers-pricing-plans-for-ai-chips-as-part-of-a-new-business-model",
+     "date": "2026-12-17",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour",
+     "date": "2026-12-17",
+     "read": "full"
+    },
+    {
+     "n": 3,
+     "title": "JKN (Vast.ai B200 중앙값 8.13달러 대조)",
+     "url": "https://news.jkn.co.kr/editions/english/post/1175305",
+     "date": "2026-12-17",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1,
+    2,
+    3
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "5달러까지 엔비디아가 먼저 받으면 클라우드 몫은 5~8달러 3달러 구간 뿐이라 마진이 얇고, 가격 하락 위험은 엔비디아 몫(상한)·클라우드 몫(하한)에 비대칭이다.",
+   "note": "ZeroHedge는 B200 현물 8.60달러이면 엔비디아 5.30·클라우드 3.30이라 계산(자체 산수, 분할 비율 가정 포함). 전제 비율이 보도에 없어 재현 못함.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "bloomberg-idle-server-lease-right",
+   "country": "ZZ",
+   "metric": "엔비디아가 유휴 서버를 클라우드 사업자로부터 되임차할 권리를 보유할 수 있다는 보도",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-17",
+   "basis": "제안 단계, 일부 경우, 익명 취재원 한 곳 발언",
+   "definition": "블룸버그 취재원 인용을 옮긴 Oninvest",
+   "quote": "In certain cases, Nvidia may also reserve the right to lease idle servers from cloud providers",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Oninvest (Bloomberg 인용)",
+     "url": "https://en.oninvest.com/article/nvidia-has-begun-offering-customers-pricing-plans-for-ai-chips-as-part-of-a-new-business-model",
+     "date": "2026-12-17",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour",
+     "date": "2026-12-17",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "low",
+   "sides": {
+    "H2": "지지"
+   },
+   "side_basis": "유휴 용량을 엔비디아가 되받으면 수요 부족 위험도 엔비디아로 모인다(10-Q의 네오클라우드 용량 매입 약정과 같은 방향).",
+   "note": "원문 인용문은 문장 앞부분만 확인. 인용 줄에 취재원 한 곳이라는 표시만 있고 세부 조건은 없다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-10q-total-commitments-518b",
+   "country": "US",
+   "metric": "엔비디아 약정 총액(2026-10-25 기준, 10-Q 주석 10)",
+   "value": 518,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "확정 공시 값(미래 약정 표 합계). 공급·용량 390, 클라우드 서비스 28, 시작 전 데이터센터 임대 74, 지분투자 20, 설비투자 6",
+   "definition": "엔비디아가 SEC에 낸 10-Q 본문. 회사 자기 공시",
+   "quote": "Total | $ | 82 | $ | 222 | $ | 103 | $ | 22 | $ | 16 | $ | 73 | $ | 518 |",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "중립"
+   },
+   "side_basis": "약정이 한 분기 만에 3,660억에서 5,180억으로 늘어 벤더가 공급망·인프라 위험을 안는 방향이 확인된다(이전 분기 값은 2차).",
+   "note": "사용자 전언의 항목별 값(공급 3,900억·임대 740억·클라우드 280억·지분 200억)은 표와 일치. 이전 분기 366B는 FourWeekMBA 요약(미개봉)이라 검증 못함. 임대 전환 얘기는 12/9 제출 10-Q에 없다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-10q-sb-energy-guarantee-105b",
+   "country": "US",
+   "metric": "OpenAI 계열 임차인 대신 SB Energy 오하이오 캠퍼스 임대에 선 지급보증 한도",
+   "value": 105,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "최대 한도(상한), 조건부. 임대 개시 시 유효, 건설 9단계 진행에 따라 증가, 20년 임대기간 중 감소. 가장 빠른 단계 FY2029 예정. 4.25GW",
+   "definition": "엔비디아 10-Q 주석. OpenAI가 일부 손실을 상환·면책하기로 했으나 즉시·전액 회수는 보장되지 않는다고 위험요인에 명시",
+   "quote": "In the third quarter of fiscal year 2027, we entered into guarantees of up to $105 billion for approximately 4.25 gigawatts at SB Energy’s PORTS-Pike campus in Ohio, which will exclusively host NVIDIA infrastructure under 20-year OpenAI leases, with our guarantee exposure declining as OpenAI pays rent.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "자금 조달이 안 되는 고객(OpenAI 계열)을 대신해 엔비디아 신용이 직접 떠받친다는 확정 증거다. 다만 지역 클라우드 임대 전환과는 별개의 약정이다.",
+   "note": "사용자 전언 '1,050억 임대료·전력 지급보증'은 일치(보증 대상은 토지·전력·건물). 엔비디아 신용 보강의 대가로 사이트는 엔비디아 인프라를 독점 호스팅.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-10q-power-systems-guarantee-9p5b",
+   "country": "US",
+   "metric": "전력·시스템(GPU) 신용 보강 지급보증 최대 한도",
+   "value": 9.5,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "최대 한도. 특수목적법인 2곳이 전력 인프라 개발·GPU 시스템 취득 후 제3자에게 5~20년 임대. 보증 발동 시 엔비디아가 임대·전력계약·GPU 시스템을 인수할 수 있음",
+   "definition": "엔비디아 10-Q 주석. 회사 자기 공시",
+   "quote": "The maximum potential amount of future payments under these guarantees was $9.5 billion as of October 25, 2026.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "GPU 임대 SPV를 엔비디아가 보증하고 불이행 시 GPU 자산을 인수할 수 있다는 점이 잔존가치 위험이 이미 엔비디아로 오고 있다는 증거다.",
+   "note": "사용자 전언의 '네오클라우드 지급보증 95억'은 실제로는 '전력·시스템 신용 보강' 항목이고, 네오클라우드 토지·전력·건물 보증은 35억이다(별도 레코드). 총 1,180억 = 35+1,050+95.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-10q-neocloud-land-power-shell-3p5b",
+   "country": "US",
+   "metric": "네오클라우드 토지·전력·건물 임대 지급보증 한도와 에스크로",
+   "value": 3.5,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "최대 총노출 3.5, 파트너가 에스크로 7.12억 달러 예치(노출 계산에는 미반영). 총 보증 1,180(=3.5+105+9.5)",
+   "definition": "엔비디아 10-Q 주석",
+   "quote": "partners for land, power, and shell guarantees for neoclouds have placed $712 million in escrow to partially mitigate our potential exposure.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H3": "지지",
+    "H2": "양쪽"
+   },
+   "side_basis": "네오클라우드가 데이터센터 임대에 벤더 보증을 필요로 한다는 증거이며, 에스크로가 있어 엔비디아 노출이 일부 완화된다.",
+   "note": "총 최대 노출 118.0은 같은 표(Land power shell 3.5 / SB Energy 105.0 / Power and systems 9.5 / Total 118.0). 지급 실적은 없음('we have not made any payments').",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-10q-neocloud-service-commitments-32b",
+   "country": "US",
+   "metric": "조건부 네오클라우드 클라우드 서비스 매입 약정 최대(약 6년 계약)",
+   "value": 32,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "최대 한도, 조건부(네오클라우드가 금융 조달·구축·가동 승인에 성공해야 효력). 대부분 아직 미발효. 네오클라우드가 용량을 제3자에 더 비싸게 팔 수 있도록 일방 중단 가능",
+   "definition": "엔비디아 10-Q. 회사 자기 공시",
+   "quote": "Our commitments, which are typically six years in duration, totaled $32 billion as of October 25, 2026, and decrease as capacity is used by third-party customers or by us for our research and development efforts.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Capacity: Nvidia trims neocloud commitments to $32bn",
+     "url": "https://capacityglobal.com/news/nvidia-trims-neocloud-commitments/",
+     "date": "2026-12-10",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 36,
+     "basis": "직전 분기 값(Capacity·DataCenterKnowledge 요약, 10-Q 원문에는 직전분기 수치가 없어 2차)",
+     "url": "https://capacityglobal.com/news/nvidia-trims-neocloud-commitments/"
+    }
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "벤더가 용량을 사 주는 약정으로 네오클라우드 금융 조달을 받치고 있고, 금융이 막히면 효력이 줄어든다는 조건이 명시돼 있다.",
+   "note": "서비스 약정 '약 6년'과 수익 배분 조건('revenue share generated by the neoclouds')은 7월 1일 발표한 기존 모델이고 이번 지역 클라우드 임대 전환과 다른 구조다.",
+   "city": null
+  },
+  {
+   "id": "nvda-10q-impairment-1p8b",
+   "country": "US",
+   "metric": "비시장성 지분 손상(3분기)",
+   "value": 1.8,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "3분기 손상 약 18억 달러(표 기준 1,846백만 달러), 확정 회계 값",
+   "definition": "엔비디아 10-Q MD&A. 회사 자기 공시",
+   "quote": "net losses of $1.0 billion from our non-marketable equity securities, including impairment of $1.8 billion.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "양쪽"
+   },
+   "side_basis": "생태계 투자 손상은 이미 벤더가 위험을 안고 있음을 보여 주나 규모는 장부 61.7십억에 비해 작다.",
+   "note": "비시장성 지분 장부가 61.65십억 달러, 시장성 지분 44.2십억 달러(합 약 105.9십억). 사용자 전언의 '지분투자 자산 1,140억'은 이 두 항목 합이 아니며 원문에서 그 값을 확인하지 못했다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-10q-customer-concentration-nonus",
+   "country": "US",
+   "metric": "미국 밖 본사 고객 매출 비중(3분기)",
+   "value": 37,
+   "unit": "%",
+   "asof": "2026-10-25",
+   "basis": "직접 고객 본사 소재지 기준(최종 고객·배송지와 다를 수 있음). 지역 클라우드 매출 비중은 공시 없음. 상위 3개 직접 고객 14%·11%·11%",
+   "definition": "엔비디아 10-Q 주석. 회사 자기 공시",
+   "quote": "Revenue from sales to customers headquartered outside of the United States accounted for 37% and 33% of total revenue for the third quarter and first nine months of fiscal year 2027",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Khaleej Times (Reuters): 해외 고객 약 40%",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 40,
+     "basis": "로이터: '약 40%가 해외 고객'",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware"
+    }
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "반박",
+    "H3": "양쪽"
+   },
+   "side_basis": "해외 본사 매출이 37%라도 지역 클라우드(임대 대상) 몫은 이보다 작아 영향이 제한적일 수 있다.",
+   "note": "'지역 클라우드'가 엔비디아 매출의 몇 %인지는 공시에 없다. 간접 추정은 Gartner 5~7십억/분기(≈5%, ZeroHedge 재인용)·StoneX 20%×70% 가정이 있으나 모두 2차.",
+   "city": null
+  },
+  {
+   "id": "nvda-10q-cash-and-debt-securities",
+   "country": "US",
+   "metric": "현금·시장성 채무증권(회수 지연·보증을 감당할 완충)",
+   "value": 53.5,
+   "unit": "십억달러",
+   "asof": "2026-10-25",
+   "basis": "현금 29,089 + 시장성 채무증권 24,423(백만 달러) 합계는 내가 계산. 시장성 지분 44,219를 더하면 97.7십억",
+   "definition": "엔비디아 10-Q 재무상태표(내 합산)",
+   "quote": "Cash and cash equivalents | $ | 29,089 | $ | 10,605 |",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Khaleej Times (Reuters): 현금·유가증권 97.7십억",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 97.7,
+     "basis": "로이터: 현금 및 유가증권 약 97.7십억(시장성 지분 포함)",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware"
+    }
+   ],
+   "conf": "high",
+   "sides": {
+    "H2": "반박"
+   },
+   "side_basis": "현금·증권이 크고 분기 FCF가 약 44십억이라 임대 전환의 현금 회수 지연을 흡수할 수 있다는 반대 증거다.",
+   "note": "두 값은 정의가 달라 어긋나는 게 아니다. 시장성 지분은 락업·가격 변동이 있다.",
+   "city": null
+  },
+  {
+   "id": "us-remote-access-export-rule-2026-11-19",
+   "country": "ZZ",
+   "metric": "미 정부 신규 원격접속 수출통제(2026-11-19 시행)와 5개국 BIS 허가 요건",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11-19",
+   "basis": "시행된 규정(10-Q 서술). 브라질·인도네시아·말레이시아·싱가포르·태국으로의 수출·재수출·이전에 최종용도와 무관하게 BIS 허가 요구(예외 있음)",
+   "definition": "엔비디아 10-Q 위험요인. 회사 서술",
+   "quote": "The USG issued new export controls addressing remote access to advanced computing products, effective November 19, 2026.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q, quarter ended 2026-10-25 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H2": "양쪽",
+    "H3": "지지"
+   },
+   "side_basis": "임대 전환 이전에 이미 허가·실사 부담이 법으로 커져 있어 전환은 규제 대응 성격이 강하지만(양쪽), 동남아 네오클라우드의 조달은 더 어려워진다(H3).",
+   "note": "10-Q에는 '소유권 유지 임대' 문구가 없다(12/9 제출). 규제 요구가 임대 전환을 직접 요구한 것은 아니다.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "chip-security-act-in-ndaa",
+   "country": "US",
+   "metric": "칩 보안법(Chip Security Act)이 FY2027 NDAA에 포함: 수출 칩에 전용 방지 장치 요구",
+   "value": 12,
+   "unit": "개월(시행 후 상무부 요구 기한)",
+   "asof": "2026-12",
+   "basis": "법안 단계(NDAA 협상 문안, 아직 법 아님). 장치는 현장 감사·소프트웨어 위치 확인 등 다양한 방식 허용, 지오펜싱·킬스위치 불요",
+   "definition": "Manufacturing Dive 정리. 법 문안 원문은 열지 못함",
+   "quote": "Under that law, within one year of enactment of the NDAA, the DOC must require that advanced AI chips exported to any country include security mechanisms to ensure that the chips have not been diverted or smuggled.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Manufacturing Dive: FY 2027 NDAA restricts exports of advanced semiconductors",
+     "url": "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996",
+     "date": "2026-12",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "AI Weekly: Full NDAA Text Bundles ... (하원 표결 임박)",
+     "url": "https://aiweekly.co/alerts/full-ndaa-text-bundles-ai-overwatch-chip-security-match-and-remote-access-acts",
+     "date": "2026-12-09",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "반박",
+    "H3": "중립"
+   },
+   "side_basis": "법안이 요구하는 것은 위치 확인 수단이고 소유권 유지는 요구하지 않으므로, 임대 전환은 규제 최소 요구를 넘는 엔비디아의 자발적 선택이라는 반대 근거다.",
+   "note": "최종 통과·시행은 확인하지 못했다. 업계 단체(ITI 등)는 칩 추적 의무에 반대. 실제 통과 여부는 별도 확인이 필요.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "megaspeed-indictment-2p5b-servers",
+   "country": "US",
+   "metric": "메가스피드 관련 서버 전용 혐의 기소(수사 대상 서버 규모)",
+   "value": 2.5,
+   "unit": "십억달러",
+   "asof": "2026-12-08",
+   "basis": "기소 단계(혐의, 유죄 확정 아님), 서버 장비 구매액 약 25억 달러, B200·H200 포함. 메가스피드는 기소 대상이 아니고 혐의를 부인",
+   "definition": "TechCrunch의 공소장 요약. 법무부 보도자료는 3월 최초 기소분이며 슈퍼 마이크로(추정) 임원이 서버 제조사 쪽 공범",
+   "quote": "purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling the equipment to Megaspeed in violation of U.S. export controls.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TechCrunch: US charges three men with diverting Nvidia GPUs",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "date": "2026-12-08",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "DOJ: Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. AI Technology (3월 최초 기소)",
+     "url": "https://justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+     "date": "2026-03-19",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "양쪽",
+    "H3": "중립"
+   },
+   "side_basis": "사건은 서버 제조사 경유 판매·위조 서버로 점검을 피한 사례라 소유권 유지와 점검 강화가 직접 겨냥하는 경로이면서(규제 대응), 서버 제조사 경유 판매 자체는 이번 틀에 어떻게 들어가는지 불명이다.",
+   "note": "DOJ 원문은 3월 기소(리아우·창·선) 기준이라 12/8 개정 기소(샤오 추가) 내용과 구별해야 한다. 동남아 'Company-1'이 서버를 포장 바꿔 중국으로 보냈다고 서술.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "stonex-31b-fy28-shift-target-200",
+   "country": "US",
+   "metric": "StoneX: FY2028 매출 약 310억 달러가 장비 판매에서 임대로 이동 가능, 목표가 270→200",
+   "value": 31,
+   "unit": "십억달러",
+   "asof": "2026-12-11",
+   "basis": "애널리스트 추정(가정: 네오클라우드 매출 20% 중 70%가 엔비디아 소유로). FY2028 매출 -3.3%(246억), EPS -3.9%. 임대 매출은 FY2033 약 530억, 매출 효과는 FY2032 플러스 전환",
+   "definition": "StoneX 애널리스트 Cody Acree 노트, MarketWatch 보도를 CTOL이 정리. 매수 의견 유지",
+   "quote": "StoneX analyst Cody Acree maintained his Buy rating but cut his price target from $270 to $200, estimating that approximately $31 billion of potential fiscal 2028 revenue could migrate from equipment sales to rentals.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CTOL: Nvidia's Plan to Own Vera Rubin Systems Moves AI Financing Risk Onto Its Own Balance Sheet",
+     "url": "https://ctol.digital/news/nvidia-ai-chip-rental-business-model-export-controls-dell/",
+     "date": "2026-12-12",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "매출 인식이 수년에 걸쳐 나뉘어 초기 매출·EPS가 줄고 대차대조표 부담이 늘어난다는 첫 정량 추정이다.",
+   "note": "MarketWatch 원문은 열지 못하고 CTOL 정리본을 읽었다. 310억은 '확정 취소 매출'이 아닌 영향권 거래액 추정.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "evercore-neocloud-2028-177-to-64b",
+   "country": "US",
+   "metric": "Evercore ISI: 2028 네오클라우드 매출 전망 1,770억→640억 달러, 목표가 184→151",
+   "value": 64,
+   "unit": "십억달러",
+   "asof": "2026-12-14",
+   "basis": "애널리스트 추정(2028 달력연도). 2027 네오클라우드 배치 계획은 매출 약 2,110억(예상 매출의 약 29%)으로 환산. 11대 네오클라우드 6.2GW 증설 계획. In-Line 등급 유지",
+   "definition": "Evercore ISI 노트, Finviz·TIKR가 요약. 임대 전환과 별개로 네오클라우드 조달 불확실성이 원인",
+   "quote": "The brokerage now estimates that Nvidia will generate $64 billion in revenue from neocloud partners in 2028, substantially below its previous forecast of $177 billion.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Finviz: Evercore Lowers Nvidia Price Target to $151",
+     "url": "https://finviz.com/news/432971/evercore-lowers-nvidia-price-target-to-151-as-neocloud-financing-risks-increase",
+     "date": "2026-12-14",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "TIKR: Neoclouds Could Account for 29% of Its Expected 2027 Sales, per Evercore",
+     "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-neoclouds-could-account-for-29-of-its-expected-2027-sales-per-evercore",
+     "date": "2026-12-15",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 211,
+     "basis": "2027 네오클라우드 배치에서 나오는 매출 추정(예상 매출의 약 29%), TIKR",
+     "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-neoclouds-could-account-for-29-of-its-expected-2027-sales-per-evercore"
+    }
+   ],
+   "conf": "med",
+   "sides": {
+    "H3": "지지",
+    "H2": "중립"
+   },
+   "side_basis": "빌려서 짓는 쪽(네오클라우드)의 증설 몫을 줄이는 쪽으로 조달 경색이 반영된 직접 추정이다.",
+   "note": "원인은 금융 조달 불확실성이고 임대 전환 보도 전부터 있던 문제다. Evercore 노트 원문은 열지 못함.",
+   "city": null
+  },
+  {
+   "id": "bofa-target-180-from-280",
+   "country": "US",
+   "metric": "BofA: 목표가 280→180달러(매수 유지), 네오클라우드 자금 축소를 위험으로 언급",
+   "value": 180,
+   "unit": "달러/주",
+   "asof": "2026-12-14",
+   "basis": "애널리스트 목표가. BofA 사유는 네오클라우드 자금 축소 외 경영진·재무보고 감시 강화, 맞춤 칩 점유 손실 위험 등 복수. 2027 매출 성장 65%·2028 13%(컨센서스 73%·27%)",
+   "definition": "Proactive Investors 정리. BofA 노트 원문은 열지 못함",
+   "quote": "has had its price target cut by Bank of America to $180 from $280, as the bank lowered its sales and earnings forecasts but maintained its “buy” rating on valuation grounds.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Proactive Investors: Nvidia price target cut by Bank of America",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103509",
+     "date": "2026-12-15",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H3": "지지",
+    "H2": "중립"
+   },
+   "side_basis": "네오클라우드 비중 축소와 자금 부족을 성장 하향의 한 이유로 든다. 임대 전환은 이유로 명시되지 않았다.",
+   "note": "전언처럼 '네오클라우드 조달 경색 언급'은 맞지만 유일한 이유가 아니다. 12/14 날짜는 Proactive 기사(12/15 AEDT 04:31)와 다른 매체가 일치.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvda-share-reaction-dec10-dec17",
+   "country": "US",
+   "metric": "엔비디아 주가 반응: 12/10 -5.5%(125.57달러) 후 12/17 장중 +12%까지(138.42달러)",
+   "value": -5.5,
+   "unit": "%",
+   "asof": "2026-12-10",
+   "basis": "일간 종가·장중 값. 12/17 급등 원인으로 골드만 트레이딩 데스크가 러트닉 증언·포지셔닝을 꼽음(임대 보도 전부터 상승)",
+   "definition": "AIStockWire(12/10 종가), ZeroHedge(12/17), Khaleej Times(12/11 오후 +2%)",
+   "quote": "Nvidia closed at $125.57 on Dec. 10, down from $132.82 the day before.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "AIStockWire",
+     "url": "https://aistockwire.com/blog/nvidia-nvda-keeps-ownership-regional-cloud-systems-huang-house-december-2026",
+     "date": "2026-12-10",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "ZeroHedge",
+     "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour",
+     "date": "2026-12-17",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 12,
+     "basis": "12/17 장중 최대 상승 12%(138.42달러), 임대 보도 이전 오전부터 8% 상승",
+     "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour"
+    }
+   ],
+   "conf": "med",
+   "sides": {
+    "H2": "양쪽",
+    "H3": "양쪽"
+   },
+   "side_basis": "발표일 급락과 일주일 뒤 급반등이 함께 있어 임대 전환만으로 주가를 설명하기 어렵다.",
+   "note": "전언의 12/10 -5.5%는 AIStockWire로 확인. 같은 날 투자 라이브 서술은 -4.5%(장중, 반등 직후). 회사 상황(황 복귀·청문회)이 얽혀 있다.",
+   "city": null
+  },
+  {
+   "id": "dell-selloff-and-nscale-confound",
+   "country": "US",
+   "metric": "델 주가 하락(12/10 종가 329.99, 전일 354.01)과 Nscale 요인",
+   "value": -6.8,
+   "unit": "%",
+   "asof": "2026-12-10",
+   "basis": "일간 변동. 같은 시기 Nscale 웨스트버지니아 건설 중단·델 최대 고객 신용 우려가 겹쳐 임대 전환 단독 요인으로 단정 불가. Jefferies: 델 FY2028 매출의 약 12%가 위험",
+   "definition": "CTOL이 시장 자료·Jefferies(Favuzza)를 정리",
+   "quote": "Jefferies analyst Jeffrey Favuzza said Nscale is Dell's largest customer for 2027 orders and that about 12% of Dell's estimated fiscal 2028 revenue is \"at risk\"",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CTOL",
+     "url": "https://ctol.digital/news/nvidia-ai-chip-rental-business-model-export-controls-dell/",
+     "date": "2026-12-12",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "TokenPost: Nscale 건설 중단과 Dell Financial Services 리스 25.4억 달러",
+     "url": "https://www.tokenpost.com/news/technology/73780",
+     "date": "2026-12-12",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H3": "지지",
+    "H2": "중립"
+   },
+   "side_basis": "벤더 금융·서버 제조사 경유 판매가 네오클라우드 조달 경색에 노출돼 있다는 신호이며, 임대 전환이 서버 제조사 주문을 직접 엔비디아로 옮길 수 있다는 우려가 더해졌다.",
+   "note": "TokenPost: Nscale 서류상 Dell Financial Services 리스 40건 초기 지급 약 25.4억 달러, 수수료 약 3,480만 달러. Nscale은 매각 검토를 부인하고 2027년 1분기 금융 완료 후 재개 예상.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "server-makers-orders-shift-to-nvidia",
+   "country": "ZZ",
+   "metric": "서버 제조사 주문이 지역 클라우드에서 엔비디아 직접 발주로 옮겨질 가능성(FT·재인용)",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-11",
+   "basis": "추정 서술(소유권 유지 시 완성 시스템 조달 주체가 엔비디아). 델·SMCI·HPE·폭스콘 개별 영향 수치는 못 찾음",
+   "definition": "TrendForce가 한국·중국 매체를 재인용한 정리",
+   "quote": "With NVIDIA retaining ownership of complete AI systems, server manufacturers could receive a greater share of their orders directly from the chipmaker rather than regional cloud providers",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TrendForce",
+     "url": "https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "low",
+   "sides": {
+    "H2": "지지",
+    "H3": "중립"
+   },
+   "side_basis": "엔비디아가 시스템 조달·재고·소유를 모두 맡으면 공급망 자금 부담이 엔비디아로 모인다.",
+   "note": "서버 제조사 개별 가이던스·코멘트는 확인 못함(미확인).",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "collateral-loss-for-neoclouds",
+   "country": "ZZ",
+   "metric": "네오클라우드가 엔비디아 소유 하드웨어를 담보로 잡을 수 없게 되는 문제(GPU 담보대출 영향)",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-11",
+   "basis": "추정 서술(NetEase Tech를 재인용). GPU 담보대출 대주의 코멘트는 못 찾음",
+   "definition": "TrendForce가 NetEase Tech를 인용",
+   "quote": "it could limit their financing flexibility, as providers would no longer be able to pledge NVIDIA-owned hardware as collateral",
+   "sources": [
+    {
+     "n": 1,
+     "title": "TrendForce",
+     "url": "https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "low",
+   "sides": {
+    "H3": "지지",
+    "H2": "지지"
+   },
+   "side_basis": "GPU를 담보로 빌려 짓는 방식이 막히는 대신 엔비디아 대차대조표가 그 자리를 채우므로 두 가설 모두에 맞는다.",
+   "note": "'선취득 CAPEX가 줄어 부담이 낮아진다'는 반대 서술이 같은 문장에 있다. 대주 반응은 미확인.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "ives-neocloud-relief-vs-ownership-push-back",
+   "country": "US",
+   "metric": "Dan Ives: 임대 모델이 네오클라우드 금융 폭풍을 넘기게 도울 수 있으나 고객은 소유를 원한다",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-11",
+   "basis": "애널리스트 의견(수치 없음)",
+   "definition": "Yorkville Ives(로이터 인용, Khaleej Times 전재). 엔비디아 투자 지지 성향의 매크로 애널리스트",
+   "quote": "This model could help the neoclouds get through this financing storm,",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Khaleej Times (Reuters)",
+     "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+     "date": "2026-12-11",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H3": "반박",
+    "H2": "지지"
+   },
+   "side_basis": "임대가 조달 경색을 푸는 길이라는 의견은 H3('빌려 짓는 쪽 축소')에 반하고, 엔비디아가 돈을 대는 구조라는 점에서 H2에는 맞는다.",
+   "note": "같은 인용에서 '많은 고객이 임대보다 소유를 원한다'고 반론. 패트릭 무어헤드: '재무 이유가 아니라 통제가 목적, 엔비디아에 대차대조표 여력은 있으나 매년 신제품이 구형 가치를 갉는 것이 긴장'.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "nvidia-july-revenue-share-credit-support-model",
+   "country": "US",
+   "metric": "7월 1일 선행 모델: 수익 배분+신용 보강으로 AI 클라우드가 엔비디아 인프라를 조달",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-07-01",
+   "basis": "이미 발표된 사업 모델(콜렛 크레스 공동 블로그). 이번 12월 임대 전환(소유권 유지)과는 다른 구조: 판매 후 클라우드 매출 배분",
+   "definition": "엔비디아 공식 블로그. 회사 자기 설명",
+   "quote": "Through the partnership, AI clouds will sell NVIDIA-powered cloud services, with NVIDIA earning both standard product revenue and a share of the cloud revenue on the supported capacity.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Blog: NVIDIA Unlocks AI Compute at Scale",
+     "url": "https://blogs.nvidia.com/blog/nvidia-unlocks-ai-compute-at-scale/",
+     "date": "2026-07-01",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "conf": "high",
+   "sides": {
+    "H2": "지지",
+    "H3": "양쪽"
+   },
+   "side_basis": "엔비디아가 고객이 못 구하는 돈을 신용 보강·수익 배분으로 메워 온 흐름의 연장이라는 근거다.",
+   "note": "10-Q도 이 모델을 FY27 2분기 도입으로 설명한다. 12월 전환은 '판매 후 배분'에서 '소유 유지'로 한 단계 더 나아간 것.",
+   "city": null,
+   "alt": []
+  },
+  {
+   "id": "amd-broadcom-financing-not-ownership",
+   "country": "US",
+   "metric": "경쟁사: AMD 최대 보증 85억달러·미개시 임대 133억, 브로드컴 앤트로픽 랙 금융 최대 430억 보증",
+   "value": 8.5,
+   "unit": "십억달러(AMD 최대 보증)",
+   "asof": "2026-12-15",
+   "basis": "분석 칼럼(RCR Wireless) 수치. AMD·브로드컴이 엔비디아식 소유 유지 임대를 따른다는 근거는 못 찾음. 둘 다 임대·보증으로 용량을 확보하는 금융 방식",
+   "definition": "RCR Wireless 애널리스트 칼럼(저자 견해)",
+   "quote": "AMD reported $13.3 billion in uncommenced leases intended for assignment or sublease and $8.5 billion in maximum guarantees.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "RCR Wireless: How AI chipmakers use financing to secure future sales",
+     "url": "https://rcrwireless.com/20261215/analyst-angle/how-ai-chipmakers-use-financing-to-secure-future-sales-analyst-angle",
+     "date": "2026-12-15",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "conf": "med",
+   "sides": {
+    "H3": "지지",
+    "H2": "양쪽"
+   },
+   "side_basis": "경쟁사들도 벤더 금융(임대·보증)으로 점유를 노려 '벤더 금융 쪽으로 기운다'는 방향에는 맞고, 소유 유지 임대 자체는 엔비디아만의 움직임이다.",
+   "note": "같은 글에서 브로드컴이 앤트로픽 맞춤 랙 금융에 최대 430억 달러 보증이라 서술. 경쟁사의 임대 전환 대응 발언은 못 찾음.",
+   "city": null,
+   "alt": []
+  }
+ ]
+}

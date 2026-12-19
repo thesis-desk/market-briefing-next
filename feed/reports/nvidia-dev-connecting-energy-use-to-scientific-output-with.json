@@ -1,0 +1,358 @@
+{
+ "schema": 1,
+ "slug": "nvidia-dev-connecting-energy-use-to-scientific-output-with",
+ "type": "article",
+ "title": "NVIDIA Technical Blog : GB200 NVL72는 같은 에너지로 HGX H100보다 LAMMPS 계산을 9~17%, ICON 모의를 약 20% 더 수행한다",
+ "summary": "NVIDIA의 HPC 시스템 교체 수요에는 긍정적이지만 GPU와 HBM의 물량 전망은 갈린다. 같은 ICON 문제를 거의 같은 시간에 처리한 두 구성을 비교하면 GB200 NVL72는 HGX H100보다 GPU 수가 40% 적고 장착한 HBM 총용량은 39.5% 더 많다.",
+ "companies": [
+  {
+   "name": "NVIDIA",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-18T05:22:06+09:00",
+ "revised_kst": "2026-12-18T05:22:06+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "NVIDIA Technical Blog — Connecting Energy Use to Scientific Output with Science per Joule",
+   "url": "https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule",
+   "date": "2026-11-24",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문을 검토했다. Table 1과 Figure 1~5는 캡션만 확인했으며 이미지 내부의 글자와 수치는 검토하지 못했다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "전력 예산이 고정된 HPC 센터는 에너지당 과학적 산출량으로 플랫폼을 비교해야 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "FLOPS/W와 PUE만으로는 실제 연구 성과를 측정할 수 있으리라는 보장이 없으므로, 동일한 문제와 실행 구간을 기준으로 시스템이 소비한 에너지 1J당 과학적 산출량인 Science per Joule을 비교해야 한다는 주장이다.",
+     "src": 1,
+     "loc": "도입부"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "시뮬레이션 비교에는 핵심 연산에 쓰인 IT 장비의 직류 전력만 반영했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Science per Joule은 CMIP6 등에서 사용한 문제 해결당 에너지 지표를 발전시킨 개념이다. 분자 동역학에서는 원자 하나를 한 시간 단계만큼 진행한 계산량인 atom-timestep을, 기후 모델에서는 모의한 일수를 산출량으로 삼는다.",
+     "items": [
+      "LAMMPS와 ICON 모두 초기 설정과 I/O를 제외하고 핵심 연산 구간의 에너지를 측정했다.",
+      "시스템 전력은 서버와 랙의 계측값을 사용했다. GB200 NVL72의 컴퓨트 트레이와 NVSwitch 트레이를 포함하며 시설 전력과 냉각은 제외했다.",
+      "GPU 단독 전력은 nvidia-smi로 별도 측정해 시스템 전체의 효율 개선 폭과 비교했다."
+     ],
+     "src": 1,
+     "loc": "도입부, Test setup, Molecular dynamics: LAMMPS"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "LAMMPS에서는 같은 GPU 수로 계산을 빨리 끝내 주변 장비의 에너지까지 절약했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "GB200 NVL72 한 랙과 HGX H100 서버 9대에 각각 GPU 72개를 사용했다. 각 플랫폼에서 GPU 8개를 쓰는 동일 시뮬레이션 9개를 동시에 실행했다. 실행 한 건당 원자 수는 Lennard-Jones와 Tersoff가 각각 10억5,000만 개, ReaxFF/C가 2,990만 개, SNAP이 2억6,800만 개다.",
+     "src": 1,
+     "loc": "Test setup, Molecular dynamics: LAMMPS"
+    },
+    {
+     "kind": "fact",
+     "text": "네 가지 시뮬레이션에서 GB200 NVL72의 처리량은 HGX H100 대비 29~41% 늘었고 시스템 에너지 1J당 atom-timestep은 9~17% 증가했다. 네 경우 모두 시스템 전체의 효율 개선 폭이 GPU 단독 측정치보다 컸다.",
+     "items": [
+      "GPU 이외 장비의 소비전력은 두 플랫폼 모두 GPU당 약 190~210W였다. GB200 NVL72는 실행 시간이 짧아 이 장비들이 소비하는 에너지도 줄었다.",
+      "Grace CPU의 소비전력은 GPU당 48W로 HGX H100의 x86 호스트가 소비한 56~57W보다 낮았다.",
+      "ReaxFF/C에서는 GPU 에너지만 측정하면 시스템 전체에서 나타난 효율 개선의 대부분을 놓쳤다."
+     ],
+     "src": 1,
+     "loc": "Molecular dynamics: LAMMPS, NVIDIA maximizes science per joule through full-stack innovation"
+    },
+    {
+     "kind": "view",
+     "text": "LAMMPS를 주로 돌리는 센터에서는 전력비 절감보다 처리량 확대가 교체의 더 강한 근거다. 같은 GPU 수에서 처리량 개선 폭의 하한(29%)이 에너지 효율 개선 폭의 상한(17%)보다 크다. 다만 연산 대기 수요가 충분하고 더 높은 순간 전력을 수용할 수 있는 환경에서 이 가치가 커진다. 확신도는 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "ICON에서는 GPU를 40% 줄이고도 모의 하루를 마치는 데 22초만 더 걸렸다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "ICON으로 약 5km 해상도의 전 지구 대기를 배정밀도로 하루 동안 모의했다. 같은 문제를 메모리에 올리는 데 Hopper GPU는 120개, Blackwell GPU는 72개가 필요했다.",
+     "src": 1,
+     "loc": "Test setup, Climate and weather: ICON"
+    },
+    {
+     "kind": "fact_table",
+     "title": "ICON의 동일 문제를 처리한 두 시스템의 실측 결과다",
+     "head": [
+      "비교 항목",
+      "HGX H100",
+      "GB200 NVL72"
+     ],
+     "rows": [
+      [
+       "시스템 구성",
+       "서버 15대",
+       "랙 1개"
+      ],
+      [
+       "GPU 수",
+       "120개",
+       "72개"
+      ],
+      [
+       "GPU당 HBM",
+       "80GB",
+       "186GB"
+      ],
+      [
+       "모의 하루 완료 시간",
+       "1,786초",
+       "1,808초"
+      ],
+      [
+       "시스템 에너지 1MWh당 모의 일수",
+       "21.3일",
+       "25.7일"
+      ],
+      [
+       "GPU 이외 장비의 소비전력",
+       "26kW",
+       "15kW"
+      ]
+     ],
+     "note": "시스템 에너지는 핵심 연산 구간의 IT 장비 기준이며 냉각과 시설 전력은 제외했다.",
+     "src": 1,
+     "loc": "Test setup, Climate and weather: ICON, NVIDIA maximizes science per joule through full-stack innovation"
+    },
+    {
+     "kind": "fact",
+     "text": "GPU 단독 에너지 효율은 8% 개선됐고 시스템 전체의 에너지 효율은 약 20% 개선됐다. GB200 NVL72는 GPU 72개가 하나의 NVLink 도메인에 연결돼 인접 영역 간 데이터를 교환하는 halo exchange의 대기 시간이 26% 줄었다. 랙 전력의 약 7%인 NVSwitch 칩 소비전력 약 5.3kW도 시스템 측정에 포함했다.",
+     "src": 1,
+     "loc": "Climate and weather: ICON, NVIDIA maximizes science per joule through full-stack innovation"
+    },
+    {
+     "kind": "view",
+     "text": "ICON의 경제성을 평가할 때 GPU 대수 감소율과 에너지 절감률을 분리해야 한다. 모의 하루당 IT 장비의 소비 에너지는 약 46.9kWh에서 38.9kWh로 약 17% 줄었다. 같은 작업량을 유지하는 고객의 핵심 연산 전력비에는 이 절감률을 적용하는 편이 타당하다. 두 시험 구성에 한정하면 확신도는 높다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "정격 전력으로 소비 에너지를 추산하면 GB200의 효율을 특히 낮게 평가한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "시뮬레이션 중 GPU의 평균 소비전력과 정격 전력 적용 시 오차다",
+     "head": [
+      "항목",
+      "H100",
+      "Blackwell"
+     ],
+     "rows": [
+      [
+       "GPU당 전력 한도",
+       "700W",
+       "1,200W"
+      ],
+      [
+       "한도 대비 평균 소비전력",
+       "76~89%",
+       "56~72%"
+      ],
+      [
+       "정격 전력 적용 시 GPU 에너지 과대평가 폭",
+       "13~32%",
+       "39~77%"
+      ]
+     ],
+     "note": "LAMMPS와 ICON 실행 결과다. 정격 전력을 적용하면 두 워크로드 모두에서 GB200의 상대 효율이 실제보다 낮아진다.",
+     "src": 1,
+     "loc": "Below TDP on average"
+    },
+    {
+     "kind": "fact",
+     "text": "Blackwell의 평균 소비전력을 기준으로 보면 랙 전체 GPU 전력 예산 중 24~38kW가 사용되지 않았다. 반면 H100은 Lennard-Jones 실행 중 전력 한도를 잠시 넘었고 전체 표본의 5%에서 클록이 최대 주파수를 밑돌았다.",
+     "items": [
+      "ICON은 처음 4~8분 동안 초기화를 진행하며 이때 소비전력은 본 연산 구간의 19~26%였다.",
+      "본 연산 중에도 15초마다 복사 계산을 호출할 때 소비전력이 약 14% 떨어졌다."
+     ],
+     "src": 1,
+     "loc": "Below TDP on average"
+    },
+    {
+     "kind": "view",
+     "text": "랙의 평균 GPU 전력 여유를 추가 장비에 상시 배정할 수 있는 전력으로 간주하면 위험하다. 여러 작업의 피크가 겹치면 평균값이 보여주는 여유가 사라질 수 있다. 동적 전력 관리의 가치는 작업 간 전력 변동을 얼마나 상쇄하면서 완료 시간을 유지하느냐에 달려 있다. 개선 기회가 있다는 판단의 확신도는 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "단백질 추론에서는 문제 크기에 따라 에너지당 산출량이 최대 약 80배 차이 났다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "HGX B200 서버의 GPU 8개 중 B200 한 개만 사용하고 전력 한도를 1,000W로 설정했다. 이 구성에서는 유휴 GPU와 서버 플랫폼이 서버 전체 소비전력의 80~86%를 차지했다.",
+     "src": 1,
+     "loc": "Test setup, The metric stack: measuring where the work happens"
+    },
+    {
+     "kind": "fact_table",
+     "title": "B200 한 개에서 측정한 단백질 추론 작업의 전력 패턴과 산출량이다",
+     "head": [
+      "워크로드",
+      "실행 중 전력 패턴",
+      "GPU 에너지 1kJ당 산출량 변화"
+     ],
+     "rows": [
+      [
+       "OpenFold3",
+       "호스트가 입력을 준비하는 동안 대기해 GPU가 실제로 작업한 시간은 약 60%였다.",
+       "Protein Data Bank 대상 17개 중 가장 큰 대상의 예측 건수는 가장 작은 대상의 약 80분의 1이었다."
+      ],
+      [
+       "RFD4-Proteina",
+       "실행 시간의 65% 동안 소비전력이 한도의 95% 이상이었다.",
+       "잔기 수가 128개에서 1,024개로 늘면 설계 건수가 배치 크기에 따라 31분의 1~45분의 1로 줄었다."
+      ]
+     ],
+     "note": "두 워크로드 모두 단일 B200의 GPU 에너지 기준이다.",
+     "src": 1,
+     "loc": "Test setup, The metric stack: measuring where the work happens"
+    },
+    {
+     "kind": "view",
+     "text": "단백질 추론 서비스의 에너지 원가를 예측할 때는 GPU 세대보다 먼저 처리 대상의 크기 분포와 서버 동시 사용률을 고정해야 한다. 특히 OpenFold3는 호스트의 입력 준비 시간이 길어 GPU 처리 성능을 높여도 서버 전체의 예측당 에너지 절감 폭이 작아질 수 있다. 단일 GPU 시험에서 드러난 위험에는 확신도가 높고, 여러 GPU를 동시에 가동했을 때의 영향에는 확신도가 낮다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "NVIDIA의 자체 계측은 시스템 효율을 비교하는 방법에 강점이 있다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "NVIDIA의 에너지 효율·지속가능성·AI for Science 담당 제품 마케팅 조직과 데이터센터 에너지 효율을 연구하는 컴퓨트 아키텍처 조직이 작성한 글이다. 자사 두 세대의 시스템에서 직접 수행한 시험을 근거로 HBM 용량, NVLink 연결, 랙 통합과 소프트웨어의 기여를 설명한다.",
+     "items": [
+      "에너지 측정에는 NVIDIA DCGM을, 데이터센터 GPU 전력 관리에는 NVIDIA DSX MaxLPS를 활용하도록 권한다.",
+      "시뮬레이션의 문제 크기와 GPU 구성, 전력 측정 범위는 본문에 제시했다. LAMMPS의 개별 시뮬레이션별 성능과 효율 비교는 Table 1에 수록했다."
+     ],
+     "src": 1,
+     "loc": "Test setup, NVIDIA maximizes science per joule through full-stack innovation, About the Authors"
+    },
+    {
+     "kind": "view",
+     "text": "시스템 전체를 측정해야 한다는 주장은 설득력이 높다. LAMMPS에서는 주변 장비의 가동 시간이 줄었고 ICON에서는 주변 장비의 소비전력 자체가 줄었다. 서로 다른 두 경로에서 GPU 단독 측정이 개선 폭을 과소평가했다는 점이 근거다.",
+     "items": [
+      "NVIDIA에는 GPU 밖의 HBM·NVLink·Grace까지 포함한 플랫폼 단위의 구매를 설득할 유인이 있다. 여러 요소가 동시에 바뀐 시험이므로 관측된 효율 개선을 개별 기술의 기여도로 나눠 해석할 때는 확신도가 낮다.",
+      "원문은 자체 벤치마크를 설계하는 독자에게 읽을 가치가 높다. 특히 Below TDP on average와 The metric stack: measuring where the work happens는 측정 구간과 장비 범위를 잘못 정했을 때 생기는 오차를 구체적으로 보여준다. 제품 간 구매 경제성을 비교하려는 독자에게는 활용 범위가 좁다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "투자자 관점에서는 HPC 시스템 교체와 GPU·HBM 물량을 따로 추정해야 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**NVIDIA의 HPC 시스템 사업에는 중간 강도의 호재다.** 전력 제약이 있는 고객에게 처리량 확대와 시스템 통합이라는 두 가지 교체 근거가 생긴다. 다만 ICON처럼 메모리 제약이 큰 작업에서는 같은 연구 규모에 필요한 GPU 수가 줄어든다. 다음 교체 주기에 고객이 절약한 자원으로 모의 규모나 실행 횟수를 늘리는지가 GPU 출하량 전망을 가른다. 시스템 채택 효과에 대한 확신도는 중간이다."
+    },
+    {
+     "kind": "calc",
+     "text": "ICON 시험 구성에 장착된 HBM 총용량은 HGX H100의 9,600GB에서 GB200 NVL72의 13,392GB로 39.5% 늘어난다.",
+     "inputs": [
+      {
+       "name": "HGX H100 GPU 수",
+       "value": "120"
+      },
+      {
+       "name": "H100 GPU당 HBM",
+       "value": "80GB"
+      },
+      {
+       "name": "GB200 NVL72 GPU 수",
+       "value": "72"
+      },
+      {
+       "name": "Blackwell GPU당 HBM",
+       "value": "186GB"
+      }
+     ],
+     "formula": "[(72 × 186) ÷ (120 × 80) − 1] × 100 = 39.5%"
+    },
+    {
+     "kind": "view",
+     "text": "**NVIDIA에 HBM을 공급하는 업체에는 용량 기준으로 중간 강도의 호재다.** ICON과 같은 규모의 시스템 교체에서는 GPU 수 감소를 GPU당 메모리 증가가 상쇄하고도 남는다. 설치 용량을 기준으로 한 방향성에는 확신도가 높다. 실제 발주 효과는 해당 구성의 채택 규모와 공급사별 물량 배분이 유지되는지에 달려 있어 확신도가 낮다."
+    },
+    {
+     "kind": "view",
+     "text": "**기존 x86 서버 CPU 공급사에는 해당 HPC 교체 물량에 한해 약한 악재다.** HGX H100의 x86 호스트가 Grace로 바뀌는 구성에서는 기존 CPU 공급사의 판매 기회가 줄어든다. 반대로 고객이 x86 기반 시스템을 유지하거나 추가 증설하면 영향은 작아진다. 고객의 실제 아키텍처 선택에 대한 확신도는 낮다."
+    },
+    {
+     "kind": "view",
+     "text": "**전력 제약이 큰 HPC 운영 고객에는 중간 강도의 호재다.** ICON과 비슷한 작업에서는 동일한 연구량을 처리하는 데 필요한 IT 에너지가 줄고, LAMMPS와 비슷한 작업에서는 같은 GPU 수로 더 많은 연구 요청을 처리할 수 있다. 도입 가격 차이가 운영비 절감과 추가 처리량의 가치를 넘어서면 경제적 이점은 사라진다. 확신도는 중간이다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 시스템 효율 개선이 실제 구매와 이익으로 전환되는 규모다.** 장비 가격, 냉각과 I/O를 포함한 전체 작업 비용, 고객의 교체 물량, 경쟁 플랫폼의 동일 조건 실측치가 제시되지 않았다. HBM·x86 CPU 공급사와 고객도 특정되지 않아 개별 회사별 수혜와 피해를 판정할 근거가 없다.",
+     "items": [
+      "NVIDIA의 HPC 매출 추정치를 높이려면 고객별 교체 전후 GPU 수와 총 시스템 구매액, 절약한 전력으로 늘린 작업량을 함께 봐야 한다.",
+      "시설 전체의 연구 결과당 비용까지 낮아지고 반복 주문으로 이어질 때 시스템 통합에 대한 가격 프리미엄을 밸류에이션에 반영할 근거가 강해진다. 이번 시험만으로 실적 추정치나 적용 배수를 상향하는 데는 확신도가 낮다."
+     ]
+    }
+   ]
+  }
+ ],
+ "capacity": [
+  {
+   "label": "GB200 NVL72 랙의 전체 GPU 전력 예산 중 평균 미사용분 하한",
+   "value": 24,
+   "unit": "kW",
+   "basis": "it",
+   "src": 1,
+   "note": "시뮬레이션 중 평균 GPU 소비전력을 기준으로 한 여유분이며 상시 이용 가능한 전력은 아니다."
+  },
+  {
+   "label": "GB200 NVL72 랙의 전체 GPU 전력 예산 중 평균 미사용분 상한",
+   "value": 38,
+   "unit": "kW",
+   "basis": "it",
+   "src": 1,
+   "note": "시뮬레이션 중 평균 GPU 소비전력을 기준으로 한 여유분이며 상시 이용 가능한 전력은 아니다."
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-18T05:21:34+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-18T05:22:06+09:00",
+   "result": "통과"
+  },
+  "summary": "LAMMPS의 처리량과 에너지 효율 개선 폭을 원문에서 확인할 수 있는 범위로 바로잡고, 측정 기준과 시험 구성의 출처 위치 세 곳을 보완했다. 수정된 수치와 출처를 원문에 대조한 결과 기존 지적사항이 모두 해결됐으며 새로운 오류는 확인되지 않았다.",
+  "history": []
+ }
+}

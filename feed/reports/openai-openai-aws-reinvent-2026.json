@@ -1,0 +1,243 @@
+{
+ "schema": 1,
+ "slug": "openai-openai-aws-reinvent-2026",
+ "type": "article",
+ "title": "OpenAI : AWS Bedrock을 보안 모델·크레딧·공동 FDE로 엮어 기업 배치 경로로 키운다",
+ "summary": "OpenAI의 이번 발표는 기능 목록보다 유통 전략에 가깝다. 보안(Daybreak) 모델로 Bedrock 안의 사용 사례를 먼저 확보하고, OpenAI가 비용을 대는 크레딧과 공동 FDE로 생산 배치까지 끌고 가겠다는 내용이다. 다만 성장과 고객 성과를 뒷받침하는 수치가 거의 없다. 그래서 AWS에는 약한 호재로 읽되 확신은 낮다.",
+ "companies": [
+  {
+   "name": "OpenAI",
+   "ticker": null
+  },
+  {
+   "name": "Amazon Web Services",
+   "ticker": null
+  }
+ ],
+ "event": "AWS re:Invent",
+ "prev_slug": null,
+ "published_kst": "2026-12-02T02:23:30+09:00",
+ "revised_kst": "2026-12-02T02:23:30+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "OpenAI — OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "date": "2026-12-02",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문을 읽었다. 본문 속 그림 2개(Robinhood CISO와 Notion 플랫폼 보안 책임자의 발언으로 보이는 인용)는 캡션의 이름·직함만 확인했고, 그림 안의 글자와 수치는 확인하지 못했다. 회사가 직접 낸 발표문이다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "OpenAI는 AWS와의 협력을 세 갈래로 넓힌다. 첫째, Amazon Bedrock에 사이버 보안 모델을 올린다. 둘째, 자격을 갖춘 고객에게 OpenAI가 비용을 대는 AWS 크레딧을 준다. 셋째, 두 회사가 함께 인력을 배치하는 FDE(forward deployed engineering) 프로그램을 연다. 이를 통해 기업이 이미 신뢰하는 AWS 환경 안에서 OpenAI 모델을 생산 단계까지 쓰게 하겠다는 것이 글의 중심이다.",
+     "src": 1,
+     "loc": "본문 1문단"
+    },
+    {
+     "kind": "view",
+     "text": "이 글은 제3자의 분석이 아니라 OpenAI가 직접 낸 발표문이다. 따라서 '주장'은 투자 논리가 아니라 판매 메시지다. 이 리포트는 그 메시지에서 검증 가능한 약속(가격·기한·대상)과 검증할 수 없는 자기 평가를 가르는 데 초점을 둔다."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "Bedrock에서 6개월이 안 돼 가장 빠르게 큰 모델 공급자라고 주장",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "quote",
+     "speaker": "OpenAI",
+     "text": "Bedrock에서 서비스한 지 6개월이 채 안 되는 기간에 OpenAI 모델은 다른 어떤 공급자보다 빠르게 성장했다.",
+     "orig": "In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.",
+     "src": 1,
+     "loc": "본문 1문단"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "지난달(2026년 11월) AWS Marketplace를 통해 ChatGPT Enterprise를 더 쉽게 살 수 있게 했다.",
+      "개발자는 Bedrock에서 Astra를 비롯한 OpenAI 프런티어 모델과 Codex를 쓸 수 있다.",
+      "'Amazon Bedrock Managed Agents for OpenAI'가 공개 프리뷰로 나왔다. 긴 작업에 걸쳐 맥락을 유지하는 에이전트를 만드는 용도다.",
+      "AWS 엔지니어링 조직도 Codex로 내부 도구를 만들고 코드 변경의 리뷰 흐름을 진행한다."
+     ],
+     "src": 1,
+     "loc": "본문 1–2문단"
+    },
+    {
+     "kind": "view",
+     "text": "'가장 빠른 성장'에는 기준이 없다. 무엇으로 쟀는지(토큰·매출·고객 수), 출발점이 얼마였는지, 비교 대상 공급자가 누구인지가 모두 빠져 있다. 출발점이 작으면 성장률 1위는 쉽게 나온다. 따라서 이 문장은 Bedrock 안에서의 규모를 말해 주지 않는다. AWS 엔지니어링 조직이 내부 도구 개발과 코드 리뷰에 Codex를 쓴다는 대목에는 상징성이 있다. 클라우드 사업자 자신이 OpenAI 도구의 사용자라는 뜻이기 때문이다. 다만 사용 범위는 나와 있지 않다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "보안 모델을 먼저 깔고 OpenAI 돈으로 도입을 끌어당긴다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "자격을 갖춘 AWS 고객은 Daybreak Red를 통해 GPT-6 Cyber를, Daybreak Blue를 통해 GPT-6 Sol과 GPT-6 Luna를 쓸 수 있다. 용도는 자사 애플리케이션에서 악용 가능한 결함을 찾고 방어를 시험하는 것이다.",
+      "GPT-6.2 Cyber가 곧 Bedrock에 들어온다. 사이버 작업 성능이 더 높고 토큰을 더 효율적으로 쓴다고 했다(수치 없음).",
+      "JPMorgan Chase는 Bedrock에서 OpenAI Cyber 모델을 레드팀과 침투 테스트에 쓰고 있다. 목표는 잠재적 약점 발견에서 대응 평가까지의 시간을 줄이는 것이다. 어떤 변경을 할지는 은행 보안팀이 결정한다.",
+      "'필수 서비스 산업'의 자격 고객에게 OpenAI가 비용을 대는 AWS 크레딧을 최대 2,500만 달러 제공한다. 고객당 5만 달러(최대 약 500곳)이고, Bedrock의 해당 Daybreak 모델에만 쓸 수 있으며, 2027년 3월 31일에 만료된다."
+     ],
+     "src": 1,
+     "loc": "본문 3–5문단"
+    },
+    {
+     "kind": "explain",
+     "text": "원문은 Daybreak, Daybreak Red/Blue, GPT-6 Sol·Luna, Astra가 무엇인지 정의하지 않는다. 고객 자격 요건과 '필수 서비스 산업'의 범위도 밝히지 않는다. 이름으로 보아 Red는 공격 시뮬레이션, Blue는 방어 쪽으로 짐작할 수 있다. 하지만 원문의 설명은 결함 발견과 방어 시험이라는 공통 용도뿐이다."
+    },
+    {
+     "kind": "view",
+     "text": "크레딧의 구조가 눈에 띈다. 'OpenAI-funded AWS credits'라는 표현대로라면, 고객이 Bedrock에서 Daybreak 모델을 쓰는 비용을 OpenAI가 대는 셈이다. OpenAI가 고객 획득 비용을 부담하는 구조로 읽힌다. AWS가 이 크레딧 사용을 어떻게 인식하는지, OpenAI가 모델 사용 대금으로 일부를 돌려받는지는 원문에 없다. 규모는 최대 2,500만 달러로 두 회사의 재무에 영향을 줄 크기가 아니다. 고객당 5만 달러와 약 4개월 기한을 보면 대규모 이전보다는 시범 도입(PoC) 유인으로 설계됐다고 본다. 이 프로그램의 실질 성과는 크레딧 소진 뒤의 유료 전환율이지만, 원문에는 그 지표가 없다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "취약점 우선순위와 패치 검증을 AWS Continuum과 Codex로 묶는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "코드 취약점용 AWS Continuum을 Daybreak와 연결한다. 어떤 취약점을 먼저 다룰지 정하고, 배포 전에 수정을 시험하는 것이 목적이다.",
+      "같은 결함이라도 고객 기록에 접근하는 외부 노출 서비스에 있으면 즉시 수정이 필요하다. 격리된 테스트 환경에 있으면 도달할 수 없을 수 있다. Continuum은 고객 AWS 환경의 네트워크 경로와 접근 권한 같은 증거로 실제 악용 가능성을 검증한 뒤 우선순위를 매긴다.",
+      "Continuum 접근 권한이 있는 개발자는 발견 사항과 그 근거를 Daybreak를 통해 Codex로 가져갈 수 있다. Continuum이 패치를 제안하면 개발자가 코드에 맞게 고치고, 취약점이 닫혔는지와 기존 동작이 유지되는지를 시험한 뒤 병합 여부를 정한다."
+     ],
+     "src": 1,
+     "loc": "본문 6–7문단"
+    },
+    {
+     "kind": "fact",
+     "text": "본문 사이에 Robinhood Markets의 CISO(Evan McHenry)와 Notion의 플랫폼 보안 책임자(Jacob Brackett)의 이름이 붙은 그림 두 개가 있다. 그림 속 발언 내용은 확인하지 못했다.",
+     "src": 1,
+     "loc": "본문 7문단 뒤 그림 2개"
+    },
+    {
+     "kind": "view",
+     "text": "이 결합에서 구조적으로 의미 있는 부분은 역할 분담이다. 맥락 데이터(네트워크 경로·권한)는 AWS 쪽 Continuum이 쥐고, 모델과 개발 도구는 OpenAI가 공급한다. 고객 환경의 증거가 AWS에 있으므로, 같은 OpenAI 모델을 다른 클라우드에서 쓸 때는 이 흐름이 그대로 재현되지 않을 가능성이 있다. AWS가 모델을 들여오면서도 차별화의 열쇠는 자기 쪽에 둔 설계로 읽힌다. 확신은 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "공동 FDE로 생산 배치까지 붙어서 책임진다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "quote",
+     "speaker": "OpenAI",
+     "text": "AWS와 OpenAI는 고객의 자체 환경 안에서 전진 배치 엔지니어링을 공동으로 인력 배치하고 제공하는 최초의 클라우드 사업자이자 AI 연구소다.",
+     "orig": "AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering inside the customer’s own environment",
+     "src": 1,
+     "loc": "본문 8문단"
+    },
+    {
+     "kind": "fact",
+     "text": "이 공동 엔지니어링 프로그램은 기업 고객이 AI 프로젝트를 생산 단계로 옮기는 데 AWS와 함께해 달라고 요청한 데서 나왔다. AWS, OpenAI, OpenAI Deployment Company의 FDE가 고객의 AWS 환경에서 고객의 데이터·시스템·통제 아래 고가치 업무 문제를 함께 푼다. 목표로 측정 가능한 사업 성과를 내세운다.",
+     "src": 1,
+     "loc": "본문 8문단"
+    },
+    {
+     "kind": "view",
+     "text": "'최초'는 발표 주체의 자기 평가라 검증할 수 없다. 참여 고객 수, 비용 부담 방식(유료인지, 누가 인건비를 대는지), 성과 측정 방식도 빠져 있다. FDE는 인력 집약적이어서 확장성에 한계가 있다. 그래서 이 프로그램은 매출원이라기보다 대형 고객의 생산 전환을 앞당기는 판촉 장치로 보는 편이 맞다. 별도 주체로 OpenAI Deployment Company가 등장한다는 점은 OpenAI가 배치 서비스를 따로 조직하고 있다는 신호다. 다만 원문에 그 회사에 대한 설명은 없다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "근거는 어디서 왔나",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "독자가 검증할 수 있는 근거: 크레딧 총액·고객당 금액·만료일, 모델 이름과 제공 경로, 공개 프리뷰 상태. 이 항목들은 AWS·OpenAI의 제품 페이지와 약관에서 대조할 수 있다.",
+      "검증할 수 없는 근거: Bedrock 내 '가장 빠른 성장', 공동 FDE '최초', GPT-6.2 Cyber의 성능·토큰 효율 개선. 모두 수치나 비교 기준이 없는 자기 평가다.",
+      "고객 사례는 JPMorgan Chase 하나가 문장으로, Robinhood와 Notion이 그림 인용으로 나온다. JPMorgan 사례에도 성과 수치는 없고 목표('더 빠르게')만 있다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "누가 득을 보고 누가 손해를 보는가",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "원문이 직접 이득을 말하는 대상은 고객이다. 자격 고객은 크레딧과 보안 모델 접근을, 기업 고객은 공동 FDE 지원을 받는다.",
+      "원문에 이름이 나오는 기업은 AWS(Bedrock, Marketplace, Continuum), OpenAI와 OpenAI Deployment Company, 사용 고객으로서의 JPMorgan Chase, 인용 그림의 Robinhood Markets와 Notion이다.",
+      "원문은 손해를 보는 기업이나 경쟁 공급자를 지목하지 않는다."
+     ],
+     "src": 1,
+     "loc": "본문 전체"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "비판적으로 다시 읽기",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "이해관계: 발표 주체가 판매 당사자다. 성장·성과에 관한 문장은 모두 홍보 문맥에서 읽어야 한다.",
+      "빠진 반대 근거: 사이버 공격용 역량(악용 가능한 결함 탐색)을 가진 모델을 '자격 고객'에게 여는 데 따르는 오용 통제가 원문에서는 자격 요건이라는 한 단어로만 처리된다. 실제 통제 수준은 알 수 없다.",
+      "주장이 성립하려면: 크레딧으로 시작한 고객이 2027년 3월 이후에도 유료 사용을 이어 가야 한다. 또 Continuum–Daybreak 결합이 고객 보안팀의 기존 도구 대비 실익을 보여야 한다. 원문은 어느 쪽도 증명하지 않는다.",
+      "원문은 OpenAI가 다른 클라우드와 맺은 관계를 전혀 언급하지 않는다. 이번 확대가 다른 경로와 비교해 어느 정도의 비중인지는 이 글만으로 판단할 수 없다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "투자자 관점의 정리",
+   "layer": "investor",
+   "blocks": [
+    {
+     "kind": "view",
+     "items": [
+      "확인된 것: OpenAI가 AWS 안에서 세 층으로 들어가 있다. 판매 채널(AWS Marketplace를 통한 ChatGPT Enterprise 구매), Bedrock의 개발 도구(Codex, 공개 프리뷰인 Managed Agents), 업종 특화 모델(Cyber)이다. AWS가 OpenAI를 일회성 입점이 아니라 여러 제품에 걸친 파트너로 다룬다는 점은 분명하다. 확신 높음.",
+      "새로 나온 것: 보안을 첫 번째 쐐기로 삼은 것, OpenAI가 비용을 대는 크레딧, 공동 FDE. 모두 수요를 만드는 장치이지 수요가 있다는 증거는 아니다. 확신 중간.",
+      "답하지 않은 것: Bedrock 내 OpenAI 매출·사용량의 절대 규모, 크레딧 이후 전환율, FDE 참여 고객 수와 비용 부담. 실적 추정에 넣을 숫자가 이 글에는 없다.",
+      "Amazon(AWS): 약한 호재, 확신 낮음. 근거는 고객 환경 데이터를 쥔 Continuum을 축으로 OpenAI 수요를 Bedrock 소비로 끌어들이고, 크레딧 비용은 OpenAI가 부담하는 구조다. 다만 크레딧 규모(최대 2,500만 달러)는 실적에 의미 있는 크기가 아니다. 판정을 바꾸는 조건은 AWS가 Bedrock 내 OpenAI 사용량이나 보안 워크로드 수치를 공개하는지, 그리고 크레딧 만료(2027년 3월 31일) 뒤 유료 전환이 확인되는지다.",
+      "OpenAI, OpenAI Deployment Company, Notion은 판정하지 않는다. 사용 고객으로 등장하는 JPMorgan Chase와 Robinhood도 마찬가지다. 이번 발표가 이들 재무에 주는 영향의 근거가 원문에 없다. 기존 보안 업체와 다른 클라우드 사업자도 원문에 근거가 없어 판정하지 않는다."
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "다음에 확인할 것: GPT-6.2 Cyber의 Bedrock 출시 시점과 성능 공개 여부, Managed Agents for OpenAI의 정식 출시, 공동 FDE의 첫 공개 고객 사례와 성과 수치. 이 중 하나라도 정량 지표가 나오면 AWS 판정의 확신을 높일 수 있다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-02T02:22:09+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-12-02T02:23:30+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토에서 고친 다섯 곳을 원문과 대조했다. Marketplace 구매를 '더 쉽게'로 바로잡은 것, Marketplace를 Bedrock과 별개 경로로 나눈 것, Codex 대체 표현을 뺀 것, 비상장 근거를 지운 것, 크레딧의 대금 흐름 단정을 고친 것이 모두 원문과 맞고 다른 절과도 어긋나지 않아 통과로 본다.",
+  "history": []
+ }
+}

@@ -1,0 +1,744 @@
+{
+ "schema": 1,
+ "slug": "ignite-2026",
+ "type": "event",
+ "title": "Microsoft Ignite 2026 : 마이크로소프트가 기업 AI 지출의 배분자 자리를 노린다, 프론티어 랩에는 값 압박",
+ "summary": "이번 Ignite의 무게중심은 새 모델이나 GPU가 아니다. 마이크로소프트는 자사 라우터와 소형·특화 모델이 작업마다 어느 모델을 얼마나 쓸지 정하게 하고, 경쟁사 에이전트까지 자사 관리 층 아래에 두는 구도를 내놓았다. 마이크로소프트의 마진에는 호재이고, Copilot 경로로 팔리는 프론티어 모델의 값에는 악재다. 다만 판단을 확정할 수치(라우팅 비율, 과금 단가, 좌석 수)는 공개되지 않았다.",
+ "companies": [
+  {
+   "name": "마이크로소프트",
+   "ticker": null
+  },
+  {
+   "name": "엔비디아",
+   "ticker": null
+  }
+ ],
+ "event": "Microsoft Ignite 2026",
+ "event_date": "2026-11-17",
+ "prev_slug": null,
+ "published_kst": "2026-11-21T05:53:46+09:00",
+ "revised_kst": "2026-11-27T05:27:10+09:00",
+ "revision": 2,
+ "sources": [
+  {
+   "n": 1,
+   "title": "news.microsoft.com — Microsoft Ignite 2026 Book of News",
+   "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 2,
+   "title": "NVIDIA Newsroom — NVIDIA RTX Spark Compact Desktops Out Now",
+   "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
+   "date": "2026-11-18",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 3,
+   "title": "NVIDIA Newsroom — NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+   "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs",
+   "date": "2026-11-20",
+   "access": "public",
+   "kind": "press_release",
+   "read": "전문"
+  },
+  {
+   "n": 4,
+   "title": "Blocks & Files — Dell AI Factory news blast headlined by liquid-cooled storage",
+   "url": "https://www.blocksandfiles.com/flash/2026/11/16/dell-ai-factory-news-blast-headlined-by-liquid-cooled-storage/5310114",
+   "date": "2026-11-16",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 5,
+   "title": "Blocks & Files — Cohesity strengthens Microsoft and Cisco partnerships",
+   "url": "https://www.blocksandfiles.com/data-protection/2026/11/16/cohesity-strengthens-microsoft-and-cisco-partnerships/5310210",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "article",
+   "read": "전문"
+  },
+  {
+   "n": 6,
+   "title": "note — Microsoft Ignite 2026 Summary: From Copilot to Azure, Data, Security, and Windows",
+   "url": "https://note.com/ebibibi/n/n9ca73fe82cdd?hl=en",
+   "date": "2026-11-18",
+   "access": "public",
+   "kind": "news",
+   "read": "일부",
+   "note": "언론 보도, 길어서 앞 24,000자만 읽음"
+  },
+  {
+   "n": 7,
+   "title": "note — Evangelist Commentary A Thorough Breakdown of Microsoft Ignite 2026! How Will Copilot Evolve? The Future of Work Transformed by AI Ag",
+   "url": "https://note.com/asuni_nare/n/n4e49eec81cbf?hl=en",
+   "date": "2026-11-23",
+   "access": "public",
+   "kind": "news",
+   "read": "일부",
+   "note": "언론 보도, 길어서 앞 24,000자만 읽음"
+  },
+  {
+   "n": 8,
+   "title": "note — Reflecting on Microsoft Ignite 2026: Have AI Agents Evolved from 'Tools' to 'Enterprise Infrastructure'?",
+   "url": "https://note.com/morozumih/n/n19a565a47d56?hl=en",
+   "date": "2026-11-21",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 9,
+   "title": "Microsoft — Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work",
+   "date": "2026-11-17",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도로 분류됐으나 실제로는 Microsoft Copilot CMO의 공식 블로그. 비용 비교 등은 회사 주장으로 다룬다"
+  },
+  {
+   "n": 10,
+   "title": "note — Microsoft Ignite 2026 Announcements: A Very Rough Summary (as of 11/20 6:00)",
+   "url": "https://note.com/teralog1385/n/ncd79ee1766ab?hl=en",
+   "date": "2026-11-19",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 11,
+   "title": "Thurrott.com — AI is Triggering a Seismic Shift in How and Where We Get Work Done ⭐",
+   "url": "https://www.thurrott.com/a-i/344074/ai-is-triggering-a-seismic-shift-in-how-and-where-we-get-work-done",
+   "date": "2026-11-19",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도. 키노트·세션 발언 인용 포함"
+  },
+  {
+   "n": 12,
+   "title": "note — The NVIDIA and Microsoft Ignite 2026 announcement is not about making AI faster, but about the choice of where to host it",
+   "url": "https://note.com/unikoukokun/n/nc6624f9b5ae5?hl=en",
+   "date": "2026-11-21",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 13,
+   "title": "SiliconANGLE — At Ignite 2026, Microsoft reinvents Copilot as the autonomous engine of enterprise work",
+   "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work",
+   "date": "2026-11-18",
+   "access": "public",
+   "kind": "news",
+   "read": "전문",
+   "note": "언론 보도"
+  },
+  {
+   "n": 14,
+   "title": "데스크 투자 가설 (이 사이트의 가설 탭)",
+   "url": "https://thesis-desk.github.io/market-briefing-next/theses/",
+   "access": "public",
+   "kind": "desk",
+   "read": "요약만",
+   "note": "사실의 근거가 아니라 견줄 기준"
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "핵심",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "이번 Ignite로 바꿔야 할 판단은 마이크로소프트의 자리다. 마이크로소프트는 프론티어 모델을 유통하는 채널에서, 작업마다 어느 모델에 얼마를 쓸지 정하고 그 지출을 관리하는 배분자로 옮겨 가고 있다. 프론티어 랩에는 값 압박, 마이크로소프트에는 마진 개선 쪽이다. 하드웨어 쪽 변화(온프렘·PC 추론)는 방향은 분명하지만 물량이 아직 보이지 않는다."
+    },
+    {
+     "kind": "view",
+     "items": [
+      "경쟁 축이 성능에서 작업당 비용으로 옮겨 갔다 — Copilot 트래픽의 모델 배분을 마이크로소프트의 라우터가 정한다(확신 중간)",
+      "마이크로소프트는 앞단을 지키면서 맥락 층을 경쟁 비서에 판다 — 앞단을 잃어도 통행료를 남기는 양다리다(확신 중간)",
+      "경쟁사 에이전트까지 자사 관리 층 아래 둔다 — 보안·백업 협력사는 신호 공급자나 기능 중복 상대로 밀린다(확신 낮음~중간)",
+      "추론 실행 위치가 PC·온프렘으로 넓어졌다 — 엔비디아·델이 양쪽을 다 잡았지만 물량은 아직 보이지 않는다(확신 낮음)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "경쟁 축이 성능에서 작업당 비용으로 옮겨 갔다 — Copilot 트래픽의 모델 배분을 마이크로소프트의 라우터가 정한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Copilot의 Auto는 작업에 맞춰 모델과 추론 강도를 고르는 라우터다. Copilot에서는 Microsoft-Decision-1.1이 요청을 Copilot과 Cowork 가운데 어디서 처리할지 정하고, Cowork의 Auto에서는 작업을 쪼개 부분마다 모델을 붙인 뒤 Decision-1.1이 부분별 추론 강도를 정한다(Cowork 쪽은 Frontier 고객 대상).",
+      "Microsoft-Decision-1.1은 Google의 Gemma 4 26B A4B를 바탕으로 만든 결정 전용 모델로 GA다. Artificial Analysis Decision Index v2.1에서 68점(전작 대비 +6)으로 Gemini-Decision-1, GPT-6 Luna (Decisions)를 앞섰고, 전작과 같은 가격에 두 배 넘게 빠르다. Foundry 외에 OpenRouter·Vercel에서도 판다.",
+      "Foundry 모델 라우터는 Foundry 상위 50개 모델로 풀을 넓혔고, Foundry의 모델 수는 11,000개가 넘는다. MAI-Code-2와 MAI-Code-2-Flash는 GitHub에서 GA다.",
+      "Microsoft IQ의 business plugins는 불필요한 맥락을 줄여 결과 품질을 높이고 토큰 비용을 낮추는 것을 목표로 내걸었다."
+     ],
+     "src": 1,
+     "loc": "Home in the Microsoft Copilot app; Microsoft-Decision-1.1 now generally available"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "직원은 조직 정책 범위 안에서 OpenAI·Anthropic 모델을 직접 고를 수도 있다.",
+      "과금은 사용자당 구독과, 가장 어려운 작업에 강력한 모델을 쓰는 사용량 기반 소비의 두 갈래다. 회사는 앞으로 더 많은 기능을 구독 라이선스 안으로 옮기겠다고 했다.",
+      "회사가 인용한 GigaOm 보고서 기준으로, 비슷한 품질에서 Copilot은 일상 사용자에게 Claude보다 84%, ChatGPT보다 63% 싸고, 고급 사용자에게 Claude보다 68%, ChatGPT보다 35% 싸다(회사 주장)."
+     ],
+     "src": 9,
+     "loc": "Copilot 블로그 본문"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Jacob Andreou",
+     "role": "Microsoft(세션 발표자, 직함 미기재)",
+     "text": "Auto 라우팅은 질의에 맞춰 알맞은 모드, 알맞은 모델, 알맞은 강도를 고릅니다. … Copilot으로 들어오는 질의의 90% 넘게가 Auto를 씁니다.",
+     "orig": "Auto-routing selects the right mode, the right model, and the right effort based on your query. … More than 90 percent of the queries sent to Copilot use auto.",
+     "src": 11,
+     "loc": "Orchestration"
+    },
+    {
+     "kind": "fact",
+     "text": "EY는 Foundry의 Programmed Training으로 엔비디아 Nemotron 오픈 모델을 기업 구매 기록 분류에 맞게 고쳐, 자체 평가 데이터에서 정확도를 55% 높이고 독점 프론티어 모델 대비 비용을 15분의 1로 낮췄다(엔비디아 자료).",
+     "src": 3,
+     "loc": "Helping Enterprises Customize and Deploy Open Models"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "블로그가 전한 Microsoft 비교치: MAI Code 2는 네 가지 코딩 벤치마크에서 GPT-6.1 Sol 성능의 98%를 약 40% 비용으로, Claude Opus 5.5 성능의 96%를 약 5% 비용으로 냈다.",
+      "같은 글에 따르면 Decision 1.1은 GPT-6.1 Sol보다 50배 빠르고 가격은 79분의 1이며, MAI Cyber 2 Flash는 CyberGym-E2E에서 GPT-6 Astra와 같거나 나은 품질을 작업당 2% 미만 비용으로 냈다."
+     ],
+     "src": 7,
+     "loc": "7-1. MAI models announced at Ignite 2026"
+    },
+    {
+     "kind": "fact",
+     "text": "다른 블로그는 MAI Code 2의 98%·40% 비교가 특정 벤치마크·설정과 프로모션 가격을 포함한 조건의 결과라고 적었다.",
+     "src": 8,
+     "loc": "5. MAI"
+    },
+    {
+     "kind": "view",
+     "text": "근거를 한데 놓으면 구조가 보인다. Andreou의 말대로 Copilot 질의의 90% 이상이 Auto를 지난다. Auto는 마이크로소프트의 라우터이고, 그 안의 판단 일부(요청을 Copilot과 Cowork 가운데 어디서 처리할지, Cowork에서 부분 작업별 추론 강도)는 Gemma 기반 자사 결정 모델이 내린다. 그 위에 자사 MAI 모델과 오픈 모델 맞춤 학습(Programmed Training)이 깔린다. 회사가 내놓은 비교는 대부분 OpenAI·Anthropic·Google 모델 대비 성능·비용으로 짜였다. 프론티어 모델은 사라지지 않지만 '가장 어려운 작업'의 사용량 과금 칸으로 밀려난다. 어떤 작업이 그 칸에 들어갈지는 마이크로소프트의 라우터가 정한다.\n\n이전 판단과 달라지는 점: Copilot은 OpenAI·Anthropic 모델이 기업 사용자에게 닿는 경로 가운데 하나다(그 규모는 원문에 없다). 그 경로의 주인이 라우팅을 자기 라우터와 결정 모델로 쥐었다. 프론티어 랩의 기업 몫이 값뿐 아니라 배분(물량)으로도 깎일 수 있는 통로가 생겼다는 뜻이다. 크기는 가늠할 수 없다. 라우팅된 질의 가운데 프론티어 모델로 가는 비율도, Copilot 경로가 프론티어 랩 기업 매출에서 차지하는 몫도 공개되지 않았다. 시점은 Cowork의 Decision-1.1 라우팅이 아직 Frontier 단계라 본격 효과는 2027년 이후로 본다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: 마이크로소프트는 질의당 원가를 낮추면서 구독 단가를 유지할 수 있어 Copilot 마진에 유리하다. OpenAI·Anthropic은 Copilot 경로의 물량과 단가가 함께 눌릴 위험을 진다. 엔비디아는 Nemotron이 Foundry 맞춤 학습의 기본 재료로 자리 잡는 쪽에서 소폭 득을 본다. Gemma가 Microsoft 결정 모델의 바탕이 된 것은 알파벳에 상징적이나 돈의 흐름은 작다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 비용 비교는 모두 회사가 고른 벤치마크이고, MAI Code 2 수치는 2차 블로그가 옮긴 값이며 프로모션 가격이 섞였다. GigaOm 비교의 조건도 원문에 없다. 사용자가 OpenAI·Anthropic 모델을 직접 고를 수 있고, 어려운 작업일수록 사용량 과금으로 프론티어 모델을 더 쓸 수 있어 지출 총액이 오히려 늘 수도 있다. 라우팅 비율과 모델별 지출이 나오기 전까지는 방향만 확인된 상태다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "마이크로소프트는 앞단을 지키면서 맥락 층을 경쟁 비서에 판다 — 앞단을 잃어도 통행료를 남기는 양다리다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "quote",
+     "speaker": "Satya Nadella",
+     "role": "Microsoft CEO, Ignite 2026 키노트",
+     "text": "Copilot은 일을 위한 새 운영체제입니다. … 앱은 Copilot의 플러그인일 뿐입니다. 그래서 Office의 모든 것을 그 풍부함 그대로 Copilot 안에 넣었습니다.",
+     "src": 11,
+     "loc": "Nadella addresses Office in Copilot in the keynote"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Jacob Andreou",
+     "role": "Microsoft(세션 발표자, 직함 미기재)",
+     "text": "Anthropic과 OpenAI가 문서·슬라이드·스프레드시트를 받아들이는 것을 모두 봤습니다. 하지만 단순화한 뷰어와 편집기는 기능과 협업을 타협하게 만듭니다. 실제 업무에는 기능과 협업이 필요합니다.",
+     "src": 11,
+     "loc": "Differentiating from what Anthropic and OpenAI are doing"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Office in Copilot(Word·Excel·PowerPoint)은 GA다.",
+      "Fabric IQ는 ChatGPT·Claude용 커넥터를 프리뷰로 내놓아, 두 비서 안에서 Power BI 시맨틱 모델의 지표로 답하게 한다. Work IQ는 OpenAI·Anthropic 플랫폼과의 연동을 계획했다(Anthropic은 '곧').",
+      "Salesforce in Copilot(판매 스킬 38개 이상)은 프리뷰, Salesforce Data 360과 Fabric OneLake 사이의 Zero Copy Data Federation은 GA다.",
+      "같은 날 Dynamics 365 Activate는 Salesforce에서 Dynamics 365로 옮기는 CRM 이전 기능을 GA로 냈고, 주력 유지보수 종료가 다가오는 SAP ECC 환경을 분석해 Dynamics 365로 옮기는 ERP 이전 기능의 롤아웃을 시작했다."
+     ],
+     "src": 1,
+     "loc": "Fabric IQ; Work IQ; Microsoft, Salesforce announce Salesforce in Copilot, Teams and Fabric; Microsoft expands Dynamics 365 Activate"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Dynamics 365 in Copilot 플러그인은 판매·서비스·재무운영 스킬 100개 이상을 Copilot에 넣는다.",
+      "Agent 365는 Anthropic, Databricks, OpenAI, Salesforce 등 연결 플랫폼으로 가시성을 넓힌다.",
+      "Office in Copilot 기능은 사용량 과금 없이 Copilot 구독 라이선스에 포함된다(회사 주장)."
+     ],
+     "src": 9,
+     "loc": "Redesigning how the business works; Scale with confidence"
+    },
+    {
+     "kind": "view",
+     "text": "두 갈래가 동시에 나왔다는 점이 핵심이다. 앞단에서는 '진짜 Office'를 Copilot에 넣고 추가 과금을 없애 OpenAI·Anthropic의 문서 기능과 정면으로 붙었다. 뒤에서는 Work IQ·Fabric IQ를 바로 그 경쟁 비서에 연결한다. Copilot이 앞단 싸움에서 지더라도 기업 데이터의 의미·권한 층(Fabric·Power BI·M365)이 남아 있으면 마이크로소프트는 소비 매출을 받는다는 계산으로 읽힌다.\n\n같은 구도가 업무 시스템에도 걸린다. Salesforce는 Copilot 안의 플러그인이자 Activate의 이전 대상이고, SAP ECC는 유지보수 종료를 계기로 한 이전 대상으로 명시됐다. 기록 시스템(SoR) 업체가 Copilot의 플러그인 자리로 내려가는 흐름이다. 크기와 시점은 원문에 수치가 없어 가늠할 수 없다. 이전 기능은 롤아웃 초기다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: 마이크로소프트는 좌석 방어와 소비 매출 양쪽에 걸쳐 하방이 얕아진다. SAP는 ECC 이전 수요를 마이크로소프트가 에이전트 도구로 직접 겨냥해 약한 악재다. Salesforce는 Copilot 유통과 데이터 연동을 얻는 대신 이전 표적이 되어 엇갈린다. OpenAI·Anthropic은 기업 맥락에 접근할 길을 얻지만 그 맥락의 관문은 마이크로소프트가 쥔다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 커넥터의 과금 방식이 공개되지 않아 '통행료'가 실제 매출이 될지 모른다. Thurrott는 Office 기능이 결국 어느 AI 비서에서나 쓰이게 되어 Office·M365에 부정적 변화가 올 수 있다고 본다(매체의 평가). Today는 블로그에서 Home 안의 기능으로 소개됐지만 세션에서는 '곧'이라 했고, Copilot Code GA도 Book of News는 12월, 블로그는 '몇 주 안'이라 적어 일정 표현이 출처마다 다르다. 좌석 수·이전 건수 같은 결과 지표가 없다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "경쟁사 에이전트까지 자사 관리 층 아래 둔다 — 보안·백업 협력사는 신호 공급자나 기능 중복 상대로 밀린다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Dynamic Agent Risk(프리뷰)는 Check Point, Cyera, Darktrace, Zenity의 에이전트 보안 신호를 Microsoft Sentinel로 받아 증거로 쓰고, 통합 위험도(낮음·중간·높음)는 마이크로소프트가 계산한다. 협력사는 데이터 출처로 표시된다.",
+      "Defender의 로컬 에이전트 런타임 보호는 Windows에서 Claude Code, Claude Desktop, GitHub Copilot CLI 등(에이전트 내장 방식)과 OpenClaw, Ollama Desktop, ChatGPT Desktop 등(네트워크 방식)에 GA이며 Defender for Endpoint P2 고객용이다.",
+      "Edge for Business는 마이크로소프트·타사 에이전트가 브라우저 작업을 할 때 Edge 사용을 IT가 강제하게 하는 기능을 프리뷰로 냈다. Entra는 Claude Code·GitHub Copilot CLI 같은 로컬 에이전트에 Agent ID를 자동 부여한다(프리뷰).",
+      "Agent 365 사용·활동 지표는 라이선스와 관계없이 기본 제공으로 바뀌었지만, 위험·보안 인사이트와 타사 에이전트 전체 인사이트는 Agent 365 또는 ME7 라이선스가 있어야 한다."
+     ],
+     "src": 1,
+     "loc": "Dynamic Agent Risk within Agent 365; Microsoft Defender extends runtime protection for local AI agents; Edge for Business; Management insights now default"
+    },
+    {
+     "kind": "fact",
+     "text": "Entra Backup and Recovery Premium(30일 보존, Microsoft 365 Backup 연동)이 프리뷰로, Azure Backup for Azure Cosmos DB가 GA로 나왔고 Azure Database for PostgreSQL용 Azure Backup v2가 프리뷰다.",
+     "src": 1,
+     "loc": "Microsoft Entra expands secure identity and access; Azure Cosmos DB; PostgreSQL on Azure"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "같은 행사에 Cohesity는 Entra ID 복구(영구 삭제 객체 복원 등), Azure Government의 Cosmos DB·PostgreSQL 보호, GitHub·Azure DevOps 보호(프리뷰)를 내놓았다.",
+      "매체가 챗봇으로 경쟁사 비교를 시켜 얻은 결과로 전한 바로는, Cohesity 발표는 범주를 바꾸는 기능이 아니라 이미 강한 범위의 점진적 확장이다. 매체는 Cohesity·Commvault·Rubrik·Veeam 네 곳이 모두 2026 Gartner 매직 쿼드런트 리더이고 깊은 Microsoft 협력을 갖고 있어, 넷 가운데 고르는 일은 박빙이라고 정리했다."
+     ],
+     "src": 5,
+     "loc": "본문·Comment"
+    },
+    {
+     "kind": "fact",
+     "text": "한 정리 글은 보안 장에 PC·서버에서 도는 AI를 찾고 식별하고 멈추는 기능이 Entra·Intune·Defender·Purview·Global Secure Access에 걸쳐 가득하며, 직원이 스스로 설치한 AI 에이전트의 관리가 내년 IT 부서의 과제로 설정된 것으로 보인다고 평가했다.",
+     "src": 10,
+     "loc": "Observations"
+    },
+    {
+     "kind": "view",
+     "text": "마이크로소프트는 자사 에이전트만이 아니라 Claude Code·ChatGPT·OpenClaw 같은 경쟁 에이전트까지 신원(Entra), 단말(Intune·Defender), 브라우저(Edge), 데이터(Purview), 위험 점수(Agent 365)로 묶었다. 협력 보안사는 Sentinel로 신호를 넣는 공급자가 되고 최종 판정은 마이크로소프트가 내린다. 기본 지표는 무료로 풀고 위험·보안 기능은 Agent 365·ME7·Defender P2 라이선스에 둔 것은 상위 라이선스로 끌어올리는 깔때기 설계로 읽힌다.\n\n백업은 범위가 좁지만 겹침이 실제로 생겼다. Entra 백업·복구는 Cohesity가 같은 날 강조한 기능과 정면으로 겹치고, Cosmos DB·PostgreSQL 백업도 네이티브로 들어왔다. 크기는 가격과 채택 수치가 없어 가늠할 수 없다. 대부분 프리뷰라 시점은 2027년이다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: 마이크로소프트 보안·관리 매출(상위 라이선스 전환)에 호재다. 에이전트 보안 전업사는 독자 판정 자리를 잃을 위험이 있다. 원문에 이름이 나온 협력사(Check Point·Cyera·Darktrace·Zenity) 가운데 이 리포트는 Check Point만 판정한다. Check Point는 협력사로 들어가 유통을 얻으니 중립이다. 백업 업체(Rubrik·Commvault 등)는 Entra·Azure 데이터베이스 영역에서 네이티브 기능과 겹쳐 약한 악재다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: 플랫폼 네이티브 백업은 보존 기간(30일)·범위가 좁아 규제·사이버 복원 요구가 큰 고객은 여전히 전문 업체를 쓸 수 있다. 협력사 신호 연동은 '계획된 흐름'이라 실제 운영 형태는 바뀔 수 있다. 근거의 상당 부분이 프리뷰 기능이고, 평가 일부는 매체·정리 글의 해석이다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "추론 실행 위치가 PC·온프렘으로 넓어졌다 — 엔비디아·델이 양쪽을 다 잡았지만 물량은 아직 보이지 않는다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "items": [
+      "Windows Server 2028(프리뷰)은 Windows ML·Foundry Local·vLLM·llama.cpp 기반 기업 추론을 지원하고, 하드웨어로 AMD MI350P 가속기와 NVIDIA GB300 Grace Blackwell Ultra Desktop Superchip을 명시했다. 하이브리드 추론 기능은 제한된 고객의 조기 접근 단계다.",
+      "Windows 365 Cloud PC는 최대 32 vCPU·GPU 사양에서 로컬 AI 모델 실행을 GA로 지원한다.",
+      "Cobalt 200 VM(GA)은 에이전트가 모델 밖의 범용 CPU에서 많은 일을 한다는 전제로 설계됐고 Cobalt 100 대비 CPU 성능이 최대 50% 높다. 연말까지 24개 리전에 배치하며, Azure Database for PostgreSQL에서도 Intel·AMD x64 선택지 옆에 GA로 추가됐다.",
+      "Azure 절의 실리콘 발표는 Cobalt 200(CPU)뿐이고, 가속기로는 엔비디아·AMD 제품만 나온다."
+     ],
+     "src": 1,
+     "loc": "Introducing Windows Server 2028; Windows expands local and hybrid capabilities; Azure Cobalt 200"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "ASUS·델·MSI의 RTX Spark 소형 데스크톱이 출시됐다. 20코어 Grace CPU, CUDA 코어 6,144개의 Blackwell RTX GPU, 최대 128GB 통합 메모리, 최대 1페타플롭 AI 성능이며 1,200억 파라미터 모델을 로컬에서 돌린다고 밝혔다. Acer·GIGABYTE·HP 미니 PC와 Surface RTX Spark Dev Box가 뒤따른다.",
+      "엔비디아는 로컬 실행이 해당 작업의 토큰당 클라우드 API 과금을 피하게 한다고 내세웠고, Switchyard는 에이전트 작업을 로컬과 클라우드 모델 사이에 자동 배분한다.",
+      "DGX Station for Windows(GB300)는 Windows Server 2028 지원을 추가한다."
+     ],
+     "src": 2,
+     "loc": "A Windows PC Built for Local AI"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "Foundry Local의 Nemotron 3.5 지원을 Azure Local 환경으로 넓히고, Azure Local은 하드웨어 협력사의 RTX PRO 6000 Blackwell과 Jetson Thor·Orin을 지원한다.",
+      "Vera Rubin NVL72 시스템이 Azure 데이터센터에서 가동 중이며 이를 쓰는 VM 접근을 넓힌다. MLPerf Training v6.1에서 Azure는 GB200 NVL72로 GPU 10,240개까지 확장해 그 라운드 최대 규모였고, Inference v6.1에서 GB300 NVL72가 DeepSeek-R1 대화형 처리량으로 클라우드 제출 가운데 10% 넘게 앞섰다(Signal65 기준).",
+      "Microsoft는 Bing 검색 모델에 RTX PRO 6000을, 사후 학습의 강화학습 롤아웃 추론에 Dynamo를 쓴다."
+     ],
+     "src": 3,
+     "loc": "Bringing AI Closer to Enterprise Data; NVIDIA Vera Rubin NVL72 Running in Azure"
+    },
+    {
+     "kind": "fact",
+     "text": "델은 Ignite에서 Dell AI Factory with NVIDIA에 Microsoft Foundry Local을 넣고, Dell Private Cloud의 분리형 인프라 기반을 HGX 탑재 PowerEdge XE9780으로 넓힌다고 밝혔다. 델이 밝힌 AI Factory with NVIDIA 고객은 6,500곳이다.",
+     "src": 4,
+     "loc": "At Microsoft Ignite; Dell and AMD"
+    },
+    {
+     "kind": "fact",
+     "text": "보도에 따르면 GitHub Copilot Fusion은 지원 Windows PC에서 로컬 모델 MAI Code 1.1 Flash를 쓰는 프리뷰를 진행 중이며 대상 하드웨어는 RTX Spark와 AMD Ryzen AI Max 계열이다. Foundry Local은 Azure Local에서 GA라고 같은 글이 적었다.",
+     "src": 8,
+     "loc": "6. Toward an Era of Combining Local AI and Cloud AI"
+    },
+    {
+     "kind": "view",
+     "text": "클라우드·온프렘 서버·PC·엣지에서 같은 Foundry 경로로 같은 모델을 돌리는 소프트웨어 틀이 이번에 갖춰졌다. 하드웨어 이름을 이어 보면 엔비디아는 Azure(Vera Rubin), 온프렘 서버(RTX PRO 6000, GB300 데스크톱), PC(RTX Spark)에 모두 있다. 델은 RTX Spark 데스크톱과 AI Factory(Foundry Local) 양쪽에 있다. AMD는 Windows Server 2028 가속기 목록(MI350P)과 GitHub Copilot Fusion 로컬 모델 대상 하드웨어(Ryzen AI Max, 보도)에 이름을 올렸다.\n\n에이전트 실행의 CPU 몫은 자체 Arm 칩 Cobalt로 가져가는 그림이다. Azure 안에서 에이전트용 범용 연산이 x86 대신 Cobalt로 갈 여지가 커졌다. 크기는 가늠할 수 없다. 어느 하드웨어에도 물량·가격이 없고, Vera Rubin VM도 가격·리전·GA 일자가 원문에 없다. 시점은 Windows Server 2028이 프리뷰·조기 접근 단계라 2027년 이후다."
+    },
+    {
+     "kind": "view",
+     "text": "누구에게 무엇인가: 엔비디아는 데이터센터 밖 추론 수요가 커져도 PC·워크스테이션·온프렘 GPU로 받아 내 약한 호재다. 델은 온프렘 AI Factory와 RTX Spark 데스크톱 양쪽에서 약한 호재다. AMD는 엇갈린다. 가속기 쪽에서는 Windows Server 2028의 MI350P로 발판을 얻었고, Azure 안 범용 CPU 몫은 Cobalt에 잠식된다. 인텔은 Azure 에이전트용 범용 연산에서 Cobalt에 밀리는 쪽이다. 로컬 실행이 토큰 과금을 피한다는 엔비디아의 주장은 t1의 프론티어 랩 값 압박과 같은 방향이다."
+    },
+    {
+     "kind": "view",
+     "text": "이 주장이 틀리는 경우: Thurrott는 Copilot의 로컬 모델 오프로딩이 아직 누구에게도 제공되지 않는다고 지적했다. 로컬 실행은 하드웨어 제약과 관리·모델 갱신 부담이 따른다(s8도 같은 단서를 달았다). 기업이 결국 클라우드 추론에 머물면 이 흐름은 데모 수준에 그친다. s12는 Vera Rubin VM 관련 일자가 문서마다 11월 12~19일로 다르고 일부 보도는 프리뷰로 적는다고 했다. Cobalt 50% 개선은 회사가 정한 조건의 비교다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "데스크 가설에 미치는 영향",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "가설",
+      "영향",
+      "근거가 된 시사점",
+      "까닭"
+     ],
+     "rows": [
+      [
+       "특화 모델이 늘어도 프론티어 랩의 지출 몫은 유지",
+       "약화(확신 낮음~중간)",
+       "t1, t4",
+       "가설은 잠식이 점유율이 아니라 값으로 온다고 본다. 이번에 Copilot이라는 기업 유통 경로가 자사 라우터와 결정 모델로 배분(물량)을 쥐었고, 회사의 비교는 대부분 프론티어 모델 대비 비용으로 짜였다. 값과 물량 양쪽에 잠식 통로가 생겼다. 다만 Copilot 경로의 규모, 라우팅 비율, 지출 수치가 없다. 가설의 지표(Menlo·Ramp 프론티어 몫)로 확인되기 전까지는 약화 신호에 그친다."
+      ]
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "나머지 가설(GPU 임대 단가, 하이퍼스케일러 CAPEX, 메모리·기판 수급, 엔비디아 외 가속기 비중, 자금조달, 전력망)은 이번 행사가 건드리지 않는다. Vera Rubin VM 가격과 Azure 투자 규모가 공개되지 않았기 때문이다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "종목 판정",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view_table",
+     "head": [
+      "종목(묶음)",
+      "판정",
+      "강도",
+      "근거가 된 시사점",
+      "판정을 바꾸는 조건"
+     ],
+     "rows": [
+      [
+       "마이크로소프트",
+       "호재",
+       "중간(확신 중간)",
+       "t1, t2, t3",
+       "Copilot 좌석·소비 매출이나 라우팅으로 줄어든 원가가 실적에서 드러나지 않거나, 커넥터·Agent 365 과금이 무료·저가로 굳으면 약화"
+      ],
+      [
+       "OpenAI·앤트로픽(비상장)",
+       "악재",
+       "약~중간(확신 낮음)",
+       "t1, t2",
+       "Copilot 사용량 과금 칸에서 프론티어 모델 사용이 늘었다는 수치가 나오거나, Work IQ 연동이 기업 매출 확대로 이어지면 중립"
+      ],
+      [
+       "SAP",
+       "악재",
+       "약(확신 낮음)",
+       "t2",
+       "Activate의 ECC 이전 사례·건수가 미미하게 머물면 중립"
+      ],
+      [
+       "세일즈포스",
+       "중립",
+       "약(확신 낮음)",
+       "t2",
+       "Copilot 경로 매출이 의미 있게 나오면 호재, Activate 이전 사례가 늘면 악재"
+      ],
+      [
+       "백업 업체(Rubrik·Commvault)",
+       "악재",
+       "약(확신 낮음)",
+       "t3",
+       "Entra·Azure 네이티브 백업이 프리뷰에 머물거나 보존·범위가 좁게 유지되면 중립"
+      ],
+      [
+       "체크포인트",
+       "중립",
+       "약(확신 낮음)",
+       "t3",
+       "Sentinel 연동이 유통 확대로 이어지면 호재, 독자 판정 제품 수요가 줄면 악재"
+      ],
+      [
+       "엔비디아",
+       "호재",
+       "약(확신 낮음)",
+       "t1, t4",
+       "RTX Spark·온프렘 GPU 물량이 실적에서 보이면 강화, 로컬 추론이 데모에 그치면 중립"
+      ],
+      [
+       "델",
+       "호재",
+       "약(확신 낮음)",
+       "t4",
+       "AI Factory·RTX Spark 데스크톱 수요가 분기 실적에서 드러나지 않으면 중립"
+      ],
+      [
+       "AMD",
+       "중립",
+       "약(확신 낮음)",
+       "t4",
+       "Windows Server 2028에서 MI350P 채택이 가시화되면 호재, Azure 범용 연산에서 Cobalt 비중 확대가 확인되면 악재 쪽"
+      ],
+      [
+       "인텔",
+       "악재",
+       "약(확신 낮음)",
+       "t4",
+       "Cobalt 200 배치가 24개 리전 계획에 못 미치거나 Azure x64 수요가 유지되면 중립"
+      ]
+     ]
+    },
+    {
+     "kind": "view",
+     "items": [
+      "Copilot Code GA(12월 예정)와 Agent 365 Business Analytics 확장(12월): 실제 출시 여부와 Copilot Credits 단가가 공개되면 t1·t2의 마진 판단을 수치로 다시 본다.",
+      "Cowork Auto의 Decision-1.1 라우팅이 Frontier 밖으로 넓어지는 시점, 그리고 라우팅된 질의 가운데 OpenAI·Anthropic 모델로 가는 비율이 어느 자료에서든 나오면 t1과 가설 판정을 확정한다.",
+      "데스크 가설 지표인 Menlo·Ramp의 기업 모델 지출 프론티어 몫(Menlo 63%, Ramp 10월 69.5%)이 다음 집계에서 내려가면 가설 약화를 확정한다.",
+      "Vera Rubin VM의 가격·리전·GA 일자: 공개되면 GPU 임대 단가 가설과 견준다.",
+      "Windows Server 2028 하이브리드 추론의 조기 접근이 GA로 넘어가는 일정과 MI350P·GB300 채택 사례가 나오면 t4의 하드웨어 판정을 올리거나 내린다."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "발표 목록",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "head": [
+      "기업",
+      "발표",
+      "핵심 사양·수치",
+      "시점"
+     ],
+     "rows": [
+      [
+       "마이크로소프트",
+       "Home·Office in Copilot",
+       "Chat·Cowork 통합 시작점, Word·Excel·PowerPoint 내장",
+       "Home 전 세계 롤아웃, Office GA"
+      ],
+      [
+       "마이크로소프트",
+       "Copilot Code, Copilot Managed Runtime",
+       "자연어 앱 생성, 테넌트 내 호스팅·관리, Fabric 데이터 백엔드",
+       "Code Frontier·12월 GA 예정, Runtime GA"
+      ],
+      [
+       "마이크로소프트",
+       "Autopilot",
+       "자체 Entra Agent ID·메모리를 가진 상시 개인 에이전트",
+       "Frontier 롤아웃"
+      ],
+      [
+       "마이크로소프트",
+       "Today, Copilot Workspaces",
+       "아침 브리핑·종일 피드(피드는 Copilot 크레딧), 팀 공유 공간",
+       "Today 비공개 프리뷰, Workspaces Frontier"
+      ],
+      [
+       "마이크로소프트",
+       "Agent 365 Cost Management·Business Analytics",
+       "사용량 과금 서비스 지출 통제, 작업 완료 기준 ROI",
+       "프리뷰·Frontier, 12월 확장"
+      ],
+      [
+       "마이크로소프트",
+       "Microsoft IQ(Work·Fabric·Foundry·Web IQ)",
+       "신규 SKU 없음, ChatGPT·Claude용 Fabric IQ 커넥터",
+       "GA, 커넥터 프리뷰"
+      ],
+      [
+       "마이크로소프트",
+       "Microsoft-Decision-1.1",
+       "Gemma 4 26B A4B 기반, AA Decision Index v2.1 68점",
+       "GA"
+      ],
+      [
+       "마이크로소프트",
+       "MAI 모델",
+       "MAI-Code-2·2-Flash, Image-2.7, Cyber-2-Flash",
+       "Code GitHub GA, 나머지 프리뷰"
+      ],
+      [
+       "마이크로소프트",
+       "Foundry 지속 개선·모델 확대",
+       "Agent optimizer GA, Programmed Training 프리뷰, 모델 11,000개+, Baseten 프리뷰",
+       ""
+      ],
+      [
+       "마이크로소프트",
+       "Azure Cobalt 200 VM",
+       "Cobalt 100 대비 CPU 최대 50%, Lpsv5 최대 23TB",
+       "GA, 연말 24개 리전"
+      ],
+      [
+       "마이크로소프트",
+       "Azure HorizonDB, Fabric HorizonDB, Rayfin·Fabric apps",
+       "Rayfin 프리뷰 이후 앱 10만 개+",
+       "GA / 프리뷰 / GA"
+      ],
+      [
+       "마이크로소프트",
+       "Azure Catalyst",
+       "이전·현대화 에이전트(구 migration agent)",
+       "GA, 신규 시나리오 프리뷰"
+      ],
+      [
+       "마이크로소프트",
+       "Windows Server 2028",
+       "PQC, NVMe-oF, 기업 추론(AMD MI350P, NVIDIA GB300)",
+       "프리뷰, 추론은 조기 접근"
+      ],
+      [
+       "마이크로소프트",
+       "Azure 기밀 컴퓨팅",
+       "VR72 멀티 GPU, Confidential Enclaves, Clean Room",
+       "프리뷰"
+      ],
+      [
+       "마이크로소프트",
+       "Microsoft Perception",
+       "Triage Agent가 Defender 알림 약 80% 처리",
+       "GA, 일부 프리뷰"
+      ],
+      [
+       "마이크로소프트",
+       "Dynamics 365 Activate",
+       "Salesforce 이전 GA, SAP ECC 탐색·이전",
+       "롤아웃 시작"
+      ],
+      [
+       "마이크로소프트·세일즈포스",
+       "Salesforce in Copilot, Data Federation",
+       "판매 스킬 38개+, Zero Copy 연동",
+       "프리뷰 / GA"
+      ],
+      [
+       "마이크로소프트",
+       "로컬 에이전트 통제(Entra·Intune·Defender·Purview)",
+       "Claude Code·ChatGPT Desktop 등 런타임 보호",
+       "런타임 보호 GA, 나머지 프리뷰"
+      ],
+      [
+       "마이크로소프트",
+       "Windows 365 for Agents",
+       "Copilot Credits 적용, 상시 Cloud PC",
+       "프리뷰"
+      ],
+      [
+       "엔비디아·마이크로소프트",
+       "Vera Rubin NVL72 on Azure",
+       "Azure 데이터센터 가동, VM 접근 확대",
+       "가격·GA 미공개"
+      ],
+      [
+       "엔비디아",
+       "RTX Spark 소형 데스크톱",
+       "Grace 20코어, 128GB, 1PF; ASUS·델·MSI",
+       "출시"
+      ],
+      [
+       "엔비디아·마이크로소프트",
+       "Nemotron 3.5(Foundry·Foundry Local), Azure Local GPU",
+       "RTX PRO 6000·Jetson 지원, EY 정확도 55%↑·비용 1/15",
+       ""
+      ],
+      [
+       "엔비디아·마이크로소프트",
+       "MLPerf v6.1 결과",
+       "Training GB200 GPU 10,240개, Inference GB300 클라우드 1위(10%+)",
+       ""
+      ],
+      [
+       "엔비디아·마이크로소프트",
+       "Direct Stream GPU Cloud PC",
+       "4K 60fps 두 스트림",
+       "제한 프리뷰, 공개 프리뷰 2027년 초"
+      ],
+      [
+       "델",
+       "AI Factory with NVIDIA + Foundry Local",
+       "XE9780(HGX), 고객 6,500곳",
+       ""
+      ],
+      [
+       "코히시티",
+       "Azure·M365·Entra 보호 확대",
+       "Entra ID 복구, GitHub·Azure DevOps 보호",
+       "DevOps 프리뷰"
+      ]
+     ],
+     "note": "마이크로소프트 행은 s1(Book of News), RTX Spark·Vera Rubin·Nemotron·MLPerf·Direct Stream 행은 s2·s3, 델 행은 s4, Cohesity 행은 s5 기준",
+     "src": 1
+    },
+    {
+     "kind": "explain",
+     "text": "이 리포트가 읽지 못한 것: 한도에 걸려 언론 보도 29건과 텔레그램 2건을 원문에서 뺐고, 원천이 막아 본문을 받지 못한 글이 14건이다. s6·s7은 길어서 앞 24,000자만 읽었다. 키노트와 세션의 전사본·영상은 출처에 없어, Nadella·Andreou 발언은 Thurrott 보도의 인용으로만 확인했다. MAI 모델의 상세 비교치(MAI 블로그 원문)와 Microsoft의 Vera Rubin 관련 블로그는 직접 읽지 못해 2차 글의 전언으로만 다뤘다. Book of News 안에서도 Chaos Studio AKS 확장(Book of News는 GA, s6은 공개 프리뷰)처럼 단계 표기가 출처마다 다른 항목이 있다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-11-27T05:24:47+09:00"
+  },
+  "review": {
+   "model": "claude-opus-5-5",
+   "at_kst": "2026-11-27T05:27:10+09:00",
+   "result": "통과"
+  },
+  "summary": "앞선 검토는 Decision-1.1의 역할과 비교 대상, 근거 없던 '최대 유통 경로' 단정, SC26에서 나온 델·AMD Helios 내용의 혼입을 고쳤다. 이번에 t1·가설표·t4·판정표·발표 목록을 원문과 대조해 고친 내용이 원문과 맞음을 확인했고, 남은 것은 locator 표기 하나뿐이다.",
+  "history": [
+   {
+    "at_kst": "2026-11-27T05:27:10+09:00",
+    "text": "행사가 끝난 뒤 모인 자료를 더해 다시 씀"
+   }
+  ]
+ }
+}

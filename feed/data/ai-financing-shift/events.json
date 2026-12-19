@@ -1,0 +1,571 @@
+{
+ "schema": 1,
+ "bundle": "M3",
+ "title": "조달 사건 — 중단·재협상·연기와 성사된 조달",
+ "updated_kst": "2026-12-18T18:26:49+09:00",
+ "measure": null,
+ "notes": [
+  "방향(sides)은 AI 의 해석이다.",
+  "누가 잰 값·한 말인지(당국·회사 자기 보고·시장 추정·보도)는 definition 에, 보도·제안·협상·최대·조건부 같은 단계는 basis 에 밝혔다.",
+  "데스크의 다른 기록(심층 리포트·가격 탭)에서 옮긴 값은 definition 이나 basis 에 그렇다고 적었다."
+ ],
+ "summary": {
+  "records": 16,
+  "with_value": 9,
+  "by_hypothesis": {
+   "H1": {
+    "지지": 9,
+    "반박": 2,
+    "양쪽": 1,
+    "중립": 0
+   },
+   "H3": {
+    "지지": 6,
+    "반박": 5,
+    "양쪽": 5,
+    "중립": 0
+   }
+  }
+ },
+ "records": [
+  {
+   "id": "coreweave-ddtl-sofr-325",
+   "country": "US",
+   "city": null,
+   "metric": "코어위브 신규 담보 대출(DDTL)의 제시 금리",
+   "value": 325,
+   "unit": "bp(SOFR 가산)",
+   "asof": "2026-12-01",
+   "basis": "마케팅 단계의 제시 가격. 전체 금리로 7~7.5% 범위. 엔비디아 백스톱 없음. 마감 금리·규모는 이 시점에 나오지 않았다",
+   "definition": "코어위브 CFO 의 발언(제3자 전사본)이다. 직전 조달 대비 스프레드가 얼마나 벌어졌는지에는 답하지 않았다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "Research Desk 심층 리포트 — 코어위브 CFO(UBS Global Technology and AI Conference 2026)",
+     "url": "https://thesis-desk.github.io/market-briefing-next/reports/ubs-tech-2026-crwv/",
+     "date": "2026-12-02",
+     "read": "partial"
+    },
+    {
+     "n": 2,
+     "title": "CoreWeave at 30th Annual UBS Global Technology and AI Conference (제3자 전사본)",
+     "url": "https://stockanalysis.com/stocks/crwv/transcripts/808358-30th-annual-ubs-global-technology-and-ai-conference/",
+     "date": "2026-12-01",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "양쪽",
+    "H3": "반박"
+   },
+   "side_basis": "고객 계약을 담보로 한 조달은 7%대에 열려 있다(반박). 그러나 같은 회사의 무담보채는 15%대이고 CFO 도 시장이 조여지고 있다고 인정했다(지지).",
+   "note": "CFO 는 '전체 시장은 확실히 조여지고 있고, 그래야 마땅하다'고 했다. 하나증권 전언으로는 43억달러 대출에 목표액의 두 배가 넘는 주문이 몰렸다(텔레그램 채널, 미확인)."
+  },
+  {
+   "id": "nscale-monarch-pause-2026-12",
+   "country": "US",
+   "city": null,
+   "metric": "Nscale 웨스트버지니아 Monarch 캠퍼스 공사 단계적 중단(자금조달 지연)",
+   "value": 45,
+   "unit": "십억달러",
+   "asof": "2026-12-09",
+   "basis": "값은 Anthropic이 Monarch의 엔비디아 칩 이용에 쓰겠다고 밝힌 '최대' 금액(확정 계약액 아님). 캠퍼스 전체 투자는 Nscale 자료상 690억달러. 단계: 공사 일시 중단 확정, 신규 금융 종결은 2027년 1분기 목표(미확정).",
+   "definition": "Nscale 자체 성명(페이스북)과 TechCrunch 보도. Nscale은 금융 종결이 늦어 이해관계가 있음.",
+   "quote": "We are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites (TechCrunch)",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "date": "2026-12-10",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Anthropic data center provider Nscale pauses $69B West Virginia project (Construction Dive)",
+     "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
+     "date": "2026-12-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 69,
+     "basis": "캠퍼스 총 자본투자(Nscale 프로젝트 페이지 인용, 십억달러)",
+     "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/"
+    }
+   ],
+   "conf": "high",
+   "sides": {
+    "H3": "지지",
+    "H1": "지지"
+   },
+   "side_basis": "빌려서 짓는 네오클라우드 개발사가 조달 지연으로 공사를 멈췄다.",
+   "note": "TechCrunch는 Nscale이 Anthropic에 Monarch 초기 1.38GW의 약 3분의 1을 공급할 예정이라고 적었다. Construction Dive는 Bloomberg를 인용해 엔비디아에서 기대한 자금을 못 잡았다고 적었다. 브리핑의 '약 105억달러 건설비·엔비디아 보증'은 이 두 글에서 확인하지 못했다(WSJ 원문 유료)."
+  },
+  {
+   "id": "nscale-monarch-financing-close-q1-2027",
+   "country": "US",
+   "city": null,
+   "metric": "Nscale Monarch 프로젝트 금융 종결 목표 시점(공사 재개 조건)",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-09",
+   "basis": "단계: 목표(미확정). Nscale은 2027년 1분기 종결을 기대한다고 밝혔고 '시장 여건이 시간이 더 걸리게 한다'고 적었다.",
+   "definition": "Nscale 성명을 TechCrunch가 전함.",
+   "quote": "current market conditions are causing it to take more time",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites (TechCrunch)",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "date": "2026-12-10",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "Neocloud company pauses work on Anthropic data center project (Bisnow)",
+     "url": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project",
+     "date": "2026-12-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "지지"
+   },
+   "side_basis": "조달이 되어야 공사가 재개된다는 조건이 명시됐다.",
+   "note": "Nscale은 부지 매각설을 부인했다(검색 요약 기준, 해당 문장은 원문 파일에서 미확인). 보증·재협상 상대 등 세부는 비공개."
+  },
+  {
+   "id": "nscale-ipo-delay-2027",
+   "country": "GB",
+   "city": null,
+   "metric": "Nscale 미국 IPO를 2027년으로 연기",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-03",
+   "basis": "단계: 연기(Bloomberg 인용 2차 보도). 2027년 1분기, 3월이 유력 창구이나 변동 가능.",
+   "definition": "Dealroom이 Bloomberg 12/3 보도를 요약. 원문(Bloomberg)은 열지 않음.",
+   "quote": "British neocloud Nscale has pushed its planned IPO into 2027, Bloomberg reported on 3 December, citing people familiar with the matter.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Nscale pushes its IPO into 2027, adding pressure to fund its Anthropic data centre (Dealroom News)",
+     "url": "https://dealroom.co/news/178758-nscale-pushes-its-ipo-into-2027-adding-pressure-to-fund-its-anthropic-da/",
+     "date": "2026-12-03",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "지지",
+    "H1": "지지"
+   },
+   "side_basis": "빌려서 짓는 개발사가 주식시장 조달 창구를 못 연다.",
+   "note": "투자자 제시 기업가치 160~190억달러 대 경영진 희망 300억달러 이상은 검색 요약에서만 확인(원문 미개방)."
+  },
+  {
+   "id": "coreweave-3b-equity-warrants-2026-12",
+   "country": "US",
+   "city": null,
+   "metric": "CoreWeave 주식·워런트 약 30억달러 발행(Jane Street 인수)",
+   "value": 3,
+   "unit": "십억달러",
+   "asof": "2026-12-07",
+   "basis": "단계: 발행 조건 공시(예비 투자설명서). 단가 60달러(전 거래일 종가 47.94달러보다 25% 높음)에 행사가 95달러 워런트 50백만 주 동봉. 지분 희석 최대 17.6%.",
+   "definition": "stockanalysis.com 편집부가 Bloomberg·예비 투자설명서를 요약. 인수자 Jane Street는 고객이자 주주.",
+   "quote": "CoreWeave ( CRWV ) is raising $3B through a sale of stock and warrants that could add up to 100 million new shares.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CoreWeave raises $3B from Jane Street in stock and warrants (stockanalysis.com)",
+     "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/",
+     "date": "2026-12-07",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "양쪽",
+    "H1": "지지"
+   },
+   "side_basis": "자금은 구했으나(반대 증거) 부채 대신 희석성 주식으로 구했고 같은 글이 18% 사채 수익률을 전한다(지지).",
+   "note": "CFO는 11/10 실적 발표에서 2027년까지 '모회사 수준 추가 자본 50억달러 미만'을 말했다고 한다. 브리핑의 '주식 30억달러'와 일치."
+  },
+  {
+   "id": "applied-digital-meta-louisiana-notes-2026-12",
+   "country": "US",
+   "city": null,
+   "metric": "Applied Digital 자회사 선순위 담보채 14.9억달러(Meta 임차 루이지애나 Delta Forge 1)",
+   "value": 1.49,
+   "unit": "십억달러",
+   "asof": "2026-12-08",
+   "basis": "단계: 가격 결정(12/8 공시), 12/11 종결 예정. 쿠폰 8.5%, 만기 2031, 액면의 95.6%에 발행. Meta와 15년 75억달러 임대.",
+   "definition": "Fortune이 Applied Digital 12/8 공시를 요약.",
+   "quote": "AI infrastructure company Applied Digital said in a Dec. 8 filing that its subsidiary priced $1.49 billion in debt and will use the proceeds to pay for a 150-megawatt data center in Boyce, Louisiana, at the campus leased to a Meta subsidiary.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "How much does it take to build a data center for Meta? (Fortune)",
+     "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/",
+     "date": "2026-12-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H3": "양쪽",
+    "H1": "지지"
+   },
+   "side_basis": "조달은 성사됐으나(반대 증거) 3월 6.75%·6월 7%보다 비싸다(조달 비용 상승).",
+   "note": "같은 글: 올해 10월 중순까지 미국 데이터센터 채권 약 800억달러 중 약 370억달러가 투기등급(2025년 연간의 4배 이상, FactSet·Forbes 분석 인용)."
+  },
+  {
+   "id": "applied-digital-coreweave-nd-notes-2026-06",
+   "country": "US",
+   "city": null,
+   "metric": "Applied Digital 자회사 선순위채 15.9억달러, 쿠폰 7%(CoreWeave 임차 노스다코타)",
+   "value": 1.59,
+   "unit": "십억달러",
+   "asof": "2026-06-09",
+   "basis": "단계: 가격 결정·성사(6/16 발행). 같은 프로젝트가 6개월 전 요구한 수익률은 10%였다고 TNW. 날짜는 TNW 6/11 기사 '화요일'과 Fortune의 6/16 표기가 어긋남.",
+   "definition": "TNW(The Next Web)가 Bloomberg를 요약. 반대 증거(조달 정상화·금리 하락) 기준선.",
+   "quote": "Applied Digital raised $1.59 billion in junk bonds at 7% yield for a CoreWeave data centre, down from 10% six months ago.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "CoreWeave credit rebound, Applied Digital junk bond (The Next Web)",
+     "url": "https://thenextweb.com/news/coreweave-credit-rebound-applied-digital-junk-bond-data-center",
+     "date": "2026-06-11",
+     "read": "full"
+    },
+    {
+     "n": 2,
+     "title": "How much does it take to build a data center for Meta? (Fortune)",
+     "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/",
+     "date": "2026-12-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [
+    {
+     "value": 7,
+     "basis": "Fortune: 6월 16일 발행, 쿠폰 7%, 액면 발행(15.9억달러)",
+     "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/"
+    }
+   ],
+   "conf": "med",
+   "sides": {
+    "H1": "반박",
+    "H3": "반박"
+   },
+   "side_basis": "2026년 상반기엔 AI 임차 개발 채권이 싸게 소화됐고 12월 8.5%와 대비된다(긴축 이전 기준선).",
+   "note": "출처 간 날짜 어긋남: TNW 기사일 6/11(발행은 '화요일'), Fortune은 6/16. 정확한 발행일은 미확정."
+  },
+  {
+   "id": "oracle-michigan-16b-pimco",
+   "country": "US",
+   "city": null,
+   "metric": "Oracle 미시간 Saline Township 데이터센터 프로젝트 금융 163억달러(PIMCO가 채권 약 100억달러 앵커)",
+   "value": 16.3,
+   "unit": "십억달러",
+   "asof": "2026-04-25",
+   "basis": "단계: 종결(TNW 4/25 기사 '이번 주'). 쿠폰 7.5%, 만기 19.5년. 은행이 빠져 PIMCO가 앵커. 긴축(10월 이전) 사례라 기준선.",
+   "definition": "TNW 보도. TD Cowen이 '은행이 Oracle 데이터센터 금융에서 물러나고 있다'고 보고했다고 전함(2차).",
+   "quote": "PIMCO anchored roughly $10 billion of the bond tranche because US banks retreated from the deal, citing doubts about AI infrastructure demand sustainability.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Oracle needed the world's biggest bond fund to finance the world's biggest data centre (TNW)",
+     "url": "https://thenextweb.com/news/oracle-data-centre-16-billion-financing-stargate",
+     "date": "2026-04-25",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "양쪽"
+   },
+   "side_basis": "은행은 빠지고(지지) 채권펀드가 앵커로 성사시켰다(반박). 하이퍼스케일러급 차입자도 은행 대신 비은행 자금에 기댄다.",
+   "note": "10월 이전 사례이고 대상 범위(10월 이후) 밖이라 기준선으로만 쓸 것."
+  },
+  {
+   "id": "stack-blueowl-5-9b-loan-seek",
+   "country": "US",
+   "city": null,
+   "metric": "Blue Owl 산하 Stack Infrastructure 약 59억달러 대출 추진",
+   "value": 5.9,
+   "unit": "십억달러",
+   "asof": "2026-07-30",
+   "basis": "단계: 추진·협의(Bloomberg 보도 인용, 미종결). 2월에 21억달러를 조달한 바 있음.",
+   "definition": "TNW가 Bloomberg를 요약.",
+   "quote": "The $5.9 billion figure, for now, is Bloomberg’s reporting rather than a closed deal.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Blue Owl's Stack seeks a $5.9bn loan (TNW)",
+     "url": "https://thenextweb.com/news/blue-owl-stack-5-9bn-ai-data-centre-loan",
+     "date": "2026-07-30",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H3": "반박"
+   },
+   "side_basis": "사모신용 계열이 오히려 대출 규모를 키우는 중이라는 7월 시점의 반대 증거(10월 이후 동향은 못 찾음).",
+   "note": "10월 이후 Blue Owl의 태도 변화는 확인 못 함. 같은 글이 'PIMCO가 은행 철수 후 Oracle 금융을 앵커'했다고 적음."
+  },
+  {
+   "id": "nebius-5-75b-converts-2026-08",
+   "country": "US",
+   "city": null,
+   "metric": "Nebius 무담보 전환사채 57.5억달러 발행(0.50% 2030, 4.50% 2034)",
+   "value": 5.75,
+   "unit": "십억달러",
+   "asof": "2026-08",
+   "basis": "단계: 종결(w.media 보도). 0.50% 2030년물 34.5억달러, 4.50% 2034년물 23억달러(추가 인수옵션 행사 포함). 정확한 종결일은 기사에 없어 월만 표기.",
+   "definition": "w.media 보도(회사 발표 요약).",
+   "quote": "Nebius Group has completed a US$ 5.75 billion private offering of convertible senior notes, giving the AI cloud company additional funding for data center expansion and infrastructure investments.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Nebius officially closes US$ 5.75 billion convertible note offering (w.media)",
+     "url": "https://w.media/?p=42837",
+     "date": "2026-08-31",
+     "read": "partial"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "반박",
+    "H1": "반박"
+   },
+   "side_basis": "벤더 금융·보증 없이 시장에서 무담보 전환사채로 조달한 네오클라우드 사례(긴축 이전 시점).",
+   "note": "기사 날짜가 본문에 없어 검색 요약의 '8월 말'을 따랐다(출처 date는 추정). 12월 이후 Nebius 신규 조달은 못 찾음."
+  },
+  {
+   "id": "nvidia-10q-neocloud-capital-delays",
+   "country": "US",
+   "city": null,
+   "metric": "엔비디아 10-Q: 네오클라우드의 자본 조달 지연·전력·부지 확보 난항 명시",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-09",
+   "basis": "단계: 공시(위험 요인 문장). FY27 3분기(2026-10-25 종료) 10-Q.",
+   "definition": "엔비디아 자기 공시. 이해관계: 고객 부진이 자사 매출에 영향.",
+   "quote": "Recently, these challenges have elevated, and neoclouds in particular have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "NVIDIA Form 10-Q for quarter ended 2026-10-25 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "date": "2026-12-09",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "high",
+   "sides": {
+    "H1": "지지",
+    "H3": "지지"
+   },
+   "side_basis": "벤더 스스로 약한 자본 접근을 가진 네오클라우드의 조달 지연을 공시했다.",
+   "note": "같은 문서에 통제 미흡(중요한 결함) 공시가 있다: 이 점은 다른 담당이 다룰 것."
+  },
+  {
+   "id": "crusoe-wyoming-sold-to-google",
+   "country": "US",
+   "city": null,
+   "metric": "Crusoe 미완성 와이오밍 데이터센터 프로젝트를 Google에 매각",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-11-06",
+   "basis": "단계: 매각 확정(Crusoe 확인). 매각가 비공개, Google은 해당 캠퍼스에 170억달러 투자 계획 발표.",
+   "definition": "TechCrunch 보도. Google이 Crusoe 관리 하의 비용·일정을 우려했다는 건 'reportedly'.",
+   "quote": "Google, which Crusoe had tried and failed to land as a customer for the project, is taking over the development after reportedly raising concerns about its cost and construction timeline under Crusoe’s management.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Crusoe sells troubled Wyoming data center project to Google (TechCrunch)",
+     "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
+     "date": "2026-11-06",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H3": "지지"
+   },
+   "side_basis": "개발사가 못 짓는 대형 프로젝트가 현금 많은 하이퍼스케일러로 넘어갔다.",
+   "note": "TechCrunch는 Crusoe가 9월에 39억달러를 조달했고(반대 증거), 가치평가 309억달러라고 적었다. 브리핑의 'Meta·Microsoft 임대 재협상(WSJ)'은 검색에서 어떤 출처도 확인하지 못했다."
+  },
+  {
+   "id": "crusoe-lease-renegotiation-wsj-relay",
+   "country": "US",
+   "city": null,
+   "metric": "Crusoe 가 Meta(미주리)·Microsoft(텍사스)와 맺은 임대 계약을 조달 비용 상승을 이유로 재협상하려 한다는 보도",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-12-11",
+   "basis": "보도 단계(관계자 전언). WSJ 원문은 유료이고 다른 매체에서 같은 내용을 찾지 못했다",
+   "definition": "WSJ 보도를 국내 텔레그램 채널이 옮긴 글이다.",
+   "quote": null,
+   "sources": [
+    {
+     "n": 1,
+     "title": "WSJ 보도를 옮긴 텔레그램 채널 글(원문 미확인)",
+     "url": "https://t.me/fundeasy_choi/8946",
+     "date": "2026-12-11",
+     "read": "search_summary"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "low",
+   "sides": {
+    "H3": "지지",
+    "H1": "지지"
+   },
+   "side_basis": "개발사가 이미 맺은 임대 계약의 값을 조달 비용 때문에 다시 흥정한다면, 금리 부담이 빌려서 짓는 쪽에서 임차인(하이퍼스케일러)으로 넘어가거나 사업이 밀린다.",
+   "note": "같은 글은 Nscale Monarch 건설비 약 105억달러 조달에 엔비디아 부채 보증이 필요하고 협상이 몇 달째 타결되지 않았다고 전했다. 원문으로 확인한 것은 '엔비디아 신용 보강을 구하는 중'까지다(nscale-monarch-pause-2026-12)."
+  },
+  {
+   "id": "sp-oracle-downgrade-bbb-minus",
+   "country": "US",
+   "city": null,
+   "metric": "S&P 의 오라클 장기 신용등급 하향 — BBB- (투자등급 최하단)",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-07-09",
+   "basis": "확정된 등급 조치. 근거는 AI 인프라 지출에 따른 부채 증가와 음의 현금흐름. S&P 는 FY27 잉여현금흐름 적자가 약 420억달러로 커질 수 있다고 추정했다. 무디스는 전망 부정적",
+   "definition": "등급 조치를 전한 전문지 기사다. S&P 발표 원문은 열지 않았다.",
+   "quote": "The ratings agency lowered Oracle's long-term credit rating to BBB- on 9th July, citing mounting debt and sharply negative cash flow.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Computing — Oracle under pressure after ratings downgrade over AI expansion",
+     "url": "https://www.computing.co.uk/news/2026/ai/oracle-under-pressure-after-ratings-downgrade-over-ai-expansion",
+     "date": "2026-07-10",
+     "read": "full"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "양쪽"
+   },
+   "side_basis": "하이퍼스케일러 한 곳이 AI 투자 부담으로 투기등급 바로 위까지 내려왔다 — 금융여건이 등급을 거쳐 AI 차입자에게 조여 온 사례다. 자기 돈이 모자란 하이퍼스케일러는 '자기 돈으로 사는 쪽'에 들지 못한다.",
+   "note": "기사에 따르면 오라클의 채권 잔액은 약 1,170억달러로 블룸버그 미국 회사채 지수의 비금융 발행사 가운데 아마존 다음이다. 발표 당일 주가는 6% 가까이 내렸다."
+  },
+  {
+   "id": "sp-meta-outlook-negative",
+   "country": "US",
+   "city": null,
+   "metric": "S&P 의 메타 등급 전망 하향 — AA- 유지, 전망 부정적",
+   "value": null,
+   "unit": "해당 없음",
+   "asof": "2026-10-30",
+   "basis": "확정된 등급 조치. 근거는 AI 관련 지출에 따른 대차대조표 압박과 레버리지 상승",
+   "definition": "등급 조치를 전한 블룸버그 기사의 공개 부분이다. S&P 발표 원문은 열지 않았다.",
+   "quote": "S&P lowered the outlook on Meta’s AA- credit grade to negative on Friday, according to a statement",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Bloomberg Government — Meta's Rating Outlook Cut to Negative by S&P on AI Spending",
+     "url": "https://news.bgov.com/artificial-intelligence/metas-rating-outlook-cut-to-negative-by-s-p-on-ai-spending-1",
+     "date": "2026-10-30",
+     "read": "partial"
+    }
+   ],
+   "value_src": [],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "반박"
+   },
+   "side_basis": "현금흐름이 가장 좋은 축인 메타조차 AI 지출로 등급 전망이 내려갔다 — 자기 돈으로 사는 쪽의 여력도 평가사의 눈에는 줄고 있다.",
+   "note": "2차 출처로는 레버리지가 1.0배 아래로 내려가고 2028년 잉여현금흐름이 플러스로 돌면 전망이 안정적으로 돌아갈 수 있다고 한다(원문 미확인). 메타는 10월 950억달러 주식 발행 계획을 밝혔다(Fortune, hyperscaler-issuance-quiet)."
+  },
+  {
+   "id": "oracle-jupiter-force-majeure",
+   "country": "US",
+   "city": null,
+   "metric": "오라클의 Project Jupiter(뉴멕시코 2.45GW) 불가항력 통지 — 건설 대출 규모",
+   "value": 18,
+   "unit": "십억달러",
+   "asof": "2026-09-24",
+   "basis": "통지일 기준. 은행 약 20곳의 건설 대출 180억달러, Blue Owl 펀드의 지분 약 30억달러, 개발사는 Stack Infrastructure, 임차인은 오라클. 오라클은 임대를 깨려 하지 않았고 전력 지연으로 2028년 개장을 넘기면 임대료 시작을 최대 3년 미룰 권리를 지키려 했다",
+   "definition": "구조조정 전문 뉴스레터의 정리다(각주로 원보도를 댄 2차 정리). 통지는 채무불이행이 아니다.",
+   "quote": "On September 24, 2026, Oracle sent Stack a notice citing force majeure.",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Restructuring Newsletter — How Data Centers Are Financed: Hyperscaler Leases, Guarantees & Credit Risk",
+     "url": "https://restructuringnewsletter.com/p/data-center-financing-primer",
+     "date": "2026-11-17",
+     "read": "full"
+    }
+   ],
+   "value_src": [
+    1
+   ],
+   "alt": [],
+   "conf": "med",
+   "sides": {
+    "H1": "지지",
+    "H3": "양쪽"
+   },
+   "side_basis": "전력이 늦자 임차인이 임대료를 미루려 했고 대출은 액면의 90% 아래에서 거래된다 — 계약이 지켜져도 대주는 시가 손실과 차환 지연을 본다(H1). 가장 빚이 많은 하이퍼스케일러가 당사자라, 빌려서 짓는 중견 개발사만의 문제가 아니다(H3 양쪽).",
+   "note": "같은 글에 따르면 이 임대는 대부분의 데이터센터 임대와 달리 임차인에게 지연을 이유로 한 해지권을 주지 않는다. 10월 말 기준 건물은 거의 다 지었지만 전력이 없고, 연료전지 발전소의 대기질 허가 심리는 12/7로 밀렸다.",
+   "detail": {
+    "loan_price_below_pct": 90,
+    "equity_bn": 3,
+    "campus_gw": 2.45
+   }
+  }
+ ]
+}
