@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-19T17:25:00+09:00",
+ "updated_kst": "2026-12-20T02:21:15+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -6,
+   "value": -5,
    "label": "엇갈림",
-   "orgs": 42,
-   "items": 161
+   "orgs": 43,
+   "items": 163
   },
   "market": {
    "value": -11,
@@ -19,8 +19,8 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 31,
-    "ai_tech_orgs": 9,
+    "ai_tech": 33,
+    "ai_tech_orgs": 10,
     "market": -50,
     "market_orgs": 1
    },
@@ -119,8 +119,8 @@
    },
    {
     "week": "2026-12-14",
-    "ai_tech": -17,
-    "ai_tech_orgs": 32,
+    "ai_tech": -13,
+    "ai_tech_orgs": 34,
     "market": -2,
     "market_orgs": 20
    }
@@ -167,15 +167,19 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 47
     },
     {
      "tag": "투자 회수",
      "n": 27
     },
     {
+     "tag": "밸류에이션",
+     "n": 19
+    },
+    {
      "tag": "경쟁·해자",
-     "n": 18
+     "n": 19
     },
     {
      "tag": "자금 조달·신용",
@@ -183,10 +187,6 @@
     },
     {
      "tag": "금리·거시",
-     "n": 18
-    },
-    {
-     "tag": "밸류에이션",
      "n": 18
     },
     {
@@ -206,6 +206,71 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "boldstart-what-s-in-ai-infra-vc-529",
+   "group": "벤처캐피털",
+   "org": "Ed Sim (boldstart ventures)",
+   "person": "Ed Sim",
+   "kind": "publication",
+   "title": "AI/인프라/VC에서 뜨거운 것 #529",
+   "title_orig": "What’s 🔥 in AI/Infra/VC #529",
+   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-529",
+   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
+   "published_kst": "2026-12-19T22:48:35+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "밸류에이션",
+    "경쟁·해자"
+   ],
+   "summary": "화자는 2027년 AI 발전 속도가 지금까지와 비교할 수 없을 만큼 빨라질 것이며, 대부분의 기업은 아직 도입 초기 단계라고 본다. 사이버보안 등에서 업계 재평가가 일어날 것으로 기대한다. 다만 일부 비공개 투자 라운드의 밸류에이션은 지속 불가능한 수준이라고 경고한다.",
+   "points": [
+    "샌프란시스코 현장 분위기상 2027년 AI 가속은 상상 이상일 것이라고 본다.",
+    "대다수 기업은 AI 확산 초기 단계에 머물러 있어 도입 여지가 크다고 본다.",
+    "일부 AI 스타트업 라운드의 금액과 밸류에이션은 과열이라고 지적한다.",
+    "프런티어 랩들이 사이버보안으로 확장하면서 업계 전체가 재평가될 것으로 전망한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "웹 페이지 본문 기준. 그림 5개 속 글자는 확인하지 못함"
+  },
+  {
+   "id": "greylock-reid-hoffman-says-it-s-fashionable-for-college-s",
+   "group": "벤처캐피털",
+   "org": "Greylock",
+   "person": null,
+   "kind": "report",
+   "title": "Reid Hoffman, 대학생들 사이에서 반(反)AI가 '유행'이지만 '엄청난 실수'라고 말하다",
+   "title_orig": "Reid Hoffman says it's ‘fashionable’ for college students to be anti-AI —and that it’s a ‘massive mistake’",
+   "url": "https://www.businessinsider.com/reid-hoffman-warns-college-students-against-anti-ai-trend-2026-12",
+   "outlet": "Insider",
+   "published_kst": "2026-12-19T11:41:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택"
+   ],
+   "summary": "Reid Hoffman은 AI에 반대하는 것이 대학생들 사이에서 유행하고 있지만 이는 큰 실수라고 주장했다. AI는 받아들이든 말든 오고 있으며, 학생들은 AI를 써서 그렇지 않은 사람들보다 경쟁 우위를 확보해야 한다고 말했다. 또 AI 능숙도는 Z세대가 취업에서 갖는 큰 강점이라고 보았다.",
+   "points": [
+    "대학생들 사이에서 AI에 반대하는 것은 매우 유행이고 사회적으로 유행이지만, 그것은 엄청난 실수라고 말했다.",
+    "AI는 받아들이기로 선택하든 아니든 다가오고 있으며, 학생들은 기술을 거부하는 대신 이를 활용해 쓰지 않는 사람들보다 우위를 얻어야 한다고 말했다.",
+    "당신과 친구들이 맥주를 마시며 둘러앉아 'AI가 싫다'고 말하는 것은, AI가 경쟁력을 가르는 차별 요소라는 사실을 늦추지 못할 것이라고 말했다.",
+    "일부 젊은이들은 AI가 자신들의 통제 없이 만들어지기 때문에 주체성을 빼앗긴다고 여기지만, 주체성은 마음가짐이라고 말했다. 자동차와 도로도 우리의 통제 없이 만들어지지만 어떤 차를 사거나 빌릴지는 고를 수 있고, 차에 타서 운전하는 것처럼 AI도 마찬가지라고 말했다.",
+    "이전에도 그는 당신들은 AI 세대이자 AI 네이티브이며, 도구 상자에 AI가 있다는 점이 당신을 대단히 매력적으로 만드는 요소 중 하나라고 말한 바 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "doubleline-santa-claus-rally-sneaks-in-before-year-end",
    "group": "자산운용",

@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-19T20:18:20+09:00",
+ "generated_kst": "2026-12-20T02:25:02+09:00",
  "reports": [
+  {
+   "slug": "pimco-ai-s-next-bottleneck-built-but-not-switched-on",
+   "type": "article",
+   "title": "PIMCO : 미국 데이터센터 가동이 늦어지면 미국 GDP보다 아시아 제조업이 더 큰 타격을 받을 수 있다",
+   "companies": [
+    {
+     "name": "PIMCO",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-20T02:25:02+09:00",
+   "revised_kst": "2026-12-20T02:25:02+09:00",
+   "revision": 1,
+   "summary": "2027년 AI 투자 증가세가 둔화할 가능성이 커진 가운데, 이미 착공한 미국 데이터센터의 가동 허가가 칩·서버 출하 일정의 추가 변수로 떠올랐다. 아시아 공급사의 실적을 좌우할 값은 가동 허가가 확인되지 않은 시설의 총용량보다 인도가 해를 넘길 장비 금액과 다른 고객이 흡수할 수 있는 물량이다.",
+   "path": "reports/pimco-ai-s-next-bottleneck-built-but-not-switched-on.json"
+  },
   {
    "slug": "sixsigma-1-a16z-2027-ai-46",
    "type": "article",
@@ -15158,11 +15174,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-19T17:25:00+09:00",
+  "updated_kst": "2026-12-20T02:21:15+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-19T02:28:41+09:00",
+  "updated_kst": "2026-12-20T02:14:33+09:00",
   "path": "calendar.json"
  },
  "watch": {

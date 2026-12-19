@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-19T20:18:20+09:00",
+ "updated_kst": "2026-12-20T02:25:02+09:00",
  "collectors": [
   {
    "name": "reports",
-   "items": 732,
-   "last_kst": "2026-12-19T20:18:20+09:00"
+   "items": 733,
+   "last_kst": "2026-12-20T02:25:02+09:00"
   },
   {
    "name": "street",
-   "items": 642,
-   "last_kst": "2026-12-19T17:25:00+09:00"
+   "items": 644,
+   "last_kst": "2026-12-20T02:21:15+09:00"
   },
   {
    "name": "calendar",
    "items": 149,
-   "last_kst": "2026-12-19T02:28:41+09:00"
+   "last_kst": "2026-12-20T02:14:33+09:00"
   }
  ],
  "missed": []
