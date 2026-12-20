@@ -8,7 +8,7 @@
    "value": -5,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 164
+   "items": 163
   },
   "market": {
    "value": -11,
@@ -149,19 +149,19 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 12
-    },
-    {
-     "tag": "정책·지정학",
-     "n": 10
+     "n": 11
     },
     {
      "tag": "수요·채택",
      "n": 10
     },
     {
+     "tag": "정책·지정학",
+     "n": 9
+    },
+    {
      "tag": "전력·공급 제약",
-     "n": 6
+     "n": 5
     }
    ],
    "optimism": [
@@ -12143,72 +12143,6 @@
      "ko": "AI 과열과 정치 불안은 걱정의 벽을 오르는 과정이며, 지금은 닷컴 버블이 아니라 80~90년대 상승장에 가깝다고 본다.",
      "orig": "I THINK WE'RE CLIMBING A WALL OF WORRY. EVERYBODY IS WORRIED ABOUT AI HYPE AND AND THE POLITICAL SITUATION AFTER THE ELECTION."
     }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "blackrock-blackrock-s-larry-fink-says-ai-is-creating-a-new",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": null,
-   "kind": "report",
-   "title": "BlackRock의 Larry Fink, AI가 1조 달러 규모의 새 자산군을 만들고 있으며 트럼프의 정책이 이를 가속할 수 있다고 말해",
-   "title_orig": "BlackRock’s Larry Fink says AI is creating a new trillion dollar asset class, and Trump’s policies may accelerate it",
-   "url": "https://www.msn.com/en-us/news/other/blackrock-s-larry-fink-says-ai-is-creating-a-new-trillion-dollar-asset-class-and-trump-s-policies-may-accelerate-it/ar-AA22MzXn",
-   "outlet": "24/7 Wall St. on MSN",
-   "published_kst": "2026-11-20T19:31:03+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "전력·공급 제약",
-    "투자 회수"
-   ],
-   "summary": "Larry Fink는 Milken Institute 콘퍼런스에서 수요가 공급을 계속 웃돌기 때문에 AI 거품은 보지 않는다고 단언했다. 컴퓨트·칩·메모리·전력의 네 시장에서 부족이 나타나고 있으며, 이것이 '컴퓨트 선물' 같은 1조 달러 규모의 새 자산군으로 이어질 수 있다고 보았다.",
-   "points": [
-    "AI가 컴퓨팅 파워, 칩, 메모리, 전력이라는 네 가지 핵심 시장에서 이미 부족 현상을 일으키고 있으며, 기업들이 갈수록 더 큰 AI 시스템을 만들려고 경쟁하고 있다고 경고했다.",
-    "수요가 공급을 계속 앞지르고 있으므로 자신은 AI 거품을 보지 않는다고 거품 우려를 정면으로 반박했다.",
-    "석유, 천연가스, 전력이 거대한 선물시장으로 발전했듯 AI 인프라도 같은 길을 걸을 수 있다고 보며, 미래의 AI 컴퓨팅 용량 이용권에 연계된 계약인 '컴퓨트 선물'을 중심으로 1조 달러 규모의 자산군이 생길 수 있다고 믿는다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackrock-international-investing-how-are-ai-and-geopoliti",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": "Mike Pyle",
-   "kind": "publication",
-   "title": "국제 투자: AI와 지정학 위험은 투자 전망을 어떻게 바꾸고 있는가?",
-   "title_orig": "International Investing: How are AI and geopolitical risks shaping the investment outlook?",
-   "url": "https://www.youtube.com/watch?v=ZswQ7z6ZbMQ",
-   "outlet": "BlackRock (유튜브)",
-   "published_kst": "2026-11-20T18:00:03+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 0
-   },
-   "args": [
-    "금리·거시",
-    "자금 조달·신용",
-    "수요·채택",
-    "정책·지정학"
-   ],
-   "summary": "AI 설비 구축을 위한 자본 수요와 각국 정부의 재정 조달 수요가 맞붙으면서 금리가 올랐다고 본다. 이 금리 상승은 AI 전환에 따른 성장·생산성 기대 때문이라 주식시장이 비교적 견조하게 버텨 왔다고 평가한다. 다만 중동과 러시아-우크라이나발 지정학 위험으로 에너지 시장의 완충 여력이 소진돼, 일본 같은 에너지 수입국에는 위험이 크다고 경고한다.",
-   "points": [
-    "AI 구축을 위한 역사적 규모의 자본 수요가 시장을 움직이는 핵심 요인이며, 일본 기업도 그 공급망에 속해 있다.",
-    "금리 상승은 AI 전환에 따른 성장·생산성 기대를 반영한 것이라, 주식시장이 비교적 견조하게 버틸 수 있었다.",
-    "높은 금리 환경이 비교적 견조한 주식시장과 공존해 왔다는 점을 긍정적으로 본다.",
-    "에너지 시장의 완충 여력이 대부분 소진돼, 지정학 위험이 되살아나면 일본 같은 수입국에 큰 경제·시장 위험이 된다."
    ],
    "judged": {
     "basis": "full_text",
