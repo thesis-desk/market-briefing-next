@@ -12109,46 +12109,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ark-cathie-wood-on-ark-s-anthropic-position-our-conf",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": "Cathie Wood",
-   "kind": "publication",
-   "title": "캐시 우드, ARK의 Anthropic 보유에 대해: 시간이 갈수록 확신이 커졌다",
-   "title_orig": "Cathie Wood on ARK's Anthropic position: Our confidence has grown with time",
-   "url": "https://www.youtube.com/watch?v=9s_ufgiiyLY",
-   "outlet": "CNBC Television (유튜브)",
-   "published_kst": "2026-11-20T22:06:38+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": 1
-   },
-   "args": [
-    "경쟁·해자",
-    "수요·채택",
-    "밸류에이션",
-    "전력·공급 제약"
-   ],
-   "summary": "캐시 우드는 ARK가 2023년 초부터 보유한 Anthropic에 대한 확신이 시간이 갈수록 커졌고 주가 하락 시 물타기 중이라고 말한다. AI 과열 우려는 '걱정의 벽을 오르는' 국면이며 닷컴 버블과는 다르다고 보고, 컴퓨팅·전력을 쥔 Anthropic·OpenAI·SpaceX/xAI가 유리하다고 주장한다. 중국 모델은 파레토 프런티어에 못 미친다고 본다.",
-   "points": [
-    "Anthropic은 ARK 벤처 펀드에서 단연 최고 수익 종목이며 확신이 흔들리지 않아 물타기 중이다.",
-    "AI 과열과 정치 불안은 걱정의 벽을 오르는 과정이며, 지금은 닷컴 버블이 아니라 80~90년대 상승장에 가깝다고 본다.",
-    "프런티어 최전선은 Anthropic이, 그 나머지 구간은 OpenAI가 장악했고 중국 모델은 프런티어에 못 미친다고 본다.",
-    "궤도 데이터센터 컴퓨팅 비용이 2년 내 지상 컴퓨팅보다 낮아질 것이며 SpaceX가 데이터센터 경쟁에서 앞선다고 본다."
-   ],
-   "evidence": [
-    {
-     "ko": "AI 과열과 정치 불안은 걱정의 벽을 오르는 과정이며, 지금은 닷컴 버블이 아니라 80~90년대 상승장에 가깝다고 본다.",
-     "orig": "I THINK WE'RE CLIMBING A WALL OF WORRY. EVERYBODY IS WORRIED ABOUT AI HYPE AND AND THE POLITICAL SITUATION AFTER THE ELECTION."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
