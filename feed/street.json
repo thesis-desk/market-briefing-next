@@ -5,21 +5,21 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -5,
+   "value": -6,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 164
+   "items": 162
   },
   "market": {
    "value": -12,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 112
+   "items": 109
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 32,
+    "ai_tech": 30,
     "ai_tech_orgs": 10,
     "market": -50,
     "market_orgs": 1
@@ -35,14 +35,14 @@
     "group": "자산운용",
     "ai_tech": -3,
     "ai_tech_orgs": 7,
-    "market": -19,
+    "market": -21,
     "market_orgs": 7
    },
    {
     "group": "투자은행",
     "ai_tech": 7,
     "ai_tech_orgs": 7,
-    "market": 18,
+    "market": 17,
     "market_orgs": 7
    },
    {
@@ -68,13 +68,6 @@
    }
   ],
   "weekly": [
-   {
-    "week": "2026-10-26",
-    "ai_tech": 7,
-    "ai_tech_orgs": 24,
-    "market": -11,
-    "market_orgs": 12
-   },
    {
     "week": "2026-11-02",
     "ai_tech": 4,
@@ -123,6 +116,13 @@
     "ai_tech_orgs": 34,
     "market": -6,
     "market_orgs": 21
+   },
+   {
+    "week": "2026-12-21",
+    "ai_tech": null,
+    "ai_tech_orgs": 0,
+    "market": null,
+    "market_orgs": 0
    }
   ],
   "args": {
@@ -167,27 +167,27 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 47
+     "n": 46
     },
     {
      "tag": "투자 회수",
      "n": 27
     },
     {
-     "tag": "밸류에이션",
-     "n": 19
-    },
-    {
      "tag": "경쟁·해자",
-     "n": 19
+     "n": 18
     },
     {
      "tag": "자금 조달·신용",
      "n": 18
     },
     {
+     "tag": "밸류에이션",
+     "n": 17
+    },
+    {
      "tag": "금리·거시",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "전력·공급 제약",
@@ -11996,188 +11996,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "blackrock-portfolio-construction-is-the-60-40-portfolio-de",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": null,
-   "kind": "publication",
-   "title": "포트폴리오 구성: 60/40 포트폴리오는 끝났는가?",
-   "title_orig": "Portfolio Construction: Is the 60/40 Portfolio Dead?",
-   "url": "https://www.youtube.com/watch?v=_wNEg2Lte_c",
-   "outlet": "BlackRock (유튜브)",
-   "published_kst": "2026-11-21T02:11:05+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 0
-   },
-   "args": [
-    "쏠림",
-    "금리·거시",
-    "자금 조달·신용",
-    "밸류에이션"
-   ],
-   "summary": "60/40 포트폴리오는 죽지 않았지만 채권 헤지 기능이 약해져 더 동적인 운용과 크레딧 중심의 인컴 확보가 필요하다고 본다. AI는 장기적으로 계속 선호하고 비중도 확대(overweight) 상태이나, 모멘텀·고베타 종목에 쏠려 붐비는 거래가 되었다고 보고 전술적으로 비중을 줄여 고품질 기업 쪽으로 옮겼다.",
-   "points": [
-    "60/40은 유효하지만 지난 10년과 달리 더 동적인 운용과 채권 쪽의 변화가 필요하다.",
-    "인플레이션과 대규모 채권 공급으로 장기 국채의 헤지 기능이 2000~2020년보다 불안정해졌다.",
-    "분산된 크레딧 포트폴리오로 약 7%의 수익률을 확보할 수 있는 기회가 오랜만에 생겼다.",
-    "AI는 장기적으로 선호하고 비중확대를 유지하되, 모멘텀·고베타 종목은 쏠림 때문에 전술적으로 줄였다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "fidelity-fidelity-strategist-stays-bullish-as-bitcoin-dip",
-   "group": "자산운용",
-   "org": "Fidelity",
-   "person": null,
-   "kind": "report",
-   "title": "Fidelity 전략가, 비트코인이 5만 8천 달러 아래로 떨어져도 강세 유지 — 그 이유",
-   "title_orig": "Fidelity Strategist Stays Bullish as Bitcoin Dips Below $58K — Here's Why",
-   "url": "https://news.bitcoin.com/market-updates/fidelity-strategist-stays-bullish-as-bitcoin-dips-below-58k-heres-why",
-   "outlet": "Bitcoin.com News",
-   "published_kst": "2026-11-21T01:00:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 1
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "summary": "Fidelity의 Jurrien Timmer는 4년 주기와 멱법칙(Power Law) 모형에 근거해 비트코인 강세 전망을 유지하지만, 가격이 지지선에 다시 닿은 것은 실망스럽다고 했다. 지지선을 크게 밑돌면 자신의 분석 틀 전체가 의심받게 된다고 경고했다. 같은 Fidelity의 Zack Wainwright는 변동성이 줄고 있어 4년 주기가 더는 맞지 않을 수 있다고 봤다.",
-   "points": [
-    "Jurrien Timmer(Fidelity Investments 글로벌 매크로 디렉터)는 비트코인의 4년 주기와 멱법칙 계산에 근거해 여전히 강세 전망을 유지한다고 썼다. 다만 가격이 다시 멱법칙 지지 곡선 위에 앉아 있다는 점은 조금 실망스럽다고 했다.",
-    "Timmer는 비트코인 가격이 이 지지선(현재 6만 2천 달러, 상승 중) 아래로 크게 떨어지면 자신의 분석 틀 전체가 의심받게 될 것이라고 했고, \"지루할 틈이 없다\"고 덧붙였다.",
-    "Timmer는 2월에 6만 5천 달러 부근을 매력적인 진입 지점으로 짚었다.",
-    "Timmer는 9월 비트코인이 8만 달러 부근으로 돌아왔을 때, 두 개의 저점이 형성된 뒤 10만 달러로 갈 수 있는 경로를 봤다. 이 10만 달러 전망은 8만 달러 위로의 돌파를 전제로 했다.",
-    "Fidelity Digital Assets의 분석가 Zack Wainwright는 2월에 4년 시장 주기를 분석해, 2025년 10월 가격이 12만 6천 달러를 넘어서는 동안에도 비트코인 변동성은 오히려 줄었다고 밝혔다.",
-    "Wainwright는 2026년 1월, 최고가를 찍은 지 몇 달 뒤에 직전 1년 변동성이 신저점을 기록한 경우를 17번 셌다. 그는 익숙한 4년 주기 패턴이 더는 적용되지 않을 수 있다고 결론지었다."
-   ],
-   "evidence": [
-    {
-     "ko": "Timmer는 비트코인 가격이 이 지지선(현재 6만 2천 달러, 상승 중) 아래로 크게 떨어지면 자신의 분석 틀 전체가 의심받게 될 것이라고 했고, \"지루할 틈이 없다\"고 덧붙였다.",
-     "orig": "“If bitcoin’s price were to ever fall well below this support line (currently at $62k and rising), it would put my entire framework in doubt. Never a dull moment!”"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackrock-the-new-rules-of-diversification-stocks-bonds-an",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": "Rich Mat, Tom Becker (진행: John Dioro)",
-   "kind": "publication",
-   "title": "분산투자의 새 규칙: 주식, 채권, 대안투자",
-   "title_orig": "The New Rules of Diversification: Stocks, Bonds and Alternative Investments",
-   "url": "https://www.youtube.com/watch?v=mkRpaOR3J2k",
-   "outlet": "BlackRock (유튜브)",
-   "published_kst": "2026-11-21T00:54:11+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "금리·거시",
-    "쏠림"
-   ],
-   "summary": "블랙록 운용역들은 2022년 이후 디스인플레이션에서 리플레이션 국면으로 바뀌어 주식·채권 상관이 무너졌고, 10년물 금리가 5%를 넘는 등 거시 환경이 불안정하다고 본다. 주식·채권만으로는 분산이 부족하므로 시장중립 헤지펀드 같은 비상관 대안 수익원을 코어 포트폴리오에 더하라고 권한다. 시장 방향에 대한 낙관이나 경계는 드러내지 않고 민첩한 대응을 강조한다.",
-   "points": [
-    "2022년은 디스인플레이션에서 리플레이션으로 넘어간 분기점이었고, 이후 주식과 채권이 함께 움직이며 상관관계가 사라졌다.",
-    "높아진 금리와 지속적 성장 환경에서 채권과 주식 모두 성과를 낼 수 있지만 환경 변화에 민첩하게 적응해야 한다.",
-    "최근 6~12개월 주식시장은 테마·모멘텀 주도였으나 여름 이후 모멘텀이 약해지며 종목별 승자와 패자를 가리는 일이 중요해졌다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "a16z-charts-of-the-week-there-is-no-gen-z",
-   "group": "벤처캐피털",
-   "org": "Andreessen Horowitz (a16z)",
-   "person": null,
-   "kind": "publication",
-   "title": "이번 주의 차트: Gen Z는 없다",
-   "title_orig": "Charts of the Week: There is No Gen Z",
-   "url": "https://www.a16z.news/p/charts-of-the-week-there-is-no-gen",
-   "outlet": "a16z",
-   "published_kst": "2026-11-21T00:08:14+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "투자 회수",
-    "수요·채택",
-    "금리·거시"
-   ],
-   "summary": "AI 투자 수익(AI ROI)을 가늠할 데이터가 불완전하고 출처마다 엇갈려, 시장이 근거 없이 분위기로 움직인다고 본다. 헤지펀드의 기술주 대량 순매도와 설비투자 과잉 응답 급증으로 심리가 급반전했지만 어느 쪽이 맞는지는 판단하지 않는다. 드러켄밀러가 장기적으로 AI에 낙관하면서도 향후 12개월은 불확실해 매매를 쉬고 있다는 발언을 소개한다.",
-   "points": [
-    "드러켄밀러는 향후 12개월의 불확실성이 전례 없이 커서 롱도 숏도 잡지 않고 쉬고 있다.",
-    "AI 수요·지출을 보여 주는 데이터가 출처마다 크게 달라 실제 상황을 알기 어렵다.",
-    "헤지펀드가 정보기술 업종을 역대급 규모로 순매도했다.",
-    "심리가 짧은 기간에 급반전했지만 그만한 사건이 있었다고 보기는 어렵고, 불확실성 속에서 분위기가 시장을 좌우한다."
-   ],
-   "evidence": [
-    {
-     "ko": "심리가 짧은 기간에 급반전했지만 그만한 사건이 있었다고 보기는 어렵고, 불확실성 속에서 분위기가 시장을 좌우한다.",
-     "orig": "Mostly, investors just don’t know. And when they don’t know, vibes and speculation predominate, and right now, for whatever reasons, the vibes are bad."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "웹 페이지 본문 기준. 그림 19개 속 글자는 확인하지 못함"
-  },
-  {
-   "id": "ark-jim-cramer-says-investors-were-fooled-badly-by-a",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": null,
-   "kind": "report",
-   "title": "짐 크레이머는 투자자들이 Anthropic에 '심하게 속았다'고 말하고, 캐시 우드는 '걱정의 벽'을 오르라고 말한다. 누가 맞을까?",
-   "title_orig": "Jim Cramer says investors were ‘fooled badly’ by Anthropic — Cathie Wood says climb the ‘wall of worry.’ Who’s right?",
-   "url": "https://www.aol.com/articles/jim-cramer-says-investors-were-230000000.html",
-   "outlet": "AOL",
-   "published_kst": "2026-11-21T00:00:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "밸류에이션",
-    "금리·거시"
-   ],
-   "summary": "Cathie Wood는 Anthropic 상장 후 급락을 매수 기회로 보고 물타기에 나섰다. 기업 고객 사이에서 AI 사업이 커지며 Anthropic에 대한 확신이 더 커졌다고 밝혔다. 닷컴 버블 비교를 반박하며 현재를 1980~90년대 강세장에 빗대고, 시장이 '걱정의 벽'을 오르는 중이라며 낙관을 유지했다.",
-   "points": [
-    "Ark는 2023년 초 Anthropic이 상장하기 한참 전에 처음 투자했고, Anthropic은 Ark 벤처 펀드에서 가장 성과가 좋은 주식 투자가 되었다. 우드는 Anthropic의 AI 사업이 기업 고객 사이에서 확대되면서 이 회사에 대한 확신이 더 커졌다고 말했다.",
-    "우드는 금요일 CNBC에 자신이 '물타기(averaging down)'를 하고 있다고 말했다. 즉 더 낮은 가격에 주식을 더 사서 평균 매입 단가를 낮추고 있다는 뜻이다.",
-    "우드는 닷컴 버블과의 비교를 반박했다. 그는 현재가 인플레이션과 고금리 우려 속에서도 주가가 오른 1980년대와 1990년대 강세장과 더 닮았다고 본다.",
-    "우리는 '걱정의 벽'을 오르고 있으며, 자신은 여전히 '꽤 낙관적'이라고 말했다."
-   ],
-   "evidence": [
-    {
-     "ko": "우리는 '걱정의 벽'을 오르고 있으며, 자신은 여전히 '꽤 낙관적'이라고 말했다.",
-     "orig": "“We’re climbing a wall of worry,” Wood said, adding that she remained “quite optimistic.”"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
