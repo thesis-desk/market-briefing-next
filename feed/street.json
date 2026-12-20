@@ -12387,38 +12387,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "theory-the-10x-wall",
-   "group": "벤처캐피털",
-   "org": "Tomasz Tunguz (Theory Ventures)",
-   "person": "Tomasz Tunguz",
-   "kind": "publication",
-   "title": "10배의 벽",
-   "title_orig": "The 10x Wall",
-   "url": "https://tomtunguz.com/the-10x-wall",
-   "outlet": "Tomasz Tunguz",
-   "published_kst": "2026-11-20T09:00:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "쏠림"
-   ],
-   "summary": "Anthropic과 SpaceX는 시가총액·매출·선행 매출 배수(9.5x)가 거의 같고, 성장률이 각각 288%, 466%인데도 20% 성장 기업처럼 평가받는다고 본다. 시총 1조 달러 이상에서는 선행 매출 배수가 10배 안팎을 넘지 못하며, P/E 20~26배가 실질 기준이라 멀티플 확장은 끝났고 이익 성장으로 따라잡는 길만 남았다고 주장한다.",
-   "points": [
-    "Anthropic과 SpaceX는 성장률이 크게 달라도 동일한 선행 매출 배수 9.5배로 평가받는다.",
-    "두 회사는 역대 최고 속도로 성장하는데도 시장은 20% 성장 기업처럼 값을 매긴다.",
-    "기업가치 1조 달러 이상에서는 성장률과 무관하게 선행 매출 배수가 약 10배를 넘지 못한다.",
-    "1조 달러 규모에서는 멀티플 확장이 끝났고 이익 성장으로 따라잡아야만 주가가 복리로 오른다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
