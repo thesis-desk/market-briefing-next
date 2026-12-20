@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-20T17:34:13+09:00",
+ "updated_kst": "2026-12-20T23:17:06+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,18 +8,18 @@
    "value": -5,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 163
+   "items": 164
   },
   "market": {
-   "value": -11,
+   "value": -12,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 111
+   "items": 112
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 33,
+    "ai_tech": 32,
     "ai_tech_orgs": 10,
     "market": -50,
     "market_orgs": 1
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 7,
     "ai_tech_orgs": 7,
-    "market": 19,
+    "market": 18,
     "market_orgs": 7
    },
    {
@@ -121,7 +121,7 @@
     "week": "2026-12-14",
     "ai_tech": -13,
     "ai_tech_orgs": 34,
-    "market": -5,
+    "market": -6,
     "market_orgs": 21
    }
   ],
@@ -206,6 +206,75 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "bofa-bank-of-america-s-michael-hartnett-named-the-mag",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": null,
+   "kind": "report",
+   "title": "Bank of America의 Michael Hartnett는 '매그니피센트 7'을 경고로 이름 붙였다. 결과는 이랬다",
+   "title_orig": "Bank of America's Michael Hartnett Named the \"Magnificent Seven\" as a Warning. Here's How That Went.",
+   "url": "https://www.fool.com/investing/2026/12/20/bank-of-america-michael-hartnett-magnificent-seven-warning-how-that-went",
+   "outlet": "The Motley Fool",
+   "published_kst": "2026-12-20T14:02:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "Hartnett는 2023년 5월 매그니피센트 7을 짚으며 소수 종목 쏠림을 우려했고, 좁고 집중된 시장은 늘 취약하다고 말했다. 최근 보고서 'Off Cloud 9'에서는 기술주 매도세 속 피난처로 인기를 끈 9개 종목을 짚었다. 팀은 이 종목들의 비중을 줄이고 있으며, 기관 자금이 주식에서 채권으로 이동하면 매도에 취약할 수 있다고 우려한다.",
+   "points": [
+    "Hartnett는 2023년 5월 가장 큰 기술기업 7곳이 AI의 잠재력을 인정받아 주가가 오르기 시작하던 때 '매그니피센트 7'을 명명했으며, 이 7개 종목에 대한 과도한 쏠림을 우려했다.",
+    "Hartnett는 2023년 12월 NPR과의 인터뷰에서 \"좁고 집중된 시장은 언제나 취약하다\"고 말했다.",
+    "Hartnett의 최신 주간 리서치 보고서 'Off Cloud 9'은 기술주 매도세 속에서 피난처를 찾는 투자자들에게 인기를 끈 9개 종목을 짚었다.",
+    "Hartnett는 투자자에게 이 9개 종목을 사라고 권하지 않으며, 오히려 Hartnett와 그의 팀은 Cloud 9 종목에 대한 비중을 줄이고 있다.",
+    "Hartnett 팀은 기관투자자들이 주식시장에서 채권으로 자금을 옮기기 시작하면 Cloud 9 종목들이 매도에 특히 취약해질 수 있다고 우려한다."
+   ],
+   "evidence": [
+    {
+     "ko": "Hartnett의 최신 주간 리서치 보고서 'Off Cloud 9'은 기술주 매도세 속에서 피난처를 찾는 투자자들에게 인기를 끈 9개 종목을 짚었다.",
+     "orig": "Hartnett's latest weekly research report, titled \"Off Cloud 9,\" identifies nine stocks that have been popular with investors who are seeking some shelter from the tech stock sell-off."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "sacks-warning-for-nvidia-40-out-of-41-data-center-proj",
+   "group": "벤처캐피털",
+   "org": "Craft Ventures",
+   "person": "David Sacks",
+   "kind": "report",
+   "title": "엔비디아에 대한 경고: 트럼프의 전 AI 차르 David Sacks \"데이터센터 프로젝트 41건 중 40건이 취소됐다\"",
+   "title_orig": "Warning for Nvidia: “40 Out of 41 Data Center Projects Got Canceled,” Says Trump’s Former AI Czar David Sacks",
+   "url": "https://finance.yahoo.com/technology/ai/articles/warning-nvidia-40-41-data-105508030.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-20T11:55:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "경쟁·해자"
+   ],
+   "summary": "Sacks는 12월 18일 All-In 팟캐스트에서 미국이 컴퓨트 분야에서 중국보다 더 많이 지어야 한다고 주장했다. 이어 중간선거를 언급하며 데이터센터 프로젝트 41건 중 40건이 취소됐다고 말했다. AI 투자 사이클 자체에 대한 낙관·비관 판단은 직접 밝히지 않았다.",
+   "points": [
+    "12월 18일 All-In 팟캐스트에서 Sacks는 미국이 컴퓨트 분야에서 중국보다 더 많이 지어야(out-build) 한다고 주장했다.",
+    "Sacks는 중간선거를 언급하며 데이터센터 프로젝트 41건 중 40건이 취소됐다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "blackrock-blackrock-sees-opportunities-beyond-ai-buildout",
    "group": "자산운용",
