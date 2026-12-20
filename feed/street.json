@@ -12209,50 +12209,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "ark-ant-stock-down-20-from-listing-day-high-cathie-w",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": null,
-   "kind": "report",
-   "title": "ANT 주가 상장일 고점 대비 20% 하락: Cathie Wood \"Anthropic에 대한 확신은 전혀 흔들리지 않았다\"",
-   "title_orig": "ANT Stock Down 20% From Listing Day High: Cathie Wood Says Confidence In Anthropic ‘Has Not Been Shaken At All’",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-down-20-from-listing-day-high-cathie-wood-says-confidence-in-anthropic-has-not-been-shaken-at-all/cNbSKOqR9KD",
-   "outlet": "Stocktwits",
-   "published_kst": "2026-11-20T14:43:00+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": 1
-   },
-   "args": [
-    "경쟁·해자",
-    "수요·채택",
-    "전력·공급 제약",
-    "밸류에이션"
-   ],
-   "summary": "Cathie Wood는 Anthropic이 ARK 벤처 펀드에서 단연 최고 수익 종목이며, 상장 이후 주가 하락에도 확신은 흔들리지 않았다고 밝혔다. Anthropic이 가격 대비 지능의 파레토 프런티어를 선도하고 중국 모델은 거기에 못 미친다고 보았다. 시장은 '걱정의 벽을 오르고 있다'며 기술 섹터에 낙관적이고, SpaceX의 궤도 컴퓨팅을 AI 경쟁의 복병으로 꼽았다.",
-   "points": [
-    "Anthropic은 벤처 펀드 ARKVX에서 단연 가장 성과가 좋은 주식이며, ARK는 2023년 초부터 Anthropic을 보유해 왔다.",
-    "Anthropic을 매우 면밀히 지켜봐 왔고, Anthropic이 기업(엔터프라이즈) 시장을 사실상 장악하면서 시간이 갈수록 확신이 커졌다. OpenAI와의 경쟁 심화에도 평가는 바뀌지 않았으며, 확신은 전혀 흔들리지 않았다.",
-    "여기에 대한 확신은 전혀 흔들리지 않았다.",
-    "닷컴·통신 버블을 겪지 않은 사람들을 위해 말하면, 그 시절에 Anthropic이 상장했다면 첫날 아마 세 배로 올랐을 것이다. 당시는 그만큼 광기가 있었다. 즉 이번 Anthropic 상장은 1990년대 후반의 투기 과열에 비해 비교적 절제된 것이었다.",
-    "최근 시장 변동성에도 기술 섹터 전반에 대해 낙관을 유지하며, 시장이 '걱정의 벽을 오르고 있다'고 말했다.",
-    "Anthropic은 AI 모델의 가격과 지능 수준의 관계인 파레토 프런티어의 선두에 있고, 나머지 구간은 OpenAI가 지배한다. 중국 모델은 파레토 프런티어에 올라와 있지 않으며, 많은 사람들이 이를 이해하지 못한다고 본다.",
-    "SpaceX는 AI 경쟁의 '복병'이다. 이 게임의 핵심은 컴퓨팅 파워와 에너지이며, 이 세 회사가 어느 쪽으로든 유리한 위치에 있다고 본다.",
-    "궤도 컴퓨팅의 비용이 앞으로 2년 안에 하락해 지상 컴퓨팅 비용보다 낮아질 것으로 믿는다."
-   ],
-   "evidence": [
-    {
-     "ko": "SpaceX는 AI 경쟁의 '복병'이다. 이 게임의 핵심은 컴퓨팅 파워와 에너지이며, 이 세 회사가 어느 쪽으로든 유리한 위치에 있다고 본다.",
-     "orig": "“I think it’s a sleeper,” she said. “I think the name of the game here is computing power and energy or power. And I think these three companies have a preferred position out there, one way or the other.”"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
