@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-20T23:17:06+09:00",
+ "updated_kst": "2026-12-21T02:20:48+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 162
+   "items": 163
   },
   "market": {
    "value": -12,
@@ -274,6 +274,38 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "theory-the-2022-2026-ai-infrastructure-pillar-guide",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "2022–2026 AI 인프라 필러 가이드",
+   "title_orig": "The 2022–2026 AI Infrastructure Pillar Guide",
+   "url": "https://tomtunguz.com/guides/ai-infrastructure",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-20T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "전력·공급 제약",
+    "수요·채택"
+   ],
+   "summary": "AI 인프라가 가속 컴퓨팅과 대규모 용량 약정을 중심으로 재편되고 있다고 본다. 대형 약정은 기대 수요를 보여 주지만 실행·가동률 위험도 만든다고 하며, 발표된 투자액을 실현 매출로 취급하지 말고 용량·공급·고객 약정·단위 경제성을 추적하라고 권한다.",
+   "points": [
+    "대규모 인프라 약정은 기대 수요를 나타내지만 실행과 가동률 위험도 함께 만든다.",
+    "발표된 지출을 실현된 매출로 보지 말고 용량, 공급, 고객 약정을 추적해야 한다.",
+    "인프라의 가격 결정력은 하드웨어 출하량이 아니라 희소한 용량과 고객 의존도에 달려 있다.",
+    "발표된 용량, 실제 배치된 용량, 실현된 수요를 구분하고 가동률과 단위 경제성을 봐야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "blackrock-blackrock-sees-opportunities-beyond-ai-buildout",
