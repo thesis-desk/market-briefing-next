@@ -1,7 +1,63 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-20T17:17:43+09:00",
+ "generated_kst": "2026-12-20T17:34:13+09:00",
  "reports": [
+  {
+   "slug": "semianalysis-chinas-west-texas-inside-inner-mongolias",
+   "type": "article",
+   "title": "SemiAnalysis : 네이멍구 데이터센터 투자협약은 34GW에 달하지만 2027년 증설 속도는 변전소에 달렸다",
+   "companies": [
+    {
+     "name": "ByteDance",
+     "ticker": null
+    },
+    {
+     "name": "China Telecom",
+     "ticker": null
+    },
+    {
+     "name": "China Mobile",
+     "ticker": null
+    },
+    {
+     "name": "Huawei",
+     "ticker": null
+    },
+    {
+     "name": "Alibaba",
+     "ticker": null
+    },
+    {
+     "name": "GDS",
+     "ticker": null
+    },
+    {
+     "name": "Centrin Data",
+     "ticker": null
+    },
+    {
+     "name": "VNET",
+     "ticker": null
+    },
+    {
+     "name": "ZDATA",
+     "ticker": null
+    },
+    {
+     "name": "Envision",
+     "ticker": null
+    },
+    {
+     "name": "Inner Mongolia Energy Group",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-20T17:30:41+09:00",
+   "revised_kst": "2026-12-20T17:30:41+09:00",
+   "revision": 1,
+   "summary": "우란차부에서는 2026년 고객 입주가 준공 속도를 따라잡았고 가동 설비의 부하율도 약 80%까지 올랐다. 2027년 허린거얼의 증설 효과는 전력을 먼저 배정받는 China Telecom·China Mobile에 집중될 가능성이 크며, GDS 등 신규 코로케이션 사업자의 현지 임대 매출은 2028년 이후부터 추정에 반영하는 편이 타당하다.",
+   "path": "reports/semianalysis-chinas-west-texas-inside-inner-mongolias.json"
+  },
   {
    "slug": "ubs-house-view-daily-relief-rally",
    "type": "article",
@@ -15190,7 +15246,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-20T02:21:15+09:00",
+  "updated_kst": "2026-12-20T17:34:13+09:00",
   "path": "street.json"
  },
  "calendar": {

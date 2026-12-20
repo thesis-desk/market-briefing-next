@@ -1,8 +1,82 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-20T02:21:15+09:00",
+ "updated_kst": "2026-12-20T17:34:13+09:00",
  "items": [
+  {
+   "id": "blackrock-blackrock-sees-opportunities-beyond-ai-buildout",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": null,
+   "kind": "report",
+   "title": "BlackRock, 전기화가 힘을 얻으면서 AI 설비 구축 너머에서 기회를 본다",
+   "title_orig": "BlackRock sees opportunities beyond AI buildout as electrification gains momentum",
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/blackrock-sees-opportunities-beyond-ai-buildout-as-electrification-gains-momentum/articleshow/136891529.cms",
+   "outlet": "The Economic Times",
+   "published_kst": "2026-12-20T08:25:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "자금 조달·신용"
+   ],
+   "summary": "BlackRock은 AI 도입이 확산되고 전기화가 힘을 얻으면서 투자 기회가 AI 구축 업체 너머로 넓어진다고 본다. 반면 AI 수요의 최종 규모와 계획된 인프라 투자의 정당화 여부는 불확실하고 시장이 공급 중심 구축을 상당 부분 반영했다고 지적한다. 더 매력적인 밸류에이션과 폭넓은 AI 수혜 가능성을 근거로 미국 주식 비중을 다시 확대(오버웨이트)했다.",
+   "points": [
+    "AI 도입이 힘을 얻으면서 투자 기회가 AI 구축 업체 너머로 넓어지고 있다고 본다.",
+    "시장은 이미 공급 주도의 설비 구축을 상당 부분 가격에 반영했고, 그 결과 주식은 경쟁하는 다른 시장 서사에 취약한 상태라고 BlackRock은 지적했다.",
+    "가장 큰 불확실성 중 하나는 AI에 대한 궁극적 수요의 규모와, 그것이 컴퓨팅 수요로 어떻게 이어지는가이다.",
+    "투자 계획은 방향을 판단하는 데 거의 도움이 되지 않으며, 토큰 소비량은 경제적 가치를 재는 척도로 부실하다고 BlackRock은 지적했다.",
+    "결과의 범위가 넓어서, 현재 계획된 인프라 구축 가운데 얼마나 최종적으로 정당화될지 판단하기 어렵다.",
+    "미국에서 데이터센터가 전력망 증설 비용을 부담하고 선제적 약정을 해야 한다는 새 요건은 취약한 프로젝트에는 자금 조달 부담을 더하고 자본력이 탄탄한 프로젝트에는 유리하게 작용한다.",
+    "자체 분석상 AI 도입으로 의미 있는 이익을 보고하는 S&P 500 기업은 소수에 불과하며, 이는 아직 이 여정의 초기 단계임을 시사한다.",
+    "이런 더 넓은 잠재력이 더 매력적인 밸류에이션과 결합해, 시장 불안이 있었던 한 주 뒤에 미국 주식 비중을 다시 오버웨이트로 두는 근거가 된다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "apollo-ai-boom-faces-new-threats-as-apollo-s-torsten-sl",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "AI 붐, 새로운 위협에 직면… Apollo의 Torsten Slok '월가는 2027년에 대해 지나치게 낙관적'",
+   "title_orig": "AI Boom Faces New Threats As Apollo’s Torsten Slok Warns Wall Street Is Too Optimistic About 2027",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ai-boom-faces-threats-apollo-070326907.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-20T08:03:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시",
+    "정책·지정학"
+   ],
+   "summary": "Slok은 2026년 미국 GDP 성장에 약 1%포인트를 기여한 데이터센터 건설이 소폭만 둔화돼도 경제 전망에 큰 영향을 줄 수 있다고 경고했다. 스프레드 확대, 정치적 불확실성, 젠슨 황 관련 이슈 등을 들어 하이퍼스케일러 투자에 대한 월가 컨센서스가 지나치게 낙관적일 수 있다고 봤다. 또한 연준이 과거 지표에만 치중하는 실수를 하고 있으며 추가 인상은 바람직하지 않다고 주장했다.",
+   "points": [
+    "데이터센터 건설은 2026년 미국 GDP에 약 1%포인트를 기여해 경제 성장의 중요한 동력이 되었으며, 투자가 소폭만 둔화되더라도 경제 전망과 연준의 정책 결정에 상당한 영향을 줄 수 있다.",
+    "시장에서 오가는 대화는 스프레드가 확대되고 있다는 것이며, 이는 금융시장의 우려가 커지고 정치 환경도 점점 불확실해지고 있음을 보여준다.",
+    "컨센서스가 다소 지나치게 낙관적이라는 점이 걱정되기 시작했으며, 투자자들은 자본지출과 데이터센터 건설 속도가 더 완만해질 가능성을 반영해야 한다.",
+    "이제 더 진지하게 받아들여야 할 역풍이 존재하며, 위험은 GDP 전망이 AI 투자의 더 완만한 성장 기여를 반영해야 할 수 있다는 점이다.",
+    "연준은 과거 지표만 지나치게 바라보며 실수를 하고 있다고 본다.",
+    "리스크 관리 관점에서 연준이 금리를 더 인상해서는 안 된다고 생각한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "boldstart-what-s-in-ai-infra-vc-529",
    "group": "벤처캐피털",
