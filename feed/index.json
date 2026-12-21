@@ -1,7 +1,673 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-21T10:12:17+09:00",
+ "generated_kst": "2026-12-21T10:56:31+09:00",
  "reports": [
+  {
+   "slug": "a16z-martin-casado-go-find-the-frontier-dialectic",
+   "type": "interview",
+   "title": "Martin Casado 인터뷰 : AI에 자본이 몰려도 프런티어 모델이 수익을 독점하지는 않는다",
+   "companies": [
+    {
+     "name": "a16z",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "Thinking Machines",
+     "ticker": null
+    },
+    {
+     "name": "Cursor",
+     "ticker": null
+    },
+    {
+     "name": "Cognition",
+     "ticker": null
+    },
+    {
+     "name": "World Labs",
+     "ticker": null
+    },
+    {
+     "name": "VMware",
+     "ticker": null
+    },
+    {
+     "name": "Databricks",
+     "ticker": null
+    },
+    {
+     "name": "Tabular",
+     "ticker": null
+    },
+    {
+     "name": "Convex",
+     "ticker": null
+    }
+   ],
+   "event": "Dialectic",
+   "published_kst": "2026-12-21T10:56:31+09:00",
+   "revised_kst": "2026-12-21T10:56:31+09:00",
+   "revision": 1,
+   "summary": "AI는 소수의 엔지니어가 거액의 자본을 기술 진보에 투입할 수 있게 바꿨지만, 추가 투자로 얻는 성능과 투자금 회수는 여전히 별개의 문제다. 프런티어 모델에 지출이 집중된 지금도 고객의 업무를 끝까지 처리하는 제품과 아직 수집하지 못한 데이터를 확보하는 기업에 독립적인 사업 기회가 남아 있다.",
+   "path": "reports/a16z-martin-casado-go-find-the-frontier-dialectic.json"
+  },
+  {
+   "slug": "20vc-tripling-revenue-is-no-longer-enough-tranched-rounds",
+   "type": "interview",
+   "title": "Peter Specht 인터뷰 : 초기 ARR 3배로는 부족하고 후속 투자에는 5~10배의 상승 여력을 본다",
+   "companies": [
+    {
+     "name": "Creandum",
+     "ticker": null
+    },
+    {
+     "name": "OLIX",
+     "ticker": null
+    },
+    {
+     "name": "Trade Republic",
+     "ticker": null
+    },
+    {
+     "name": "Lovable",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:53:41+09:00",
+   "revised_kst": "2026-12-21T10:53:41+09:00",
+   "revision": 1,
+   "summary": "Creandum은 초기 기업에 요구하는 성장 속도를 높이면서도 장기 기업가치가 충분히 클 때는 진입 가격과 지분율에 예외를 둔다. AI 기업의 투자 가치를 가르는 변수는 조달한 돈으로 확보한 고객이 마케팅 경쟁이 잦아든 뒤에도 남는지, 그때의 기업가치가 다음 투자자의 수익률까지 뒷받침하는지다.",
+   "path": "reports/20vc-tripling-revenue-is-no-longer-enough-tranched-rounds.json"
+  },
+  {
+   "slug": "20vc-why-pre-seed-funds-don-t-make-sense-and-are-bs-missing",
+   "type": "interview",
+   "title": "Ed Lando 인터뷰 : 프리시드에 연 100건 가까이 투자하면서도 전용 펀드는 만들지 않는다",
+   "companies": [
+    {
+     "name": "Pareto",
+     "ticker": null
+    },
+    {
+     "name": "Etched",
+     "ticker": null
+    },
+    {
+     "name": "Hugging Face",
+     "ticker": null
+    },
+    {
+     "name": "Ramp",
+     "ticker": null
+    },
+    {
+     "name": "Catalina Crunch",
+     "ticker": null
+    },
+    {
+     "name": "Juicebox",
+     "ticker": null
+    },
+    {
+     "name": "Invisible",
+     "ticker": null
+    },
+    {
+     "name": "Allo",
+     "ticker": null
+    },
+    {
+     "name": "Originator",
+     "ticker": null
+    },
+    {
+     "name": "Mangrove",
+     "ticker": null
+    },
+    {
+     "name": "Bioware",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:46:04+09:00",
+   "revised_kst": "2026-12-21T10:46:04+09:00",
+   "revision": 1,
+   "summary": "Pareto의 전략은 첫 투자로 창업자를 가까이에서 관찰할 기회를 넓히고, 확신이 커진 소수에게 다음 라운드가 오기 전에 자금을 더 넣는 것이다. 운용의 자유를 얻는 대신 투자 재원을 마련하려고 가장 크게 오른 기업의 지분 일부를 일찍 팔아 이후 상승분을 놓칠 수 있다는 점이 이 방식의 가장 큰 약점이다.",
+   "path": "reports/20vc-why-pre-seed-funds-don-t-make-sense-and-are-bs-missing.json"
+  },
+  {
+   "slug": "a16z-reid-hoffman-on-how-ai-will-reach-the-rest-of-the",
+   "type": "interview",
+   "title": "Reid Hoffman 인터뷰 : 코딩 에이전트는 급성장했지만 기업의 업무 전환은 더디다",
+   "companies": [
+    {
+     "name": "Manas AI",
+     "ticker": null
+    },
+    {
+     "name": "LinkedIn",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Yelp",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:42:56+09:00",
+   "revised_kst": "2026-12-21T10:42:56+09:00",
+   "revision": 1,
+   "summary": "Reid Hoffman은 향후 6~12개월에도 코딩이 AI 발전의 중심에 있고, 다른 산업에는 견적·분석처럼 처리 시간을 줄여 경쟁력을 높일 수 있는 업무부터 AI가 퍼질 것으로 본다. 투자자에게 중요한 변화는 에이전트가 기업의 소프트웨어 구매와 소비자의 서비스 선택에 관여하면서 기존 플랫폼의 전환 비용까지 바꿀 수 있다는 점이다.",
+   "path": "reports/a16z-reid-hoffman-on-how-ai-will-reach-the-rest-of-the.json"
+  },
+  {
+   "slug": "big-technology-we-built-our-own-ai-model-and-it-let-us-see",
+   "type": "interview",
+   "title": "Navan CTO Ilan Twig 인터뷰 : Ava는 고객이 상담원을 찾기 전에 답변을 고친다",
+   "companies": [
+    {
+     "name": "Navan",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:42:48+09:00",
+   "revised_kst": "2026-12-21T10:42:48+09:00",
+   "revision": 1,
+   "summary": "Navan CTO Ilan Twig는 직전 실적 발표에서 자체 모델의 LLM 호출 처리 비중이 50%를 넘었다고 밝힌 것으로 기억하며, 이후 그 비중이 더 높아졌다고 말했다. 자체 모델의 경쟁력은 출장 상담에 특화한 학습과 답변 전 개입에서 드러나며, 이익 추정치를 높이려면 재문의까지 포함한 건당 해결 비용이 하락하는지 확인해야 한다.",
+   "path": "reports/big-technology-we-built-our-own-ai-model-and-it-let-us-see.json"
+  },
+  {
+   "slug": "a16z-why-venture-capital-may-still-be-too-small",
+   "type": "interview",
+   "title": "Brian Borton·David George 인터뷰 : 벤처펀드가 커질수록 승자의 지분을 확보하는 능력이 중요해진다",
+   "companies": [
+    {
+     "name": "StepStone Group",
+     "ticker": null
+    },
+    {
+     "name": "a16z",
+     "ticker": null
+    }
+   ],
+   "event": "a16z 팟캐스트 Why Venture Capital May Still Be Too Small 공개",
+   "event_date": "2026-12-18",
+   "published_kst": "2026-12-21T10:42:45+09:00",
+   "revised_kst": "2026-12-21T10:42:45+09:00",
+   "revision": 1,
+   "summary": "비상장 상태에서 매출 수십억 달러까지 성장하는 기업이 늘면서 벤처펀드가 대규모 자금을 투입할 여지도 커졌다. 다만 소수 기업에 수익이 몰리는 시장에서 펀드 규모를 키우려면 그 기업에 유리한 조건으로 충분한 금액을 투자할 능력도 함께 커져야 한다.",
+   "path": "reports/a16z-why-venture-capital-may-still-be-too-small.json"
+  },
+  {
+   "slug": "all-in-lutnick-testifies-market-rallies-rsi-potential",
+   "type": "interview",
+   "title": "All-In Podcast 대담 : 엔비디아의 초과이익을 가늠하려면 AI 작업 시간보다 칩별 비용을 봐야 한다",
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Berkshire",
+     "ticker": null
+    }
+   ],
+   "event": "All-In Podcast 301회",
+   "published_kst": "2026-12-21T10:41:29+09:00",
+   "revised_kst": "2026-12-21T10:41:29+09:00",
+   "revision": 1,
+   "summary": "엔비디아가 상원 청문회 당일 12% 가까이 반등했지만, 장기 수익성을 좌우할 변수는 경쟁 칩으로 같은 작업을 수행하는 비용이다. Anthropic의 업무 재현 시간이 3.8시간으로 줄었다는 사례는 소프트웨어 생산성 개선을 보여주지만, 하드웨어의 가격 결정력이 약해졌다는 근거로는 부족하다.",
+   "path": "reports/all-in-lutnick-testifies-market-rallies-rsi-potential.json"
+  },
+  {
+   "slug": "a16z-where-11-a16z-investors-see-the-biggest-opportunities",
+   "type": "interview",
+   "title": "a16z 투자자 11인 인터뷰 : 2027년 AI의 경쟁력은 설계한 결과를 현장에서 검증하는 능력이 가른다",
+   "companies": [
+    {
+     "name": "a16z",
+     "ticker": null
+    },
+    {
+     "name": "Diode",
+     "ticker": null
+    },
+    {
+     "name": "Etched",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "Box",
+     "ticker": null
+    }
+   ],
+   "event": "a16z Big Ideas",
+   "published_kst": "2026-12-21T10:39:15+09:00",
+   "revised_kst": "2026-12-21T10:39:15+09:00",
+   "revision": 1,
+   "summary": "AI가 설계와 실험에 드는 비용을 낮출수록 실제로 만들어 보고 실패 원인을 다음 설계에 반영할 수 있는 기업의 가치가 커진다. 제조에서는 Diode와 Etched가 이미 그 과정을 직접 운영하고 있고, 기업용 소프트웨어와 의료에서는 고객별 성과와 환자의 치료 결과를 학습에 연결하는 능력이 다음 경쟁력으로 떠오른다.",
+   "path": "reports/a16z-where-11-a16z-investors-see-the-biggest-opportunities.json"
+  },
+  {
+   "slug": "semafor-london-s-stock-exchange-is-shrinking-its-data",
+   "type": "interview",
+   "title": "David Schwimmer 인터뷰 : LSEG는 AI에 화면을 내줘도 고객과 직접 계약한다",
+   "companies": [
+    {
+     "name": "London Stock Exchange Group",
+     "ticker": null
+    }
+   ],
+   "event": "Semafor Compound Interest",
+   "published_kst": "2026-12-21T10:38:44+09:00",
+   "revised_kst": "2026-12-21T10:38:44+09:00",
+   "revision": 1,
+   "summary": "지난 1년~1년 반 사이 LSEG의 사업을 위협할 것으로 여겨졌던 AI 모델 업체들이 금융 데이터의 새 유통 경로가 됐다. 고객과 직접 계약하는 구조는 데이터 매출을 지키는 데 유리하지만, 에이전트의 데이터 사용량이 사람의 약 10배라는 관측을 매출 성장률로 옮기려면 계약당 매출이 늘어나는지부터 봐야 한다.",
+   "path": "reports/semafor-london-s-stock-exchange-is-shrinking-its-data.json"
+  },
+  {
+   "slug": "latent-space-silicon-valley-is-reward-hacking-jessy-huang",
+   "type": "interview",
+   "title": "Jessy Huang 인터뷰 : AI 스타트업의 ARR은 재주문에서, 수익성은 추가 사용의 원가에서 갈린다",
+   "companies": [
+    {
+     "name": "Character AI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:38:34+09:00",
+   "revised_kst": "2026-12-21T10:38:34+09:00",
+   "revision": 1,
+   "summary": "창업자가 제시한 ARR과 후속 투자자가 매긴 기업가치에는 같은 성장 기대가 두 번 들어갈 수 있다. AI 스타트업의 장기 가치를 가늠하려면 고객이 다시 주문하는지, 사용량이 늘 때 회사에 남는 돈도 늘어나는지 따로 검증해야 한다.",
+   "path": "reports/latent-space-silicon-valley-is-reward-hacking-jessy-huang.json"
+  },
+  {
+   "slug": "decoder-signal-meredith-whittaker-privacy-ai-cybersecurity",
+   "type": "interview",
+   "title": "Meredith Whittaker 인터뷰 — OS에 들어간 AI가 1~2년 안에 Signal의 프라이버시 보장을 흔들 수 있다",
+   "companies": [
+    {
+     "name": "Signal Foundation",
+     "ticker": null
+    },
+    {
+     "name": "Signal LLC",
+     "ticker": null
+    },
+    {
+     "name": "Apple",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:36:10+09:00",
+   "revised_kst": "2026-12-21T10:36:10+09:00",
+   "revision": 1,
+   "summary": "Meredith Whittaker는 지금처럼 OS에 AI 에이전트를 통합하면 1~2년 안에 Signal이 약속한 수준으로 대화를 보호하기 어려워진다고 경고했다. Apple과 Google이 앱 개발자에게 AI의 접근을 거부할 권한을 어디까지 주느냐에 따라 에이전트가 처리할 수 있는 업무와 독립 앱이 고객과 직접 만날 기회가 함께 달라진다.",
+   "path": "reports/decoder-signal-meredith-whittaker-privacy-ai-cybersecurity.json"
+  },
+  {
+   "slug": "a16z-alan-waxman-on-power-chips-and-the-capital-behind-the",
+   "type": "interview",
+   "title": "Alan Waxman 인터뷰 : 전력 공급이 늦어지면 은행 자금과 AI 칩이 함께 묶인다",
+   "companies": [
+    {
+     "name": "Sixth Street",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:34:58+09:00",
+   "revised_kst": "2026-12-21T10:34:58+09:00",
+   "revision": 1,
+   "summary": "데이터센터 준공 후 건설대출을 회수해 다음 사업에 자금을 공급하던 구조가 흔들리면서 전력 공급 지연이 다음 착공과 이미 인도된 칩의 가동을 동시에 늦출 수 있다. 2027~2029년에는 전력을 확보한 대형 데이터센터 사업자와 신규 대출에 의존하는 중견 개발사 사이에 성장률 격차가 벌어질 가능성이 크다.",
+   "path": "reports/a16z-alan-waxman-on-power-chips-and-the-capital-behind-the.json"
+  },
+  {
+   "slug": "nvidia-building-more-efficient-ai-factories-from-design-to",
+   "type": "interview",
+   "title": "Marc Boroditsky·Stéphane Sireau 인터뷰 : AI 팩토리의 첫해 실적은 가동 시점과 고객 확보에 달렸다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Nebius",
+     "ticker": null
+    },
+    {
+     "name": "Dassault Systèmes",
+     "ticker": null
+    }
+   ],
+   "event": "GTC Berlin",
+   "published_kst": "2026-12-21T10:34:27+09:00",
+   "revised_kst": "2026-12-21T10:34:27+09:00",
+   "revision": 1,
+   "summary": "Dassault Systèmes는 설계 결정을 앞당길 기술을, Nebius는 가동한 설비를 채울 고객의 조건을 제시했다. Vera Rubin 대목에서 나온 첫 12개월 누적 토큰 생산량 최대 30% 증가 추정치는 가동 시점과 가동 후 처리 성능의 기여분을 구분해야 장기 실적 추정에 쓸 수 있다.",
+   "path": "reports/nvidia-building-more-efficient-ai-factories-from-design-to.json"
+  },
+  {
+   "slug": "stratechery-ai-computers-stratechery-by-ben-thompson",
+   "type": "interview",
+   "title": "Ben Thompson 단독 해설 : Apple이 더 많은 기기를 팔려면 Siri가 앱 없이 일해야 한다",
+   "companies": [
+    {
+     "name": "Apple",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:33:36+09:00",
+   "revised_kst": "2026-12-21T10:33:36+09:00",
+   "revision": 1,
+   "summary": "iPhone이 최고의 AI 단말로 남아도 사용자가 앱을 따로 구매할 이유는 줄어들 수 있다. Apple의 장기 투자 판단을 가르는 변수는 Siri가 여러 기기에서 하나의 작업을 이어 가게 만들고, 그 덕분에 늘어난 기기 판매로 앱 매출 감소분을 메울 수 있느냐다.",
+   "path": "reports/stratechery-ai-computers-stratechery-by-ben-thompson.json"
+  },
+  {
+   "slug": "20vc-factory-cro-how-to-close-10m-deals-in-months-why-ai",
+   "type": "interview",
+   "title": "Factory CRO Marcello Gallo 인터뷰 : 1,000만 달러 이상 첫 계약도 5~6개월 만에 맺는다",
+   "companies": [
+    {
+     "name": "Factory",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:33:31+09:00",
+   "revised_kst": "2026-12-21T10:33:31+09:00",
+   "revision": 1,
+   "summary": "Factory는 대기업 영업 담당자 한 명이 맡는 고객사를 25곳에서 1~5곳으로 줄여 대형 계약과 고객사 내부 확장에 집중했다. 내년에는 영업 성과급 일부를 제품 배포와 토큰 사용에 연동할 계획이며, 실제 사용이 빨라져 추가 약정까지 걸리는 기간이 단축되는지가 다음 과제다.",
+   "path": "reports/20vc-factory-cro-how-to-close-10m-deals-in-months-why-ai.json"
+  },
+  {
+   "slug": "no-priors-what-s-next-in-ai-for-2027-rsi-biology-robotics",
+   "type": "interview",
+   "title": "Sarah Guo·Elad Gil 인터뷰 : 2027년 AI의 생산성 격차와 검증의 병목",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Chai",
+     "ticker": null
+    },
+    {
+     "name": "ISO",
+     "ticker": null
+    },
+    {
+     "name": "Onyx",
+     "ticker": null
+    }
+   ],
+   "event": "No Priors 2026년 연말 대담 공개",
+   "event_date": "2026-12-17",
+   "published_kst": "2026-12-21T10:33:31+09:00",
+   "revised_kst": "2026-12-21T10:33:31+09:00",
+   "revision": 1,
+   "summary": "AI가 연구와 설계를 앞당길수록 산업별 실적을 가르는 변수는 후보물질의 임상 검증, 하드웨어 양산, 소프트웨어 패치에 걸리는 시간으로 옮겨간다. 2027년에는 AI를 업무 전반에 적용한 소수 기업의 생산성 개선과 기업 보안 절차의 재편이 먼저 나타날 가능성이 크다.",
+   "path": "reports/no-priors-what-s-next-in-ai-for-2027-rsi-biology-robotics.json"
+  },
+  {
+   "slug": "no-priors-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott",
+   "type": "interview",
+   "title": "Cognition CEO Scott Wu 인터뷰 : 연환산 매출 13억 달러를 넘긴 Cognition이 보안으로 사업을 넓힌다",
+   "companies": [
+    {
+     "name": "Cognition",
+     "ticker": null
+    }
+   ],
+   "event": "No Priors 인터뷰 공개",
+   "event_date": "2026-12-10",
+   "published_kst": "2026-12-21T10:31:56+09:00",
+   "revised_kst": "2026-12-21T10:31:56+09:00",
+   "revision": 1,
+   "summary": "Cognition이 첫 매출을 올린 지 2년 안에 넘긴 규모는 연환산 매출 10억 달러이고, 그로부터 약 두 달 뒤에는 13억 달러를 조금 웃돌았다. Devin의 쓰임새가 일회성 마이그레이션에서 일상적인 개발로 넓어진 만큼, 앞으로는 고객이 반복해서 맡기는 작업의 규모와 작업을 검증하는 데 드는 비용이 성장의 질을 가른다.",
+   "path": "reports/no-priors-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott.json"
+  },
+  {
+   "slug": "a16z-ai-is-fast-to-try-and-slow-to-adopt-here-s-why",
+   "type": "interview",
+   "title": "Benedict Evans·Steven Sinofsky 인터뷰 : AI는 빠르게 퍼져도 일하는 방식은 천천히 바뀐다",
+   "companies": [
+    {
+     "name": "Salesforce",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Spotify",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:31:38+09:00",
+   "revised_kst": "2026-12-21T10:31:38+09:00",
+   "revision": 1,
+   "summary": "에이전트 코딩이 AI 매출 성장을 이끄는 동안 대형 플랫폼 기업의 CAPEX는 자체 현금흐름을 넘어섰다. 다음 투자 판단을 가를 변수는 기업이 AI에 반복적으로 돈을 쓰게 만드는 업무를 누가 설계하고, 그 과정에서 발생하는 이익을 누가 가져가느냐다.",
+   "path": "reports/a16z-ai-is-fast-to-try-and-slow-to-adopt-here-s-why.json"
+  },
+  {
+   "slug": "big-technology-the-real-path-to-ai-roi-with-raul-fernandez",
+   "type": "interview",
+   "title": "Raul Fernandez 인터뷰 : DXC의 AI 수익성은 고객과 비용 절감분을 어떻게 나누느냐에 달렸다",
+   "companies": [
+    {
+     "name": "DXC Technology",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:29:56+09:00",
+   "revised_kst": "2026-12-21T10:29:56+09:00",
+   "revision": 1,
+   "summary": "AI를 활용한 코드 현대화가 고객의 정규 운영 예산에 들어오기 시작했다는 점은 DXC Technology의 수주에 긍정적이다. 다만 같은 업무에서 마진율이 오르려면 고객에게 제시하는 가격보다 건당 총원가가 더 큰 비율로 떨어져야 한다.",
+   "path": "reports/big-technology-the-real-path-to-ai-roi-with-raul-fernandez.json"
+  },
+  {
+   "slug": "big-technology-how-ai-changes-work-and-customer-experience",
+   "type": "interview",
+   "title": "Talkdesk CEO Tiago Paiva 인터뷰 : CXA ARR은 1억 달러를 넘었고 다음 성장은 완전 자동화에 달렸다",
+   "companies": [
+    {
+     "name": "Talkdesk",
+     "ticker": null
+    }
+   ],
+   "event": "Big Technology Podcast — Tiago Paiva 인터뷰",
+   "published_kst": "2026-12-21T10:29:38+09:00",
+   "revised_kst": "2026-12-21T10:29:38+09:00",
+   "revision": 1,
+   "summary": "Talkdesk 고객사에서 먼저 나타난 변화는 상담원 대량 감축보다 AI가 추가 채용 수요를 흡수하는 현상이다. CXA ARR의 대부분이 1~5년의 약정 계약으로 뒷받침된다는 점은 긍정적이지만, 앞으로의 성장 폭은 고객사별로 더 높은 요금을 받는 완전 자동화를 얼마나 빨리 확대하느냐에 달렸다.",
+   "path": "reports/big-technology-how-ai-changes-work-and-customer-experience.json"
+  },
+  {
+   "slug": "sixsigma-08",
+   "type": "article",
+   "title": "식스시그마 : 시타델은 강제매각 위험을 줄여 AI주 폭락 때 매수자가 됐다",
+   "companies": [
+    {
+     "name": "Citadel",
+     "ticker": null
+    },
+    {
+     "name": "Situational Awareness",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:29:34+09:00",
+   "revised_kst": "2026-12-21T10:29:34+09:00",
+   "revision": 1,
+   "summary": "시타델이 2008년 위기 이후 바꾼 자산 구성은 2026년 7월 경쟁사가 급히 처분한 주식을 할인 매입할 수 있었던 이유를 설명한다. 인수한 위험의 80% 넘게 8월 중순까지 줄였다는 점에서 이번 거래는 메모리주의 장기 가치보다 강제매각이 끝날 때 나타나는 가격 반등에 건 거래로 읽힌다.",
+   "path": "reports/sixsigma-08.json"
+  },
+  {
+   "slug": "nvidia-powering-si-factories-unlocking-grid-capacity",
+   "type": "interview",
+   "title": "NVIDIA Vladimir Troy·Warren Barkley 인터뷰 : 전력 감축 능력을 입증해 유휴 GPU 1,000대를 비피크 시간에 가동할 수 있게 됐다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "event": "GTC Washington, D.C.",
+   "published_kst": "2026-12-21T10:29:06+09:00",
+   "revised_kst": "2026-12-21T10:29:06+09:00",
+   "revision": 1,
+   "summary": "NVIDIA DSX의 단기 가치는 전력 부족으로 멈춰 있던 GPU를 가동하고 같은 전력에서 더 많은 토큰을 생산하는 데 있다. 미국 전력망의 잠재 여력 100GW(기준 불명)가 신규 GPU 수요로 이어질 규모를 가늠하려면 전력사의 추가 배정 조건과 팩토리의 연간 생산량을 함께 봐야 한다.",
+   "path": "reports/nvidia-powering-si-factories-unlocking-grid-capacity.json"
+  },
+  {
+   "slug": "latent-space-the-state-of-agent-engineering-harrison-chase",
+   "type": "interview",
+   "title": "Harrison Chase·Julia Schottenstein 인터뷰 : LangChain이 에이전트의 실행 기록에서 다음 제품 기능을 찾는다",
+   "companies": [
+    {
+     "name": "LangChain",
+     "ticker": null
+    }
+   ],
+   "event": "Latent Space 인터뷰",
+   "published_kst": "2026-12-21T10:27:15+09:00",
+   "revised_kst": "2026-12-21T10:27:15+09:00",
+   "revision": 1,
+   "summary": "Fortune 2000의 약 3분의 1을 상용 고객으로 확보한 LangChain이 에이전트의 실행 과정을 관측하는 데서 오류 수정과 미충족 수요 발굴까지 사업을 넓히고 있다. 30억 달러의 기업가치를 뒷받침할 다음 지표는 기존 고객이 에이전트 개선과 거버넌스에 추가로 지불하는 금액이다.",
+   "path": "reports/latent-space-the-state-of-agent-engineering-harrison-chase.json"
+  },
+  {
+   "slug": "yc-ai-startups-need-to-find-product-market-fit-every-quarter",
+   "type": "interview",
+   "title": "Andy Fang 인터뷰 : AI 스타트업은 분기마다 PMF를 다시 찾아야 한다",
+   "companies": [
+    {
+     "name": "DoorDash",
+     "ticker": null
+    }
+   ],
+   "event": "Startup School Taipei",
+   "published_kst": "2026-12-21T10:27:05+09:00",
+   "revised_kst": "2026-12-21T10:27:05+09:00",
+   "revision": 1,
+   "summary": "소프트웨어를 만드는 비용이 경쟁사에도 낮아지면서 고객이 계속 자사 제품을 선택할 이유를 검증하는 주기가 짧아졌다. DoorDash에서는 자체 주문 에이전트가 식당 선택의 폭을 실제 주문으로 연결할 가능성이 보이지만, 개발 생산성 개선을 전사 이익률에 반영하기에는 성과가 소수에게 집중돼 있다.",
+   "path": "reports/yc-ai-startups-need-to-find-product-market-fit-every-quarter.json"
+  },
+  {
+   "slug": "decoder-stack-overflow-ceo-prashanth-chandrasekar-ai-coding",
+   "type": "interview",
+   "title": "Stack Overflow CEO Prashanth Chandrasekar 인터뷰 : 에이전트 사업의 수익은 주로 기업용 Stack Internal에서 나온다",
+   "companies": [
+    {
+     "name": "Stack Overflow",
+     "ticker": null
+    }
+   ],
+   "event": "Decoder 인터뷰",
+   "published_kst": "2026-12-21T10:26:34+09:00",
+   "revised_kst": "2026-12-21T10:26:34+09:00",
+   "revision": 1,
+   "summary": "Stack Overflow는 에이전트끼리 문제 풀이를 공유하는 서비스를 내놓고, 기업이 검증된 사내 지식을 여러 모델에서 재사용할 수 있게 하는 사업에 자원을 집중했다. 이 전환의 성패는 공개 서비스에 모인 에이전트 수보다 기업 고객이 모델을 바꿔도 Stack Internal 계약을 유지하고 확대하는지에 달려 있다.",
+   "path": "reports/decoder-stack-overflow-ceo-prashanth-chandrasekar-ai-coding.json"
+  },
+  {
+   "slug": "latent-space-would-you-send-an-ai-agent-to-a-meeting-in-your",
+   "type": "interview",
+   "title": "Mike Cannon-Brookes 인터뷰 — Atlassian은 AI의 탐색 비용을 줄이고 사람의 검토를 남긴다",
+   "companies": [
+    {
+     "name": "Atlassian",
+     "ticker": "TEAM"
+    }
+   ],
+   "event": "Latent Space 인터뷰",
+   "published_kst": "2026-12-21T10:26:10+09:00",
+   "revised_kst": "2026-12-21T10:26:10+09:00",
+   "revision": 1,
+   "summary": "Atlassian은 8년간 축적한 업무 연결 정보에 에이전트의 실행 이력까지 더해 다음 작업에 필요한 자료를 미리 추린다. CEO가 소개한 동일 과제 비교 사례에서 토큰을 20~30%, 일부에서는 40% 넘게 절감한 결과는 고객 유지에 긍정적이지만, Atlassian의 이익 증가폭은 이 기능의 과금 방식과 사전 처리 비용에 달려 있다.",
+   "path": "reports/latent-space-would-you-send-an-ai-agent-to-a-meeting-in-your.json"
+  },
+  {
+   "slug": "sources-patrick-and-john-collison-on-openrouter-and-the",
+   "type": "interview",
+   "title": "Patrick Collison·John Collison 인터뷰 — Stripe가 OpenRouter로 기업의 AI 예산 관리를 노린다",
+   "companies": [
+    {
+     "name": "Stripe",
+     "ticker": null
+    },
+    {
+     "name": "OpenRouter",
+     "ticker": null
+    }
+   ],
+   "event": "Sources의 Patrick Collison·John Collison 공동 인터뷰",
+   "published_kst": "2026-12-21T10:25:59+09:00",
+   "revised_kst": "2026-12-21T10:25:59+09:00",
+   "revision": 1,
+   "summary": "Stripe의 단기 성장에 가장 설득력 있는 근거는 신규 기업 설립 속도가 전년 대비 약 80% 높아진 가운데 신생 기업의 평균 매출까지 늘었다는 점이다. OpenRouter 인수의 성패는 2027년부터 기업이 AI 지출의 효율을 따지기 시작할 때 여러 모델에 걸친 예산 배분과 위험 관리를 얼마나 큰 사업으로 만들 수 있느냐에 달렸다.",
+   "path": "reports/sources-patrick-and-john-collison-on-openrouter-and-the.json"
+  },
+  {
+   "slug": "latent-space-how-harbor-became-the-standard-for-ai-agent",
+   "type": "interview",
+   "title": "Alex Shaw 인터뷰 : 주당 600조 토큰을 넘긴 Harbor, Manifest는 기업별 에이전트 평가를 제품화한다",
+   "companies": [
+    {
+     "name": "Manifest",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T10:24:29+09:00",
+   "revised_kst": "2026-12-21T10:24:29+09:00",
+   "revision": 1,
+   "summary": "오픈소스 Harbor의 주간 토큰 처리량 추정치는 녹음 당시 500조에서 출시 시점 600조를 넘어섰다. 주당 4억 달러의 토큰 지출은 Harbor를 거치는 연산의 규모를 보여 주며, Manifest의 기업가치를 가를 변수는 기업들이 평가 과제 관리와 반복 실험을 위해 Harbor Hub에 얼마나 지불하느냐다.",
+   "path": "reports/latent-space-how-harbor-became-the-standard-for-ai-agent.json"
+  },
   {
    "slug": "big-technology-is-openai-stuck-jensen-s-washington-disaster",
    "type": "interview",
