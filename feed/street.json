@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-21T20:26:51+09:00",
+ "updated_kst": "2026-12-22T05:15:35+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -6,
+   "value": -5,
    "label": "엇갈림",
-   "orgs": 43,
-   "items": 156
+   "orgs": 42,
+   "items": 154
   },
   "market": {
-   "value": -12,
+   "value": -14,
    "label": "엇갈림",
-   "orgs": 28,
-   "items": 108
+   "orgs": 27,
+   "items": 105
   },
   "by_group": [
    {
@@ -35,14 +35,14 @@
     "group": "자산운용",
     "ai_tech": -3,
     "ai_tech_orgs": 7,
-    "market": -21,
+    "market": -22,
     "market_orgs": 7
    },
    {
     "group": "투자은행",
-    "ai_tech": 8,
+    "ai_tech": 9,
     "ai_tech_orgs": 7,
-    "market": 17,
+    "market": 14,
     "market_orgs": 7
    },
    {
@@ -61,10 +61,10 @@
    },
    {
     "group": "중앙은행·국제기구",
-    "ai_tech": -8,
-    "ai_tech_orgs": 3,
+    "ai_tech": 13,
+    "ai_tech_orgs": 2,
     "market": 0,
-    "market_orgs": 2
+    "market_orgs": 1
    }
   ],
   "weekly": [
@@ -119,21 +119,21 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": -100,
-    "ai_tech_orgs": 2,
+    "ai_tech": -20,
+    "ai_tech_orgs": 5,
     "market": 0,
-    "market_orgs": 2
+    "market_orgs": 3
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 37
+     "n": 36
     },
     {
      "tag": "자금 조달·신용",
-     "n": 37
+     "n": 35
     },
     {
      "tag": "밸류에이션",
@@ -141,23 +141,23 @@
     },
     {
      "tag": "금리·거시",
-     "n": 20
+     "n": 19
     },
     {
      "tag": "쏠림",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "경쟁·해자",
      "n": 12
     },
     {
-     "tag": "정책·지정학",
+     "tag": "수요·채택",
      "n": 8
     },
     {
-     "tag": "수요·채택",
-     "n": 8
+     "tag": "정책·지정학",
+     "n": 7
     },
     {
      "tag": "전력·공급 제약",
@@ -167,31 +167,31 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 44
     },
     {
      "tag": "투자 회수",
-     "n": 26
-    },
-    {
-     "tag": "밸류에이션",
-     "n": 17
+     "n": 23
     },
     {
      "tag": "경쟁·해자",
      "n": 17
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 17
+     "tag": "밸류에이션",
+     "n": 16
     },
     {
      "tag": "금리·거시",
-     "n": 17
+     "n": 16
     },
     {
      "tag": "전력·공급 제약",
      "n": 16
+    },
+    {
+     "tag": "자금 조달·신용",
+     "n": 15
     },
     {
      "tag": "정책·지정학",
@@ -199,13 +199,82 @@
     },
     {
      "tag": "쏠림",
-     "n": 9
+     "n": 8
     }
    ]
   },
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "ubs-ubs-on-air-paul-donovan-daily-audio-chips-off-th",
+   "group": "투자은행",
+   "org": "UBS",
+   "person": "Paul Donovan",
+   "kind": "publication",
+   "title": "UBS On-Air: Paul Donovan 데일리 오디오 '메뉴에서 빠진 칩'",
+   "title_orig": "UBS On-Air: Paul Donovan Daily Audio 'Chips off the menu'",
+   "url": "https://www.ubs.com/content/dam/podcasts/wma/261221-chips-off-the-menu.mp3",
+   "outlet": "UBS Paul Donovan Daily",
+   "published_kst": "2026-12-21T17:42:22+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "정책·지정학",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "미 상원이 중국으로의 고성능 AI 칩 불법 판매를 막는 수출통제 법안을 통과시켰고, 화자는 경제 민족주의 입법이 앞으로도 쉽게 통과될 것이라고 본다. 한국의 12월 수출 급증은 AI발 칩 판매 증가 덕분이지만 가격 상승 효과도 섞여 있다고 짚는다. 연말에는 거래가 얇아 자산 가격이 경제 여건을 제대로 반영하지 못하고 만족스럽지 않은 흐름이 이어질 것으로 본다.",
+   "points": [
+    "미 상원이 중국으로의 고성능 AI 칩 불법 판매를 막는 수출통제 법안을 만장일치로 통과시켰다.",
+    "한국의 12월 초 수출 급증은 AI가 이끄는 칩 판매 증가 덕분이다.",
+    "수출 증가에는 물량뿐 아니라 가격 상승도 반영돼 있으며, 통계는 물가를 보정하지 않은 금액 기준이다.",
+    "연말 한산한 거래 환경 탓에 1월 전까지 시장은 만족스럽지 않은 표류 흐름을 보일 가능성이 크다."
+   ],
+   "evidence": [
+    {
+     "ko": "한국의 12월 초 수출 급증은 AI가 이끄는 칩 판매 증가 덕분이다.",
+     "orig": "this of course was due to the shiny new toy of AI which is encouraging chip sales and computer sales Chip sales growing at comfortably in excess of 200%."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "jpmorgan-elon-musk-s-spacex-could-reach-500-in-2027-says",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": null,
+   "kind": "report",
+   "title": "JPMorgan, 일론 머스크의 SpaceX가 2027년 $500에 도달할 수 있다고 전망… 이번 전망 뒤의 한 가지 변화",
+   "title_orig": "Elon Musk’s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here’s the One Shift Behind the Call",
+   "url": "https://247wallst.com/investing/2026/12/21/elon-musks-spacex-could-reach-500-in-2027-says-jpmorgan-heres-the-one-shift-behind-the-call",
+   "outlet": "24/7 Wall St.",
+   "published_kst": "2026-12-21T13:58:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "수요·채택"
+   ],
+   "summary": "JPMorgan의 Doug Anmuth는 SpaceX의 AI 컴퓨팅 사업 비중 확대를 이유로 목표주가를 $240에서 $500으로 올렸다. 2027년 매출 $254 billion, 2028년 GAAP EPS $24.41을 전망하고 20배 배수를 적용했다.",
+   "points": [
+    "JPMorgan Chase의 Doug Anmuth는 SpaceX 매출이 AI 중심으로 옮겨간 변화를 이유로 목표주가를 $240에서 $500으로 올렸다.",
+    "JPMorgan은 더 먼 시점까지 내다보며 2027년 매출 $254 billion, 2028년 GAAP EPS $24.41을 전망하고, 여기에 20배 배수를 적용해 평가한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "morgan-stanley-the-three-hurdles-holding-back-stocks-are-gone-s",
    "group": "투자은행",
@@ -272,6 +341,39 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "theory-security-saves-saas",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "보안이 SaaS를 구할까?",
+   "title_orig": "Security Saves SaaS?",
+   "url": "https://tomtunguz.com/security-saves-saas",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-21T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "경쟁·해자",
+    "정책·지정학",
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "AI 시대에 보안 비용이 크게 늘고 있으며, 이 비용이 AI의 생산성 이득을 상쇄할 수 있다고 본다. 나델라의 연산 원가 기반 방어 모델 가격 제안은 마이크로소프트와 보안 스타트업에 유리하고, 보안 부담 때문에 2027년에는 패키지형 AI SaaS 애플리케이션이 되살아날 수 있다고 주장한다.",
+   "points": [
+    "2026년 공개 시장에서 보안 업체는 모두 상승해 기업가치가 크게 늘었고, 애플리케이션 소프트웨어는 크게 하락했다.",
+    "AI 자동화로 고객지원 비용이 줄어도 사이버 방어 비용 증가가 그 절감분을 상쇄할 수 있다.",
+    "방어용 모델을 연산 원가로 공급하면 마이크로소프트가 가장 유리하다.",
+    "보안 부담이 커지면 중소 규모 기업은 패키지형 AI SaaS를 택해 2027년 애플리케이션 계층이 반등할 수 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "chanos-chanos-warns-ai-capex-boom-may-echo-dot-com-bubb",
