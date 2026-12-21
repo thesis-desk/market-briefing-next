@@ -8,7 +8,7 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 157
+   "items": 156
   },
   "market": {
    "value": -12,
@@ -11760,43 +11760,6 @@
     "Marks는 AI에 필요한 연간 투자 규모가 1조 달러에 이를 것이라는 추정치를 인용한다.",
     "Marks는 이처럼 거대한 인프라 지출이 충분한 수익을 낼지 의문을 제기하며, 막대한 자본 소요가 수익성에 부담이 될 수 있다고 지적한다.",
     "메모는 불확실성이 크고 경쟁에 남기 위한 비용이 계속 오르는 이 분야에 대해 겸손하고 절제된 접근을 주문한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "coatue-billionaire-investor-philippe-laffont-just-highl",
-   "group": "벤처캐피털",
-   "org": "Coatue",
-   "person": null,
-   "kind": "report",
-   "title": "억만장자 투자자 필리프 라퐁, 에이전틱 AI 시대의 큰 승자로 예상하는 2개 기업을 강조",
-   "title_orig": "Billionaire Investor Philippe Laffont Just Highlighted 2 Companies He Expects to Be Big Winners of the Agentic AI Era",
-   "url": "https://www.fool.com/investing/2026/11/21/billionaire-investor-philippe-laffont-just-highlighted-2-companies-he-expects-to-be-big-winners-of-the-agentic-ai-era",
-   "outlet": "The Motley Fool",
-   "published_kst": "2026-11-21T17:44:00+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수",
-    "밸류에이션",
-    "경쟁·해자"
-   ],
-   "summary": "Coatue는 에이전틱 AI가 이제 막 시작된 단계로 보고 Meta와 Intel을 수혜주로 꼽았다. Meta는 주목(attention) 수익화에서 의도(intent) 수익화로 넘어가며 AI 에이전트 상거래에서 큰 매출을 낼 것으로 봤고, 서버 CPU 수요도 급증할 것으로 전망했다. Intel은 주가 하락을 매수 기회로 봤다.",
-   "points": [
-    "Laffont와 Coatue 팀은 Meta의 피드 기반 앱에서 Muse로의 전환을 주목(attention)을 수익화하는 단계에서 의도(intent)를 수익화하는 단계로의 전환으로 설명한다.",
-    "Laffont는 2031년에 에이전틱 AI 상거래가 전 세계 총상품거래액(GMV)에서 2조 5천억 달러를 차지할 수 있다고 추정한다.",
-    "Coatue의 애널리스트들은 일일 활성 사용자(DAU)당 연간 광고 매출이 올해 68달러에서 2031년까지 153달러로 오를 것으로 본다.",
-    "Laffont는 에이전틱 AI에는 GPU와 CPU가 같은 수로 필요한 데이터센터가 요구될 것이며, 그 결과 Intel이 수혜를 볼 좋은 위치에 있다고 믿는다.",
-    "Coatue의 애널리스트들은 GPU 수요의 큰 변곡점은 이미 지났지만 CPU 수요의 거센 물결은 이제 막 시작됐다고 주장하며, 더 많은 업무가 에이전트에 넘어갈수록 CPU 수요가 치솟을 것으로 본다.",
-    "Coatue의 애널리스트들은 서버 CPU의 전체 시장 규모(TAM)가 2026년 400억 달러에서 2031년 3000억 달러로 커질 것으로 본다.",
-    "Laffont는 여름 고점 이후 Intel 주가가 크게 내린 것을 매수 기회로 본다."
    ],
    "judged": {
     "basis": "full_text",
