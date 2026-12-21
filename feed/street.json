@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-21T02:20:48+09:00",
+ "updated_kst": "2026-12-21T17:27:13+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 156
+   "items": 157
   },
   "market": {
    "value": -12,
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -56,
+    "ai_tech": -57,
     "ai_tech_orgs": 9,
     "market": -30,
     "market_orgs": 8
@@ -119,8 +119,8 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": null,
-    "ai_tech_orgs": 0,
+    "ai_tech": -100,
+    "ai_tech_orgs": 1,
     "market": null,
     "market_orgs": 0
    }
@@ -129,11 +129,11 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 35
+     "n": 36
     },
     {
      "tag": "자금 조달·신용",
-     "n": 35
+     "n": 36
     },
     {
      "tag": "밸류에이션",
@@ -206,6 +206,52 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "chanos-chanos-warns-ai-capex-boom-may-echo-dot-com-bubb",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": null,
+   "kind": "report",
+   "title": "Chanos 경고: AI 설비투자 붐은 닷컴 버블을 닮았을 수 있어…기술주 실적은 '스테로이드를 맞은 듯'",
+   "title_orig": "Chanos Warns: AI Capex Boom May Echo Dot-Com Bubble, Tech Earnings Look Like They're \"On Steroids\"",
+   "url": "https://finance.biggo.com/news/cb848c1a-c43c-4e88-9313-474129bf5b32",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-21T05:36:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Chanos는 기술 업종의 현재 수익성이 '스테로이드를 맞은 듯' 부풀려져 있다고 본다. 구매자는 칩 비용을 약 6년에 걸쳐 감가상각하지만 판매자는 매출과 이익을 즉시 인식하므로, AI 지출이 식으면 실적이 곧바로 타격을 받는다고 경고했다. 벤처 자금 의존과 닷컴 버블의 유사성을 지적했고, 네오클라우드 공매도 견해도 CoreWeave 하락 후 바꾸지 않았다.",
+   "points": [
+    "기술 업종의 현재 수익성은 '스테로이드를 맞은 듯' 보인다고 새로 경고했다.",
+    "AI 지출은 모든 지출 붐 가운데 '대부(granddaddy)'격이며 전례 없는 규모의 설비투자 급증이라고 했다. 다만 그 안에 구조적 비대칭이 있다고 지적했다. 구매자는 칩 비용을 자산으로 처리해 약 6년에 걸쳐 감가상각하는 반면, Nvidia 같은 판매자는 판매 시점에 매출과 이익 전부를 즉시 인식한다는 것이다.",
+    "\"설비투자 붐 동안에는 내 지출이 곧 너의 이익이고, 내 비용은 이연된 비용이다.\"",
+    "이 격차를 면밀히 추적하고 있다고 강조했다. AI 지출이 식으면 곧바로 손익계산서에 타격이 오고 일부 기업에는 '불균형적인 영향'이 미칠 것이라고 경고했다.",
+    "이번 붐의 자금 상당 부분은 사실상 벤처캐피털이 후원하는 스타트업에서 나온다고 주장했다. 닷컴 버블 때도 자금이 마르자 이런 스타트업이 지출을 즉시 삭감해 주문이 급락했고, 극단적인 경우 Cisco 주가가 2년간 약 80% 떨어졌다고 짚었다.",
+    "네오클라우드 기업도 공매도 대상에 포함된다. 그는 이들을 사실상 금융기관으로 보며, 운영이 두 가지 가정 중 하나에 달려 있다고 설명했다. 하나는 현물 가격이 높게 유지돼 칩을 단기로 임대할 수 있다는 가정이고, 다른 하나는 장기 임대 시 칩의 내용연수가 감가상각 기간보다 길다는 가정이다.",
+    "CoreWeave 주가가 5월 이후 63% 하락했는데도 견해가 바뀌었느냐는 질문에, 견해는 바뀌지 않았다고 답했다.",
+    "공매도 성향 펀드매니저가 자금을 모으기 점점 어렵다고 불평해 왔다. 그러면서도 지금이 '사기의 황금기'라고 믿는다."
+   ],
+   "evidence": [
+    {
+     "ko": "기술 업종의 현재 수익성은 '스테로이드를 맞은 듯' 보인다고 새로 경고했다.",
+     "orig": "issued a fresh warning, saying the tech sector's current profitability looks like it's \"on steroids.\""
+    },
+    {
+     "ko": "\"설비투자 붐 동안에는 내 지출이 곧 너의 이익이고, 내 비용은 이연된 비용이다.\"",
+     "orig": "\"During a capex boom, my spending is your profit, and my cost is a deferred cost,\" Chanos said."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "bofa-bank-of-america-s-michael-hartnett-named-the-mag",
    "group": "투자은행",
