@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-21T17:27:13+09:00",
+ "generated_kst": "2026-12-21T20:23:46+09:00",
  "reports": [
+  {
+   "slug": "a16z-from-xbox-to-roblox-the-new-rules-of-consumer-ai",
+   "type": "interview",
+   "title": "Manuel Bronstein 인터뷰 : AI로 게임을 만들 때와 비서에게 일을 맡길 때는 성공의 기준이 다르다",
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Zynga",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "YouTube",
+     "ticker": null
+    },
+    {
+     "name": "Roblox",
+     "ticker": null
+    },
+    {
+     "name": "Apple",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-21T20:23:46+09:00",
+   "revised_kst": "2026-12-21T20:23:46+09:00",
+   "revision": 1,
+   "summary": "게임에서는 친구와 무언가를 만드는 시간 자체가 상품이 될 수 있지만, AI 비서에서는 열 번의 대화도 업무 완료를 보장하지 않으며 오류가 잦은 기능은 반복 이용이 끊길 수 있다. Roblox의 기회는 공동 창작을 재방문으로 연결하는 데 있고, Google과 Apple이 보유한 개인 데이터의 가치는 예외 상황까지 처리해 이용자가 다음 일도 맡길 때 커진다.",
+   "path": "reports/a16z-from-xbox-to-roblox-the-new-rules-of-consumer-ai.json"
+  },
   {
    "slug": "a16z-martin-casado-go-find-the-frontier-dialectic",
    "type": "interview",
