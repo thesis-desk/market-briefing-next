@@ -8,13 +8,13 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 161
+   "items": 156
   },
   "market": {
    "value": -12,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 109
+   "items": 107
   },
   "by_group": [
    {
@@ -26,7 +26,7 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -17,
+    "ai_tech": -16,
     "ai_tech_orgs": 6,
     "market": -8,
     "market_orgs": 3
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 7,
+    "ai_tech": 9,
     "ai_tech_orgs": 7,
     "market": 17,
     "market_orgs": 7
@@ -61,7 +61,7 @@
    },
    {
     "group": "중앙은행·국제기구",
-    "ai_tech": 0,
+    "ai_tech": -8,
     "ai_tech_orgs": 3,
     "market": 0,
     "market_orgs": 2
@@ -129,19 +129,19 @@
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 37
+     "n": 35
     },
     {
      "tag": "자금 조달·신용",
-     "n": 37
+     "n": 35
     },
     {
      "tag": "밸류에이션",
-     "n": 27
+     "n": 26
     },
     {
      "tag": "금리·거시",
-     "n": 21
+     "n": 20
     },
     {
      "tag": "쏠림",
@@ -152,12 +152,12 @@
      "n": 11
     },
     {
-     "tag": "수요·채택",
-     "n": 10
+     "tag": "정책·지정학",
+     "n": 8
     },
     {
-     "tag": "정책·지정학",
-     "n": 9
+     "tag": "수요·채택",
+     "n": 8
     },
     {
      "tag": "전력·공급 제약",
@@ -11751,46 +11751,6 @@
     "Coatue의 애널리스트들은 GPU 수요의 큰 변곡점은 이미 지났지만 CPU 수요의 거센 물결은 이제 막 시작됐다고 주장하며, 더 많은 업무가 에이전트에 넘어갈수록 CPU 수요가 치솟을 것으로 본다.",
     "Coatue의 애널리스트들은 서버 CPU의 전체 시장 규모(TAM)가 2026년 400억 달러에서 2031년 3000억 달러로 커질 것으로 본다.",
     "Laffont는 여름 고점 이후 Intel 주가가 크게 내린 것을 매수 기회로 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "bofa-end-of-boom-ai-euphoria-bank-of-america-says-mon",
-   "group": "투자은행",
-   "org": "Bank of America",
-   "person": null,
-   "kind": "report",
-   "title": "'호황과 AI 열기의 끝': BofA, 펀드매니저들이 2006년 이후 최대 폭으로 기술주 비중 축소… 준비되셨습니까?",
-   "title_orig": "‘End of boom & AI euphoria’: Bank of America says money managers cut tech bets by the most since 2006. Are you ready?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/end-boom-ai-euphoria-bank-122000896.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-21T13:20:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "쏠림"
-   ],
-   "summary": "BoA 월간 펀드매니저 설문은 기술주 비중확대 비율이 지난달 순 37%에서 이번 달 순 12%로 급감해 2006년 6월 이후 최대 월간 축소라고 전한다. BoA 전략가들은 이를 'AI 열기와 호황의 끝'이라 평했고, 응답자 절반 이상이 6개월 내 하이퍼스케일러의 설비투자 삭감을, 38%가 AI 하이퍼스케일러 채권발 신용 사건을 예상했다.",
-   "points": [
-    "BoA의 11월 월간 펀드매니저 설문에서 기술주 비중확대(오버웨이트) 응답은 순 12%로, 지난달 순 37%에서 떨어졌다. 비중확대가 비중축소보다 여전히 많지만 폭은 크게 줄었으며, 이는 2006년 6월 이후 가장 큰 한 달 기술주 포지션 축소다.",
-    "BoA 전략가들은 이번 설문이 'AI 열기와 호황의 끝'을 보여준다고 평가했다.",
-    "BoA 설문에서 펀드매니저의 52%가 앞으로 6개월 안에 AI 하이퍼스케일러가 설비투자(capex) 삭감을 발표할 것으로 예상했다.",
-    "응답자의 38%는 AI 하이퍼스케일러 채권을 신용 사건(크레딧 이벤트)이 발생할 가능성이 가장 높은 원천으로 꼽았다.",
-    "BoA 설문에서 펀드매니저의 36%는 2027년에 해외 주식이 가장 좋은 성과를 낼 것으로 보았고, 17%는 금이 가장 좋을 것이라고 답했다."
-   ],
-   "evidence": [
-    {
-     "ko": "BoA 전략가들은 이번 설문이 'AI 열기와 호황의 끝'을 보여준다고 평가했다.",
-     "orig": "BoA's strategists say the survey shows an \"end of boom & AI euphoria,\" reports Fortune."
-    }
    ],
    "judged": {
     "basis": "full_text",
