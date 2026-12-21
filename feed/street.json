@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-21T17:27:13+09:00",
+ "updated_kst": "2026-12-21T20:26:51+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": -6,
    "label": "엇갈림",
    "orgs": 43,
-   "items": 155
+   "items": 156
   },
   "market": {
    "value": -12,
    "label": "엇갈림",
    "orgs": 28,
-   "items": 106
+   "items": 108
   },
   "by_group": [
    {
@@ -54,9 +54,9 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -57,
+    "ai_tech": -58,
     "ai_tech_orgs": 9,
-    "market": -30,
+    "market": -31,
     "market_orgs": 8
    },
    {
@@ -120,24 +120,24 @@
    {
     "week": "2026-12-21",
     "ai_tech": -100,
-    "ai_tech_orgs": 1,
-    "market": null,
-    "market_orgs": 0
+    "ai_tech_orgs": 2,
+    "market": 0,
+    "market_orgs": 2
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "투자 회수",
-     "n": 36
+     "n": 37
     },
     {
      "tag": "자금 조달·신용",
-     "n": 36
+     "n": 37
     },
     {
      "tag": "밸류에이션",
-     "n": 26
+     "n": 27
     },
     {
      "tag": "금리·거시",
@@ -149,7 +149,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 11
+     "n": 12
     },
     {
      "tag": "정책·지정학",
@@ -206,6 +206,73 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "morgan-stanley-the-three-hurdles-holding-back-stocks-are-gone-s",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "모건스탠리: 주식을 가로막던 세 가지 장애물이 사라졌다…다음 투자처는 어디인가",
+   "title_orig": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+   "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc",
+   "outlet": "MarketWatch",
+   "published_kst": "2026-12-21T11:21:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "burry-big-short-michael-burry-is-getting-closer-to-sho",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "'빅 쇼트' Michael Burry, Anthropic 공매도에 다가서고 있다 — \"2027년이면 AI 거품이 이미 터졌음이 드러날 것\"",
+   "title_orig": "‘Big Short’ Michael Burry Is Getting Closer To Shorting Anthropic — Says 2027 Will Reveal AI Bubble Has Already Popped",
+   "url": "https://finance.yahoo.com/technology/ai/articles/big-short-michael-burry-getting-082909137.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-21T09:29:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -1
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "경쟁·해자",
+    "자금 조달·신용"
+   ],
+   "summary": "Burry는 AI 거품이 이미 터졌으며 2027년에 분명해질 것이고 달러도 크게 약세가 될 것이라고 주장했다. 하이퍼스케일러의 투자는 자본수익률 측면에서 부족할 것이며, LLM은 조 단위 밸류에이션을 정당화하지 못하고 독점도 어렵다고 봤다. Oracle과 AI 투자에 노출된 보험사에 문제가 생길 수 있다고 경고했고, Anthropic 공매도에 가까워지고 있다고 밝혔다.",
+   "points": [
+    "2027년 가장 역발상적인 전망을 묻는 질문에, AI 거품은 이미 터졌으며 이것이 2027년에 분명해질 것이고 달러도 크게 약세가 될 것이라고 답했다.",
+    "OpenAI가 무너지면 Oracle도 망할 수 있느냐는 질문에 그렇다고 답하며, Oracle이 치명적으로 어리석을 수 있는 일을 저질렀다고 말했다.",
+    "에이전트들이 서로 협력하고 상호작용하면 에이전트 수요가 기하급수적으로 늘겠지만, 이미 그 부분에 큰 문제들이 있는 것으로 보인다고 말했다.",
+    "대형 클라우드 업체들이 데이터센터에 쏟아붓는 투자에서 나올 수익은 자본수익률 관점에서 부족할 것이라고 말했다.",
+    "시장 방향을 판단할 때 지수를 이루는 주도주들이 나쁘고 악화되는 펀더멘털을 보이는 것이 자신에게 가장 강한 신호라고 말했다.",
+    "5년 뒤에도 LLM이 쓰일 자리는 있겠지만 상당히 작은 자리여서 조 달러 단위의 밸류에이션을 정당화하지 못할 것이라고 말했다.",
+    "AI는 비교적 빠르게 대중화되어 독점이나 준독점이 생길 실질적 가능성이 없고, 기업들이 자체 모델을 운영하며 그 모델이 점점 자사에 더 잘 맞게 될 것이라고 말했다.",
+    "Anthropic에 대해 큰 규모의 공매도를 고려할 가격을 묻는 질문에, 공매도가 될 것이며 그 수준에 가까워지고 있다고 답했다."
+   ],
+   "evidence": [
+    {
+     "ko": "시장 방향을 판단할 때 지수를 이루는 주도주들이 나쁘고 악화되는 펀더멘털을 보이는 것이 자신에게 가장 강한 신호라고 말했다.",
+     "orig": "When I see the leaders, the ones in which the indices are concentrated, with bad and deteriorating fundamentals, that is the strongest tell for me."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "chanos-chanos-warns-ai-capex-boom-may-echo-dot-com-bubb",
    "group": "투자 거장",
