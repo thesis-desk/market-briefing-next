@@ -1,7 +1,35 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T08:19:58+09:00",
+ "generated_kst": "2026-12-23T08:38:29+09:00",
  "reports": [
+  {
+   "slug": "big-technology-will-ai-survive-the-politics-of-2027-with",
+   "type": "interview",
+   "title": "Anthony Scaramucci 인터뷰 : 2027년 AI 투자의 변수는 신규 데이터센터의 건설 조건과 Nvidia의 수출 통제 리스크다",
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T08:36:17+09:00",
+   "revised_kst": "2026-12-23T08:36:17+09:00",
+   "revision": 1,
+   "summary": "AI 투자 수요가 강해도 지역 주민의 반대가 신규 데이터센터의 착공을 늦출 수 있다. Anthony Scaramucci가 제시한 Texas의 사례는 지역사회와의 협상 여지를 보여주지만, Nvidia를 둘러싼 국가안보 문제는 별도의 위험으로 봐야 한다.",
+   "path": "reports/big-technology-will-ai-survive-the-politics-of-2027-with.json"
+  },
   {
    "slug": "bofa-bofa-expects-more-inquiries-from-next-congress-s",
    "type": "article",
@@ -16482,7 +16510,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-23T05:31:19+09:00",
+  "updated_kst": "2026-12-23T08:38:29+09:00",
   "path": "street.json"
  },
  "calendar": {

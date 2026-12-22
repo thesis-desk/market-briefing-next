@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-23T05:31:19+09:00",
+ "updated_kst": "2026-12-23T08:38:29+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": -1,
    "label": "엇갈림",
    "orgs": 42,
-   "items": 157
+   "items": 158
   },
   "market": {
    "value": -7,
@@ -119,8 +119,8 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": 11,
-    "ai_tech_orgs": 14,
+    "ai_tech": 10,
+    "ai_tech_orgs": 15,
     "market": 31,
     "market_orgs": 12
    }
@@ -206,6 +206,37 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "morgan-stanley-ai-debt-supply-set-to-peak-in-2027",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Vishy Tirupattur",
+   "kind": "publication",
+   "title": "AI 부채 공급, 2027년 정점 전망",
+   "title_orig": "AI Debt Supply Set to Peak in 2027",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-23T06:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "2026년 AI 인프라 투자는 약 1조 달러 규모였고 신용시장이 6,600억 달러 넘게 조달을 맡았다고 본다. 2027년에는 설비투자가 1.6조 달러를 넘고 AI 관련 채권 발행이 9,400억 달러로 정점을 찍은 뒤, 2028년 잉여현금흐름이 플러스로 돌아서면 신용시장 의존도가 줄 것으로 전망한다. 우량 발행사와 저신용 발행사의 격차는 더 벌어질 것으로 본다.",
+   "points": [
+    "2026년 AI 관련 설비투자는 약 1조 달러로 추정된다.",
+    "2027년이 AI 관련 채권 공급의 정점이며, 2028년 잉여현금흐름이 플러스로 돌아서면 신용시장 의존도가 줄어든다.",
+    "우량 발행사와 저신용 발행사 사이의 자금 조달 격차가 2027년에 더 벌어질 것으로 본다.",
+    "자금 조달 비용이 높아져도 우량 참여자의 자금 조달이 크게 둔화되지는 않을 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "vanguard-joe-davis-chief-economist-at-vanguard-talks-ai-b",
    "group": "자산운용",
