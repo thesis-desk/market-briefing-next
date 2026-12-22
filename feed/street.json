@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-22T20:45:31+09:00",
+ "updated_kst": "2026-12-22T23:23:05+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": -3,
    "label": "엇갈림",
    "orgs": 42,
-   "items": 152
+   "items": 157
   },
   "market": {
-   "value": -10,
+   "value": -9,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 102
+   "items": 106
   },
   "by_group": [
    {
@@ -35,14 +35,14 @@
     "group": "자산운용",
     "ai_tech": -4,
     "ai_tech_orgs": 7,
-    "market": -22,
+    "market": -23,
     "market_orgs": 7
    },
    {
     "group": "투자은행",
-    "ai_tech": 5,
+    "ai_tech": 4,
     "ai_tech_orgs": 7,
-    "market": 14,
+    "market": 18,
     "market_orgs": 7
    },
    {
@@ -119,10 +119,10 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": 3,
-    "ai_tech_orgs": 10,
-    "market": 29,
-    "market_orgs": 6
+    "ai_tech": 2,
+    "ai_tech_orgs": 12,
+    "market": 31,
+    "market_orgs": 9
    }
   ],
   "args": {
@@ -167,30 +167,30 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 44
+     "n": 45
     },
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 25
     },
     {
      "tag": "경쟁·해자",
      "n": 18
     },
     {
+     "tag": "밸류에이션",
+     "n": 17
+    },
+    {
      "tag": "전력·공급 제약",
      "n": 17
     },
     {
-     "tag": "밸류에이션",
+     "tag": "금리·거시",
      "n": 16
     },
     {
      "tag": "자금 조달·신용",
-     "n": 15
-    },
-    {
-     "tag": "금리·거시",
      "n": 15
     },
     {
@@ -206,6 +206,40 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "jpmorgan-expect-the-fed-to-be-one-and-done-after-january",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": "Stephen Parker",
+   "kind": "publication",
+   "title": "JPMorgan의 스티븐 파커, 1월 이후 연준은 '한 번 올리고 끝'일 것으로 예상",
+   "title_orig": "Expect the Fed to be 'one and done' after January, says JPMorgan's Stephen Parker",
+   "url": "https://www.youtube.com/watch?v=Zmf-ZaWcfl0",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-22T22:04:59+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "S&P 500 멀티플이 21배에서 약 17배로 내려 밸류에이션 완충이 생겼고, 내년 이익 성장도 중간 10%대로 이어질 것이라며 2027년 목표 8600을 제시한다. 연준은 1월 인상 후 사실상 마무리할 것으로 보며, 인상이 길어져 금융여건이 조이면 AI 이야기와 자본비용 우려로 멀티플이 압박받는 것이 최대 위험이라고 본다. AI는 전 영역을 아우르기보다 하이퍼스케일러 중심으로 선별하고, 2028년 설비투자 둔화를 예상한다.",
+   "points": [
+    "S&P 500 이익이 크게 늘고 지수 상승은 제한적이어서 멀티플이 5·10년 평균 아래로 내려와 밸류에이션 완충이 생겼다.",
+    "연준 인상이 길어져 금융여건이 더 조이는 것이 멀티플에 가장 큰 단기 위험이다.",
+    "하이퍼스케일러의 부채 조달 확대가 금리와 스프레드를 밀어올리고, 특히 레버리지가 높은 네오클라우드가 위험으로 지목된다.",
+    "AI 생태계 전반 투자에서 더 선별적인 관점으로 바꿨으며, 2028년 설비투자 속도가 완만해지면 하이퍼스케일러의 잉여현금흐름이 빨리 개선될 수 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "goldman-what-rising-rates-and-ai-mean-for-us-banks-and-a",
    "group": "투자은행",
@@ -241,6 +275,40 @@
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
+   "id": "blackrock-mike-pyle-on-bloomberg-2027-market-outlook-ai-ad",
+   "group": "자산운용",
+   "org": "BlackRock",
+   "person": "Mike Pyle",
+   "kind": "publication",
+   "title": "Mike Pyle의 Bloomberg 출연: 2027 시장 전망, AI 도입, 채권 투자 기회",
+   "title_orig": "Mike Pyle on Bloomberg: 2027 Market Outlook, AI Adoption and Fixed Income Opportunities",
+   "url": "https://www.youtube.com/watch?v=rZpmV37yzYs",
+   "outlet": "BlackRock (유튜브)",
+   "published_kst": "2026-12-22T02:20:07+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "쏠림",
+    "수요·채택"
+   ],
+   "summary": "2027년에는 금융 여건 긴축과 인플레이션, 연준 경로 때문에 결과의 범위가 넓다고 본다. AI는 인프라 구축 단계를 넘어 도입 기업과 AI 스택의 다른 부문으로 기회가 넓어질 것으로 보며, 이는 액티브 운용에 유리한 환경이라고 말한다. 채권에서는 금리보다 신용이 더 흥미롭다고 보고, 재무가 취약한 종목은 피하며 우량 신용 위주로 접근한다.",
+   "points": [
+    "금융 여건 긴축으로 AI 구축 전망은 강하더라도 불확실성이 커진다고 본다.",
+    "2027년에는 수혜와 역풍을 받는 기업이 모두 넓어져 액티브 운용에 더 흥미로운 환경이 된다고 전망한다.",
+    "채권에서는 금리 상품보다 신용 부문이 더 매력적이라고 본다.",
+    "투자등급 채권에서는 재무가 빠듯한 종목을 피하고 우량 차주 중심으로 접근하겠다고 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
    "id": "goldman-goldman-sachs-four-technical-supports-for-year-e",
    "group": "투자은행",
    "org": "Goldman Sachs",
@@ -260,6 +328,40 @@
     "basis": "headline_only",
     "tier": "light"
    }
+  },
+  {
+   "id": "citi-citi-targets-s-p-500-at-8-300",
+   "group": "투자은행",
+   "org": "Citi",
+   "person": "Scott",
+   "kind": "publication",
+   "title": "Citi, S&P 500 목표를 8,300으로 제시",
+   "title_orig": "Citi Targets S&P 500 at 8,300",
+   "url": "https://www.youtube.com/watch?v=HVFD1YsOKGc",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-22T01:28:52+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "Citi는 2027년 말 S&P 500 목표를 8,300으로 제시하며 '울퉁불퉁하지만 상승하는 길'을 예상한다. 반도체, 특히 메모리 업종은 이익 추정치 하향 위험이 있지만 밸류에이션이 이미 낮아졌다고 본다. AI 붐은 이어지되 큰 병목 트레이드는 지나갔고, 설비투자가 확대되는 장기 지출 사이클이 필요하다고 보며 성장주 비중을 늘린다.",
+   "points": [
+    "Citi는 2027년 말 S&P 500 목표를 8,300으로 제시하며 울퉁불퉁하지만 상승하는 장세를 전망한다.",
+    "반도체 이익 추정치는 하향 조정될 수 있으나 밸류에이션이 재조정되어 주가는 더 오를 수 있다고 본다.",
+    "메모리 업체는 이익 둔화가 예상되지만 낮은 주가수익비율이 이를 이미 반영하고 있다고 본다.",
+    "AI 투자는 2028년 이후까지 이어지는 장기 지출 사이클을 전제로 해야 한다고 주장한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "mckinsey-mckinsey-says-businesses-redesigning-operations",
@@ -695,6 +797,79 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "goldman-goldman-sachs-leaders-on-what-stocks-and-the-eco",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Ben Snyder, Jan Hatzius",
+   "kind": "publication",
+   "title": "Goldman Sachs 리더들이 말하는 2027년 주식과 경제 전망 | Big Take",
+   "title_orig": "Goldman Sachs' Leaders on What Stocks and the Economy Will Do in 2027 | Big Take",
+   "url": "https://www.youtube.com/watch?v=6L2MxSAg_OY",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-21T04:01:51+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "Goldman Sachs의 Ben Snyder와 Jan Hatzius는 2027년에 이익 증가와 주가 상승이 이어지되 AI 설비투자 둔화로 속도는 완만해질 것으로 본다. AI의 생산성 효과는 아직 초기라 이익으로 확인되지 않았고, 시장은 이미 멀티플을 낮추며 이를 반영 중이라고 설명한다. 1990년대 말과 달리 민간 부문 재무 불균형이 작다는 점을 완충 요인으로 꼽으면서도 지정학과 연준 긴축 등 충격 위험을 함께 짚는다.",
+   "points": [
+    "기본 시나리오는 이익 증가와 주가 상승이 이어지되 상승 속도는 완만해지는 것이다.",
+    "AI 설비투자가 2026년 S&P 이익 증가의 약 절반을 차지해, 둔화되면 대체 동력 부재로 투자자 불안이 커진다.",
+    "S&P 500의 선행 PER이 1년 사이 22~23배에서 16배로 낮아졌으며, 이는 현재의 이익 강세가 지속되지 않으리라는 시장의 판단을 반영한다.",
+    "AI 도입률이 아직 낮아 생산성 효과가 본격화되기까지 갈 길이 멀다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "pimco-pimco-sees-favorable-outlook-for-bonds-in-2027",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": "Tony Crescenzi",
+   "kind": "publication",
+   "title": "PIMCO, 2027년 채권 전망 우호적으로 판단",
+   "title_orig": "PIMCO Sees Favorable Outlook for Bonds in 2027",
+   "url": "https://www.youtube.com/watch?v=8UPhYm2xsdQ",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-21T00:46:53+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "수요·채택"
+   ],
+   "summary": "Tony Crescenzi는 2027년 핵심어를 '균형'으로 보고, 성장 둔화와 물가 안정(디스인플레이션)이 채권시장에 매우 우호적이라고 주장한다. AI 열기와 주식시장 자산 효과는 줄었지만 데이터센터 건설은 계속되고 부채 발행은 더 절제될 것으로 본다.",
+   "points": [
+    "2027년에는 균형 속에서 물가 상승률이 낮아지는 디스인플레이션이 핵심이며 채권시장에 유리하다고 본다.",
+    "디스인플레이션 전망 아래 신용등급 AA- 평균의 채권 펀드에서 6~8% 수익률을 얻을 수 있어 고정수익 투자 기회가 크다고 본다.",
+    "주식시장 시가총액이 약 10조 달러 줄어 소비와 성장률을 잠재성장률 수준으로 낮출 수 있다고 본다.",
+    "선거 때문에 데이터센터가 지어지지 않으리라는 시각은 틀렸으며, 투자는 더 투명한 방식으로 계속될 것이라고 본다."
+   ],
+   "evidence": [
+    {
+     "ko": "선거 때문에 데이터센터가 지어지지 않으리라는 시각은 틀렸으며, 투자는 더 투명한 방식으로 계속될 것이라고 본다.",
+     "orig": "Like, Ian Malcolm in 1993 in Jurassic Progress said life finds a way. Capitalists always find a way."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "bofa-bank-of-america-s-michael-hartnett-named-the-mag",
