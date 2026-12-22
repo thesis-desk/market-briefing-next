@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-22T08:44:22+09:00",
+ "generated_kst": "2026-12-22T11:30:19+09:00",
  "reports": [
+  {
+   "slug": "anthropic-ai-changing-ai-research",
+   "type": "article",
+   "title": "Anthropic : AI가 연구 속도를 높여도 다음 실험과 결과 채택은 여전히 사람이 결정한다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-22T11:26:57+09:00",
+   "revised_kst": "2026-12-22T11:26:57+09:00",
+   "revision": 1,
+   "summary": "2026년 1월부터 10월까지 Anthropic의 연구자당 에이전트 사용액 중앙값은 API 정가 기준 약 100배로 늘었고, 실제로 쓰인 1인당 완료 업무량은 업무 흐름별 증가 배수의 중앙값 기준 약 9배로 늘었다. 연구 생산성 개선은 뚜렷하지만, 실험을 선별하는 사람의 판단과 안전 연구에 필요한 시간을 감안하면 차기 모델의 출시 주기를 그만큼 앞당겨 잡기는 이르다.",
+   "path": "reports/anthropic-ai-changing-ai-research.json"
+  },
   {
    "slug": "openai-introducing-gpt-6-2-cyber",
    "type": "article",
@@ -16226,7 +16242,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-22T08:44:22+09:00",
+  "updated_kst": "2026-12-22T11:30:19+09:00",
   "path": "street.json"
  },
  "calendar": {

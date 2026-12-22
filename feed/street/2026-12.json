@@ -1,8 +1,29 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-22T08:44:22+09:00",
+ "updated_kst": "2026-12-22T11:30:19+09:00",
  "items": [
+  {
+   "id": "goldman-goldman-sachs-four-technical-supports-for-year-e",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "Goldman Sachs: 연말 랠리를 뒷받침하는 4가지 기술적 지지선; Morgan Stanley, AI·반도체 비중 대폭 확대 촉구",
+   "title_orig": "Goldman Sachs: Four Technical Supports for Year-End Rally; Morgan Stanley Urges Big Additions to AI and Semiconductors",
+   "url": "https://finance.biggo.com/news/672d2391-6d4c-4c7c-a442-7a7ad6a5edea",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-22T01:35:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "morgan-stanley-dow-jones-rallies-2-000-points-in-four-day-rally",
    "group": "투자은행",
