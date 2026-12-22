@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-22T17:44:51+09:00",
+ "updated_kst": "2026-12-22T20:45:31+09:00",
  "items": [
   {
    "id": "goldman-what-rising-rates-and-ai-mean-for-us-banks-and-a",
@@ -57,6 +57,42 @@
     "basis": "headline_only",
     "tier": "light"
    }
+  },
+  {
+   "id": "mckinsey-mckinsey-says-businesses-redesigning-operations",
+   "group": "컨설팅",
+   "org": "McKinsey",
+   "person": null,
+   "kind": "report",
+   "title": "McKinsey, AI를 중심으로 운영을 재설계한 기업이 가치를 창출할 가능성은 두 배라고 밝혀",
+   "title_orig": "McKinsey says businesses redesigning operations around AI are twice as likely to create value",
+   "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/mckinsey-says-businesses-redesigning-operations-around-ai-are-twice-as-likely-to-create-value/136942544",
+   "outlet": "ET CIO",
+   "published_kst": "2026-12-22T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "McKinsey는 AI를 중심으로 운영 방식을 근본적으로 재설계한 기업이 기존 자동화에 의존하는 기업보다 의미 있는 가치를 낼 가능성이 약 두 배 높다고 보았다. AI가 일상 업무를 맡을수록 판단력·창의성·신뢰·적응력의 가치가 커지므로, 기업은 인간의 업무를 판단과 주인의식 중심으로 재설계해야 한다고 강조했다.",
+   "points": [
+    "AI를 중심으로 운영 방식을 근본적으로 재설계하는 기업은 기존 자동화에 의존하는 기업보다 의미 있는 가치를 창출할 가능성이 더 높다. 향후 인력에게는 기술적 숙련도를 넘어 리더십, 인간의 판단, 의사결정이 핵심 역량으로 떠오르고 있다.",
+    "AI는 기업이 가치를 창출하고 일을 조직하며 인력 역량을 키우는 방식을 근본적으로 바꾸고 있으며, 조사 대상 조직의 3분의 2가 지난 2년 동안 운영 모델을 재설계했다.",
+    "AI로 가능해진 것을 중심으로 운영 모델을 재창조한 조직은 자동화에 집중한 동종 기업보다 AI에서 의미 있는 전사적 가치를 얻었다고 보고할 가능성이 약 두 배 높았다.",
+    "이러한 조직은 명확성, 헌신, 속도, 역량이라는 네 가지 핵심 성과 지표 전반에서, 특히 전략적 명확성과 속도에서 더 나은 성과를 보고했다.",
+    "AI가 소프트웨어 개발 등 여러 형태의 생산을 쉽게 만들면서, 기업의 과제는 무엇을 만들 수 있는가에서 무엇을 만들어야 하는가로 옮겨가고 있다.",
+    "AI는 인간의 판단력, 창의성, 신뢰, 적응력의 가치를 높이고 있다. 따라서 기업은 AI 숙련 자체를 목적으로 삼기보다 조직 목표에 직접 기여하는 역량이 무엇인지 파악해야 한다.",
+    "McKinsey의 연구에 따르면 공통의 목적을 강조하는 조직은 명확한 전략적 방향을 효과적으로 설정할 가능성이 2.4배, 조직적으로 건강할 가능성이 4.1배 높았다.",
+    "AI가 일상적 책임을 점점 더 많이 맡게 되면서 기업은 인간의 업무를 판단, 주인의식, 의미 있는 기여를 중심으로 재설계해야 한다. 동시에 직원에게 더 큰 자율성, 지속적 학습 기회, 기술 변화에 대응하는 데 필요한 지원을 제공해야 한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "morgan-stanley-dow-jones-rallies-2-000-points-in-four-day-rally",
