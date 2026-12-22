@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-23T02:27:33+09:00",
+ "updated_kst": "2026-12-23T05:31:19+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -3,
+   "value": -1,
    "label": "엇갈림",
    "orgs": 42,
-   "items": 156
+   "items": 159
   },
   "market": {
-   "value": -9,
+   "value": -7,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 106
+   "items": 109
   },
   "by_group": [
    {
@@ -33,16 +33,16 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": -4,
+    "ai_tech": -1,
     "ai_tech_orgs": 7,
-    "market": -20,
+    "market": -17,
     "market_orgs": 7
    },
    {
     "group": "투자은행",
-    "ai_tech": 4,
+    "ai_tech": 11,
     "ai_tech_orgs": 7,
-    "market": 18,
+    "market": 20,
     "market_orgs": 7
    },
    {
@@ -119,10 +119,10 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": 4,
-    "ai_tech_orgs": 12,
-    "market": 33,
-    "market_orgs": 10
+    "ai_tech": 11,
+    "ai_tech_orgs": 14,
+    "market": 31,
+    "market_orgs": 12
    }
   ],
   "args": {
@@ -167,15 +167,23 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 46
+     "n": 49
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 28
+    },
+    {
+     "tag": "금리·거시",
+     "n": 19
     },
     {
      "tag": "경쟁·해자",
      "n": 19
+    },
+    {
+     "tag": "자금 조달·신용",
+     "n": 18
     },
     {
      "tag": "밸류에이션",
@@ -184,14 +192,6 @@
     {
      "tag": "전력·공급 제약",
      "n": 17
-    },
-    {
-     "tag": "금리·거시",
-     "n": 16
-    },
-    {
-     "tag": "자금 조달·신용",
-     "n": 15
     },
     {
      "tag": "정책·지정학",
@@ -206,6 +206,107 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "vanguard-joe-davis-chief-economist-at-vanguard-talks-ai-b",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": "Joe Davis",
+   "kind": "publication",
+   "title": "Vanguard 수석 이코노미스트 조 데이비스, AI 붐을 말하다 | Bloomberg Talks",
+   "title_orig": "Joe Davis, Chief Economist at Vanguard, Talks AI Boom | Bloomberg Talks",
+   "url": "https://www.youtube.com/watch?v=oNWbspwurA4",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-23T02:38:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 0
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "Vanguard의 조 데이비스는 AI가 2027년 경제와 시장의 핵심 변수이며 AI 투자가 계속 늘어날 것으로 본다. 다만 과잉투자와 투자 정점 이후의 전환 위험은 불가피하다고 보고, 변동성과 채권시장의 부채 우려에 대비하라고 조언한다. 생산성 향상이 나타나지 않으면 인플레이션 고착과 연준의 추가 긴축이 위험 요인이라고 말한다.",
+   "points": [
+    "2027년에는 AI 투자가 정점을 지나 꺾이지 않고 확산되며 이어질 것으로 본다.",
+    "채권시장의 부채 발행 우려와 기술주의 일시적 부진은 시장 규율이 작동하는 건전한 신호라고 본다.",
+    "기본 시나리오는 AI 투자의 추가 상승이며, 그 뒤에 오는 전환 위험에 고객이 대비해야 한다고 말한다.",
+    "생산성 향상이 나타나지 않으면 인플레이션이 높게 유지되어 연준이 예상보다 더 긴축할 위험이 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bofa-bofa-expects-more-inquiries-from-next-congress-s",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": "Brian Moynihan",
+   "kind": "publication",
+   "title": "BofA CEO, 차기 의회에서 더 많은 조사 요구가 있을 것으로 예상",
+   "title_orig": "BofA Expects More Inquiries From Next Congress, Says Says CEO",
+   "url": "https://www.youtube.com/watch?v=jEww4r9ZGNc",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-23T02:22:21+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "자금 조달·신용",
+    "수요·채택",
+    "금리·거시"
+   ],
+   "summary": "BofA CEO 브라이언 모이니핸은 2027년 미국 경제가 2%+ 성장하고 소비자·기업 신용 건전성이 좋아 여건이 우호적이라고 본다. AI 인프라 금융에는 6개 분기 내 1,500억 달러를 공격적으로 집행하되 거래 상대방을 가려 선별한다는 입장이며, AI 프로젝트의 사업성도 확인된다고 말한다. 다만 AI 매출원의 폭과 사이버 보안 비용은 과제로 언급한다.",
+   "points": [
+    "2027년 미국 경제는 2% 이상 성장하는 우호적 환경이며 소비와 신용 건전성이 양호하다고 본다.",
+    "AI 인프라 금융에서 6개 분기 내 1,500억 달러를 공격적으로 집행하되 상대방 선별에 신중하다.",
+    "은행 내부 AI 프로젝트는 사업성과 수익이 있지만, 전반적인 매출원이 어디서 나올지는 논쟁 중이라고 본다.",
+    "은행주는 이익 성장과 경제 흐름을 반영할 것이며 2027년에도 이익 증가가 예상된다고 말한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "bofa-bofa-s-moynihan-on-spending-ai-fed-policy-regula",
+   "group": "투자은행",
+   "org": "Bank of America",
+   "person": "Brian Moynihan",
+   "kind": "publication",
+   "title": "BofA의 Moynihan, 지출·AI·연준 정책·규제를 말하다",
+   "title_orig": "BofA's Moynihan on Spending, AI, Fed Policy, Regulation",
+   "url": "https://www.youtube.com/watch?v=NxBVnx7vEl8",
+   "outlet": "Bloomberg Television (유튜브)",
+   "published_kst": "2026-12-23T02:16:50+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "수요·채택",
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "Moynihan은 2027년 미국 경제를 2% 이상 성장과 건전한 소비·신용 품질로 보며 건설적이라고 평가한다. AI 인프라 금융은 거래 상대방과 구조를 가려 공격적으로 확대하되(6분기 1,500억 달러), AI 업무 적용은 사업성이 확인되었다고 본다. 다만 AI 수익이 얼마나 넓게 나올지는 논쟁 중이며 사이버 보안 비용 부담도 언급한다.",
+   "points": [
+    "2027년 미국 경제는 2% 이상 성장하는 건설적인 국면이며 소비와 신용 품질이 양호하다.",
+    "AI 인프라 금융에 집중적이고 공격적으로 나서되 거래 상대방을 신중히 가린다.",
+    "AI 시장 심리가 흔들려도 대출 기준을 바꾸지 않고 일관되게 고객을 지원한다.",
+    "AI 적용 사업은 수익성이 확인됐지만 수익이 얼마나 넓게 발생할지는 논쟁거리다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "jpmorgan-expect-the-fed-to-be-one-and-done-after-january",
    "group": "투자은행",

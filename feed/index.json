@@ -1,7 +1,55 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T02:40:27+09:00",
+ "generated_kst": "2026-12-23T05:36:40+09:00",
  "reports": [
+  {
+   "slug": "bofa-bofa-expects-more-inquiries-from-next-congress-s",
+   "type": "article",
+   "title": "Bank of America : 차기 의회의 질의를 예상하면서도 2027년 은행권 이익 성장을 낙관한다",
+   "companies": [
+    {
+     "name": "Bank of America",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T05:36:40+09:00",
+   "revised_kst": "2026-12-23T05:36:40+09:00",
+   "revision": 1,
+   "summary": "Bank of America의 2027년 실적에는 신규 고객과 기존 고객 양쪽에서 기업대출 수요가 늘고 있다는 점이 호재다. 다만 기업이 관세와 유가 부담을 가격에 전가하면 가계 구매력이, 전가하지 못하면 차주의 수익성이 압박받으므로 소비지출과 기업대출 증가를 독립적인 두 호재로 평가하기는 어렵다.",
+   "path": "reports/bofa-bofa-expects-more-inquiries-from-next-congress-s.json"
+  },
+  {
+   "slug": "openai-chatgpt-financial-services-updates",
+   "type": "article",
+   "title": "OpenAI : GPT‑6.3 Astra와 새 금융 검색으로 더 많은 투자 후보를 깊이 검토할 수 있다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T05:28:11+09:00",
+   "revised_kst": "2026-12-23T05:28:11+09:00",
+   "revision": 1,
+   "summary": "가장 설득력 있는 변화는 같은 GPT‑6.3 Astra로 검색 인덱스를 바꿨을 때 두 외부 벤치마크에서 시험한 다섯 단계의 추론 강도 모두 점수가 올랐다는 점이다. Claude Fable 5.2 대비 과제당 비용이 약 70% 낮았던 결과는 필요한 자료를 모두 제공한 내부 평가에서 나온 만큼 금융사의 실제 리서치 비용 절감률로 적용할 수 없다.",
+   "path": "reports/openai-chatgpt-financial-services-updates.json"
+  },
+  {
+   "slug": "dwarkesh-sergey-levine-2",
+   "type": "interview",
+   "title": "Sergey Levine 인터뷰 : 범용 로봇의 실력은 나사를 떨어뜨린 뒤에 드러난다",
+   "companies": [
+    {
+     "name": "Physical Intelligence",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T05:24:37+09:00",
+   "revised_kst": "2026-12-23T05:24:37+09:00",
+   "revision": 1,
+   "summary": "Sergey Levine은 1년 안에 IKEA 가구를 조립하는 로봇이 나올 가능성에 대상 품목이라는 단서를 달았고, Physical Intelligence 모델이 여름 이후 더 긴 작업을 수행할 수 있게 된 주된 이유로 오류를 알아채고 수습하는 능력의 개선을 꼽았다. 이 진전이 초기 매출로 이어질지는 고객 현장에서 사람이 개입해야 하는 시간을 얼마나 줄이느냐에 달렸다.",
+   "path": "reports/dwarkesh-sergey-levine-2.json"
+  },
   {
    "slug": "mistral-mistral-discovery",
    "type": "article",
@@ -16434,7 +16482,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-23T02:27:33+09:00",
+  "updated_kst": "2026-12-23T05:31:19+09:00",
   "path": "street.json"
  },
  "calendar": {
