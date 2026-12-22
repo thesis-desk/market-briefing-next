@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-22T23:23:05+09:00",
+ "updated_kst": "2026-12-23T02:27:33+09:00",
  "items": [
   {
    "id": "jpmorgan-expect-the-fed-to-be-one-and-done-after-january",
@@ -38,6 +38,45 @@
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
+   "id": "ark-cathie-wood-says-ark-should-have-halved-some-cry",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": null,
+   "kind": "report",
+   "title": "캐시 우드 \"ARK는 일부 암호화폐 관련 주식 비중을 절반으로 줄였어야 했다\"… 그러나 비트코인은 '더 강해질' 수 있어",
+   "title_orig": "Cathie Wood Says ARK Should Have Halved Some Crypto Stock Bets, But Bitcoin Could Emerge ‘Even Stronger’",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-wood-says-ark-halved-160005741.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-22T17:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [],
+   "summary": "캐시 우드는 ARK가 확신이 낮은 암호화폐 관련 주식을 소폭만 줄였고, 지금 보면 절반 이상 줄였어야 했다고 인정했다. 다만 5년 투자 관점을 강조하며, 비트코인이 AI와 양자컴퓨팅발 보안 우려를 거치며 오히려 더 강해질 수 있다고 봤다. 2018년 취약점 대응 사례를 근거로 커뮤니티가 다시 협력할 것이라고 믿는다.",
+   "points": [
+    "ARK가 확신이 낮은 종목, 즉 이 분야의 주식들에서 비중을 한계적으로 조금 줄였느냐는 질문에, 우드는 줄이긴 했지만 많이는 아니라고 답했다.",
+    "ARK가 비중을 더 줄였어야 했느냐는 질문에, 우드는 현재 시점에서는 답이 '그렇다'이며 포지션을 절반 이하로 줄였어야 했다고 인정했다.",
+    "우드는 ARK가 5년 투자 시계로 운용한다는 점을 강조했다.",
+    "비트코인을 가리키며, 이 '안티프래질' 자산이 이번 일로 오히려 더 강해진다는 ARK의 판단이 맞는지 지켜보겠다고 말했다.",
+    "우드는 ARK 수석 퓨처리스트 브렛 윈턴이 한 말을 떠올렸다. AI가 너무 빠르게 발전해서 양자컴퓨팅과 관련해 우려하던 일의 일부를 AI가 해낼 수도 있다는 내용이다.",
+    "우드는 그 우려가 실제로 일어났다고 덧붙였다.",
+    "우드는 ARK의 온체인 애널리스트가 2018년 비트코인 코어의 치명적 취약점에 대한 커뮤니티의 대응 사례를 짚었고, 그 경험 때문에 이번에도 커뮤니티가 다시 협력하리라 가정하게 됐다고 말했다.",
+    "우드는 최근의 상황 전개를 '카타르시스적'이라고 표현하며 모두가 같은 생각이라고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "비트코인을 가리키며, 이 '안티프래질' 자산이 이번 일로 오히려 더 강해진다는 ARK의 판단이 맞는지 지켜보겠다고 말했다.",
+     "orig": "And so, you know, we'll see if we're right that this anti-fragile asset becomes even stronger because of this,"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
    "id": "goldman-what-rising-rates-and-ai-mean-for-us-banks-and-a",
    "group": "투자은행",
    "org": "Goldman Sachs",
@@ -70,6 +109,44 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "theory-what-comes-after-quadrillion",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "쿼드릴리언 다음은 무엇인가?",
+   "title_orig": "What Comes After Quadrillion?",
+   "url": "https://tomtunguz.com/state-of-ai-2026-office-hours-recap",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-22T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자",
+    "투자 회수"
+   ],
+   "summary": "에이전트 사용이 늘면서 토큰 물량이 주당 쿼드릴리언 수준으로 커지고 있고, 2027년에는 25~50배 더 늘 것으로 본다. 캐싱·오픈 웨이트·특화 모델로 토큰 단가가 빠르게 내려가며, 구매자는 토큰 극대화에서 ROI 극대화로 옮겨 간다고 본다.",
+   "points": [
+    "에이전트 사용이 폭증해 토큰 물량이 주당 쿼드릴리언 수준에 곧 도달한다.",
+    "토큰 평균 단가는 캐싱, 오픈 웨이트 모델 전환, 입력 중심 구성 덕분에 1월~11월 사이 크게 하락했다.",
+    "2027년 토큰 물량이 25~50배 더 늘 것으로 전망하나 변동 폭이 크다.",
+    "구매자의 관심이 토큰 극대화에서 거버넌스·관측성·투자 수익 입증 중심의 ROI 극대화로 이동한다."
+   ],
+   "evidence": [
+    {
+     "ko": "구매자의 관심이 토큰 극대화에서 거버넌스·관측성·투자 수익 입증 중심의 ROI 극대화로 이동한다.",
+     "orig": "At the same time, buyers move from 2026’s “token maxing” to ROI maxing : governance, observability, & proving every dollar earns a return."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "blackrock-mike-pyle-on-bloomberg-2027-market-outlook-ai-ad",

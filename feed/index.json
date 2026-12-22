@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-22T23:23:05+09:00",
+ "generated_kst": "2026-12-23T02:40:27+09:00",
  "reports": [
+  {
+   "slug": "mistral-mistral-discovery",
+   "type": "article",
+   "title": "Mistral AI : 소형 공개 모델로 과학 추론 비용을 낮추고 물리 시뮬레이션의 범위를 넓힌다",
+   "companies": [
+    {
+     "name": "Mistral AI",
+     "ticker": null
+    }
+   ],
+   "event": "Mistral Discovery 출범 발표",
+   "event_date": "2026-12-22",
+   "published_kst": "2026-12-23T02:19:56+09:00",
+   "revised_kst": "2026-12-23T02:19:56+09:00",
+   "revision": 1,
+   "summary": "Mistral AI의 자체 평가에서 2026년 IMO 만점에 든 비용은 Mistral 5 Flash가 1달러 미만, Claude Fable 5가 51달러였다. 과학 추론 시장에서 Mistral AI의 가격 경쟁력을 뒷받침하는 결과지만, 산업용 시뮬레이션의 비용 절감 효과까지 실적 추정에 반영하기에는 이르다.",
+   "path": "reports/mistral-mistral-discovery.json"
+  },
+  {
+   "slug": "openai-opening-an-openai-office-in-canada",
+   "type": "article",
+   "title": "OpenAI : 토론토에 사무소를 열고 현지 인력을 대폭 늘릴 계획이다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "event": "토론토 사무소 개설 발표",
+   "event_date": "2026-12-22",
+   "published_kst": "2026-12-23T02:16:50+09:00",
+   "revised_kst": "2026-12-23T02:16:50+09:00",
+   "revision": 1,
+   "summary": "토론토 사무소 개설과 채용은 OpenAI의 캐나다 사업 확장에 약한 호재다. 캐나다가 이미 API 개발자 기준 세계 10대 시장이라는 점과 기존 기업 고객의 도입 사례를 감안하면, 이번 발표의 의미는 현지 인력 확보에 두고 추가 매출은 실적 추정에 반영하지 않는 편이 타당하다.",
+   "path": "reports/openai-opening-an-openai-office-in-canada.json"
+  },
   {
    "slug": "sixsigma-gpu-75-ai-60-ai",
    "type": "article",
@@ -1759,7 +1795,7 @@
   {
    "slug": "iedm-2026",
    "type": "event",
-   "title": "IEDM 2026 : SK하이닉스도 차세대 HBM 셀로 3D D램을 저울질했고, 메모리 판정을 바꿀 양산 일정은 끝내 확인되지 않았다",
+   "title": "IEDM 2026 : 차세대 D램 표준은 행사가 끝날 때까지 정해지지 않았고, 2028년 첨단 로직은 SRAM 수치를 예고한 TSMC 쪽으로 기울었다",
    "companies": [
     {
      "name": "SK하이닉스",
@@ -1769,9 +1805,9 @@
    "event": "IEDM 2026",
    "event_date": "2026-12-12",
    "published_kst": "2026-12-17T20:25:31+09:00",
-   "revised_kst": "2026-12-17T20:25:31+09:00",
-   "revision": 1,
-   "summary": "행사 전체를 이어 보면 SK하이닉스는 차세대 D램 셀을 무커패시터 4F² 하나로 정하지 않았고, HBM용으로는 3D D램과 3D FeRAM을 평가 대상에 올렸다. 양산 일정과 어레이 수치는 수집된 자료 어디에도 없어 메모리 종목 판정은 일자별 편의 중립을 유지한다. 라피더스가 IEDM에 SRAM을 내지 않은 것은 2028년까지 TSMC의 선단 지위를 흔들 새 경쟁자가 없다는 쪽을 가리킨다(확신 낮음).",
+   "revised_kst": "2026-12-23T02:40:27+09:00",
+   "revision": 2,
+   "summary": "닷새 동안 한국 두 메모리 회사는 차세대 D램의 양산 일정도 어레이 결과도 내놓지 않았다. 행사 막바지에 나온 SK하이닉스의 HBM STCO 논문은 3D 메모리 후보 셋(실리콘·AOS 3D D램, AOS 3D FeRAM)을 비교했다. 구조 선택이 회사 안에서도 아직 열려 있다고 본다. 메모리 종목 판단은 중립을 유지한다. 로직에서는 두 회사의 차이가 드러났다. TSMC는 2028년 A14 양산을 앞두고 SRAM 수치를 예고했다. 라피더스는 AI ASIC 양산이 2028 회계연도 이후로 밀렸다는 보도가 나왔고, IEDM에서 SRAM을 발표하지 않을 계획이라고 전해졌다.",
    "path": "reports/iedm-2026.json"
   },
   {
@@ -16398,11 +16434,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-22T23:23:05+09:00",
+  "updated_kst": "2026-12-23T02:27:33+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-22T02:26:35+09:00",
+  "updated_kst": "2026-12-23T02:20:22+09:00",
   "path": "calendar.json"
  },
  "watch": {
