@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-23T17:27:13+09:00",
+ "updated_kst": "2026-12-23T20:18:48+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -1,
+   "value": 2,
    "label": "엇갈림",
-   "orgs": 41,
-   "items": 156
+   "orgs": 42,
+   "items": 158
   },
   "market": {
    "value": -6,
@@ -26,8 +26,8 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -23,
-    "ai_tech_orgs": 5,
+    "ai_tech": -3,
+    "ai_tech_orgs": 6,
     "market": -8,
     "market_orgs": 3
    },
@@ -119,8 +119,8 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": 11,
-    "ai_tech_orgs": 17,
+    "ai_tech": 16,
+    "ai_tech_orgs": 18,
     "market": 31,
     "market_orgs": 12
    }
@@ -167,11 +167,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 47
+     "n": 49
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 27
     },
     {
      "tag": "경쟁·해자",
@@ -191,11 +191,11 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 13
+     "n": 14
     },
     {
      "tag": "정책·지정학",
-     "n": 8
+     "n": 9
     },
     {
      "tag": "쏠림",
@@ -239,6 +239,48 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "softbank-softbank-s-200-billion-openai-bet-why-masayoshi",
+   "group": "PE·대체투자",
+   "org": "SoftBank",
+   "person": null,
+   "kind": "report",
+   "title": "SoftBank의 2,000억 달러 OpenAI 베팅: 마사요시 손이 닷컴 재현을 걱정하지 않는 이유",
+   "title_orig": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+   "url": "https://www.msn.com/en-us/news/other/softbank-s-200-billion-openai-bet-why-masayoshi-son-isn-t-worried-about-a-dot-com-repeat/ar-AA2kcfBg",
+   "outlet": "MarketWatch on MSN",
+   "published_kst": "2026-12-23T11:58:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "마사요시 손은 AI와 피지컬 로보틱스가 2040년까지 세계 GDP의 40%를 차지하고 약 25조 달러의 이익을 낼 것이라고 전망했다. 2000년 닷컴 때와 달리 지금은 이미 이익을 내는 기업이 많다고 보며, 금융시장의 심리는 출렁여도 기술은 기하급수적으로 한 방향으로만 나아간다고 주장했다.",
+   "points": [
+    "AI와 피지컬 로보틱스가 2040년까지 전 세계 GDP의 40%를 차지하고 약 25조 달러의 이익을 낼 것이라고 전망했다.",
+    "AI에 대한 확신은 이 산업이 \"교차점\"에 와 있고, 그 너머에서 인간 수준의 지능에 도달한 뒤 더 복잡한 여러 분야에서 인간을 능가하리라는 믿음에서 나온다고 했다.",
+    "OpenAI 선택이 옳았는지 묻는 질문에 \"적어도 상위 2개 프런티어 모델에 든다\"고 답했고, 많은 대형 AI 기업이 내년부터 이익을 내기 시작할 것이라고 확신한다고 했다.",
+    "장차 그가 '슈퍼 인텔리전스'라 부르는 것이 50%의 이익률을 확보할 것이라고 예측했다.",
+    "닷컴 버블이 꺼진 직후가 투자하기 가장 좋은 때라고 주장한 몇 안 되는 사람 중 하나였다고 회고했다.",
+    "당시에는 아무도 돈을 벌지 못했지만, 이번에는 이미 이익을 내는 기업이 많다고 덧붙였다.",
+    "금융시장은 심리가 크게 요동치지만 \"기술은 오직 한 방향, 기하급수적으로 증가하는 방향으로만 움직인다\"고 지적했다.",
+    "자신은 금융 투자자이지만 \"기술에 대한 나의 믿음은 종교와 같다\"고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "자신은 금융 투자자이지만 \"기술에 대한 나의 믿음은 종교와 같다\"고 말했다.",
+     "orig": "Masayoshi told Tangen that, even though he’s a financial investor, ”my belief in technology is like a religion.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "morgan-stanley-ai-debt-supply-set-to-peak-in-2027",
@@ -1665,6 +1707,39 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "goldman-gold-copper-and-oil-the-commodities-outlook-for",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": "Sarah Kiernan",
+   "kind": "publication",
+   "title": "금, 구리, 원유: 2027년 원자재 전망",
+   "title_orig": "Gold, Copper, and Oil: The Commodities Outlook for 2027",
+   "url": "https://www.youtube.com/watch?v=kiAcqwtQPPM",
+   "outlet": "Goldman Sachs (유튜브)",
+   "published_kst": "2026-12-18T20:00:01+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "전력·공급 제약",
+    "수요·채택",
+    "정책·지정학"
+   ],
+   "summary": "Goldman Sachs의 Sarah Kiernan은 원자재 전반을 점검하며 에너지 복합체에는 대체로 약세 시각을 보인다. AI 투자 사이클에 대해서는 데이터센터 건설이 미국 전력 수요를 끌어올려 2028년까지 이어질 것으로 확신하며, 구리 하락은 펀더멘털보다 AI 주식 약세의 파급 영향이 크다고 본다. 다만 2028년 이후는 새 주지사들의 정책에 달려 있다고 본다.",
+   "points": [
+    "데이터센터 구축으로 미국 전력 부하 증가가 향후 2년간 가속되며 2028년까지 이어질 것으로 확신한다.",
+    "구리 하락은 구리 펀더멘털보다 AI 주식 시장 약세의 파급 효과에 더 크게 좌우되었다.",
+    "AI 구축의 영향이 가장 직접적으로 나타나는 곳은 미국 전력이며, 부하 증가는 지역별로 고르지 않다.",
+    "2028년 이후 전망은 새로 선출된 주지사들의 정책에 달려 있어 AI 구축 제한 가능성을 주시한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   },
   {
    "id": "ubs-house-view-daily-relief-rally",
