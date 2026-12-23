@@ -1,7 +1,39 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-24T08:19:39+09:00",
+ "generated_kst": "2026-12-24T08:40:42+09:00",
  "reports": [
+  {
+   "slug": "ark-don-t-count-out-openai-in-2027-the-brainstorm-16",
+   "type": "article",
+   "title": "ARK Invest : OpenAI가 2027년 말 연환산 매출에서 Anthropic을 앞설 전망이다",
+   "companies": [
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-24T08:40:42+09:00",
+   "revised_kst": "2026-12-24T08:40:42+09:00",
+   "revision": 1,
+   "summary": "OpenAI의 매출 역전은 예약한 연산 자원을 실제 고객에게 공급하는 속도가 수익화 효율의 열세를 상쇄할 때 성립한다. 역전 자체보다 확신이 높은 전망은 기업의 보안 투자비 일부가 AI 공급사의 반복 매출로 전환돼 고객사의 정상 이익률을 낮출 수 있다는 점이다.",
+   "path": "reports/ark-don-t-count-out-openai-in-2027-the-brainstorm-16.json"
+  },
   {
    "slug": "azure-gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier",
    "type": "article",
@@ -16958,7 +16990,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-24T05:18:02+09:00",
+  "updated_kst": "2026-12-24T08:35:35+09:00",
   "path": "street.json"
  },
  "calendar": {
