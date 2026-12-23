@@ -1,7 +1,43 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T22:39:27+09:00",
+ "generated_kst": "2026-12-23T23:11:54+09:00",
  "reports": [
+  {
+   "slug": "anthropic-acceleration-in-ai-capabilities",
+   "type": "article",
+   "title": "Anthropic : 개발 속도를 더 늦추지 않으면 2028년 말까지 AI가 대부분의 인지 과제에서 최고 전문가를 크게 앞설 수 있다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T23:11:22+09:00",
+   "revised_kst": "2026-12-23T23:11:54+09:00",
+   "revision": 2,
+   "summary": "Anthropic의 AI 역량 지수(AECI) 상승 속도는 2025년 10월을 경계로 연 15.3점에서 32.3점으로 뛰었지만, 과거 관측치에는 속도가 한 차례만 바뀐 모형이 가장 잘 맞는다. 2028년 말 300점에 도달하는 시나리오 비중이 연구용 연산의 역할에 따라 44%와 94%로 갈리는 만큼, 연구 자동화의 효과는 긍정적으로 보되 이를 근거로 연산 장비 수요나 AI 기업의 이익 추정치를 올리기는 이르다.",
+   "path": "reports/anthropic-acceleration-in-ai-capabilities.json"
+  },
+  {
+   "slug": "anthropic-measuring-capabilities-pacing-frontier",
+   "type": "article",
+   "title": "Anthropic : 사전학습 손실만 제한하면 AI 개발 경쟁이 강화학습으로 옮겨간다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T23:11:10+09:00",
+   "revised_kst": "2026-12-23T23:11:54+09:00",
+   "revision": 2,
+   "summary": "OpenAI의 사전학습 손실은 2026년 초부터 종전보다 약 4~10배 빠르게 하락했지만 종합 역량 지수에서는 그에 상응하는 가속이 나타나지 않았다. Anthropic이 새로 공개한 Claude 자료까지 대조하면 차기 모델의 잠재력에 대한 기대는 높일 만하지만, 제품 성능과 매출의 개선 속도까지 같은 비율로 높여 잡을 근거는 약하다.",
+   "path": "reports/anthropic-measuring-capabilities-pacing-frontier.json"
+  },
   {
    "slug": "anthropic-piloting-a-speed-limit",
    "type": "article",
