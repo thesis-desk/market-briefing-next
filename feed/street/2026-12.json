@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-24T02:24:57+09:00",
+ "updated_kst": "2026-12-24T05:18:02+09:00",
  "items": [
   {
    "id": "citi-citi-calls-2027-the-year-of-personal-agents-and",
@@ -108,6 +108,48 @@
     {
      "ko": "자신은 금융 투자자이지만 \"기술에 대한 나의 믿음은 종교와 같다\"고 말했다.",
      "orig": "Masayoshi told Tangen that, even though he’s a financial investor, ”my belief in technology is like a religion.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "deutsche-bank-deutsche-bank-s-2027-outlook-get-ready-for-a-yea",
+   "group": "투자은행",
+   "org": "Deutsche Bank",
+   "person": null,
+   "kind": "report",
+   "title": "Deutsche Bank의 2027 전망: '내러티브 전염'의 한 해에 대비하라",
+   "title_orig": "Deutsche Bank's 2027 outlook: Get ready for a year of \"narrative contagion\"",
+   "url": "https://investinglive.com/stocks/deutsche-bank-s-2027-outlook-get-ready-for-a-year-of-narrative-contagion",
+   "outlet": "investinglive",
+   "published_kst": "2026-12-23T11:18:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "Deutsche Bank는 2020년대의 충격들이 해소되지 않은 채 서로 경쟁하며 영향을 주고받는 '내러티브 전염'의 한 해를 예상한다. AI는 1999년식 거품은 아니라고 보지만 신용 시장과 설비투자 정책 등에서 위험이 크다고 본다. 시장이 레버리지를 늘린 상태에서 다음 충격은 인플레이션성일 가능성이 높다고 경고하면서도, 현금 완충과 AI의 중기 랠리 가능성은 인정한다.",
+   "points": [
+    "Deutsche Bank는 시장이 2020년대의 충격을 끝내 다 소화하지 못했다고 본다. 코로나, 러시아의 우크라이나 침공, 2022년 금리 인상, 미국 관세, 이란 전쟁, AI 폭발 등 여섯 가지 충격이 국가부채, 기업 차환, 순환적 AI 금융 등 해결되지 않은 문제를 남겼다. 은행은 이 이야기들이 내년에 서로 경쟁하고 서로를 키울 것으로 보며 이를 '내러티브 전염'이라 부른다.",
+    "Deutsche Bank는 2027년 상위 5대 위험으로 AI 기반 사이버·핵심 인프라 공격, 유럽 선거에 따른 국채 격차 확대, 미국 정치가 하이퍼스케일러의 설비투자 삭감·지연을 유도하는 상황, 노동·원자재 비용에 따른 근원 물가 상승, 시가평가 손실에 따른 그림자 금융 전염을 꼽았다.",
+    "Deutsche Bank는 지금이 1999년 같다고 보지 않는다. AI 밸류에이션은 11월 매도세 이전 6개월 동안 하락하고 있었던 반면 닷컴 정점은 가속적인 상승 뒤에 왔다고 짚었다. 엔비디아는 14.4배, 나스닥 종합지수는 24.9배에 거래된다.",
+    "Deutsche Bank는 AI 붐이 비틀거릴 수 있는 여섯 가지 경로 중 하나로, 더 효율적인 모델이 컴퓨팅을 덜 필요로 하게 되는 경우를 꼽았다.",
+    "Deutsche Bank는 다음 충격이 인플레이션성일 가능성이 높고, 그렇게 되면 중앙은행이 구제에 나서기가 더 어려워질 것이라고 말한다. 시장은 이번 10년의 모든 충격을 무시한 데 대해 보상받았고 그 과정에서 레버리지를 늘렸다.",
+    "Deutsche Bank는 가계, 기업, 민간 자본이 충분한 현금을 쌓아 두고 있어 완충 장치가 있으며, AI가 중기적으로 랠리를 이끌 수 있다고 여전히 믿는다."
+   ],
+   "evidence": [
+    {
+     "ko": "Deutsche Bank는 시장이 2020년대의 충격을 끝내 다 소화하지 못했다고 본다. 코로나, 러시아의 우크라이나 침공, 2022년 금리 인상, 미국 관세, 이란 전쟁, AI 폭발 등 여섯 가지 충격이 국가부채, 기업 차환, 순환적 AI 금융 등 해결되지 않은 문제를 남겼다. 은행은 이 이야기들이 내년에 서로 경쟁하고 서로를 키울 것으로 보며 이를 '내러티브 전염'이라 부른다.",
+     "orig": "Deutsche sees those stories competing and feeding off each other next year, and calls it \"narrative contagion.\""
     }
    ],
    "judged": {
