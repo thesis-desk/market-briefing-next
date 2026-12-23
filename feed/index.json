@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T22:27:24+09:00",
+ "generated_kst": "2026-12-23T22:39:27+09:00",
  "reports": [
+  {
+   "slug": "anthropic-piloting-a-speed-limit",
+   "type": "article",
+   "title": "Anthropic : 새 모델의 성능 연구 투입을 14일 늦춰도 안전 연구는 계속할 수 있다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T22:39:05+09:00",
+   "revised_kst": "2026-12-23T22:39:27+09:00",
+   "revision": 2,
+   "summary": "후속 모델의 성능을 직접 높이는 연구에 쓴 연산 비중은 Model 7의 첫 사용 14일 약 12%에서 Model 8의 대기 기간 14일 0.3%로 낮아졌다는 추정이다. 다른 모델로 연구를 이어갈 수 있었으므로 차세대 Claude의 개발 일정을 가늠할 때는 별도로 최소 6주 미룬 대규모 사전학습을 2027년 1월에 시작할지가 더 중요하다.",
+   "path": "reports/anthropic-piloting-a-speed-limit.json"
+  },
   {
    "slug": "invest-like-the-best-neil-movva-making-ai-10x-cheaper",
    "type": "interview",
