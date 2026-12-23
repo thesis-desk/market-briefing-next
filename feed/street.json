@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-23T20:18:48+09:00",
+ "updated_kst": "2026-12-24T02:24:57+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 2,
    "label": "엇갈림",
    "orgs": 42,
-   "items": 156
+   "items": 157
   },
   "market": {
    "value": -7,
@@ -167,15 +167,15 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 49
+     "n": 50
     },
     {
      "tag": "투자 회수",
-     "n": 27
+     "n": 28
     },
     {
      "tag": "경쟁·해자",
-     "n": 19
+     "n": 20
     },
     {
      "tag": "밸류에이션",
@@ -206,6 +206,43 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "citi-citi-calls-2027-the-year-of-personal-agents-and",
+   "group": "투자은행",
+   "org": "Citi",
+   "person": null,
+   "kind": "report",
+   "title": "Citi, 2027년을 '개인 에이전트의 해'로 지목 — Google, Meta, Amazon이 수혜 볼 수 있다",
+   "title_orig": "Citi calls 2027 'the year of personal agents' — and Google, Meta, and Amazon could cash in",
+   "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-23T17:39:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "투자 회수",
+    "경쟁·해자"
+   ],
+   "summary": "Citi 전략가들은 2027년을 '개인 에이전트의 해'로 보고, Google·Meta·Amazon이 AI 에이전트 시장에서 수혜를 볼 수 있다고 주장했다. Meta의 Muse로 2030년 연 270억 달러 매출 가능성을, Google은 2027년 최선호주로, AWS는 2027년 40% 이상 성장을 전망했다. 다만 AI가 검색 수익화를 바꾸면 매출 역풍이 생길 수 있다고 경고했다.",
+   "points": [
+    "Citi 전략가들은 2027년을 '개인 에이전트의 해'라고 부르고 있다.",
+    "Citi의 분석에 따르면 Meta의 Muse AI 어시스턴트는 이미 일일 활성 사용자 920만 명을 확보하고 있다.",
+    "Citi는 Muse 활동과 연계된 구독 및 거래 수수료에서 2030년까지 연간 최대 270억 달러의 매출이 발생할 가능성이 있다고 본다.",
+    "Citi는 Google이 과제를 해낼 수 있다고 보고 2027년 최선호주(top pick) 등급을 부여했다.",
+    "Citi의 강세 논거는 Google Cloud 성장 가속, TPU 칩 판매 확대, 검색 활동을 이끄는 Gemini에 대한 지속적인 수요에 있다.",
+    "Citi는 Google의 AI 제품에서 추가 상승 여력이 있다고 보면서도, AI로 인한 검색 수익화 방식의 변화가 매출 역풍을 만들 수 있다고 경고한다.",
+    "Citi는 2027년 AWS 매출 성장률이 40%를 넘을 것으로 예상한다.",
+    "Citi는 Amazon, Google, Meta가 2027년에 인프라에 합계 약 8,210억 달러를 투자할 것으로 전망한다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "nbim-masayoshi-son-can-society-manage-superintelligen",
    "group": "자산운용",

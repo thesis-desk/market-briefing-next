@@ -1,7 +1,29 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T23:33:07+09:00",
+ "generated_kst": "2026-12-24T02:24:57+09:00",
  "reports": [
+  {
+   "slug": "azure-gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier",
+   "type": "article",
+   "title": "Microsoft Azure 블로그 : GPT-6.3 Astra는 정식 제공하고 GPT-Ada는 난제 해결용으로 제한 공개한다",
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    }
+   ],
+   "event": "Microsoft Foundry의 GPT-Ada 비공개 프리뷰 개시",
+   "event_date": "2026-12-21",
+   "published_kst": "2026-12-24T02:18:40+09:00",
+   "revised_kst": "2026-12-24T02:18:40+09:00",
+   "revision": 1,
+   "summary": "Microsoft는 GPT-6.3 Astra로 기업의 운영 수요를 먼저 확보하고, GPT-Ada로 기존에 자동화하기 어려웠던 연구·개발 업무까지 Microsoft Foundry의 사용 범위를 넓히려 한다. 고객 확보에는 소폭 긍정적이지만 GPT-Ada의 단기 매출 기여를 실적 추정에 반영하기에는 이르다.",
+   "path": "reports/azure-gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier.json"
+  },
   {
    "slug": "semianalysis-congress-is-sleepwalking-into-war",
    "type": "article",
@@ -16936,11 +16958,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-23T20:18:48+09:00",
+  "updated_kst": "2026-12-24T02:24:57+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-23T02:20:22+09:00",
+  "updated_kst": "2026-12-24T02:18:44+09:00",
   "path": "calendar.json"
  },
  "watch": {
