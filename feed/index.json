@@ -1,7 +1,27 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T11:29:31+09:00",
+ "generated_kst": "2026-12-23T14:21:40+09:00",
  "reports": [
+  {
+   "slug": "azure-inside-the-ai-datacenter-how-microsoft-and-nvidia",
+   "type": "article",
+   "title": "Microsoft Azure : GPU 랙부터 데이터센터까지 함께 설계하면 모델 서빙 비용이 낮아진다",
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T14:19:39+09:00",
+   "revised_kst": "2026-12-23T14:19:39+09:00",
+   "revision": 1,
+   "summary": "Azure가 2025년 10월 GPU 4,600개가 넘는 운영 클러스터를 가동한 실적은 NVIDIA의 NVLink 기반 랙 설계가 대규모 상용 환경에 자리 잡았다는 근거다. Vera Rubin NVL72까지 수용할 준비를 마쳤다는 설명은 NVIDIA의 후속 시스템 채택에 긍정적이지만, Microsoft의 이익 추정에 더 중요한 변수는 서빙 비용 절감분 가운데 Azure에 남는 몫이다.",
+   "path": "reports/azure-inside-the-ai-datacenter-how-microsoft-and-nvidia.json"
+  },
   {
    "slug": "azure-the-path-from-ai-spend-to-ai-value-runs-through-your",
    "type": "article",
@@ -16527,7 +16547,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-23T11:29:31+09:00",
+  "updated_kst": "2026-12-23T14:21:40+09:00",
   "path": "street.json"
  },
  "calendar": {

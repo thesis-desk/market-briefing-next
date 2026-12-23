@@ -1,0 +1,267 @@
+{
+ "schema": 1,
+ "slug": "azure-inside-the-ai-datacenter-how-microsoft-and-nvidia",
+ "type": "article",
+ "title": "Microsoft Azure : GPU 랙부터 데이터센터까지 함께 설계하면 모델 서빙 비용이 낮아진다",
+ "summary": "Azure가 2025년 10월 GPU 4,600개가 넘는 운영 클러스터를 가동한 실적은 NVIDIA의 NVLink 기반 랙 설계가 대규모 상용 환경에 자리 잡았다는 근거다. Vera Rubin NVL72까지 수용할 준비를 마쳤다는 설명은 NVIDIA의 후속 시스템 채택에 긍정적이지만, Microsoft의 이익 추정에 더 중요한 변수는 서빙 비용 절감분 가운데 Azure에 남는 몫이다.",
+ "companies": [
+  {
+   "name": "Microsoft",
+   "ticker": null
+  },
+  {
+   "name": "NVIDIA",
+   "ticker": null
+  }
+ ],
+ "prev_slug": null,
+ "published_kst": "2026-12-23T14:19:39+09:00",
+ "revised_kst": "2026-12-23T14:19:39+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Azure 블로그 — Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+   "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale",
+   "date": "2026-12-18",
+   "access": "public",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문을 확인했다. 그림 1개는 캡션만 확인했으며 그림 속 글자와 수치는 확인하지 못했다. 본문에서 소개한 Catalyst 영상과 별도 링크의 글은 검토 범위에 포함하지 않았다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "AI 인프라 공동 설계의 목표는 모델 서빙 비용을 낮추는 데 있다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Microsoft와 NVIDIA가 실리콘부터 전력·냉각·네트워크·소프트웨어까지 하나의 시스템으로 설계하면서 모델 서빙 비용이 낮아지고 AI를 활용할 기회가 넓어지고 있다는 주장이다.",
+     "src": 1,
+     "loc": "Designing AI infrastructure as one end-to-end system / What this means for organizations adopting AI"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "MoE 모델의 전문가를 GPU 72개에 분산하도록 랙을 설계했다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "초기 대형 AI 모델의 파라미터 수는 수십억 개였고 현재 최첨단 모델은 수천억 개에 이른다. 다음 세대는 수조 개를 향하고 있다. 초기 모델은 요청마다 모든 파라미터를 연산에 사용했지만 Mixture-of-experts(MoE) 모델은 질문에 필요한 파라미터만 활성화한다.",
+     "src": 1,
+     "loc": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale / Inside the rack: Designing for mixture-of-experts models"
+    },
+    {
+     "kind": "fact",
+     "text": "고대역폭 NVLink 스위치 패브릭으로 랙 하나에 GPU 72개를 연결해 전문가를 여러 GPU에 분산한다. NVIDIA의 Ian Buck은 이 구조로 가장 큰 모델도 실시간 성능을 낼 수 있다고 설명한다.",
+     "src": 1,
+     "loc": "Inside the rack: Designing for mixture-of-experts models"
+    },
+    {
+     "kind": "fact",
+     "text": "Microsoft는 자사 최대 규모 데이터센터 일부를 포함해 이 랙 설계를 대규모로 도입했다. 2025년 10월 Azure에서 이 설계를 적용한 첫 대규모 운영 클러스터가 가동에 들어갔다. GPU는 4,600개를 넘었다.",
+     "src": 1,
+     "loc": "Inside the rack: Designing for mixture-of-experts models"
+    },
+    {
+     "kind": "view",
+     "text": "MoE에서는 요청당 활성화하는 파라미터를 줄여도 전문가를 여러 GPU에 나눠 배치하는 문제가 남는다. 이때 NVIDIA가 공급하는 NVLink의 가치는 한 랙에서 실시간으로 처리할 수 있는 모델의 크기와 연결된다. Azure의 운영 사례를 보면 이 설계가 상용 환경에서 채택될 수 있다는 판단의 확신은 높다. 다른 연결 방식으로도 같은 모델에서 비슷한 지연시간과 처리 비용을 달성한다면 NVLink의 경쟁 우위에 대한 평가는 낮아진다."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "기존 공랭식 시설에 GPU를 추가하던 방식에서 AI 전용 데이터센터 건설로 옮겨갔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "quote",
+     "speaker": "Scott Guthrie",
+     "role": "Executive Vice President, Microsoft Cloud + AI",
+     "text": "이런 시스템을 구성 요소별로 따로 볼 수는 없다. 처음부터 끝까지 시스템 전체를 생각해야 한다. 실리콘과 데이터센터, 전력, 냉각, 네트워크, 그 위에서 구동되는 소프트웨어 패브릭까지 모두 포함한다.",
+     "src": 1,
+     "loc": "Designing AI infrastructure as one end-to-end system"
+    },
+    {
+     "kind": "fact",
+     "text": "Microsoft와 NVIDIA는 10년 넘게 AI 인프라를 공동 개발해 왔다. 양사 엔지니어는 설계 단계부터 실제 워크로드까지 함께 다루며 데이터센터 현장에서도 디버깅과 성능 조정을 진행한다.",
+     "src": 1,
+     "loc": "Designing AI infrastructure as one end-to-end system / Looking ahead at models and datacenters"
+    },
+    {
+     "kind": "fact",
+     "text": "생성형 AI 초기에는 기존 공랭식 데이터센터에 GPU를 몇 줄씩 추가했다. 현재는 액체냉각을 적용하고 단일 평면 네트워크에 GPU 수십만 개를 연결할 수 있도록 데이터센터를 맞춤 설계한다.",
+     "src": 1,
+     "loc": "Fairwater: Datacenters built for AI from the ground up"
+    },
+    {
+     "kind": "fact",
+     "text": "Microsoft가 Wisconsin과 Atlanta에서 운영하는 Fairwater는 처음부터 AI용으로 지었다. 시설 안의 모든 실리콘 장치가 열을 발생시키고 과열되면 부품이 작동을 멈추기 때문에 AI 워크로드의 발열 특성과 하드웨어 요구사항을 중심으로 시설을 설계했다.",
+     "src": 1,
+     "loc": "Fairwater: Datacenters built for AI from the ground up"
+    },
+    {
+     "kind": "fact",
+     "text": "Microsoft는 Azure 데이터센터가 NVIDIA Vera Rubin NVL72 시스템을 수용할 준비를 마쳤다고 밝힌 바 있다. 양사는 실리콘과 시스템, 데이터센터의 공동 설계를 이어가고 있다.",
+     "src": 1,
+     "loc": "Looking ahead at models and datacenters"
+    },
+    {
+     "kind": "view",
+     "text": "GPU 4,600개 초과는 운영에 들어간 클러스터의 규모이고 수십만 개는 네트워크의 설계 목표다. GPU 20만 개 역시 본문에서 데이터센터 구축 요건을 묻는 소제목에 등장한다. 현시점 출하량 추정에 쓸 수 있는 근거는 이 가운데 운영 실적이다. 이 구분에 대한 확신은 높다. 시설별 설치 대수와 가동 시점이 제시되면 설계 규모 가운데 실제 수요로 전환된 부분을 추가로 반영할 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "Microsoft는 인프라 효율 개선을 기업의 AI 도입 확대로 연결하려 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "Microsoft의 Jessica Hawk이 제시한 플랫폼은 기업 데이터를 바탕으로 Microsoft Foundry가 모델과 기능을 제공하고, 고객이 직접 솔루션을 만들 수 있는 엔드포인트를 여는 구조다. 개인 업무에는 Microsoft Copilot, 팀과 부서의 맞춤화에는 Copilot Studio, 전문 개발자의 개발 전 과정에는 GitHub Copilot을 배치한다.",
+     "src": 1,
+     "loc": "One connected platform, from infrastructure to every builder"
+    },
+    {
+     "kind": "quote",
+     "speaker": "Jessica Hawk",
+     "role": "Corporate Vice President, Azure Product Marketing, Microsoft",
+     "text": "모델에는 도구와 기술, 맥락이 필요하다. 그래야 실험하는 단계에서 실제 솔루션을 제공하는 단계로 넘어갈 수 있다.",
+     "src": 1,
+     "loc": "One connected platform, from infrastructure to every builder"
+    },
+    {
+     "kind": "fact",
+     "text": "Ian Buck은 전체 과정을 통합하면서 모델 서빙 비용이 낮아져 AI의 활용 기회가 더 넓어지고 있다고 평가한다. Scott Guthrie는 기업이 달성하려는 사업 성과를 먼저 정한 뒤 보유 데이터를 안전하게 활용하고 기존 업무 절차에 통합해 대규모로 운영할 수 있는 솔루션을 설계하라고 권한다.",
+     "src": 1,
+     "loc": "What this means for organizations adopting AI"
+    },
+    {
+     "kind": "fact",
+     "text": "양사의 Catalyst 시리즈가 소개하는 NVIDIA 기반 Azure 활용 사례에는 Tomorrow.io의 극한 기상 예측, Basecamp Research의 생물학 연구, Pangaea Data의 환자 진료 공백 해소가 있다.",
+     "src": 1,
+     "loc": "Discover the latest innovations here"
+    },
+    {
+     "kind": "view",
+     "text": "Buck이 제시한 비용 절감과 Guthrie가 강조한 업무 통합 사이에는 실제 사용량을 결정하는 단계가 있다. 서빙 비용이 하락해도 기업이 데이터를 연결하고 업무에 적용하지 못하면 Azure의 반복적인 모델 호출 수요로 이어지는 효과는 작다. 중기 수요에 대한 확신은 중간이다. 기존 고객이 실험을 마친 뒤 운영 환경에서 사용량을 늘리는 속도가 빨라지면 비용 절감이 수요 확대로 이어진다는 주장에 더 무게를 둘 수 있다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "근거의 중심은 Microsoft의 구축 실적과 양사 임원의 기술 설명이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "글을 쓴 Alistair Speirs는 Microsoft의 Global Infrastructure 조직을 이끌며 데이터센터와 실리콘 시스템, AI 인프라 등을 담당한다. 이 글은 Microsoft Azure와 NVIDIA가 함께 제작한 Catalyst의 인프라 편을 소개하며 Microsoft의 Scott Guthrie와 Jessica Hawk, NVIDIA의 Ian Buck의 발언을 싣는다.",
+     "src": 1,
+     "loc": "Alistair Speirs / Discover the latest innovations here"
+    },
+    {
+     "kind": "fact_table",
+     "title": "각 근거가 가리키는 범위가 다르다",
+     "head": [
+      "근거",
+      "내용",
+      "근거의 성격"
+     ],
+     "rows": [
+      [
+       "NVLink 랙",
+       "랙당 GPU 72개를 연결한다.",
+       "제품 설계 사양이다."
+      ],
+      [
+       "Azure 운영 클러스터",
+       "2025년 10월 GPU 4,600개를 초과하는 클러스터를 가동했다.",
+       "Microsoft의 구축 실적이다."
+      ],
+      [
+       "AI 전용 데이터센터",
+       "단일 평면 네트워크에 GPU 수십만 개를 연결하도록 설계한다.",
+       "Microsoft가 제시한 설계 규모다."
+      ],
+      [
+       "Vera Rubin NVL72",
+       "Azure 데이터센터가 시스템을 수용할 준비를 마쳤다.",
+       "Microsoft의 시설 준비 상태에 대한 설명이다."
+      ],
+      [
+       "모델 성능과 비용",
+       "최대 규모 모델의 실시간 처리와 서빙 비용 하락을 제시한다.",
+       "NVIDIA의 Ian Buck이 내린 평가다."
+      ]
+     ],
+     "src": 1,
+     "loc": "Inside the rack: Designing for mixture-of-experts models / Fairwater: Datacenters built for AI from the ground up / What this means for organizations adopting AI / Looking ahead at models and datacenters"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "공동 설계가 필요한 이유는 설득력 있지만 비용 절감의 크기는 별도 검증 대상이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "Microsoft는 Azure에서 NVIDIA 시스템을 운영하고 그 위에 Foundry와 Copilot 제품군을 제공한다. NVIDIA는 랙 단위 시스템의 성능을 강조한다. 양사 모두 공동 설계의 효율이 고객의 AI 도입으로 이어진다는 설명에서 사업상 이익을 얻는다. 따라서 양사 임원의 평가가 일치한다는 점에 독립적인 성능 검증과 같은 무게를 두기는 어렵다. 이 판단의 확신은 높다. 동일한 모델과 서비스 조건에서 고객이 측정한 비용과 성능이 제시되면 근거의 무게가 달라진다."
+    },
+    {
+     "kind": "view",
+     "text": "MoE로 요청당 연산량을 줄이는 효과와 NVLink·액체냉각·소프트웨어를 함께 최적화하는 효과가 동시에 작용할 수 있다. 세대가 다른 시스템의 서빙 비용만 비교하면 모델 구조가 바뀌면서 생긴 절감분까지 인프라 공동 설계의 성과로 잡을 위험이 있다. 비용 개선을 특정 기술에 귀속하는 데 대한 확신은 낮다. 같은 모델에서 응답 품질과 지연시간을 맞춘 뒤 처리량과 총비용을 비교해야 공동 설계의 기여도를 가늠할 수 있다."
+    },
+    {
+     "kind": "view",
+     "text": "원문을 직접 읽을 가치는 Azure의 시설 설계와 NVIDIA의 랙 설계가 어디서 맞물리는지 파악하려는 독자에게 크다. 특히 랙 내부의 전문가 배치와 시설 전체의 열 관리를 연달아 설명하는 두 절이 유용하다. 단기 실적 추정에 활용할 가치는 낮다는 판단의 확신은 높다. 후속 자료에서 운영 비용과 실제 배치 일정까지 연결되면 실적 추정 자료로서의 가치도 커진다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "투자자 관점에서는 NVIDIA의 후속 시스템 채택과 Microsoft의 원가 절감 효과를 따로 평가한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**NVIDIA의 Azure 대상 랙 시스템 사업에는 중간 강도의 호재다. 확신은 중간이다.** 기존 NVLink 랙의 대규모 운영 실적에 이어 Vera Rubin NVL72를 수용할 시설까지 준비됐다는 점이 중요하다. 차세대 시스템 도입 때 시설 설계가 걸림돌이 될 위험을 낮추는 신호다. 후속 운영 클러스터의 가동 일정과 GPU 대수가 구체화되면 매출 추정에 반영할 수 있다. 시설 준비와 실제 도입 사이의 간격이 길어지거나 다른 설계가 물량을 가져가면 중립으로 낮춘다."
+    },
+    {
+     "kind": "view",
+     "text": "**Microsoft의 Azure AI 사업에는 약한 호재다. 확신은 중간이다.** 모델 서빙 비용이 낮아지면 기존 수요에서 이익을 늘리거나 가격을 낮춰 사용량을 확대할 여지가 생긴다. 다만 AI 전용 시설과 액체냉각에 들어가는 투자 부담까지 감안하면 단기 마진 추정치는 유지하는 편이 타당하다. 가동률이 오르면서 감가상각을 포함한 단위당 비용이 판매단가보다 빠르게 하락하면 호재의 강도를 높인다. 반대로 가격 인하를 사용량 증가가 따라가지 못하면 악재로 바뀐다."
+    },
+    {
+     "kind": "view",
+     "text": "**공급망에서는 액체냉각 장비 공급사에 약한 호재, 공랭 전용 장비 공급사와 해당 랙에서 NVLink를 대체하려는 연결 기술 공급사에 약한 악재다. 확신은 낮다.** Microsoft의 신규 AI 전용 시설과 기존 NVLink 랙 설계가 이어지는 범위에 한정한 판정이다. 신규 시설의 냉각 방식이나 차세대 랙의 연결 구조가 바뀌면 방향도 달라진다. 개별 공급사와 경쟁사는 납품 관계와 물량 배분을 특정할 근거가 없어 회사별로 판정할 근거가 없다."
+    },
+    {
+     "kind": "view",
+     "text": "**Tomorrow.io·Basecamp Research·Pangaea Data의 Azure 활용 업무에는 현재 중립이다. 영향은 작고 확신은 낮다.** 세 회사의 사례는 AI 활용처를 보여 주지만 인프라 효율 개선에 따른 경제적 이익은 계약 가격과 실제 연산 사용량에 따라 달라진다. 모델 호출 단가가 내려가거나 같은 비용으로 처리할 수 있는 업무가 늘어나면 해당 업무에 약한 호재로 바뀐다."
+    },
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 차세대 발주 규모와 서빙 비용 절감분의 귀속이다.** Vera Rubin NVL72의 확정 주문량·인도 시점, Fairwater의 실제 GPU 가동 대수와 가동률, 동일 모델 기준 서빙 비용 하락률과 고객 가격 변동이 제시되지 않았다. 주가와 밸류에이션 배수 자료도 없어 시장의 선반영 정도를 가늠하기 어렵다. 현 단계에서 양사의 실적 추정치와 밸류에이션 전제를 유지한다는 판단의 확신은 높다. NVIDIA는 실제 인도 물량, Microsoft는 감가상각을 포함한 단위당 이익의 추이가 판단을 바꿀 핵심 지표다."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-23T14:19:22+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-23T14:19:39+09:00",
+   "result": "통과"
+  },
+  "summary": "Microsoft와 NVIDIA의 협력 기간을 명시한 원문 절을 출처에 추가했다. 수정된 두 절에서 10년 넘게 이어진 협력과 설계부터 실제 워크로드까지의 공동 작업 범위를 확인했다.",
+  "history": []
+ }
+}
