@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 0,
    "label": "엇갈림",
-   "orgs": 42,
-   "items": 157
+   "orgs": 41,
+   "items": 154
   },
   "market": {
    "value": -7,
    "label": "엇갈림",
-   "orgs": 26,
-   "items": 104
+   "orgs": 25,
+   "items": 101
   },
   "by_group": [
    {
@@ -26,16 +26,16 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -3,
-    "ai_tech_orgs": 6,
-    "market": -17,
-    "market_orgs": 3
+    "ai_tech": -13,
+    "ai_tech_orgs": 5,
+    "market": -25,
+    "market_orgs": 2
    },
    {
     "group": "자산운용",
     "ai_tech": 7,
     "ai_tech_orgs": 7,
-    "market": -17,
+    "market": -16,
     "market_orgs": 7
    },
    {
@@ -61,7 +61,7 @@
    },
    {
     "group": "중앙은행·국제기구",
-    "ai_tech": 13,
+    "ai_tech": 0,
     "ai_tech_orgs": 2,
     "market": 0,
     "market_orgs": 1
@@ -167,11 +167,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 50
+     "n": 47
     },
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 26
     },
     {
      "tag": "경쟁·해자",
@@ -183,23 +183,23 @@
     },
     {
      "tag": "금리·거시",
-     "n": 18
-    },
-    {
-     "tag": "자금 조달·신용",
      "n": 16
     },
     {
+     "tag": "자금 조달·신용",
+     "n": 13
+    },
+    {
      "tag": "전력·공급 제약",
-     "n": 14
+     "n": 13
     },
     {
      "tag": "정책·지정학",
-     "n": 9
+     "n": 8
     },
     {
      "tag": "쏠림",
-     "n": 7
+     "n": 6
     }
    ]
   },
