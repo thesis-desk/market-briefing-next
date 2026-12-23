@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": -1,
+   "value": -2,
    "label": "엇갈림",
-   "orgs": 42,
-   "items": 159
+   "orgs": 41,
+   "items": 155
   },
   "market": {
-   "value": -7,
+   "value": -6,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 109
+   "items": 108
   },
   "by_group": [
    {
@@ -26,14 +26,14 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -16,
-    "ai_tech_orgs": 6,
+    "ai_tech": -23,
+    "ai_tech_orgs": 5,
     "market": -8,
     "market_orgs": 3
    },
    {
     "group": "자산운용",
-    "ai_tech": -2,
+    "ai_tech": 0,
     "ai_tech_orgs": 7,
     "market": -17,
     "market_orgs": 7
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 11,
     "ai_tech_orgs": 7,
-    "market": 20,
+    "market": 23,
     "market_orgs": 7
    },
    {
@@ -133,7 +133,7 @@
     },
     {
      "tag": "투자 회수",
-     "n": 33
+     "n": 32
     },
     {
      "tag": "밸류에이션",
@@ -145,7 +145,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "경쟁·해자",
@@ -167,11 +167,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 48
+     "n": 46
     },
     {
      "tag": "투자 회수",
-     "n": 27
+     "n": 26
     },
     {
      "tag": "경쟁·해자",
@@ -182,16 +182,16 @@
      "n": 18
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 17
-    },
-    {
      "tag": "밸류에이션",
      "n": 17
     },
     {
+     "tag": "자금 조달·신용",
+     "n": 15
+    },
+    {
      "tag": "전력·공급 제약",
-     "n": 16
+     "n": 14
     },
     {
      "tag": "정책·지정학",
@@ -12271,72 +12271,6 @@
     "basis": "headline_only",
     "tier": "light"
    }
-  },
-  {
-   "id": "tudor-jones-billionaire-paul-tudor-jones-warns-2027-could-be-2",
-   "group": "투자 거장",
-   "org": "Paul Tudor Jones",
-   "person": null,
-   "kind": "report",
-   "title": "억만장자 Paul Tudor Jones, AI와 IPO 물량이 시장에 쏟아지면서 2027년 주식시장이 힘든 해가 될 수 있다고 경고... 지금 노후 자금을 지켜라",
-   "title_orig": "Billionaire Paul Tudor Jones warns 2027 could be a tough year for stocks as AI and IPO supply floods the market. Protect your nest egg now",
-   "url": "https://www.msn.com/en-us/money/top-stocks/billionaire-paul-tudor-jones-warns-2027-could-be-a-tough-year-for-stocks-as-ai-and-ipo-supply-floods-the-market-protect-your-nest-egg-now/ar-AA2i3bRI",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-23T14:05:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "쏠림",
-    "밸류에이션",
-    "자금 조달·신용"
-   ],
-   "summary": "Paul Tudor Jones는 2027년 주식시장이 매우 어려울 것이라고 경고했다. AI 투자 자금 조달과 대형 IPO(SpaceX, Anthropic, OpenAI 등)로 주식 공급이 늘어 수급이 나빠질 것으로 보며, 2027년 내내 매도(숏) 포지션을 취하겠다고 밝혔다. 현재 시장을 1999년에 비유했고 2026년 말까지는 강한 마무리 여지도 있다고 본다.",
-   "points": [
-    "2027년은 주식시장에 매우, 매우 어려운 해가 될 것이다.",
-    "AI 설비 구축 자금을 조달하는 기업들과 상장하는 대형 기업들 때문에 투자자 돈을 두고 경쟁하는 주식 물량이 늘어날 것이며, 이것이 주주들에게 더 힘든 환경을 만들 것으로 본다.",
-    "그는 2027년 내내 매도(숏) 포지션을 유지하겠다고 말했다.",
-    "자사주 매입·인수로 시장에서 빠지는 주식 물량과, IPO·추가 공모·보호예수 해제로 시장에 나오는 주식 물량을 함께 추적하며, 이 균형이 투자자에게 점점 불리해지고 있다고 본다.",
-    "SpaceX의 엄청난 기업가치와 Anthropic·OpenAI의 예상되는 공모가 수급 계산을 바꾸고 있으며, 투자자 자금을 구하는 기업이 늘면 높은 주가를 유지하기 어려워질 수 있다.",
-    "현재 시장을 1999년에 비유하며, AI 수혜 기업과 뒤처지는 기업 사이에 간극이 있다고 설명했다. 또한 2026년 말까지는 강한 마무리 여지도 있다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "dalio-i-think-we-re-close-to-that-billionaire-ray-dali",
-   "group": "투자 거장",
-   "org": "Bridgewater 창업자",
-   "person": "Ray Dalio",
-   "kind": "report",
-   "title": "\"우리는 그 시점에 가까이 와 있다고 본다\": 億만장자 Ray Dalio, 부채와 금리 상승이 AI 거품을 터뜨릴 수 있다고 경고... 시장이 무너지기 전에 노후 자금을 지켜라",
-   "title_orig": "I think we’re close to that: Billionaire Ray Dalio warns soaring debt and rates can burst the AI bubble. Fortify your nest egg before markets fall",
-   "url": "https://www.msn.com/en-us/money/investment/i-think-we-re-close-to-that-billionaire-ray-dalio-warns-soaring-debt-and-rates-can-burst-the-ai-bubble-fortify-your-nest-egg-before-markets-fall/ar-AA2i34aQ",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-23T13:35:00+09:00",
-   "stance": {
-    "ai_tech": -2,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시",
-    "밸류에이션"
-   ],
-   "summary": "Ray Dalio는 포브스 글로벌 CEO 콘퍼런스에서 인공지능을 '전형적인 거품'이라고 규정했다. 부채와 차입 비용 상승이 이 거품을 터뜨릴 수 있으며, 그 시점이 가까이 왔다고 경고했다.",
-   "points": [
-    "Ray Dalio는 10월 7일 싱가포르에서 열린 포브스 글로벌 CEO 콘퍼런스에서 인공지능을 '전형적인 거품'이라고 표현했으며, 부채와 차입 비용 상승이 이 거품을 무너뜨릴 수 있다고 경고했다.",
-    "거품이 터지는 상황에 대해 \"우리는 그 시점에 가까이 와 있다고 생각한다\"고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
