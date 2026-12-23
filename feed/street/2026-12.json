@@ -1,8 +1,42 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-23T14:21:40+09:00",
+ "updated_kst": "2026-12-23T17:27:13+09:00",
  "items": [
+  {
+   "id": "nbim-masayoshi-son-can-society-manage-superintelligen",
+   "group": "자산운용",
+   "org": "노르웨이 국부펀드 (NBIM)",
+   "person": "손정의 (Masayoshi Son)",
+   "kind": "publication",
+   "title": "손정의: 사회는 초지능을 관리할 수 있을까? | 팟캐스트 | In Good Company",
+   "title_orig": "Masayoshi Son: Can Society Manage Superintelligence? | Podcast | In Good Company",
+   "url": "https://www.youtube.com/watch?v=cfiaTM2QP78",
+   "outlet": "NBIM In Good Company (유튜브)",
+   "published_kst": "2026-12-23T15:00:25+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "밸류에이션",
+    "자금 조달·신용"
+   ],
+   "summary": "손정의는 2040년까지 초지능과 피지컬 AI가 전 세계 GDP의 약 20%(46조 달러)를 대체해 AI 산업이 막대한 수익을 낼 것이라고 주장한다. 최근 AI 관련 주가 하락은 2000년 닷컴 붕괴 직후와 유사한 일시적 조정이며, 지금이 오히려 투자 적기라고 본다. 토큰 사용량은 계속 늘고 있고, 과열과 과잉 반응은 금융 투자자의 몫이라고 말한다.",
+   "points": [
+    "2040년까지 초지능과 피지컬 AI가 전 세계 GDP의 약 20%를 대체해 연 46조 달러 규모가 될 것이라고 본다.",
+    "설비투자는 시장 규모보다 훨씬 작아 AI 산업이 매우 높은 수익과 투자 대비 수익률을 낼 것이라고 주장한다.",
+    "최근 AI 관련 주가 하락은 닷컴 버블 붕괴 시점과 비슷한 국면이며, 이후 다시 크게 성장할 것이라고 본다.",
+    "2000년에는 수익을 내는 기업이 없었지만 지금은 칩·전력 기업이 수익을 내고, 모델 기업도 손익분기점을 넘으면 가장 큰 수혜자가 될 것이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-ai-debt-supply-set-to-peak-in-2027",
    "group": "투자은행",

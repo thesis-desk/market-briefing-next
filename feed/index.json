@@ -1,7 +1,31 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T17:18:13+09:00",
+ "generated_kst": "2026-12-23T17:34:18+09:00",
  "reports": [
+  {
+   "slug": "nbim-masayoshi-son-can-society-manage-superintelligen",
+   "type": "interview",
+   "title": "Masayoshi Son 인터뷰 : 2040년 연 46조 달러 전망의 절반은 현장 작업에 달려 있다",
+   "companies": [
+    {
+     "name": "SoftBank",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Arm",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-23T17:34:18+09:00",
+   "revised_kst": "2026-12-23T17:34:18+09:00",
+   "revision": 1,
+   "summary": "Masayoshi Son이 전망한 2040년 연 46조 달러는 초지능이 대체할 경제활동의 가치다. 이 가운데 고객이 가져갈 생산성 향상분과 AI 공급사의 매출을 구분해야 하며, SoftBank의 투자 가치를 가를 단기 변수는 모델사의 손익분기점과 Arm의 직접 칩 공급으로 늘어나는 이익이다.",
+   "path": "reports/nbim-masayoshi-son-can-society-manage-superintelligen.json"
+  },
   {
    "slug": "azure-inside-the-ai-datacenter-how-microsoft-and-nvidia",
    "type": "article",
@@ -16547,7 +16571,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-23T14:21:40+09:00",
+  "updated_kst": "2026-12-23T17:27:13+09:00",
   "path": "street.json"
  },
  "calendar": {
