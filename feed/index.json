@@ -1,7 +1,110 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T23:11:54+09:00",
+ "generated_kst": "2026-12-23T23:33:07+09:00",
  "reports": [
+  {
+   "slug": "semianalysis-congress-is-sleepwalking-into-war",
+   "type": "article",
+   "title": "SemiAnalysis : 미국의 대중 반도체 통제가 중국의 보복을 불러 미국 AI 증설까지 멈출 수 있다",
+   "companies": [
+    {
+     "name": "ASML",
+     "ticker": null
+    },
+    {
+     "name": "Tokyo Electron",
+     "ticker": null
+    },
+    {
+     "name": "Applied Materials",
+     "ticker": null
+    },
+    {
+     "name": "Lam Research",
+     "ticker": null
+    },
+    {
+     "name": "KLA",
+     "ticker": null
+    },
+    {
+     "name": "Shanghai Aishengna",
+     "ticker": null
+    },
+    {
+     "name": "SMIC",
+     "ticker": null
+    },
+    {
+     "name": "CXMT",
+     "ticker": null
+    },
+    {
+     "name": "YMTC",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Huawei",
+     "ticker": null
+    },
+    {
+     "name": "Megaspeed",
+     "ticker": null
+    },
+    {
+     "name": "Aolani",
+     "ticker": null
+    },
+    {
+     "name": "AWS",
+     "ticker": null
+    },
+    {
+     "name": "Samsung",
+     "ticker": null
+    },
+    {
+     "name": "SK hynix",
+     "ticker": null
+    }
+   ],
+   "event": "미국 의회의 Export Controls Modernization Act of 2026(S. 6088) 양원 통과",
+   "event_date": "2026-12-21",
+   "published_kst": "2026-12-23T23:33:07+09:00",
+   "revised_kst": "2026-12-23T23:33:07+09:00",
+   "revision": 1,
+   "summary": "2027년 상반기에는 동남아 중고 GPU 매물이 신규 서버 가격을 압박하고, 하반기부터는 중국의 장비 선구매가 끝나면서 ASML과 Tokyo Electron의 매출에 공백이 생길 가능성이 크다. 더 먼저 볼 변수는 1월 중국의 소재 수출통제 유예 연장 여부다. 서버 부품 공급이 막히면 미국 AI 반도체 기업도 중국 경쟁사 견제의 이익을 누리기 어렵다.",
+   "path": "reports/semianalysis-congress-is-sleepwalking-into-war.json"
+  },
+  {
+   "slug": "semafor-a-former-fbi-counterintelligence-expert-on-jensen",
+   "type": "interview",
+   "title": "Jeff Fields 인터뷰 : Jensen Huang의 휴대전화와 AI 서버, 누가 접근할 수 있는지가 관건이다",
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    }
+   ],
+   "event": "Semafor Technology Future Proof",
+   "published_kst": "2026-12-23T23:26:44+09:00",
+   "revised_kst": "2026-12-23T23:26:44+09:00",
+   "revision": 1,
+   "summary": "Jeff Fields가 소개한 사후 점검으로 서버가 약속한 장소에 있는지는 검증할 수 있다. AI 수출통제에서 NVIDIA와 클라우드 사업자의 매출 위험을 가르는 변수는 원격으로 연산 자원을 쓰는 주체와 학습한 모델의 가중치가 넘어가는 곳까지 누가 검증해야 하느냐다.",
+   "path": "reports/semafor-a-former-fbi-counterintelligence-expert-on-jensen.json"
+  },
   {
    "slug": "anthropic-acceleration-in-ai-capabilities",
    "type": "article",

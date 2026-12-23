@@ -8,13 +8,13 @@
    "value": 2,
    "label": "엇갈림",
    "orgs": 42,
-   "items": 158
+   "items": 157
   },
   "market": {
    "value": -6,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 107
+   "items": 105
   },
   "by_group": [
    {
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 11,
+    "ai_tech": 13,
     "ai_tech_orgs": 7,
     "market": 23,
     "market_orgs": 7
@@ -129,15 +129,15 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 35
+     "n": 34
     },
     {
      "tag": "투자 회수",
-     "n": 32
+     "n": 31
     },
     {
      "tag": "밸류에이션",
-     "n": 27
+     "n": 26
     },
     {
      "tag": "금리·거시",

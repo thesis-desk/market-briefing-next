@@ -1,0 +1,679 @@
+{
+ "schema": 1,
+ "slug": "semianalysis-congress-is-sleepwalking-into-war",
+ "type": "article",
+ "title": "SemiAnalysis : 미국의 대중 반도체 통제가 중국의 보복을 불러 미국 AI 증설까지 멈출 수 있다",
+ "summary": "2027년 상반기에는 동남아 중고 GPU 매물이 신규 서버 가격을 압박하고, 하반기부터는 중국의 장비 선구매가 끝나면서 ASML과 Tokyo Electron의 매출에 공백이 생길 가능성이 크다. 더 먼저 볼 변수는 1월 중국의 소재 수출통제 유예 연장 여부다. 서버 부품 공급이 막히면 미국 AI 반도체 기업도 중국 경쟁사 견제의 이익을 누리기 어렵다.",
+ "companies": [
+  {
+   "name": "ASML",
+   "ticker": null
+  },
+  {
+   "name": "Tokyo Electron",
+   "ticker": null
+  },
+  {
+   "name": "Applied Materials",
+   "ticker": null
+  },
+  {
+   "name": "Lam Research",
+   "ticker": null
+  },
+  {
+   "name": "KLA",
+   "ticker": null
+  },
+  {
+   "name": "Shanghai Aishengna",
+   "ticker": null
+  },
+  {
+   "name": "SMIC",
+   "ticker": null
+  },
+  {
+   "name": "CXMT",
+   "ticker": null
+  },
+  {
+   "name": "YMTC",
+   "ticker": null
+  },
+  {
+   "name": "Nvidia",
+   "ticker": null
+  },
+  {
+   "name": "Huawei",
+   "ticker": null
+  },
+  {
+   "name": "Megaspeed",
+   "ticker": null
+  },
+  {
+   "name": "Aolani",
+   "ticker": null
+  },
+  {
+   "name": "AWS",
+   "ticker": null
+  },
+  {
+   "name": "Samsung",
+   "ticker": null
+  },
+  {
+   "name": "SK hynix",
+   "ticker": null
+  }
+ ],
+ "event": "미국 의회의 Export Controls Modernization Act of 2026(S. 6088) 양원 통과",
+ "event_date": "2026-12-21",
+ "prev_slug": null,
+ "published_kst": "2026-12-23T23:33:07+09:00",
+ "revised_kst": "2026-12-23T23:33:07+09:00",
+ "revision": 1,
+ "sources": [
+  {
+   "n": 1,
+   "title": "SemiAnalysis — Congress Is Sleepwalking Into War With China",
+   "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+   "date": "2026-12-23",
+   "access": "paid",
+   "kind": "article",
+   "read": "전문",
+   "note": "웹 페이지 본문 전문과 그림 32개의 캡션을 확인했다. 그림 내부의 글자·수치와 별도 구독 모델의 세부 자료는 확인하지 못했다. 법안·정부 발표·외부 보도는 본문이 전한 범위에서 다뤘다."
+  }
+ ],
+ "sections": [
+  {
+   "id": "s1",
+   "h": "주장 한 줄",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "SemiAnalysis는 미국이 AI 칩·팹·모델·데이터에서 모두 앞선 상황에서 우회 조달 차단을 넘어 중국이 이미 확보한 장비의 정비까지 제한하면, 중국의 보복으로 미국의 AI 증설이 먼저 멈추고 기술 격차가 오히려 좁혀질 수 있다고 주장한다.",
+     "src": 1,
+     "loc": "서두 · The 4AM Bomb: S. 6088 (Export Controls Modernization Act of 2026)"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "h": "행정부가 조정하던 수출통제를 의회가 법률로 고정하려 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "2026년 12월 20일 미국 상원에서 국방수권법안(NDAA)의 토론 종결이 56대 42로 무산됐다. 상원은 여기에 묶여 있던 반도체·AI 통제 조항을 독립 법안 S. 6088로 다시 구성해 같은 날 새벽 만장일치 동의로 통과시켰다. 12월 21일 하원도 331대 0으로 가결해 대통령에게 보냈다. 원문 작성 시점에는 대통령 서명을 앞둔 상태다.",
+     "src": 1,
+     "loc": "서두 · The 4AM Bomb: S. 6088 (Export Controls Modernization Act of 2026)"
+    },
+    {
+     "kind": "fact_table",
+     "title": "S. 6088의 주요 조항과 기존 통제에서 달라지는 점",
+     "head": [
+      "조항",
+      "통제 대상",
+      "변경 내용"
+     ],
+     "rows": [
+      [
+       "MATCH",
+       "반도체 제조장비와 정비",
+       "동맹국 장비까지 수출통제 범위를 넓히고 기존 장비의 정비에도 허가를 요구한다."
+      ],
+      [
+       "Super RASA",
+       "GPU 원격 이용",
+       "네트워크를 통한 접근 통제를 법률에 명시하고 BIS에 60일 안에 최종 규칙을 마련하도록 한다. 미국 소재 데이터센터와 상업용 추천 작업도 예외로 두지 않는다."
+      ],
+      [
+       "BLADE",
+       "모델 증류와 토큰 재판매",
+       "조직적인 모델 추출 행위를 조사하고 관련 사업자의 명단 공개·수출통제 대상 지정·제재 절차를 마련한다."
+      ],
+      [
+       "AI OVERWATCH",
+       "AI 칩 수출",
+       "기존 성능 기준을 법률에 반영하고 상대적으로 성능이 낮은 대상 GPU의 중국·마카오 출하량을 미국 고객 출하량의 50%로 제한한다."
+      ],
+      [
+       "Chip Security",
+       "칩 우회 수출",
+       "1년 안에 감사·확인서·통신 점검 등의 절차를 마련한다. 원격 작동 중지 기능이나 하드웨어 변경은 요구하지 않는다."
+      ],
+      [
+       "ECRA 개정",
+       "수출통제 위반",
+       "향후 위반의 건별 민사 벌금 상한을 30만 달러에서 120만 달러로, 거래액 기준 상한을 2배에서 4배로 높인다. 형사 처벌의 징역 기간은 유지한다."
+      ]
+     ],
+     "src": 1,
+     "loc": "서두 · The 4AM Bomb: S. 6088 · The MATCH Act · The BLADE Act · Say Hello to Super RASA · AI OVERWATCH, Chip Security Act, and ECRA Penalty Increase"
+    },
+    {
+     "kind": "fact",
+     "text": "SemiAnalysis는 기존 제재의 허점과 위반 사례를 수년간 지적해 왔고 일부 추가 통제에도 찬성한다. 이번에는 미국이 이미 확보한 기술 우위에 비해 통제 확대의 대가가 크다고 본다. 핵 억지력과 중국의 에너지·성숙 공정 자급 능력, 희토류·자석 공급 영향력을 고려하면 2027년은 1941년 미·일 충돌보다 냉전기 CoCom의 기술 봉쇄에 가까울 가능성이 높다는 전망이다. 다만 대만의 현상 유지에 대한 중국의 유인이 약해졌다는 점에서 이 전망에도 유보를 달았다.",
+     "src": 1,
+     "loc": "서두 · The 4AM Bomb: S. 6088 (Export Controls Modernization Act of 2026)"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "h": "미국의 우위는 가속기 출하 대수보다 연산 성능에서 더 크다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "자체 AI 역량 평가인 GDPx에서 중국 최고 모델보다 앞선 미국 기업은 Anthropic, OpenAI, Google, Meta다. 소재과학·칩 설계·하드웨어 설계·금융 등 여러 분야를 평가한 종합 점수는 선두 모델이 30%를 넘지만 중국 모델은 8%를 넘지 못했다. 칩 설계에서는 Claude Opus 5.6이 61.0%, 중국 최고 모델이 1.2%를 기록했다.",
+     "src": 1,
+     "loc": "The 4AM Bomb: S. 6088 (Export Controls Modernization Act of 2026)"
+    },
+    {
+     "kind": "fact_table",
+     "title": "SemiAnalysis의 가속기 출하 모델에서 비교한 Nvidia의 Huawei 대비 규모",
+     "head": [
+      "비교 기준",
+      "Nvidia / Huawei"
+     ],
+     "rows": [
+      [
+       "출하 대수",
+       "6.9배"
+      ],
+      [
+       "매출",
+       "19.2배"
+      ],
+      [
+       "전체 시스템 전력",
+       "9.0배"
+      ],
+      [
+       "FLOPs",
+       "62.2배"
+      ]
+     ],
+     "note": "원문은 실제 에이전트 추론에서 처리하는 토큰을 더 적합한 비교 기준으로 보지만 Huawei의 측정 자료가 충분하지 않다고 밝혔다. 본문에는 출하 집계 기간이 명시되지 않았다.",
+     "src": 1,
+     "loc": "China’s Domestic Accelerator Ecosystem"
+    },
+    {
+     "kind": "view",
+     "text": "중국이 가속기 출하 대수를 빠르게 늘려도 같은 속도로 연산 성능 격차를 좁히기는 어렵다는 근거는 강하다. 다만 FLOPs 격차를 실제 추론 처리량이나 고객의 비용 격차로 그대로 적용하면 Nvidia의 우위를 과대평가할 수 있다. Huawei가 같은 작업에서 전력당 토큰 처리량을 얼마나 높이는지가 이 판단을 바꿀 지표다. 확신은 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "h": "MATCH는 신규 장비 수출과 기존 장비 정비에 다른 허가 기준을 둔다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "MATCH는 미국 기술을 사용하는 ASML의 액침 DUV(DUVi) 장비에도 미국이 수출을 제한할 수단을 마련한다. 정렬 정밀도와 관계없이 1970i·1980i부터 2050i·2100i까지 포함한다. 건식 DUV는 제외하지만 주요 식각·증착·세정 장비, 특정 검사·테스트 장비, 첨단 TSV와 본딩 장비도 대상에 들어간다.\n\n신규 장비 수출에는 원칙적으로 허가를 거부하는 기준을 적용한다. 기존 장비의 정비에도 BIS 허가가 필요하지만 법안은 허가 여부를 정하는 별도 원칙을 두지 않아 BIS가 건별로 결정한다.",
+     "src": 1,
+     "loc": "The MATCH Act · What Is Getting Banned Exactly?"
+    },
+    {
+     "kind": "fact",
+     "text": "SemiAnalysis의 장비 추적 모델은 중국이 보유한 DUVi를 343대로 집계한다. 주력인 NXT:1980i는 6nm급 로직과 DDR5·HBM2E~3, 232단 NAND 생산에 쓸 수 있다. ASML이 제시한 정렬 오차는 1980i가 2.5nm, 2100i가 1.3nm다. 중국이 보유한 최상위 2100i 6대는 모두 CXMT에 있다.",
+     "src": 1,
+     "loc": "What Is Getting Banned Exactly? · China Has 343 DUVi Tools Today · A Licensing Regime for Servicing"
+    },
+    {
+     "kind": "fact",
+     "text": "팹 직원은 일상 정비를 맡고 ASML 현장 엔지니어는 심층 진단·소프트웨어 접근·교정·부품 공급을 담당한다. 중국은 예비 부품을 비축했고 2024년부터 창고에 보관해 온 완제품도 있다. SemiAnalysis는 ASML이 정비에서 철수하면 Shanghai Aishengna가 현지 엔지니어와 정비 계약을 흡수해 장비 운용 데이터를 쌓을 가능성이 크다고 본다. 단기 정비 품질은 떨어지더라도 기존 장비 상당수는 계속 가동할 수 있다는 판단이다.",
+     "src": 1,
+     "loc": "A Licensing Regime for Servicing"
+    },
+    {
+     "kind": "fact",
+     "text": "FT가 앞서 보도한 Yuliangsheng의 목표는 2026년 말까지 12대 생산이었다. 이후 업계에서 전해진 중국산 DUVi 생산 전망은 2026년 5대, 2027년 내부 목표는 최대 20대다. Shanghai Aishengna가 SMEE와 Yuliangsheng의 노광팀을 흡수한 것으로 전해진다. 렌즈·이미지센서 조달이 생산량을 제한하고, 인증 중인 초기 장비는 처리량과 정렬 정밀도 모두 ASML에 크게 뒤진다는 업계 평가다.",
+     "src": 1,
+     "loc": "China’s Domestic DUV Efforts"
+    },
+    {
+     "kind": "view",
+     "text": "**장비 수출 금지는 신규 증설을 늦추지만 정비 거부는 기존 생산량과 국산화 속도에 서로 다른 방향으로 작용한다.** 중국산 장비의 2027년 생산 목표가 20대에 그쳐 신규 장비를 단기간에 대체하기는 어렵다. 반면 정비 인력과 운용 데이터는 완제품 개발보다 먼저 현지 업체로 넘어갈 수 있다. BIS가 상위 기종의 정비를 선별 허가하면 이 역효과를 줄일 여지가 있다. 신규 증설 제약에 대한 확신은 높고 정비 사업 이전 속도에 대한 확신은 낮다."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "h": "중국의 선구매가 노광에서 식각·증착으로 옮겨가며 장비사별 충격이 갈린다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "2023~2024년에는 중국의 노광장비 수입이 통상 비슷한 흐름을 보이던 식각·증착 장비 수입을 크게 앞질렀다. 2024년 ASML 장비 매출에서 중국 비중은 41%로 정점을 찍었다. 같은 해 장비 매출만 놓고 본 중국 비중과 서비스까지 합친 중국 비중의 차이도 가장 컸다. SemiAnalysis는 미가동 장비를 비축한 정황으로 해석한다.",
+     "src": 1,
+     "loc": "China Is Stockpiling Tools · China’s Domestic DUV Efforts"
+    },
+    {
+     "kind": "fact",
+     "text": "2026년 들어 노광장비 수입은 감소했지만 연초 이후 장비·부품 수입액은 76억 달러에 달했다. 식각·증착 장비는 합계 163억 달러로 늘었다. 일본에서 수입하는 증착 장비는 Tokyo Electron과 Kokusai를 중심으로 2024년 대비 40% 증가했고 2026년 약 10억 달러를 넘어설 전망이다. 같은 기간 일본산 장비 전체 수입액은 대체로 제자리였다.",
+     "src": 1,
+     "loc": "China’s Domestic DUV Efforts"
+    },
+    {
+     "kind": "fact",
+     "text": "MATCH 시행 규칙의 마련 기한은 대통령 서명 후 150일이다. SemiAnalysis는 2027년 5월 말 전후로 예상하며 네덜란드·일본 업체는 한 차례 최대 90일의 추가 유예를 받아 8월 말까지 늦춰질 수 있다고 본다. 이 일정에 따라 2027년 상반기까지 중국의 마지막 선구매가 이어지고 하반기부터 2028년까지 매출 공백이 발생할 것으로 예상한다.",
+     "src": 1,
+     "loc": "WFE Toolmakers: Bad Short-Term, Good Long-Term"
+    },
+    {
+     "kind": "fact_table",
+     "title": "SemiAnalysis가 MATCH로 위험에 노출된다고 추정한 장비사 31곳의 매출",
+     "head": [
+      "기간",
+      "위험 노출 매출"
+     ],
+     "rows": [
+      [
+       "2027년",
+       "115억 달러"
+      ],
+      [
+       "2028년",
+       "284억 달러"
+      ]
+     ],
+     "note": "자체 Wafer Fab Equipment Model의 추정치다. 원문은 매출 대비 8.1%를 함께 제시했으나 본문에서 해당 비율의 기준 기간을 구분하지 않았다.",
+     "src": 1,
+     "loc": "WFE Toolmakers: Bad Short-Term, Good Long-Term"
+    },
+    {
+     "kind": "view",
+     "text": "2027년 상반기 중국 매출이 강할수록 하반기 주문 감소를 경계할 이유가 커진다. 선구매는 시행 이후에 발생할 수요를 앞당기고, 정비 허가 결과는 이미 설치된 장비에서 발생할 매출을 바꾼다. 두 경로를 분리해야 2028년 위험 노출액을 실제 매출 감소액으로 과대 반영하지 않는다. 중국 이외 지역의 수주가 앞당겨지면 매출 공백은 작아질 수 있다. 시점에 대한 확신은 중간이다."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "h": "모델 증류까지 단속 범위를 넓혔지만 BIS의 처리 능력이 제약이다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "BLADE는 조직적인 모델 증류와 부정 계정망을 대상으로 90일간 조사하고 210일 안에 의회에 보고하도록 한다. 상무부는 모델 추출 공격자 명단을 공개하고 별도의 부처 간 위원회는 210일 안에 각 대상의 Entity List 등재 여부를 표결한다. 부정 계정망을 운영하는 토큰 재판매 사업자에게는 대통령이 제재를 부과할 수 있다.",
+     "src": 1,
+     "loc": "The BLADE Act"
+    },
+    {
+     "kind": "fact",
+     "items": [
+      "BIS의 FY26 예산은 요청액 3억300만 달러에 비해 실제 배정액이 2억3,500만 달러였다.",
+      "FY24에 예산이 확보된 직위는 585개였고 2026년 6월 실제 재직 인원은 433명이었다.",
+      "BIS 현장 요원 한 명이 맡은 사건은 23건으로, BIS가 비교한 FBI와 HSI의 6~10건보다 많았다.",
+      "S. 6088은 해외 수출통제 담당관 30명 이상을 두도록 하지만 원문에 따르면 이에 필요한 추가 예산은 배정하지 않았다."
+     ],
+     "src": 1,
+     "loc": "The BLADE Act · AI OVERWATCH, Chip Security Act, and ECRA Penalty Increase"
+    },
+    {
+     "kind": "fact",
+     "text": "SemiAnalysis가 Anthropic의 2026년 2월·9월·10월 보고서를 합산한 결과, Anthropic이 부정 이용으로 의심한 계정은 3만6,000개 이상, 개별 상호작용은 2억 건 이상이다. Anthropic은 DeepSeek, Moonshot, MiniMax, Alibaba, Zhipu, Xiaomi, SenseTime을 지목했다. 별도로 SemiAnalysis는 수출 제한 대상인 Nvidia 칩이 1.5GW를 초과하는 규모로 중국에 유입됐다고 추정한다. 전력 기준은 불명이다.",
+     "src": 1,
+     "loc": "The BLADE Act"
+    },
+    {
+     "kind": "view",
+     "text": "법안 통과만으로 중국 모델 개발사의 증류 비용이 크게 오를 것으로 보는 데는 확신이 낮다. Anthropic의 의심 계정을 실제 제재 대상으로 연결하는 조사와 심사에 BIS의 인력이 필요하고 장비 정비 허가도 같은 기관으로 몰린다. 첫 210일 동안 공개 명단에 오른 대상이 실제 Entity List 지정으로 얼마나 이어지는지가 BLADE의 실효성을 가를 지표다."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "h": "동남아에서는 기존 GPU도 2027년 2월을 앞두고 매물로 나올 수 있다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "BIS는 2026년 11월 19일 원격 접근에 관한 잠정최종규칙(IFR)을 발표했다. 중국과 연계된 고객에게 연산 용량을 제공하는 클러스터의 허가 준수 기한은 2027년 2월 17일이다. 기존에 구매한 GPU도 적용 대상이다. 11월 23일 7개 기업에 이어 12월 18일에는 12개국 47개 기업을 Entity List에 추가했다. 이 조치는 S. 6088의 대통령 서명에 앞서 시행됐다.",
+     "src": 1,
+     "loc": "서두 · Say Hello to Super RASA - Closing the Remote Access Loophole · What BIS Did"
+    },
+    {
+     "kind": "fact",
+     "text": "Entity List 등재는 미국 수출관리규정(EAR)이 적용되는 물품의 공급에 허가를 요구하는 조치다. 12월 추가 대상에는 원칙적으로 허가를 거부한다. OFAC의 SDN 지정처럼 자산을 동결하거나 모든 거래를 금지하는 조치는 아니다. 다만 부품·소프트웨어·정비 지원이 제한되고 대출기관이 채무불이행으로 취급할 가능성이 크다는 분석이다. DBS가 주선하던 Aolani의 4억8,000만 달러 대출은 이번 등재 전부터 보류됐다고 전해진다.",
+     "src": 1,
+     "loc": "What BIS Did · What They Can and Can’t Do · Who’s Exposed"
+    },
+    {
+     "kind": "fact_table",
+     "title": "동남아 GPU 운영사의 규제 노출 단계",
+     "head": [
+      "구분",
+      "원문이 지목한 사업자",
+      "현재 영향 또는 전망"
+     ],
+     "rows": [
+      [
+       "Entity List 등재",
+       "Megaspeed, Speedmatrix, Aolani, ZData, Aperia",
+       "부품과 지원 조달이 제한된다. 차입 의존도가 높은 사업자는 매각 압력이 크다는 판단이다."
+      ],
+      [
+       "미등재·중국 고객 서비스 중",
+       "Zenlayer, Nscale, Oracle OCI, GMI Cloud, Indosat/Lintasarta, Bitdeer, YTL, Siam.AI(SemiAnalysis의 AI Cloud & TCO Model 기준)",
+       "현재 고객에게 서비스를 제공하는 행위는 합법이다. 2027년 2월 17일까지 허가를 받거나 고객을 교체해야 한다."
+      ],
+      [
+       "추가 등재 가능성 관찰 대상",
+       "Atlas Cloud, Freyr, PaleBlueDot AI, Datasection, Zankore, Peak Compute, BuzzHPC",
+       "SemiAnalysis가 추적하는 후보군이다. 실제 등재를 의미하지 않는다."
+      ]
+     ],
+     "src": 1,
+     "loc": "Who’s Exposed · Neoclouds, Hyperscalers, and Server OEMs: Distressed 1H27, Cleaner 2028"
+    },
+    {
+     "kind": "fact",
+     "text": "자체 AI Cloud & TCO Model이 말레이시아·태국·인도네시아·싱가포르의 가동 중인 13개 사업장에서 추적한 IT 용량은 591MW다. Nvidia GPU 약 36만2,000개, 최초 CAPEX 204억 달러에 해당한다. SemiAnalysis는 이 가운데 25~50%인 150~295MW, GPU 약 9만~18만 개가 2027년 1분기에 시장에 나올 것으로 예상한다.\n\n업계 취재에서는 Megaspeed와 Alibaba 계열사를 주요 고객으로 둔 일부 운영사에서 매각이 이미 시작된 정황이 나타났다. Aolani도 매각에 나설 가능성이 있다는 판단이다.",
+     "src": 1,
+     "loc": "Neoclouds, Hyperscalers, and Server OEMs: Distressed 1H27, Cleaner 2028"
+    },
+    {
+     "kind": "fact",
+     "text": "미등재 사업자가 랙을 인수하면 정비와 금융 조달을 재개할 수 있어 기존 운영사가 재임대하는 것보다 매각하는 편이 유리하다는 전망이다. 매수자는 칩이 적법하게 반입됐다는 증빙을 요구할 수 있고 국외 이전에도 허가가 필요하다. SemiAnalysis는 매물이 2027년 상반기 임대료를 낮추고 신규 서버 견적보다 15~30% 낮은 가격에 거래될 것으로 예상한다.",
+     "src": 1,
+     "loc": "What They Can and Can’t Do · Neoclouds, Hyperscalers, and Server OEMs: Distressed 1H27, Cleaner 2028"
+    },
+    {
+     "kind": "view",
+     "text": "591MW 전체를 공급 과잉 물량으로 잡으면 충격을 부풀리게 된다. 미등재 운영사가 고객을 교체하면 그 용량은 중고 랙 시장에 나오지 않고, 매각하더라도 적법한 반입 증빙과 이전 허가에 시간이 걸릴 수 있다. 반대로 차환이 막힌 운영사는 가격을 더 낮춰서라도 먼저 처분할 유인이 있다. 1분기 매각 압력에 대한 확신은 높지만 295MW가 한 분기 안에 거래될 가능성에 대한 확신은 낮다."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "h": "중국은 미국의 장비 통제가 시행되기 전에 서버 공급을 제약할 수 있다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact",
+     "text": "원문이 인용한 FT 보도에 따르면 중국 국가발전개혁위원회는 CXMT와 YMTC에 DUV 장비와 핵심 부품의 재고를 보고하도록 했고 상무부와 함께 대응책을 검토하고 있다. 중국 상무부는 12월 22일 미국이 정책을 강행하면 대응 조치를 취하겠다는 입장을 밝혔다.",
+     "src": 1,
+     "loc": "Potential China Retaliation"
+    },
+    {
+     "kind": "fact",
+     "text": "로봇 분야에서는 양국의 통제가 이미 확대됐다. 미국이 7월 외국산 첨단 로봇을 FCC의 Covered List에 추가하고 10월 로봇·산업기계 수입 협상을 지시한 뒤, 중국은 정부의 산업용 로봇 구매에 국산 비중 70% 기준을 제안했다. 11월 30일에는 보행 로봇과 특정 고토크 통합 관절, 관련 소프트웨어·기술에 12월 29일부터 이중용도 수출허가를 적용한다고 발표했다.",
+     "src": 1,
+     "loc": "Potential China Retaliation"
+    },
+    {
+     "kind": "quote",
+     "speaker": "SemiAnalysis",
+     "text": "앞서 제시한 모든 낙관적 전망은 실물 서버가 중국에서 계속 공급된다는 전제에 서 있다.",
+     "src": 1,
+     "loc": "The Real Tail Risk"
+    },
+    {
+     "kind": "fact_table",
+     "title": "중국의 수출통제에서 투자자가 먼저 볼 일정과 대상",
+     "head": [
+      "시점",
+      "대상",
+      "원문이 제기한 위험"
+     ],
+     "rows": [
+      [
+       "2027년 1월 10일",
+       "상무부 제58호 공고 관련 희토류 수출통제 유예",
+       "유예가 연장되지 않으면 소재 공급이 제약될 수 있다."
+      ],
+      [
+       "2027년 1월 27일",
+       "제59호 공고 관련 갈륨·게르마늄·안티모니 수출통제 유예",
+       "유예 종료 시 부품 공급에 차질이 생길 수 있다."
+      ],
+      [
+       "2026년 공고·2027년 상반기 NAND 기술 수요",
+       "제48호 공고의 기술 수출제한 목록 확대 제안",
+       "YMTC의 Xtacking 특허까지 포함되면 2027년 상반기 V10 이후 NAND에 필요한 기술 이용이 제약될 수 있다는 전망이다."
+      ],
+      [
+       "추가 대응 시",
+       "PCB·동박적층판·GB300 NVLink 케이블·전력 및 냉각 장비·800G 광통신 부품",
+       "중국이 서버 공급망으로 통제를 넓히면 2027년 AI 인프라 증설에 필요한 부품이 부족해질 수 있다."
+      ]
+     ],
+     "src": 1,
+     "loc": "AI Chipmakers & Korean Fabs in China · The Real Tail Risk"
+    },
+    {
+     "kind": "view",
+     "text": "미국의 장비 제한은 중국이 비축한 장비와 부품을 소진하면서 생산량에 영향을 준다. 중국은 그보다 앞선 1월에 소재 통제 유예를 연장하지 않는 선택을 할 수 있다. 이 시차 때문에 2027년 상반기 미국 AI 기업의 실적은 중국의 장기적인 칩 생산 능력보다 당장 서버를 조립해 출하할 수 있는지에 더 민감할 수 있다. 시차에 대한 확신은 높고 실제 보복 범위에 대한 확신은 낮다."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "h": "법안에서 읽을 수 있는 통제 범위와 자체 모델로 추정한 매출 충격을 구분해야 한다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "SemiAnalysis가 사용한 근거와 독자가 검증할 수 있는 범위",
+     "head": [
+      "근거",
+      "주요 판단에 쓰인 내용",
+      "검증 범위"
+     ],
+     "rows": [
+      [
+       "미 의회 법안·BIS 규칙·중국 상무부 공고",
+       "허가 대상, 적용 예외, 처리 기한, 유예 일정",
+       "원문에 법안 조항과 규칙·공고 번호가 제시돼 공개 문서와 대조할 수 있다."
+      ],
+      [
+       "BIS 자료·Anthropic 보고서·FT 보도",
+       "집행 인력, 증류 의심 계정, 중국의 장비 재고 조사",
+       "공개 자료와 외부 보도를 인용하거나 합산한 수치다."
+      ],
+      [
+       "GDPx·Accelerator & HBM Model",
+       "미·중 모델 역량과 가속기 성능·출하 규모 차이",
+       "SemiAnalysis의 자체 평가와 출하 추정에 의존한다."
+      ],
+      [
+       "ChipBook·Wafer Fab Equipment Model",
+       "장비 수입 추이, DUVi 보유 대수와 위치, 31개사 매출 노출",
+       "장비별 위치와 공급사별 매출 영향의 세부 내역은 별도 구독 모델을 통해 제공한다."
+      ],
+      [
+       "AI Cloud & TCO Model·업계 취재",
+       "동남아 가동 용량, 중국 고객을 둔 운영사, 매각 움직임과 예상 가격",
+       "자체 사업장 추적 자료와 거래 관계자 취재에 의존한다."
+      ]
+     ],
+     "src": 1,
+     "loc": "The 4AM Bomb: S. 6088 · The MATCH Act · China Is Stockpiling Tools · China Has 343 DUVi Tools Today · China’s Domestic DUV Efforts · China’s Domestic Accelerator Ecosystem · The BLADE Act · What BIS Did · Potential China Retaliation · WFE Toolmakers: Bad Short-Term, Good Long-Term · Neoclouds, Hyperscalers, and Server OEMs: Distressed 1H27, Cleaner 2028 · AI Chipmakers & Korean Fabs in China · The Real Tail Risk"
+    },
+    {
+     "kind": "fact",
+     "text": "SemiAnalysis는 장비업체별 매출 영향을 담은 유료 모델을 판매한다. 동남아의 할인된 연산 자원을 고객이 찾고 매입하거나 임차하도록 도운 경험도 밝히고 관련 서비스의 영업 문의를 받고 있다.",
+     "src": 1,
+     "loc": "What They Can and Can’t Do · WFE Toolmakers: Bad Short-Term, Good Long-Term"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "h": "SemiAnalysis는 단기 장비·서버 매출 감소 뒤 미국 클라우드와 선두 반도체 기업에 수요가 집중될 것으로 본다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "fact_table",
+     "title": "원문이 제시한 기업별 전망",
+     "head": [
+      "기업",
+      "단기 영향",
+      "중장기 전망과 근거"
+     ],
+     "rows": [
+      [
+       "ASML, Tokyo Electron",
+       "2027년 하반기~2028년 매출 충격이 상대적으로 크다.",
+       "중국 외 첨단 로직·HBM 팹으로 생산이 이동하면 공정당 장비 수요와 가격 결정력이 높아진다고 본다."
+      ],
+      [
+       "Applied Materials, Lam Research, KLA",
+       "2022년과 2024년에 중국 첨단 공정 규제의 영향을 먼저 받아 추가 충격이 상대적으로 작다.",
+       "선두 장비업체의 장기적인 시장 집중에 수혜를 예상한다."
+      ],
+      [
+       "Supermicro, Dell, HPE와 ODM",
+       "2027년 상반기 동남아 중고 랙이 신규 서버 견적을 압박한다.",
+       "2028년에는 시장이 정리될 것으로 보지만 서버 제조사별 실적 회복 전망은 따로 제시하지 않았다."
+      ],
+      [
+       "AWS, Nebius",
+       "AWS는 최초 CAPEX 대비 최대 약 30% 할인된 가격에 클러스터를 매입해 시장에 가까운 임대료를 받을 수 있는 유력 후보로 꼽았다.",
+       "적법한 조달 이력이 있는 미국 대형 클라우드와 Neocloud로 공급이 집중될 것으로 본다. Nebius도 미국에서 재판매할 용량을 검토 중이라는 취재 결과다."
+      ],
+      [
+       "Nvidia, AMD, Broadcom",
+       "2027년 상반기 중고 랙 공급이 신규 수요에 일시적인 영향을 준다.",
+       "MATCH가 Huawei의 웨이퍼·HBM 조달을 제약하고 BLADE가 증류를 억제하면 서방 AI 칩의 가격 결정력이 유지될 것으로 본다."
+      ],
+      [
+       "TSMC, Samsung, SK hynix, Micron, Intel",
+       "이들 기업으로 이동할 단기 웨이퍼 수요 규모는 별도로 제시하지 않았다.",
+       "중국에서 제약받는 AI 로직·HBM 웨이퍼 수요가 이들 기업으로 옮겨갈 것으로 예상한다."
+      ]
+     ],
+     "src": 1,
+     "loc": "WFE Toolmakers: Bad Short-Term, Good Long-Term · Neoclouds, Hyperscalers, and Server OEMs: Distressed 1H27, Cleaner 2028 · AI Chipmakers & Korean Fabs in China"
+    },
+    {
+     "kind": "fact",
+     "text": "원문이 인용한 S. 6088 제3조 (k)(7)~(8)는 우려국 밖 기업이 소유한 기존 팹을 장비 판매와 정비 제한에서 모두 제외한다. 이에 따라 Samsung의 시안 NAND, SK hynix의 우시 DRAM과 다롄 NAND 팹은 이번 MATCH 제한의 예외에 해당한다. CHIPS Act 가드레일과 기존 BIS 허가에 따른 증설 제한은 그대로 남는다.",
+     "src": 1,
+     "loc": "AI Chipmakers & Korean Fabs in China"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "h": "매출 공백의 방향은 설득력이 높지만 장기 수혜의 크기와 군사 충돌 전망은 근거가 약하다",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**장비사의 단기 손실과 장기 수혜를 연결하는 데는 두 단계가 필요하다.** 중국이 생산하지 못한 웨이퍼만큼 다른 지역의 팹이 증설해야 하고, 그 증설이 중국에서 사라진 장비·서비스 매출을 보충해야 한다. 중국의 기존 장비가 비축 부품으로 오래 가동될수록 첫 단계는 늦어진다. 정비 계약까지 현지 업체로 넘어가면 두 번째 단계의 부담은 커진다. 2028년 매출 공백에 대한 확신은 중간 이상이지만 이후 매출이 종전 전망을 넘어설 것이라는 확신은 낮다."
+    },
+    {
+     "kind": "view",
+     "text": "**클라우드 매수자가 얻는 할인과 서버 제조사가 받는 가격 압력은 기준이 다르다.** SemiAnalysis가 AWS의 매입 조건으로 예상한 최대 약 30% 할인은 최초 CAPEX와 비교한 값이고, 신규 서버 견적 대비 15~30% 할인은 현시점의 대체 구매 가격과 비교한 값이다. 매입 후 정비 복구와 이전에 드는 비용, 임대료 하락이 겹치면 매수자의 수익성 개선 폭은 작아진다. SemiAnalysis가 직접 할인 거래를 지원한다는 점을 감안해 매물이 나온다는 취재와 매입 수익률에 대한 낙관론에 서로 다른 무게를 둔다. 매각 압력에 대한 확신은 높고 AWS의 이익 개선 폭에 대한 확신은 낮다."
+    },
+    {
+     "kind": "view",
+     "text": "**군사 충돌을 경고하는 제목보다 정책이 기업 실적에 전달되는 경로를 읽을 가치가 크다.** 원문이 든 역사적 사례에는 봉쇄 뒤 전쟁으로 번진 경우와 수십 년간 직접 충돌을 피한 경우가 모두 있다. 현재 중국이 가진 소재 공급 영향력은 군사 충돌 이전에 쓸 수 있는 경제적 대응 수단이기도 하다. 역사적 유사성에 기대어 전쟁 확률을 높이는 판단에는 확신이 낮다. 반면 기존 장비의 정비 허가와 중고 GPU의 거래 제약을 함께 추적하는 부분은 2027년 실적 추정에 직접 쓸 수 있어 원문을 읽을 가치가 높다."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "h": "투자자 관점의 정리",
+   "layer": "common",
+   "blocks": [
+    {
+     "kind": "view",
+     "text": "**답하지 않은 것은 위험 노출액이 실제 이익 감소로 바뀌는 비율이다.** 장비사 31곳의 기업별 매출 노출과 서비스 허가율, 중국 외 지역의 대체 주문 규모, 동남아 랙의 실제 매각 가격과 이전 비용이 관건이다. 주가와 밸류에이션 배수 자료도 없어 시장이 어느 정도 선반영했는지는 판단할 근거가 없다. 아래 판정은 해당 사업의 실적과 경쟁 지위에 한정한다."
+    },
+    {
+     "kind": "view",
+     "text": "**1. 2027년 AI 칩의 장기 경쟁력과 상반기 출하 위험을 분리한다.** 중국이 1월의 수출통제 유예를 연장하고 서버 부품 공급을 유지해야 미국의 기술 우위가 매출로 이어진다.",
+     "items": [
+      "**Nvidia·AMD·Broadcom의 AI 칩 사업은 장기 약한 호재다. 확신은 중간이다.** Huawei가 웨이퍼와 HBM 확보에 제약을 받으면 가격 경쟁 압력이 줄어든다. 중국이 NVLink 케이블·광통신·전력·냉각 부품까지 통제해 서버 출하가 지연되면 2027년 판정은 강한 악재로 바뀐다.",
+      "**Huawei의 Ascend 사업은 중장기 강한 악재다. 확신은 중간이다.** 중국 내 가속기 사용을 장려하는 정책으로 수요가 늘어도 장비 제약이 생산량을 제한할 수 있다. 중국산 DUVi의 처리량과 수율이 빠르게 개선되고 HBM 조달이 원활해지면 악재 강도가 낮아진다.",
+      "**TSMC·Micron의 첨단 로직·HBM 사업은 중장기 약한 호재다. 확신은 중간이다. Intel의 관련 생산 사업은 약한 호재로 보되 확신은 낮다.** 중국 밖으로 이동하는 물량을 실제 수주하는 기업에 이익이 집중된다. 서버 부품 부족으로 최종 수요 자체가 지연되면 수혜 시점도 밀린다."
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "**2. 장비사 실적은 2027년 상반기 중국 매출보다 하반기 신규 주문과 정비 허가에서 갈린다.** 선구매가 강한 동안의 실적을 연간 수요로 연장하면 2028년 이익을 과대평가하기 쉽다.",
+     "items": [
+      "**ASML·Tokyo Electron은 2027년 하반기~2028년 강한 악재다. 확신은 높다.** ASML은 DUVi 판매와 정비가 함께 노출되고 Tokyo Electron은 최근 커진 중국 증착 수요가 위험하다. Kokusai의 중국 증착 사업도 중간 강도의 악재로 보며 확신은 중간이다. 동맹국 유예와 폭넓은 정비 허가, 중국 외 주문이 겹치면 충격이 줄어든다.",
+      "**Applied Materials·Lam Research·KLA는 같은 기간 약한 악재다. 확신은 중간이다.** 기존 통제로 첨단 공정 매출이 먼저 줄어 추가 충격은 상대적으로 작다. 중국 밖 첨단 팹 수주가 감소분을 채우면 중립으로 바뀐다.",
+      "**SMIC·CXMT·YMTC의 첨단 공정 증설은 중장기 강한 악재다. 확신은 중간이다. Shanghai Aishengna의 정비·노광 사업은 중장기 중간 강도의 호재다. 확신은 낮다.** 정비 거부가 늘수록 중국 팹의 생산 위험과 현지 장비업체의 인력·계약 확보 기회가 함께 커진다. BIS가 상위 기종의 정비를 계속 허가하면 양쪽 영향이 약해진다."
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "**3. 동남아 GPU 매각은 연산 수요가 유지돼도 운영사와 서버 공급사의 이익을 재배분한다.** 2027년 1분기 실제 매각 용량과 낙찰 가격, 2월 17일까지 고객을 교체한 용량을 함께 봐야 한다.",
+     "items": [
+      "**Megaspeed·Speedmatrix·Aolani·ZData·Aperia의 GPU 임대 사업은 단기 강한 악재다. 확신은 높다.** 부품 공급 제한과 차환 부담이 겹친다. 정비 허가를 받거나 적법한 자산 매각으로 차입금을 상환할 수 있으면 손실 폭이 줄어든다.",
+      "**Supermicro·Dell·HPE의 신규 GPU 서버 사업은 2027년 상반기 중간 강도의 악재다. 확신은 중간이다.** 중고 랙의 가격이 신규 견적을 압박한다. 적법한 반입 증빙과 국외 이전 허가 문제로 거래가 지연되면 가격 압력은 약해진다.",
+      "**AWS의 GPU 임대 사업은 단기 중간 강도의 호재다. 확신은 중간이다. Nebius는 약한 호재로 보며 확신은 낮다.** 할인 매입 뒤 정비를 복구하고 고객을 확보할 수 있는 사업자가 유리하다. 이전 비용과 임대료 하락이 매입 할인 폭을 소진하면 중립으로 바뀐다."
+     ]
+    },
+    {
+     "kind": "view",
+     "text": "**4. 한국 메모리 기업은 중국 기존 팹의 가동과 차세대 제품의 기술 접근을 따로 평가한다.**",
+     "items": [
+      "**Samsung 시안과 SK hynix 우시·다롄의 기존 생산은 MATCH에 한해 중립이다. 확신은 높다.** 기존 팹에 대한 장비와 정비 예외가 근거다. 기존 증설 제한까지 풀린 것으로 보고 생산량 전망을 올릴 이유는 없다. 최종 시행 규칙에서 예외 적용 범위가 좁아지면 악재로 바뀐다.",
+      "**Samsung·SK hynix의 HBM 사업은 중장기 약한 호재다. 확신은 중간이다.** 중국의 첨단 DRAM 생산 제약이 중국 밖 HBM 수요로 이어질 수 있다. 중국산 서버 부품의 공급 차질로 가속기 출하가 줄면 수혜가 약해진다.",
+      "**Samsung·SK hynix의 차세대 NAND 사업은 조건부 약한 악재다. 확신은 낮다.** 중국이 기술 수출제한 목록에 YMTC의 Xtacking 특허를 포함하고 실제 기술 이용까지 제약하면 제품 전환에 부담이 생긴다. 최종 목록에서 해당 기술이 빠지거나 이용 권리가 유지되면 중립으로 바뀐다."
+     ]
+    }
+   ]
+  }
+ ],
+ "capacity": [
+  {
+   "label": "중국에 유입된 수출 제한 대상 Nvidia 칩의 추정 규모",
+   "value": 1.5,
+   "unit": "GW",
+   "basis": "unknown",
+   "src": 1,
+   "note": "SemiAnalysis의 자체 추정치는 1.5GW 초과다. IT 전력과 수전 용량 중 어느 기준인지는 밝히지 않았다."
+  },
+  {
+   "label": "동남아 4개국 가동 중인 GPU 클러스터 13개 사업장의 합산 IT 용량",
+   "value": 591,
+   "unit": "MW",
+   "basis": "it",
+   "src": 1,
+   "note": "SemiAnalysis AI Cloud & TCO Model의 추적 규모다. Nvidia GPU 약 36만2,000개에 해당한다."
+  },
+  {
+   "label": "2027년 1분기 동남아 GPU 매각 예상 IT 용량 하한",
+   "value": 150,
+   "unit": "MW",
+   "basis": "it",
+   "src": 1,
+   "note": "가동 중인 591MW 가운데 시장에 나올 것으로 예상한 물량의 하한이다."
+  },
+  {
+   "label": "2027년 1분기 동남아 GPU 매각 예상 IT 용량 상한",
+   "value": 295,
+   "unit": "MW",
+   "basis": "it",
+   "src": 1,
+   "note": "가동 중인 591MW 가운데 시장에 나올 것으로 예상한 물량의 상한이다."
+  }
+ ],
+ "review": {
+  "draft": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-23T23:32:06+09:00"
+  },
+  "review": {
+   "model": "gpt-6.3-astra",
+   "at_kst": "2026-12-23T23:33:07+09:00",
+   "result": "통과"
+  },
+  "summary": "Super RASA의 규칙 마련 기한과 CXMT의 장비 보유 대수에 대한 출처 위치를 보완하고, 중국의 기술 수출제한 공고 시점과 NAND 기술 수요 시점, 웨이퍼 수요 이동의 전망 기간을 바로잡았다. 수정된 근거와 기업별 전망을 원문과 대조한 결과, 기존 지적사항이 모두 해결됐으며 추가 사실 오류는 확인되지 않았다.",
+  "history": []
+ }
+}
