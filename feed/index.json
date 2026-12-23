@@ -1,7 +1,24 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-23T08:38:29+09:00",
+ "generated_kst": "2026-12-23T11:29:31+09:00",
  "reports": [
+  {
+   "slug": "azure-the-path-from-ai-spend-to-ai-value-runs-through-your",
+   "type": "article",
+   "title": "Microsoft Azure 블로그 : AI 투자 효과를 높이려면 워크로드별 비용과 성능·복원력을 함께 관리해야 한다",
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": null
+    }
+   ],
+   "event": "Microsoft Ignite 2026",
+   "published_kst": "2026-12-23T11:26:41+09:00",
+   "revised_kst": "2026-12-23T11:26:41+09:00",
+   "revision": 1,
+   "summary": "Microsoft는 Ignite 2026에서 비용 이상을 추적하고 운영팀이 검토할 변경 코드까지 제안하는 과정을 시연했다. AI 지출 20% 절감은 기존 비용 관리 사례를 반영한 모형의 추정치이며, Azure 매출에 미치는 영향은 고객이 절감한 예산을 새 워크로드에 얼마나 다시 쓰느냐에 달렸다.",
+   "path": "reports/azure-the-path-from-ai-spend-to-ai-value-runs-through-your.json"
+  },
   {
    "slug": "big-technology-will-ai-survive-the-politics-of-2027-with",
    "type": "interview",
@@ -16510,7 +16527,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-23T08:38:29+09:00",
+  "updated_kst": "2026-12-23T11:29:31+09:00",
   "path": "street.json"
  },
  "calendar": {

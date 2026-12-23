@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-23T08:38:29+09:00",
+ "updated_kst": "2026-12-23T11:29:31+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": -1,
    "label": "엇갈림",
    "orgs": 42,
-   "items": 158
+   "items": 159
   },
   "market": {
    "value": -7,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 108
+   "items": 109
   },
   "by_group": [
    {
@@ -119,7 +119,7 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": 10,
+    "ai_tech": 9,
     "ai_tech_orgs": 15,
     "market": 31,
     "market_orgs": 12
@@ -129,7 +129,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 34
+     "n": 35
     },
     {
      "tag": "투자 회수",
@@ -137,7 +137,7 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 26
+     "n": 27
     },
     {
      "tag": "금리·거시",
@@ -145,7 +145,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "경쟁·해자",
@@ -337,6 +337,47 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "burry-michael-burry-calls-palantir-s-nasdaq-pltr-500-b",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry, Palantir(NASDAQ: PLTR)의 5,000억 달러 가치를 '터무니없다'고 평가하며 AI 섹터 공매도 확대",
+   "title_orig": "Michael Burry Calls Palantir’s (NASDAQ: PLTR) $500 Billion Value “Laughable” As He Widens AI Sector Short Bets",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/22/michael-burry-calls-palantirs-nasdaq-pltr-500-billion-value-laughable-as-he-widens-ai-sector-short-bets",
+   "outlet": "Foreign Policy Journal",
+   "published_kst": "2026-12-23T00:29:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "쏠림"
+   ],
+   "summary": "Burry는 Palantir의 시가총액 약 5,000억 달러를 '터무니없다'고 평가하며 약 208달러에서 다시 공매도 포지션을 잡았다. CrowdStrike·Palo Alto Networks·Morgan Stanley·Apollo 등으로 AI 관련 공매도를 넓혔고, 시장에 가치는 있지만 지수에는 없다고 말했다.",
+   "points": [
+    "Palantir의 시가총액 약 5,000억 달러는 '터무니없다(laughable)'고 평가했다. 그는 약 208달러에서 Palantir에 대한 공매도 포지션에 다시 진입했다.",
+    "AI 확장에 자금을 대는 금융 인프라 자체가 고평가되었다고 보고, 사이버보안 기업 CrowdStrike와 Palo Alto Networks에 대한 공매도 포지션을 확대했다. 두 회사는 AI 지출 붐의 큰 수혜를 입은 곳이다.",
+    "AI 데이터센터 투자 흐름에 크게 노출되어 있다고 보는 Morgan Stanley와 Apollo Global Management에 대한 공매도 베팅도 확대했다.",
+    "직전 주에 매수했던 Nvidia의 장기 콜옵션을 매도해 포지션을 정리했다. 그는 이 옵션을 반도체 기업에 대한 강세 베팅이 아니라, AI 주식이 숏스퀴즈로 반등할 가능성에 대비한 헤지로 설명했다.",
+    "Lululemon, MercadoLibre, Birkenstock, Build-A-Bear, Fiserv 등 진정으로 저평가되었다고 보는 기업들에는 포지션을 쌓고 있다.",
+    "오늘날 시장에는 가치가 많이 있지만, 그것은 지수에 있지 않다고 말했다."
+   ],
+   "evidence": [
+    {
+     "ko": "오늘날 시장에는 가치가 많이 있지만, 그것은 지수에 있지 않다고 말했다.",
+     "orig": "“There is plenty of value in the market today, but it is not in the indices.”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "jpmorgan-expect-the-fed-to-be-one-and-done-after-january",
