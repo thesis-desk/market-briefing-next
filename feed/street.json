@@ -12294,30 +12294,6 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "deutsche-bank-deutsche-bank-sees-s-p-500-hitting-9-000-by-end",
-   "group": "투자은행",
-   "org": "Deutsche Bank",
-   "person": null,
-   "kind": "report",
-   "title": "도이체방크, S&P 500 2027년 말 9,000 도달 전망",
-   "title_orig": "Deutsche Bank sees S&P 500 hitting 9,000 by end of 2027",
-   "url": "https://www.marketscreener.com/news/deutsche-bank-sees-s-p-500-hitting-9-000-by-end-of-2027-ce7851dadb8ef623",
-   "outlet": "MarketScreener",
-   "published_kst": "2026-11-23T17:15:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
