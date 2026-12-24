@@ -5,21 +5,21 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 1,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 155
+   "items": 153
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 98
+   "items": 97
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 32,
+    "ai_tech": 29,
     "ai_tech_orgs": 11,
     "market": -25,
     "market_orgs": 2
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 18,
     "ai_tech_orgs": 7,
-    "market": 23,
+    "market": 19,
     "market_orgs": 7
    },
    {
@@ -167,23 +167,23 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 49
+     "n": 48
     },
     {
      "tag": "투자 회수",
      "n": 28
     },
     {
-     "tag": "경쟁·해자",
-     "n": 20
-    },
-    {
      "tag": "밸류에이션",
      "n": 20
     },
     {
-     "tag": "금리·거시",
+     "tag": "경쟁·해자",
      "n": 19
+    },
+    {
+     "tag": "금리·거시",
+     "n": 18
     },
     {
      "tag": "자금 조달·신용",
@@ -191,14 +191,14 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 13
-    },
-    {
-     "tag": "정책·지정학",
-     "n": 8
+     "n": 11
     },
     {
      "tag": "쏠림",
+     "n": 7
+    },
+    {
+     "tag": "정책·지정학",
      "n": 7
     }
    ]
@@ -11952,73 +11952,6 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "ubs-house-view-daily-ai-rebound-provides-opportunity",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | AI 반등은 집중된 노출을 줄일 기회",
-   "title_orig": "House View Daily | AI rebound provides opportunity to reduce concentrated exposures",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261124_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-24T20:07:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "쏠림",
-    "투자 회수",
-    "자금 조달·신용",
-    "경쟁·해자"
-   ],
-   "summary": "UBS CIO는 지난주 급락이 AI 투자 구조 자체의 붕괴를 뜻하지는 않는다고 보지만, 기대 수준과 쏠림, AI 투자 수익화의 불확실성 때문에 글로벌·미국 주식을 중립으로 유지한다. 급반등을 기회로 삼아 미국 대형 기술주 쏠림을 줄이고, AI 안에서는 재무가 탄탄하고 수익화 경로가 보이는 플랫폼 위주로 옮기며 채권·금·헤지펀드로 분산하라고 권고한다.",
-   "points": [
-    "지난주 변동성이 AI 투자의 구조적 스토리가 깨졌다는 신호는 아니며, 클라우드 성장과 컴퓨팅 수요는 여전히 뒷받침된다고 본다.",
-    "기대 수준, 시장 주도주 쏠림, AI 수익화 불확실성 때문에 글로벌·미국 주식을 중립으로 유지한다.",
-    "미국 대형 기술주에 이미 크게 노출된 투자자는 강세 구간에서 중복 포지션을 줄이고 수익원을 넓혀야 한다.",
-    "AI 안에서는 투자 재원을 자체 조달할 수 있는 검증된 플랫폼을 선호하고, 차입 기반 용량 공급업체와 자본지출 둔화에 취약한 기업은 경계한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "dimon-worse-than-people-expect-jamie-dimon-s-credit-cr-2",
-   "group": "투자 거장",
-   "org": "JPMorgan CEO",
-   "person": "Jamie Dimon",
-   "kind": "report",
-   "title": "사람들의 예상보다 나쁠 것: Jamie Dimon의 신용 위기 경고가 경종을 울리고 있다 — 닥치기 전에 경기침체에 대비해 재무를 다지는 법",
-   "title_orig": "Worse than people expect: Jamie Dimon’s credit crisis warning is raising alarms — how to recession-proof your finances before it hits",
-   "url": "https://www.msn.com/en-us/money/other/worse-than-people-expect-jamie-dimon-s-credit-crisis-warning-is-raising-alarms-how-to-recession-proof-your-finances-before-it-hits/ar-AA2i970g",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-24T19:50:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "Dimon은 경기침체를 예측하는 것은 아니지만 JPMorgan은 침체와 스태그플레이션에 대비해야 한다고 말했다. 신용 사이클이 오면 레버리지 대출 전반의 손실이 예상보다 클 것이라고 경고했고, 사모신용은 투명성이 낮아 실제 손실보다 예측에 따라 매도가 일어날 것이라고 봤다.",
-   "points": [
-    "Dimon은 미국이 경기침체로 향하고 있는지 예측하기를 거부했다. 어떤 것도 예측하는 것이 아니며, JPMorgan으로서는 경기침체와 스태그플레이션 가능성에 대비해야 한다는 말일 뿐이라고 했다.",
-    "스태그플레이션이 오고 고금리가 더 오래 지속되며 신용 스프레드가 벌어지면, 차환에 나선 레버리지 기업들에 큰 압박과 부담이 될 것이라고 Dimon은 말했다.",
-    "Dimon은 다음 신용 사이클이 오면 레버리지 대출의 손실이 시나리오 대비 사람들의 예상보다 나쁠 것이라고 여러 차례 경고해 왔다.",
-    "주주서한에서 Dimon은 언젠가 신용 사이클이 오면 모든 레버리지 대출 전반의 손실이 예상보다 클 것이라고 밝혔다. 또한 사모신용은 투명성이 높지 않아 사람들이 실제 손실이 아닌 예측에 근거해 매도하게 될 것이라고 말했다.",
-    "Dimon은 경기침체 때 어떤 업종이 가장 큰 타격을 받을지 예측하기 어렵다고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
