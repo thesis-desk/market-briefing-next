@@ -12019,30 +12019,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-these-vertical-software-stocks-could-be-ai-s-nex",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "모건스탠리: 버티컬 소프트웨어 종목이 AI의 다음 승자가 될 수 있다",
-   "title_orig": "These Vertical Software Stocks Could Be AI’s Next Winners, Morgan Stanley Says",
-   "url": "https://www.barrons.com/articles/ai-vertical-software-stocks-navan-manhattan-associates-0d67cd2e",
-   "outlet": "Barron's",
-   "published_kst": "2026-11-24T17:27:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "경쟁·해자"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
