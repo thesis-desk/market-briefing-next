@@ -8,13 +8,13 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 156
+   "items": 155
   },
   "market": {
    "value": -5,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 102
+   "items": 101
   },
   "by_group": [
    {
@@ -54,9 +54,9 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -52,
+    "ai_tech": -50,
     "ai_tech_orgs": 8,
-    "market": -17,
+    "market": -16,
     "market_orgs": 7
    },
    {
@@ -129,7 +129,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 32
+     "n": 31
     },
     {
      "tag": "투자 회수",
@@ -137,18 +137,18 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "금리·거시",
-     "n": 19
-    },
-    {
-     "tag": "쏠림",
-     "n": 12
+     "n": 18
     },
     {
      "tag": "경쟁·해자",
+     "n": 11
+    },
+    {
+     "tag": "쏠림",
      "n": 11
     },
     {
@@ -12240,64 +12240,6 @@
     "설문에 따르면 AI 운영비는 최대 30배까지 차이 날 수 있는 것으로 알려졌다.",
     "McKinsey는 기업들이 AI 도입이 무한정 비용이 나가는 상태가 되지 않도록 사용량 경보와 거버넌스 통제를 도입하기 시작했다고 밝혔다.",
     "McKinsey는 응답자의 약 6%를 고성과 그룹으로 분류했으며, 이들은 EBIT의 5% 이상을 AI 활용에서 얻는다. 이들 기업은 AI에 더 많이 투자하고 기존 프로세스에 도구를 덧붙이는 대신 워크플로를 AI 중심으로 재설계한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "carlyle-no-floor-yet-under-the-ai-trade-says-carlyle-s-j",
-   "group": "PE·대체투자",
-   "org": "Carlyle",
-   "person": null,
-   "kind": "report",
-   "title": "Carlyle의 Jason Thomas: AI 트레이드에는 아직 바닥이 없다",
-   "title_orig": "No floor yet under the AI trade, says Carlyle's Jason Thomas",
-   "url": "https://www.msn.com/en-us/news/other/no-floor-yet-under-the-ai-trade-says-carlyles-jason-thomas/vi-AA2i7siY",
-   "outlet": "CNBC on MSN",
-   "published_kst": "2026-11-24T13:41:32+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "jpmorgan-meta-stock-is-down-24-from-peak-jpmorgan-sees-at",
-   "group": "투자은행",
-   "org": "JPMorgan",
-   "person": null,
-   "kind": "report",
-   "title": "META 주가 고점 대비 24% 하락: JPMorgan은 '매력적인 매수 기회'로 보지만 2027년 지출과 설비투자는 부담으로 남아",
-   "title_orig": "META Stock Is Down 24% From Peak: JPMorgan Sees ‘Attractive Buying Opportunity’ — But 2027 Spending, Capex Remain An Overhang",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-down-24-peak-120852628.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-24T13:08:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "수요·채택"
-   ],
-   "summary": "JPMorgan은 Meta 주가가 고점 대비 약 24% 내려 '매력적인 매수 기회'라며 비중확대 의견을 유지했다. 주가가 Muse 출시 이전 수준으로 돌아가 Meta Superintelligence Labs의 모델 진전과 AI 신제품 기회가 밸류에이션에 거의 반영되지 않았다고 본다. 다만 2027년 비용과 설비투자는 부담 요인이라며 목표주가와 EPS 추정치를 낮췄다.",
-   "points": [
-    "Meta 주가가 고점에서 약 24% 하락했으며, JPMorgan은 이를 '매력적인 매수 기회'로 본다. 목표주가는 940달러에서 775달러로 낮췄지만 '비중확대' 의견은 유지했다.",
-    "Meta 주가가 Muse 출시 이전 수준으로 돌아가, Meta Superintelligence Labs의 모델 진전과 새로 나타나는 AI 제품 기회에 대한 평가가 밸류에이션에 거의 반영되어 있지 않다.",
-    "Meta의 3분기 실적과 4분기 전망은 견조하지만, 2027년 비용과 설비투자가 주가를 누르는 부담 요인이라고 평가했다.",
-    "Muse를 비롯한 최근 AI 제품 출시에서 기회를 보지만, 더 높은 비용과 자본 조달을 반영해 이익 추정치를 조정했다.",
-    "2027년 총비용 추정치를 50억 달러 올려 2,220억 달러(전년 대비 25% 증가)로 잡았고, 2027년 설비투자 추정치는 2,550억 달러(전년 대비 78% 증가)로 유지했다.",
-    "2027년과 2028년 GAAP 주당순이익 추정치를 8~9% 낮춰 각각 28.62달러와 32.53달러로 제시했다."
    ],
    "judged": {
     "basis": "full_text",
