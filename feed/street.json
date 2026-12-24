@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 3,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 149
+   "items": 143
   },
   "market": {
    "value": -6,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 95
+   "items": 91
   },
   "by_group": [
    {
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 18,
+    "ai_tech": 23,
     "ai_tech_orgs": 7,
     "market": 19,
     "market_orgs": 7
@@ -133,15 +133,15 @@
     },
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 27
     },
     {
      "tag": "밸류에이션",
-     "n": 24
+     "n": 23
     },
     {
      "tag": "금리·거시",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "경쟁·해자",
@@ -149,7 +149,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 9
+     "n": 8
     },
     {
      "tag": "수요·채택",
@@ -167,7 +167,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 46
+     "n": 44
     },
     {
      "tag": "투자 회수",
@@ -175,31 +175,31 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 21
+     "n": 19
     },
     {
      "tag": "금리·거시",
-     "n": 18
-    },
-    {
-     "tag": "경쟁·해자",
-     "n": 18
-    },
-    {
-     "tag": "자금 조달·신용",
      "n": 17
     },
     {
-     "tag": "전력·공급 제약",
-     "n": 11
+     "tag": "경쟁·해자",
+     "n": 17
     },
     {
-     "tag": "쏠림",
-     "n": 7
+     "tag": "자금 조달·신용",
+     "n": 16
+    },
+    {
+     "tag": "전력·공급 제약",
+     "n": 10
     },
     {
      "tag": "정책·지정학",
      "n": 7
+    },
+    {
+     "tag": "쏠림",
+     "n": 6
     }
    ]
   },
@@ -11844,116 +11844,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "blackstone-nfl-commissioner-roger-goodell-on-the-business-o",
-   "group": "PE·대체투자",
-   "org": "Blackstone",
-   "person": "Ramzi Ramsey, Winfield Sickles",
-   "kind": "publication",
-   "title": "NFL 커미셔너 로저 구델이 말하는 풋볼 사업, 구단 가치평가, 그리고 다음 단계",
-   "title_orig": "NFL Commissioner Roger Goodell on the Business of Football, Franchise Valuations, and What’s Next",
-   "url": "https://www.blackstone.com/insights/article/nfl-commissioner-roger-goodell-on-the-business-of-football-franchise-valuations-and-whats-next",
-   "outlet": "Blackstone Insights",
-   "published_kst": "2026-11-25T01:11:51+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "밸류에이션",
-    "투자 회수",
-    "경쟁·해자"
-   ],
-   "summary": "Blackstone의 Ramzi Ramsey는 AI 혁신 속도와 수요가 둔화될 기미가 없다고 보며, 가치가 주로 컴퓨팅·인프라 계층에 쌓이고 있다고 말한다. Winfield Sickles는 나스닥-100 PER이 26배에서 17배로 낮아진 조정을 두고, 40년 투자 경험상 이런 때가 기회이며 건전한 소비 지표도 나왔다고 본다. 다만 단기 변동성과 완충 구간(speed bump)이 있을 수 있음을 함께 인정한다.",
-   "points": [
-    "AI 혁신 속도와 수요는 전혀 둔화되지 않고 있으며, 단기 완충 구간은 있어도 근본 변화는 외면하기 어렵다.",
-    "현 시점 AI 가치는 대부분 컴퓨팅·인프라 계층에 귀속되며, 수요가 공급을 계속 웃돈다.",
-    "모델 계층은 엇갈리고, 오픈소스는 지속 가능한 사업성을 아직 입증하지 못했다.",
-    "기술주 중심 나스닥의 PER이 크게 압축된 것은 의미 있는 밸류에이션 조정이며, 이런 국면이 기회라고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
-  },
-  {
-   "id": "ark-cathie-wood-s-ark-sees-excellent-entry-points-in",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": null,
-   "kind": "report",
-   "title": "Cathie Wood의 ARK, AI에서 '훌륭한 진입 시점' 포착 — '빅 쇼트' Steve Eisman은 Anthropic이나 OpenAI가 무너지면 경기침체 경고",
-   "title_orig": "Cathie Wood’s ARK Sees ‘Excellent Entry Points’ In AI — ‘Big Short’ Steve Eisman Warns Of Recession If Anthropic Or OpenAI Fails",
-   "url": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-ark-sees-excellent-044131684.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-25T00:59:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수",
-    "자금 조달·신용"
-   ],
-   "summary": "ARK의 Brett Winton은 AI 매도세가 실시간 데이터로 뒷받침되지 않으며, 두려워하는 시장은 역사적으로 좋은 진입 시점을 제공했다고 주장했다. 다만 ARK 연구원 Karim Mattar는 Anthropic의 주된 위험으로 수년 단위 컴퓨팅 계약과 실시간 사용량에 의존하는 매출 간의 불일치를 지적했다.",
-   "points": [
-    "ARK 최고미래학자 Brett Winton은 OpenAI와 Anthropic이 규모를 키우면서도 컴퓨팅 파워 1기가와트당 더 많은 수익을 올리고 있다고 말했다. 지난 1년간 두 연구소는 고객 요청 처리에 쓰는 용량을 3배 넘게 늘렸고, 합산 연환산 매출은 약 1,400억 달러로 ARK는 추정했다.",
-    "Winton은 이번 매도세가 실시간 데이터로 뒷받침되지 않는다는 점이 이상하다고 말했다.",
-    "Winton은 기업들이 AI에 쓰는 돈에 대해 더 많은 것을 얻으면서도 전체 지출은 늘리고 있다고 짚었다. 비슷한 결과를 얻는 비용이 하락했음에도 Ramp가 추적한 기업들의 지출은 최근 한 달 연환산 기준 400% 넘게 증가했다.",
-    "Winton은 시장이 자기 그림자도 두려워하는 듯하며, 역사적으로 공포에 질린 시장은 노련한 투자자에게 훌륭한 진입 시점을 제공해 왔고 ARK는 지금도 마찬가지일 것으로 본다고 말했다.",
-    "ARK 연구원 Karim Mattar는 Anthropic의 주된 위험이 컴퓨팅 계약은 수년에 걸쳐 있는 반면 매출은 대체로 실시간 고객 사용량에 달려 있다는 점이라고 말했다."
-   ],
-   "evidence": [
-    {
-     "ko": "Winton은 시장이 자기 그림자도 두려워하는 듯하며, 역사적으로 공포에 질린 시장은 노련한 투자자에게 훌륭한 진입 시점을 제공해 왔고 ARK는 지금도 마찬가지일 것으로 본다고 말했다.",
-     "orig": "\"The market seems to be afraid of its own shadow,\" Winton said. \"Historically, fearful markets have provided savvy investors with excellent entry points. ARK suspects that the same is true today.\""
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "fidelity-s-p-500-correction-is-garden-variety-says-fideli",
-   "group": "자산운용",
-   "org": "Fidelity",
-   "person": null,
-   "kind": "report",
-   "title": "Fidelity \"S&P 500 조정은 흔한 수준\", 12% 하락에도 투자자 동요",
-   "title_orig": "S&P 500 Correction Is “Garden Variety,” Says Fidelity, Even as 12% Drop Rattles Investors",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-correction-garden-variety-030000665.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-25T00:59:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 0
-   },
-   "args": [
-    "금리·거시"
-   ],
-   "summary": "Fidelity의 Jurrien Timmer는 S&P 500의 12.3% 조정이 역사적으로 흔한 \"garden variety\" 수준이라고 평가했다. 증시는 약 절반의 시간을 10% 낙폭 상태로 보내며 약세장도 4~5년마다 온다고 설명했다. 다만 실시간으로 체감하는 것은 통계보다 나쁘다고 인정했다.",
-   "points": [
-    "Fidelity의 Jurrien Timmer는 S&P 500의 현재 조정이 역사적 기준으로 평범한 수준(garden variety)이라고 평가했다.",
-    "Timmer에 따르면 주식시장은 시간의 약 절반을 10% 낙폭 상태에서 보내며, 이는 2년에 한 번꼴이다.",
-    "Timmer에 따르면 보통 20% 이상 하락으로 정의되는 약세장은 4~5년마다 반복된다.",
-    "Timmer는 이번 조정이 큰 틀에서 보면 평범한 조정이지만, 실시간으로는 (언제나 그렇듯) 그보다 더 나쁘게 느껴진다고 인정했다."
-   ],
-   "evidence": [
-    {
-     "ko": "Fidelity의 Jurrien Timmer는 S&P 500의 현재 조정이 역사적 기준으로 평범한 수준(garden variety)이라고 평가했다.",
-     "orig": "The S&P 500 correction has deepened to 12.3% below its Oct. 6 intraday high. Fidelity's Jurrien Timmer calls it \"garden variety.\""
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
