@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 1,
+   "value": 2,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 152
+   "items": 148
   },
   "market": {
    "value": -6,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 96
+   "items": 94
   },
   "by_group": [
    {
@@ -26,7 +26,7 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": -10,
+    "ai_tech": -7,
     "ai_tech_orgs": 5,
     "market": -25,
     "market_orgs": 2
@@ -56,7 +56,7 @@
     "group": "투자 거장",
     "ai_tech": -54,
     "ai_tech_orgs": 8,
-    "market": -14,
+    "market": -15,
     "market_orgs": 7
    },
    {
@@ -129,15 +129,15 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 31
-    },
-    {
-     "tag": "투자 회수",
      "n": 30
     },
     {
+     "tag": "투자 회수",
+     "n": 28
+    },
+    {
      "tag": "밸류에이션",
-     "n": 25
+     "n": 24
     },
     {
      "tag": "금리·거시",
@@ -149,7 +149,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 11
+     "n": 9
     },
     {
      "tag": "수요·채택",
@@ -161,13 +161,13 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 4
+     "n": 3
     }
    ],
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 47
+     "n": 46
     },
     {
      "tag": "투자 회수",
@@ -179,7 +179,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 19
+     "n": 18
     },
     {
      "tag": "금리·거시",
@@ -11920,38 +11920,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackrock-ai-financing-new-opportunities-for-fixed-income",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": null,
-   "kind": "publication",
-   "title": "AI 금융: 채권 투자자를 위한 새로운 기회",
-   "title_orig": "AI Financing: New Opportunities for Fixed Income Investors",
-   "url": "https://www.youtube.com/watch?v=hgBsHs133e8",
-   "outlet": "BlackRock (유튜브)",
-   "published_kst": "2026-11-24T23:00:36+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 0
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "summary": "AI 설비투자를 위한 대규모 자금 조달과 각국 정부의 재정 지출 확대가 겹치며 실질금리가 급등했다고 본다. 이 환경이 채권·고정수익 투자자에게는 소득을 만들 기회라고 주장한다. 또한 유연한 운용으로 투자등급 등 높은 등급으로 옮기면서도 높은 수익률을 유지할 수 있다고 말한다.",
-   "points": [
-    "하이퍼스케일러 설비투자가 2024년 약 1,800억 달러대에서 내년 1조 7천억 달러로 불어날 것으로 예상한다.",
-    "AI 자금 조달과 각국의 재정 지출 확대라는 두 힘이 동시에 작용해 실질금리가 급등했다.",
-    "실질금리 상승 덕분에 등급을 높이면서도 높은 수익률을 유지할 수 있는 기회가 생겼다.",
-    "제약 없는 유연한 운용은 위험을 더 지는 것이 아니라 환경에 맞춰 위험을 줄이는 것이라고 주장한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
