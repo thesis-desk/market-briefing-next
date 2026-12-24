@@ -1,7 +1,39 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-24T17:17:59+09:00",
+ "generated_kst": "2026-12-24T23:24:05+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-2027",
+   "type": "article",
+   "title": "식스시그마 : 빅테크가 D램 공장 고정비를 10년 넘게 분담하면 메모리 주가가 재평가될 수 있다",
+   "companies": [
+    {
+     "name": "마이크론",
+     "ticker": null
+    },
+    {
+     "name": "SK하이닉스",
+     "ticker": null
+    },
+    {
+     "name": "삼성전자",
+     "ticker": null
+    },
+    {
+     "name": "키옥시아",
+     "ticker": null
+    },
+    {
+     "name": "샌디스크",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-24T23:18:10+09:00",
+   "revised_kst": "2026-12-24T23:18:10+09:00",
+   "revision": 1,
+   "summary": "2027년 메모리 주가 재평가의 관건은 감산해도 고객이 부담하는 고정비가 메모리 회사 전체 고정비에서 차지하는 비중이다. 마이크론의 예상 이익이 절반으로 줄면 현재 시가총액을 유지하는 데만 PER 8.2배가 필요해 첫 지분투자 계약만으로 TSMC의 14.8배를 적용하기는 이르다.",
+   "path": "reports/sixsigma-2027.json"
+  },
   {
    "slug": "all-in-hugging-face-ceo-inside-the-openai-hack-selling-to",
    "type": "interview",
@@ -17019,7 +17051,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-24T14:17:24+09:00",
+  "updated_kst": "2026-12-24T23:24:05+09:00",
   "path": "street.json"
  },
  "calendar": {

@@ -1,8 +1,42 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-24T14:17:24+09:00",
+ "updated_kst": "2026-12-24T23:24:05+09:00",
  "items": [
+  {
+   "id": "morgan-stanley-special-encore-2027-global-outlook-the-case-for",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Serena Tang",
+   "kind": "publication",
+   "title": "특별 앙코르: 2027 글로벌 전망: 강달러와 더 긴 AI 사이클의 근거",
+   "title_orig": "Special Encore: 2027 Global Outlook: The Case for a Stronger Dollar, Longer AI Cycle",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-24T23:00:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": 2
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "쏠림",
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "summary": "Morgan Stanley의 Serena Tang은 2027년 주제를 '위험 수용'으로 제시하며 AI 설비투자 사이클이 온전하다고 본다. 글로벌 주식은 선행 PER 약 15배로 저렴해져 최대 비중 확대를 권고하고, 미국 중간선거 결과는 데이터센터 건설의 지연일 뿐 중단이 아니라고 판단한다. 다만 AI 투자 사이클의 급작스러운 종료, 유가 급등, 인플레이션 재가속을 위험 요인으로 꼽는다.",
+   "points": [
+    "2027년 주제는 위험 수용이며 AI 설비투자 사이클이 온전하다고 본다.",
+    "글로벌 주식 밸류에이션이 2023년 이후 가장 낮아져 주식을 최대 비중 확대로 전환했다.",
+    "중간선거 이후에도 AI 인프라 구축은 중단이 아닌 지연에 그치며 사이클이 길어질 것으로 본다.",
+    "가장 큰 위험은 AI 투자 사이클의 급작스러운 종료이며, 기술주 쏠림 탓에 주식과 신용이 함께 타격을 받는다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "jpmorgan-fed-likely-hikes-in-january-and-maybe-march-says",
    "group": "투자은행",
