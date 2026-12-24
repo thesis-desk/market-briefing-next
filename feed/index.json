@@ -1,7 +1,53 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-25T08:19:14+09:00",
+ "generated_kst": "2026-12-25T08:38:25+09:00",
  "reports": [
+  {
+   "slug": "semianalysis-yt-2027-outlook-50-gigawatts-is-now-consensus",
+   "type": "interview",
+   "title": "SemiAnalysis 데이터센터 팀 인터뷰 : 2027년 50GW 증설 전망과 2028년 수요 신호가 엇갈린다",
+   "companies": [
+    {
+     "name": "CoreWeave",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Nebius",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Oracle",
+     "ticker": null
+    },
+    {
+     "name": "SB Energy",
+     "ticker": null
+    }
+   ],
+   "event": "SemiAnalysis Weekly 연말 특집 The Buildout",
+   "event_date": "2026-12-21",
+   "published_kst": "2026-12-25T08:36:06+09:00",
+   "revised_kst": "2026-12-25T08:36:06+09:00",
+   "revision": 1,
+   "summary": "2026년 대규모 임차 계약이 2027년 증설을 뒷받침하는 사이, 2028년 가동분을 채울 신규 수요는 약해질 조짐이 보인다. 임대료가 하락하면 CoreWeave가 낮은 가격을 감수하고 확보한 5년 계약의 가치가 커지고, 착공 자금부터 구해야 하는 네오클라우드의 경쟁력은 떨어진다.",
+   "path": "reports/semianalysis-yt-2027-outlook-50-gigawatts-is-now-consensus.json"
+  },
   {
    "slug": "latent-space-the-death-of-human-code-review-greptile-ceo",
    "type": "interview",
@@ -17068,7 +17114,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-24T23:24:05+09:00",
+  "updated_kst": "2026-12-25T08:38:25+09:00",
   "path": "street.json"
  },
  "calendar": {

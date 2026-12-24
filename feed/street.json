@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-24T23:24:05+09:00",
+ "updated_kst": "2026-12-25T08:38:25+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 4,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 139
+   "items": 140
   },
   "market": {
    "value": -4,
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 11,
+    "ai_tech": 13,
     "ai_tech_orgs": 7,
     "market": -11,
     "market_orgs": 7
@@ -167,11 +167,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 44
+     "n": 45
     },
     {
      "tag": "투자 회수",
-     "n": 28
+     "n": 29
     },
     {
      "tag": "밸류에이션",
@@ -191,7 +191,7 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 10
+     "n": 11
     },
     {
      "tag": "정책·지정학",
@@ -206,6 +206,39 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "ark-cathie-wood-sees-ai-sorting-companies-into-clear",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": null,
+   "kind": "report",
+   "title": "Cathie Wood, AI가 기업을 뚜렷한 생산성 승자와 낙오자로 가르고 있다고 봐: 그러나 기술 혁명은 아직 초기 단계라고 지적",
+   "title_orig": "Cathie Wood Sees AI Sorting Companies Into Clear Productivity Winners And Laggards: But Notes The Tech Revolution Is Still In Early Stages",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-sees-ai-sorting-220931707.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-24T23:09:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "전력·공급 제약",
+    "투자 회수"
+   ],
+   "summary": "ARK Invest는 AI를 적극 도입한 기업의 직원당 산출이 추세보다 11% 높고 도입하지 않은 기업은 2% 낮다며 생산성 향상이 실재한다고 주장했다. 현재 AI 혁명은 초기 단계이며, 설비 과잉으로 끝난 통신 버블과 달리 칩 부족이 상당 기간 이어질 수 있다고 봤다.",
+   "points": [
+    "ARK Invest는 목요일, AI를 적극 도입한 기업은 직원당 산출이 추세보다 11% 높고, 도입하지 않은 기업은 2% 낮은 수준이라고 밝혔다. CEO 캐시 우드는 이 수치를 '생산성 향상이 실재한다는 확실한 증거'라고 불렀다.",
+    "ARK는 팬데믹 이후 AI를 도입하지 않은 기업은 근로자당 산출 증가세가 약했던 반면, 적극적으로 도입한 기업은 계속 우수한 성과를 냈다고 밝혔다. 우드는 AI를 중심으로 업무 방식을 완전히 재설계한 기업과 그렇지 않은 기업 사이에 생산성 격차가 크게 벌어지며 기업이 두 진영으로 갈리고 있다고 주장한다.",
+    "우드는 X의 별도 게시물에서 현재의 기술 혁명이 아직 초기 단계이며 1990년대 말 기술·통신 버블과 다르다고 말했다. 통신 버블은 설비 과잉으로 끝났지만, 오늘날 AI 사이클은 지속될 수 있는 칩 부족이라는 다른 제약에 직면해 있다고 했다.",
+    "우드는 칩 부족이 꽤 오랫동안 이어질 것으로 본다고 말했다. 가장 범용화된 메모리는 아닐 수 있지만 GPU와 CPU는 그럴 것이라며, 이 기술 혁명이 아직 매우 초기 단계이기 때문이라고 설명했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "morgan-stanley-special-encore-2027-global-outlook-the-case-for",
    "group": "투자은행",
