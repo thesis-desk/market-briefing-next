@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-24T08:35:35+09:00",
+ "updated_kst": "2026-12-24T11:32:01+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,21 +8,21 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 41,
-   "items": 155
+   "items": 156
   },
   "market": {
-   "value": -6,
+   "value": -5,
    "label": "엇갈림",
-   "orgs": 25,
-   "items": 101
+   "orgs": 26,
+   "items": 102
   },
   "by_group": [
    {
     "group": "벤처캐피털",
     "ai_tech": 32,
     "ai_tech_orgs": 11,
-    "market": -50,
-    "market_orgs": 1
+    "market": -25,
+    "market_orgs": 2
    },
    {
     "group": "PE·대체투자",
@@ -119,10 +119,10 @@
    },
    {
     "week": "2026-12-21",
-    "ai_tech": 25,
+    "ai_tech": 24,
     "ai_tech_orgs": 22,
-    "market": 23,
-    "market_orgs": 14
+    "market": 22,
+    "market_orgs": 15
    }
   ],
   "args": {
@@ -179,11 +179,11 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 19
+     "n": 20
     },
     {
      "tag": "금리·거시",
-     "n": 18
+     "n": 19
     },
     {
      "tag": "자금 조달·신용",
@@ -272,6 +272,37 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "altimeter-altimeter-s-brad-gerstner-scoops-up-nvidia-and-c",
+   "group": "벤처캐피털",
+   "org": "Altimeter Capital",
+   "person": null,
+   "kind": "report",
+   "title": "Altimeter의 Brad Gerstner, 급락 후 Nvidia와 CoreWeave 매수… “무시하기엔 너무 싸다”",
+   "title_orig": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/altimeter-brad-gerstner-scoops-nvidia-000319079.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-24T01:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "summary": "Brad Gerstner는 Nvidia와 CoreWeave가 50~75% 급락해 가격이 매우 낮아졌다고 보고 Altimeter가 포지션을 다시 늘렸다고 밝혔다. 내년 경제에 대한 우려는 있지만 현재 가격에서는 위험을 감수할 만한 보상이 있다고 주장했다. 다만 이것이 바닥인지는 확실히 알 수 없다고 인정했다.",
+   "points": [
+    "Altimeter가 Nvidia와 CoreWeave 포지션을 다시 구축했으며, 가격이 크게 떨어져 두 종목 모두 '무시하기엔 너무 싸다'고 말했다.",
+    "내년 경제에 대해 다소 우려하고 있지만, 가격이 이렇게 낮아진 지금은 위험을 감수하는 데 대한 보상을 받고 있다고 생각한다.",
+    "Nvidia는 50% 하락했고 CoreWeave는 75% 하락했으며, 그래서 Altimeter가 시장에 다시 들어왔다. 이것이 바닥일 수 있다고 생각했지만 확실히는 알 수 없다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "kkr-kkr-says-private-credit-faces-its-biggest-test-y",
@@ -12273,29 +12304,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "pimco-pimco-s-ivascyn-says-ai-disruption-risk-boosts-a",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": null,
-   "kind": "report",
-   "title": "PIMCO의 Ivascyn: AI 혼란 위험이 채권의 매력을 높인다",
-   "title_orig": "Pimco’s Ivascyn Says AI Disruption Risk Boosts Appeal of Bonds",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-24/pimco-s-ivascyn-says-ai-disruption-risk-boosts-appeal-of-bonds",
-   "outlet": "Bloomberg",
-   "published_kst": "2026-11-24T11:30:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "금리·거시"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
