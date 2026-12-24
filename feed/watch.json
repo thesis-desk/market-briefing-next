@@ -4043,7 +4043,7 @@
     }
    },
    "openai": {
-    "question": "이번주 다음주 정도까지 6.3의 열풍이 지속되는지 좀 봐야겠어",
+    "question": "6.3 자체의 흥행과 OpenAI 전체의 사업 반전을 구분해서 볼 수 있는가?",
     "launch": "2026-12-11",
     "end": "2026-12-23",
     "stale": false,
@@ -4054,6 +4054,7 @@
      "current_usd": 0,
      "previous_usd": 908791.7542608,
      "requests": 9884552,
+     "current_requests": 0,
      "per_request": 0.09194061139653066,
      "codex": 251432,
      "claude": 954110
@@ -4067,6 +4068,7 @@
       "current_usd": 735866.0794236,
       "previous_usd": 139948.6705412,
       "requests": 11314361,
+      "current_requests": 9346908,
       "per_request": 0.077407354243408,
       "codex": 139945,
       "claude": 805782
@@ -4076,6 +4078,7 @@
       "current_usd": 624022.9797688,
       "previous_usd": 174516.3874172,
       "requests": 9978172,
+      "current_requests": 8117012,
       "per_request": 0.0800286231973151,
       "codex": 155058,
       "claude": 481768
@@ -4096,6 +4099,7 @@
       "current_usd": 1516025.8343904,
       "previous_usd": 386703.77416559996,
       "requests": 24664176,
+      "current_requests": 19911549,
       "per_request": 0.07714547644145907,
       "codex": 326913,
       "claude": 1402638
@@ -4105,6 +4109,7 @@
       "current_usd": 868015.5818632,
       "previous_usd": 423222.3480772,
       "requests": 16185126,
+      "current_requests": 11550560,
       "per_request": 0.07977929426934334,
       "codex": 332492,
       "claude": 1072789
@@ -4129,6 +4134,7 @@
         "current_usd": 1404182.7347356,
         "previous_usd": 421271.49104159995,
         "requests": 23327987,
+        "current_requests": 18681653,
         "per_request": 0.0782516822294697,
         "codex": 342026,
         "claude": 1078624
@@ -4138,6 +4144,7 @@
         "current_usd": 243992.60209440003,
         "previous_usd": 681752.3308264,
         "requests": 10702038,
+        "current_requests": 3433548,
         "per_request": 0.08650174227757368,
         "codex": 278323,
         "claude": 1027976
@@ -4162,6 +4169,7 @@
         "current_usd": 735866.0794236,
         "previous_usd": 139948.6705412,
         "requests": 11314361,
+        "current_requests": 9346908,
         "per_request": 0.077407354243408,
         "codex": 139945,
         "claude": 805782
@@ -4171,6 +4179,7 @@
         "current_usd": 624022.9797688,
         "previous_usd": 174516.3874172,
         "requests": 9978172,
+        "current_requests": 8117012,
         "per_request": 0.0800286231973151,
         "codex": 155058,
         "claude": 481768
@@ -4293,15 +4302,40 @@
     ],
     "launch_three_usd": 414958.5098516,
     "vs_launch_pct": 77.33485684792076,
+    "product": {
+     "verdict": "product",
+     "label": "6.2 상회"
+    },
+    "demand": {
+     "end": "2026-12-23",
+     "now": {
+      "from": "2026-12-17",
+      "tokens": 18464296562179,
+      "share": 0.06254535441954386,
+      "requests": 1714822802
+     },
+     "before": {
+      "from": "2026-12-10",
+      "tokens": 20237711421021,
+      "share": 0.0723938902289015,
+      "requests": 2023717810
+     },
+     "tokens_pct": -8.762921962608605,
+     "requests_pct": -15.263739167270563,
+     "share_pt": -0.9848535809357641,
+     "stale": false,
+     "growing": false
+    },
     "ramp": {
      "end": "2026-12-18",
      "week": 0.6868626185924696,
      "four": 0.6245682654063537,
      "wow_pct": 1.9076078584194356,
      "four_pct": -5.769174904671026,
+     "volume_pct": 12.031698273311164,
+     "unit_pct": -15.889139816978759,
      "early": true,
-     "sustained": null,
-     "use_four": false,
+     "sustained": false,
      "stale": false,
      "first_end": "2026-12-18"
     },
@@ -4317,10 +4351,10 @@
     },
     "ramp_week": 0.65,
     "ramp_four": 0.71,
-    "early": false,
+    "early": null,
     "sustained": true,
-    "verdict": "business",
-    "label": "기업 결제 동반"
+    "verdict": "cooling",
+    "label": "반전 미확인"
    },
    "anthropic": {
     "question": "앤트로픽 한정으로, 매출 재가속을 확인할 수 있을만한 지표가 뭐가 있지?",
