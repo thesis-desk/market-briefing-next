@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-24T11:32:01+09:00",
+ "updated_kst": "2026-12-24T14:17:24+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 3,
+   "value": 2,
    "label": "엇갈림",
    "orgs": 41,
    "items": 155
@@ -14,7 +14,7 @@
    "value": -5,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 101
+   "items": 100
   },
   "by_group": [
    {
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -50,
+    "ai_tech": -54,
     "ai_tech_orgs": 8,
     "market": -16,
     "market_orgs": 7
@@ -167,7 +167,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 48
+     "n": 49
     },
     {
      "tag": "투자 회수",
@@ -272,6 +272,29 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "softbank-masayoshi-son-bets-on-super-ai-a-46-trillion-mar",
+   "group": "PE·대체투자",
+   "org": "SoftBank",
+   "person": null,
+   "kind": "report",
+   "title": "마사요시 손, 초지능 AI에 베팅: 2040년 46조 달러 시장, ARM과 OpenAI가 시너지의 중심",
+   "title_orig": "Masayoshi Son Bets on Super AI: A $46 Trillion Market by 2040, With ARM and OpenAI at the Core of the Synergy",
+   "url": "https://finance.biggo.com/news/08f9f272-747f-4223-b09b-1cd8ae48b240",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-24T04:26:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "altimeter-altimeter-s-brad-gerstner-scoops-up-nvidia-and-c",
@@ -12134,38 +12157,6 @@
     "포트폴리오 구성에서는 변동성 확대에 대비해 주식 노출에 채권을 짝지을 것을 권고했다. 변동성은 최근 몇 달간 높아졌고, 인플레이션이 높은 긴축 국면에서 커지는 경향이 있다고 말했다.",
     "팀이 아주 최근 채권을 비중확대로 돌리면서도 주식 비중확대는 유지했다. 주식 비중확대를 유지하더라도 채권으로 완충해야 하며, 위험을 다소 줄이고 노출을 분산·혼합하라고 말했다.",
     "유럽 기업들이 수익성 개선이나 구체적 활용 사례를 들어 AI를 더 구체적으로 언급하기 시작했지만, 프로젝트 단위의 세부 수익 회계는 대체로 아직 없다고 했다. 이 설비투자를 정당화하는 데 필요한 막대한 수익성 개선에 대해 시장은 아직 확신하지 못한다고 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "burry-michael-burry-says-bear-market-rallies-averaged",
-   "group": "투자 거장",
-   "org": "Michael Burry",
-   "person": null,
-   "kind": "report",
-   "title": "Michael Burry, 1929년과 2000년 폭락 당시 약세장 반등이 평균 22%였다고 말해. Nvidia의 반등이 당신의 노후 자금을 속이고 있는가?",
-   "title_orig": "Michael Burry says bear market rallies averaged 22% during the 1929 and 2000 crashes. Is Nvidia’s bounce back tricking your nest egg?",
-   "url": "https://www.msn.com/en-us/money/top-stocks/michael-burry-says-bear-market-rallies-averaged-22-during-the-1929-and-2000-crashes-is-nvidia-s-bounce-back-tricking-your-nest-egg/ar-AA2i7dno",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-24T14:15:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "쏠림"
-   ],
-   "summary": "Burry는 1929~1932년과 2000~2002년 폭락 국면에서 일시적 반등이 평균 22%였지만 결국 추가 하락으로 이어졌다며, 반등에 기대어 포트폴리오가 회복되리라 보는 것을 경계했다. 또 오늘날도 당시처럼 주가 하락을 설명할 직접적인 실적 악화 요인이 없다는 유사성이 있다고 봤다. Nvidia, CoreWeave, Nebius에 대해서는 매도 판단에 필요한 정보를 이미 제공했다고 밝혔다.",
-   "points": [
-    "1929~1932년과 2000~2002년 폭락 기간에는 일시적 회복이 수십 차례 있었지만 결국 추가 손실로 이어졌으며, 그 반등들은 두 기간 모두 평균 22%였다.",
-    "오늘날과 1929년·2000년의 한 가지 유사점은 주가 하락을 설명할 직접적인 실적상의 원인이 없다는 점이다.",
-    "나는 공매도하라고 말하지 않았다. 하지만 매도해야 할 근거가 되는 정보는 제공했다. (Nvidia, CoreWeave, Nebius에 대해 이전에 위험을 경고했다고 주장하며 한 말)"
    ],
    "judged": {
     "basis": "full_text",
