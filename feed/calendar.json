@@ -1,21 +1,7 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-24T02:18:44+09:00",
+ "updated_kst": "2026-12-25T02:15:01+09:00",
  "events": [
-  {
-   "company": "Nvidia",
-   "ticker": "NVDA",
-   "type": "earnings",
-   "period": "2Q27",
-   "date": "2026-08-26",
-   "confirmed": true,
-   "official": false,
-   "source_url": "https://stockanalysis.com/stocks/nvda/transcripts/676136-q2-2027/",
-   "consensus_snapshot": false,
-   "report_slug": "nvidia-2q27-earnings",
-   "status": "published",
-   "note": "원문이 올라온 것을 보고 넣은 일정"
-  },
   {
    "company": "IREN",
    "ticker": "IREN",
@@ -971,8 +957,8 @@
    "ticker": "TCS.NS",
    "type": "earnings",
    "period": null,
-   "date": "2027-01-11",
-   "confirmed": false,
+   "date": "2027-01-12",
+   "confirmed": true,
    "official": false,
    "source_url": "https://finance.yahoo.com/quote/TCS.NS/",
    "consensus_snapshot": false,
@@ -1012,7 +998,7 @@
    "type": "earnings",
    "period": null,
    "date": "2027-01-14",
-   "confirmed": false,
+   "confirmed": true,
    "official": false,
    "source_url": "https://finance.yahoo.com/quote/TSM/",
    "consensus_snapshot": false,
