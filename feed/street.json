@@ -11,10 +11,10 @@
    "items": 143
   },
   "market": {
-   "value": -6,
+   "value": -4,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 91
+   "items": 89
   },
   "by_group": [
    {
@@ -35,7 +35,7 @@
     "group": "자산운용",
     "ai_tech": 12,
     "ai_tech_orgs": 7,
-    "market": -12,
+    "market": -11,
     "market_orgs": 7
    },
    {
@@ -56,7 +56,7 @@
     "group": "투자 거장",
     "ai_tech": -54,
     "ai_tech_orgs": 8,
-    "market": -15,
+    "market": -10,
     "market_orgs": 7
    },
    {
@@ -11810,40 +11810,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "goldman-what-will-determine-the-durability-of-the-ai-inv",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "Chamath Palihapitiya, Eric Sheridan",
-   "kind": "publication",
-   "title": "무엇이 AI 투자 사이클의 지속성을 결정할 것인가?",
-   "title_orig": "What Will Determine the Durability of the AI Investment Cycle?",
-   "url": "https://www.youtube.com/watch?v=XymmJNOQmD8",
-   "outlet": "Goldman Sachs (유튜브)",
-   "published_kst": "2026-11-25T03:47:47+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "투자 회수",
-    "자금 조달·신용",
-    "전력·공급 제약",
-    "수요·채택"
-   ],
-   "summary": "Chamath Palihapitiya는 기업 현장에서 AI의 ROI가 아직 보이지 않고 전력 확보가 어려워 네오클라우드의 장기 고정 부채와 단기 매출 간 불일치가 위험하다고 본다. Eric Sheridan은 현재의 우려를 사이클 후반의 자연스러운 검증 과정으로 보고, 하이퍼스케일러의 투자수익률과 수요는 견조하다고 평가한다. 두 사람 모두 수요·자본·전력이 약해지면 사이클이 꺾일 수 있으나 하이퍼스케일러는 버틸 것이라고 본다.",
-   "points": [
-    "네오클라우드는 단기·투기적 매출에 장기 고정 부채를 안고 있어, 최종 고객의 ROI가 나오지 않으면 가동률 불일치로 취약해진다.",
-    "기업 현장에서 AI 도입은 변화 관리 문제로 확산이 느리고, 실적에서 AI 덕분이라는 설명은 거의 없다.",
-    "Sheridan은 하이퍼스케일러가 최저 기준인 15% 이상의 투자수익률을 쉽게 달성할 수 있다고 본다.",
-    "Sheridan은 사이클을 늦출 요인으로 수요, 자본 접근성, 전력을 꼽으며 현재 수요 신호는 강해지고 있다고 말한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }

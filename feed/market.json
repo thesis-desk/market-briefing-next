@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-24T17:17:59+09:00",
+ "updated_kst": "2026-12-25T05:12:25+09:00",
  "trend": {
   "updated_kst": "2026-12-24T17:16:04+09:00",
   "rule": {
@@ -30530,7 +30530,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-24T17:17:59+09:00",
+  "updated_kst": "2026-12-25T05:12:25+09:00",
   "as_of": "2026-12-24",
   "sectors": [
    {
@@ -36344,7 +36344,7 @@
     },
     "next_earnings": {
      "date": "2027-01-14",
-     "confirmed": false,
+     "confirmed": true,
      "period": null
     },
     "report": "tsmc-3q26-earnings",
@@ -47776,8 +47776,8 @@
      "upside": -2.6
     },
     "next_earnings": {
-     "date": "2027-01-11",
-     "confirmed": false,
+     "date": "2027-01-12",
+     "confirmed": true,
      "period": null
     },
     "report": "tcs-2q27-earnings",
