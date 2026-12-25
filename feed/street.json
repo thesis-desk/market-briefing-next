@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-25T08:38:25+09:00",
+ "updated_kst": "2026-12-25T11:22:59+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -11,10 +11,10 @@
    "items": 138
   },
   "market": {
-   "value": -4,
+   "value": -3,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 87
+   "items": 88
   },
   "by_group": [
    {
@@ -35,7 +35,7 @@
     "group": "자산운용",
     "ai_tech": 12,
     "ai_tech_orgs": 7,
-    "market": -11,
+    "market": -7,
     "market_orgs": 7
    },
    {
@@ -121,8 +121,8 @@
     "week": "2026-12-21",
     "ai_tech": 27,
     "ai_tech_orgs": 22,
-    "market": 22,
-    "market_orgs": 15
+    "market": 21,
+    "market_orgs": 16
    }
   ],
   "args": {
@@ -272,6 +272,39 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "fidelity-fidelity-s-jurrien-timmer-says-bitcoin-could-reb",
+   "group": "자산운용",
+   "org": "Fidelity",
+   "person": null,
+   "kind": "report",
+   "title": "Fidelity의 Jurrien Timmer, 내년 주식시장 회복과 함께 비트코인도 반등할 수 있다고 밝혀",
+   "title_orig": "Fidelity's Jurrien Timmer Says Bitcoin Could Rebound With Stock-Market Recovery Next Year",
+   "url": "https://en.bloomingbit.io/feed/news/127326",
+   "outlet": "en.bloomingbit",
+   "published_kst": "2026-12-24T17:08:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "Timmer는 비트코인이 글로벌 유동성과 투기적 위험자산 선호의 영향을 받는 자산인데 현재는 둘 다 도움이 되지 않는다고 봤다. 다만 내년에 주식시장 밸류에이션이 회복되면 주식과 함께 오를 가능성이 크다고 했다. 또 금처럼 극단적 시장 위험에 대비한 헤지로서 매집할 만한 수준에서 거래되고 있다고 평가했다.",
+   "points": [
+    "Timmer는 12월 24일 X 게시글에서 비트코인이 여전히 5만 8,000달러를 크게 밑돌고 있다고 썼다.",
+    "그는 올해 4년 주기의 비트코인 약세장이 5만 8,000달러 부근에서 끝날 것으로 처음에는 예상했지만, 그 전망은 빗나갔다고 말했다.",
+    "비트코인은 글로벌 유동성과 투기적 위험자산에 대한 투자자 선호의 영향을 받는 자산인데, 현재는 이 둘 어느 쪽의 혜택도 받지 못하고 있다고 말했다.",
+    "그럼에도 내년에 주식시장 밸류에이션이 회복된다면 비트코인이 주식과 함께 상승할 가능성이 크다고 말했다.",
+    "또한 금과 마찬가지로 비트코인이 극단적인 시장 위험에 대한 헤지로서 매집할 만한 수준에서 거래되고 있다고 덧붙였다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "jpmorgan-fed-likely-hikes-in-january-and-maybe-march-says",
