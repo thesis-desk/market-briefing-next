@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-25T11:22:59+09:00",
+ "updated_kst": "2026-12-25T14:18:38+09:00",
  "items": [
   {
    "id": "ark-cathie-wood-sees-ai-sorting-companies-into-clear",
@@ -69,6 +69,39 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "jpmorgan-jpmorgan-says-broadcom-is-a-top-semiconductor-pi",
+   "group": "투자은행",
+   "org": "JPMorgan",
+   "person": null,
+   "kind": "report",
+   "title": "JPMorgan, Broadcom을 2027년 반도체 최선호주로 지목. AVGO 주가에 의미하는 바",
+   "title_orig": "JPMorgan says Broadcom is a top semiconductor pick for 2027. What this means for AVGO stock",
+   "url": "https://www.msn.com/en-us/news/other/jpmorgan-says-broadcom-is-a-top-semiconductor-pick-for-2027-what-this-means-for-avgo-stock/ar-AA2khVco",
+   "outlet": "Barchart on MSN",
+   "published_kst": "2026-12-24T18:42:48+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자",
+    "투자 회수",
+    "전력·공급 제약"
+   ],
+   "summary": "JPMorgan은 2027년 반도체 전망에서 Broadcom 등 7개 종목을 선호주로 꼽았다. 가시성이 분명하고 AI 시장 점유율을 늘리는 기업을 선호하며, 커스텀 AI 칩이 2027~2028년 GPU 출하량을 넘어설 것으로 보고 Broadcom이 TPU 물량과 매출 점유율 대부분을 유지할 것으로 예상한다.",
+   "points": [
+    "JPMorgan은 12월 19일 2027년 반도체 전망을 발표하고 Broadcom, Texas Instruments, Analog Devices, KLA, Synopsys, Astera Labs, MKS 일곱 종목을 선호주로 꼽았다.",
+    "JPMorgan은 가시성이 분명하고 AI 시장 점유율을 늘리는 기업을 선호한다. 이 시각은 계약으로 확보된 미래 수요, 지출을 취소가 아니라 지연시키는 공급 제약, 초기 하이퍼스케일러의 투자 수익, 강한 클라우드 설비투자 증가가 뒷받침한다.",
+    "JPMorgan은 TPU를 포함한 커스텀 AI 칩이 2027년과 2028년에 GPU보다 많이 출하되어 가속기 유닛의 54%와 55%에 이를 것으로 예상한다. 또한 Broadcom이 TPU 물량과 매출 점유율 대부분을 유지할 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "fidelity-fidelity-s-jurrien-timmer-says-bitcoin-could-reb",
