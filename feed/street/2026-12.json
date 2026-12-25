@@ -1,8 +1,100 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-25T14:18:38+09:00",
+ "updated_kst": "2026-12-25T17:27:36+09:00",
  "items": [
+  {
+   "id": "nbim-henry-kravis-what-makes-a-good-private-equity-in",
+   "group": "자산운용",
+   "org": "노르웨이 국부펀드 (NBIM)",
+   "person": "Henry Kravis",
+   "kind": "publication",
+   "title": "헨리 크래비스: 좋은 사모펀드 투자란 무엇인가? | 팟캐스트 | In Good Company",
+   "title_orig": "Henry Kravis: What Makes a Good Private Equity Investment? | Podcast | In Good Company",
+   "url": "https://www.youtube.com/watch?v=3Oory_f3tas",
+   "outlet": "NBIM In Good Company (유튜브)",
+   "published_kst": "2026-12-25T15:00:32+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "수요·채택"
+   ],
+   "summary": "크래비스는 AI가 사람을 대체해 기업을 몰락시킬 것이라는 우려에 동의하지 않고, 생산성을 높여 새 일자리를 만들 것으로 본다. 다만 매그니피센트 7과 OpenAI·Anthropic 등 비상장 AI 기업의 가격 수준은 걱정하면서도 적정 여부는 판단하지 않는다. 금리 5% 안팎은 50년 평균보다 낮은 정상 수준으로 본다.",
+   "points": [
+    "AI가 모든 사람을 일자리에서 몰아낸다는 우려에는 동의하지 않는다.",
+    "매그니피센트 7 등 일부 자산의 가격 수준이 걱정스럽다고 말한다.",
+    "OpenAI·Anthropic 등의 기업가치가 적정한지는 모르겠다며 판단을 유보한다.",
+    "현재 금리는 장기 평균 대비 정상 수준으로 돌아온 것이라고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "ark-telecom-bubble-ended-with-excess-capacity-but-ca",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": null,
+   "kind": "report",
+   "title": "통신 버블은 과잉 설비로 끝났지만, Cathie Wood는 AI 붐이 다른 문제에 직면해 있다고 말한다 — 반도체 주식에 의미하는 바",
+   "title_orig": "Telecom bubble ended with excess capacity, but Cathie Wood says AI boom faces a different problem — what it means for chip stocks",
+   "url": "https://www.msn.com/en-us/news/other/telecom-bubble-ended-with-excess-capacity-but-cathie-wood-says-ai-boom-faces-a-different-problem-what-it-means-for-chip-stocks/ar-AA2kjbwG",
+   "outlet": "Benzinga on MSN",
+   "published_kst": "2026-12-25T07:31:38+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "전력·공급 제약",
+    "수요·채택",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "Cathie Wood는 현재 AI 사이클이 통신 버블처럼 과잉 설비로 끝나지 않고 칩 부족이라는 다른 제약에 직면해 있다고 본다. GPU와 CPU 부족이 상당 기간 이어질 것으로 보며, 하이퍼스케일러 신용 스프레드가 벌어졌어도 이들이 망할 걱정은 하지 않는다. 2027년에는 시장이 승자와 패자를 가를 것이며, AI 혁명은 이제 막 시작됐다고 말했다.",
+   "points": [
+    "통신 버블은 과잉 설비로 끝났다. 오늘날의 AI 사이클은 이와 다른 제약, 즉 지속될 수 있는 칩 부족에 직면해 있다.",
+    "통신 붐은 너무 이른 시점에 제한된 기회를 쫓아 지나치게 많은 돈이 몰리면서 '도를 넘었고', 그 결과 광케이블을 깔아놓고도 쓰지 않는 '다크 파이버'가 생겼다.",
+    "수요는 아직 더 늘어날 여지가 있다. AI 연산을 뒷받침하는 GPU와 AI 작업을 조율하는 일반 연산용 CPU의 부족이 '꽤 오랫동안' 이어질 것으로 예상한다.",
+    "메모리는 이러한 장기 부족의 예외가 될 수 있다.",
+    "하이퍼스케일러의 신용 스프레드가 기준금리 대비 약 160bp(1.6%포인트)까지 벌어졌다고 추정했다.",
+    "하이퍼스케일러들이 이를테면 망할 것이라는 걱정은 하지 않는다.",
+    "2027년부터 시장이 승자와 패자를 가르기 시작할 것으로 예상하며, 이것이 앞으로 몇 년간 투자 대상을 직접 고르는 액티브 매니저에게 계속 유리하게 작용할 것으로 본다.",
+    "9월 투자자 서한에서 기술 주도의 생산성 향상이 향후 5년간 연간 실질 GDP 성장률을 7% 이상으로 끌어올릴 수 있다고 말했다. 최근 영상에서는 이 AI 혁명, 기술 혁명이 이제 막 시작됐다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "fidelity-fidelity-s-timmer-admits-he-got-bitcoin-s-bear-m",
+   "group": "자산운용",
+   "org": "Fidelity",
+   "person": null,
+   "kind": "report",
+   "title": "피델리티의 팀머, 비트코인 약세장 전망이 틀렸다고 인정하다",
+   "title_orig": "Fidelity's Timmer Admits He Got Bitcoin's Bear Market Wrong",
+   "url": "https://u.today/fidelitys-timmer-admits-he-got-bitcoins-bear-market-wrong",
+   "outlet": "U.Today",
+   "published_kst": "2026-12-25T01:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "ark-cathie-wood-sees-ai-sorting-companies-into-clear",
    "group": "자산운용",
