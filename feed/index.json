@@ -1,7 +1,44 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-25T23:17:11+09:00",
+ "generated_kst": "2026-12-26T02:21:45+09:00",
  "reports": [
+  {
+   "slug": "big-technology-2026-in-review-it-really-was-the-year-of",
+   "type": "interview",
+   "title": "Ranjan Roy 인터뷰 : 에이전트가 코딩을 넘어 지식 업무로 확산되고 Anthropic이 부상했다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Meta",
+     "ticker": null
+    },
+    {
+     "name": "Apple",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    }
+   ],
+   "event": "Big Technology Podcast — 2026 In Review: It Really Was The Year Of Agents!",
+   "published_kst": "2026-12-26T02:21:25+09:00",
+   "revised_kst": "2026-12-26T02:21:25+09:00",
+   "revision": 1,
+   "summary": "2026년 AI의 전환점은 자연어로 업무를 맡기면 에이전트가 여러 단계를 거쳐 실제 작업까지 끝내게 된 데 있다. 기업의 어려운 문제를 풀며 모델을 개선하고 Claude Code 같은 업무별 앱으로 가격을 높일 여지를 만든 Anthropic이 가장 뚜렷한 수혜를 입었다고 본다.",
+   "path": "reports/big-technology-2026-in-review-it-really-was-the-year-of.json"
+  },
   {
    "slug": "semianalysis-yt-2027-outlook-50-gigawatts-is-now-consensus",
    "type": "interview",
@@ -17118,7 +17155,7 @@
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-25T02:15:01+09:00",
+  "updated_kst": "2026-12-26T02:21:45+09:00",
   "path": "calendar.json"
  },
  "watch": {
