@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 5,
+   "value": 4,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 138
+   "items": 136
   },
   "market": {
-   "value": -3,
+   "value": -1,
    "label": "엇갈림",
    "orgs": 26,
-   "items": 88
+   "items": 86
   },
   "by_group": [
    {
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 12,
+    "ai_tech": 11,
     "ai_tech_orgs": 7,
     "market": -7,
     "market_orgs": 7
@@ -56,7 +56,7 @@
     "group": "투자 거장",
     "ai_tech": -55,
     "ai_tech_orgs": 7,
-    "market": -10,
+    "market": -3,
     "market_orgs": 7
    },
    {
@@ -129,7 +129,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 30
+     "n": 29
     },
     {
      "tag": "투자 회수",
@@ -137,11 +137,11 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 21
+     "n": 20
     },
     {
      "tag": "금리·거시",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "경쟁·해자",
@@ -149,7 +149,7 @@
     },
     {
      "tag": "쏠림",
-     "n": 8
+     "n": 7
     },
     {
      "tag": "정책·지정학",
@@ -167,7 +167,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 44
     },
     {
      "tag": "투자 회수",
@@ -178,10 +178,6 @@
      "n": 19
     },
     {
-     "tag": "금리·거시",
-     "n": 17
-    },
-    {
      "tag": "경쟁·해자",
      "n": 17
     },
@@ -190,8 +186,12 @@
      "n": 16
     },
     {
+     "tag": "금리·거시",
+     "n": 16
+    },
+    {
      "tag": "전력·공급 제약",
-     "n": 11
+     "n": 10
     },
     {
      "tag": "정책·지정학",
@@ -11776,40 +11776,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "goldman-how-hedge-funds-are-navigating-stock-market-vola",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "Vincent Lin",
-   "kind": "publication",
-   "title": "헤지펀드는 주식시장 변동성을 어떻게 헤쳐 나가고 있나",
-   "title_orig": "How Hedge Funds Are Navigating Stock Market Volatility",
-   "url": "https://www.goldmansachs.com/insights/the-markets",
-   "outlet": "Goldman Sachs The Markets",
-   "published_kst": "2026-11-25T14:00:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "투자 회수",
-    "쏠림",
-    "금리·거시",
-    "전력·공급 제약"
-   ],
-   "summary": "헤지펀드 고객들은 최근 5주 연속 위험을 줄였고 지난주에는 ETF 공매도를 크게 늘리는 등 심리가 취약하다. AI 서사가 어려워져 AI 인프라 수익의 최고점은 지나갔다는 인식이 많고, 시장은 인프라에서 수익화 단계로 넘어가는 힘든 전환기에 있다고 본다. 그래도 하이퍼스케일러와 헬스케어는 선호하며, 연말은 거시 지표와 연준 행보가 좌우할 것으로 본다.",
-   "points": [
-    "헤지펀드는 위험을 줄이는 한편 지난주에는 ETF 공매도를 크게 늘려 취약한 심리를 드러냈다.",
-    "AI 인프라 투자의 최고 수익 구간은 이미 지났다는 인식이 많고, AI 거래는 수익화 단계로 전환 중이다.",
-    "가계 등 느린 자금의 포지션은 역사적으로 여전히 높은 편이며, 하락장 속에서도 ETF·뮤추얼펀드에 대규모 자금이 유입됐다.",
-    "기술·AI 영역에서는 하이퍼스케일러를 선호하고, 방어주 중에서는 필수소비재보다 헬스케어를 선호한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
