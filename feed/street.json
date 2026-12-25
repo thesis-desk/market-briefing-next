@@ -8,13 +8,13 @@
    "value": 4,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 132
+   "items": 129
   },
   "market": {
    "value": -1,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 82
+   "items": 79
   },
   "by_group": [
    {
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 8,
+    "ai_tech": 9,
     "ai_tech_orgs": 7,
     "market": -6,
     "market_orgs": 8
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -55,
+    "ai_tech": -56,
     "ai_tech_orgs": 7,
     "market": -5,
     "market_orgs": 7
@@ -129,23 +129,23 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 28
+     "n": 25
     },
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 21
     },
     {
      "tag": "밸류에이션",
-     "n": 18
+     "n": 16
     },
     {
      "tag": "금리·거시",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "경쟁·해자",
-     "n": 11
+     "n": 10
     },
     {
      "tag": "쏠림",
@@ -11610,105 +11610,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "jpmorgan-jpmorgan-predicts-450b-ai-capex-in-2027-and-1-4t",
-   "group": "투자은행",
-   "org": "JPMorgan",
-   "person": null,
-   "kind": "report",
-   "title": "JPMorgan, 2027년 AI 설비투자 4,500억 달러 전망…2028년에는 증가세 정체",
-   "title_orig": "JPMorgan predicts $450B AI capex in 2027 and $1.4T, before leveling off in 2028",
-   "url": "https://www.newsbytesapp.com/news/business/jpmorgan-predicts-450b-ai-capex-in-2027-and-14t-before-leveling-off-in-2028/tldr",
-   "outlet": "NewsBytes",
-   "published_kst": "2026-11-26T04:35:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "chamath-chamath-palihapitiya-says-anthropic-s-valuation",
-   "group": "벤처캐피털",
-   "org": "Social Capital",
-   "person": "Chamath Palihapitiya",
-   "kind": "report",
-   "title": "Chamath Palihapitiya, 시장 위험이 커지는 가운데 \"향후 단기 Anthropic의 밸류에이션은 ANT 주식과 거의 무관\"... \"여전히 얼굴 앞에서 터질 수 있다\"",
-   "title_orig": "Chamath Palihapitiya Says Anthropic’s Valuation in Near-Term Has ‘Mostly Nothing to Do’ With ANT Stock as Market Risks Mount: ‘Things Could Still Rip in Your Face’",
-   "url": "https://www.tradingview.com/news/benzinga:fdca2e5b2094b:0-chamath-palihapitiya-says-anthropic-s-valuation-in-near-term-has-mostly-nothing-to-do-with-ant-stock-as-market-risks-mount-things-could-still-rip-in-your-face",
-   "outlet": "TradingView",
-   "published_kst": "2026-11-26T03:43:00+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": -1
-   },
-   "args": [
-    "금리·거시",
-    "밸류에이션"
-   ],
-   "summary": "Chamath Palihapitiya는 10년물 금리 상승, 끈적한 인플레이션, 해소되지 않은 전쟁 등 거시 여건이 주식에 나쁘다고 보며, 지금 시장에서 크게 매수 포지션을 잡기는 정당화하기 어렵다고 말했다. 향후 3~4개월 Anthropic의 가치는 Anthropic 자체와 거의 무관하게 움직일 것이며, 엔비디아가 사상 최고 분기에도 하락한 것이 그 예라고 했다. 지금은 위험을 줄일 때이고, 그 뒤 더 싸게 살 기회가 여러 곳에서 나올 것이라고 전망했다.",
-   "points": [
-    "시장을 공매도하기는 어려울 수도 있다. 상황이 여전히 얼굴 앞에서 터질 수 있기 때문이다. 하지만 지금 크게 매수 포지션(롱)을 잡는 것은 정당화하기 어렵다.",
-    "향후 3~4개월 동안 Anthropic의 밸류에이션은 Anthropic 자체와는 거의 아무 상관이 없다.",
-    "엔비디아처럼 막대한 돈을 버는 다른 기업들의 주가도 여전히 하락하고 있다. 엔비디아의 분기 실적에 대해 \"이런 분기는 이전에 본 적이 없는데도 주가는 내렸다\"고 말했다.",
-    "시장은 스스로 오르려고 애쓰는 것처럼 보이지만, 인플레이션은 끈적하고 전쟁을 포함한 외부 여건은 해소되지 않았다. 시장이 한동안 올랐기 때문에 투자자들은 전반적으로 불안해한다.",
-    "지금의 거래 균형은 위험을 더하는 것이 아니라 줄이는 쪽이다. 따라서 훨씬 더 싸게 살 수 있는 기회가 여러 곳에서 나타날 것으로 예상한다.",
-    "10년물 국채금리는 계속 오르고, 변동성은 다소 높으며, 인플레이션은 끈적하다. 이는 주식에 나쁜 요인이다.",
-    "연준 의장 케빈 워시에게는 금리를 내릴 여지가 크지 않다고 본다. 오히려 인상할 것이며, 이는 주식에 나쁘다.",
-    "상원과 의회에 새로운 실력자가 등장해 불확실성이 생기고 있으며, 이 역시 주식에 나쁘다."
-   ],
-   "evidence": [
-    {
-     "ko": "시장을 공매도하기는 어려울 수도 있다. 상황이 여전히 얼굴 앞에서 터질 수 있기 때문이다. 하지만 지금 크게 매수 포지션(롱)을 잡는 것은 정당화하기 어렵다.",
-     "orig": "it is “hard to justify how you get mega super long here,” even though investors may not be able to short the market because “things could still rip in your face.”"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "el-erian-here-s-why-allianz-s-mohamed-el-erian-thinks-for",
-   "group": "투자 거장",
-   "org": "Mohamed El-Erian",
-   "person": "Mohamed El-Erian",
-   "kind": "publication",
-   "title": "알리안츠의 모하메드 엘에리언이 포워드 가이던스가 문제라고 보는 이유",
-   "title_orig": "Here's why Allianz's Mohamed El-Erian thinks forward guidance is problematic",
-   "url": "https://www.youtube.com/watch?v=1Dh6fw_zSpw",
-   "outlet": "CNBC Television (유튜브)",
-   "published_kst": "2026-11-26T02:57:08+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시",
-    "정책·지정학",
-    "투자 회수"
-   ],
-   "summary": "엘에리언은 기술주 중심의 시장 기술적 약세가 관세·금융여건 긴축·지정학·엔비디아 조사와 겹쳐 펀더멘털 악화로 번질 수 있다고 우려한다. 기술 부문 자금 조달이 조이면 투자와 성장이 줄 수 있다고 본다. 연준은 인플레이션 때문에 12월 25bp 인상이 불가피하지만 완화적 인상이 될 것이라 보며, 선제 안내(포워드 가이던스)는 문제라고 지적한다.",
-   "points": [
-    "시장의 기술적 약세가 관세·긴축·지정학·엔비디아 조사와 겹쳐 펀더멘털 악화로 번질 수 있는 것이 핵심 우려다.",
-    "기술 부문 자금 조달 여건이 악화되면 투자가 줄고 성장이 둔화될 수 있으며, 엔비디아는 순환 금융 구조에서 핵심 역할을 해왔다.",
-    "인플레이션 수치와 시장 반영 수준을 보면 연준은 12월 9일 25bp 인상을 피하기 어렵다.",
-    "포워드 가이던스는 시장 기대를 고착시켜 연준의 선택지를 좁히므로 워시의 방식이 옳다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
