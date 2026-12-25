@@ -1,9 +1,13 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-26T08:16:16+09:00",
+ "updated_kst": "2026-12-26T08:51:34+09:00",
  "gpu": {
   "unit": "USD/GPU·h",
   "date": "2026-12-26",
+  "unlisted": [
+   "paperspace",
+   "vultr"
+  ],
   "channels": [
    {
     "key": "hyperscaler",
@@ -32857,10 +32861,10 @@
      "unit": "2020=100",
      "basis": "달러 기준",
      "source": {
-      "name": "한국은행 ECOS 수출물가지수(품목별)",
+      "name": "한국은행 수출물가지수(품목별) · KOSIS",
       "table": "402Y016",
       "item": "30911201AA",
-      "url": "https://ecos.bok.or.kr/"
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=301&tblId=DT_402Y016"
      },
      "value": 315.45,
      "month": "2026-11",
@@ -33369,10 +33373,10 @@
      "unit": "2020=100",
      "basis": "달러 기준",
      "source": {
-      "name": "한국은행 ECOS 수출물가지수(품목별)",
+      "name": "한국은행 수출물가지수(품목별) · KOSIS",
       "table": "402Y016",
       "item": "30911202AA",
-      "url": "https://ecos.bok.or.kr/"
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=301&tblId=DT_402Y016"
      },
      "value": 280.63,
      "month": "2026-11",
