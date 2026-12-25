@@ -8,18 +8,18 @@
    "value": 4,
    "label": "엇갈림",
    "orgs": 40,
-   "items": 138
+   "items": 135
   },
   "market": {
-   "value": 0,
+   "value": -1,
    "label": "엇갈림",
    "orgs": 27,
-   "items": 86
+   "items": 84
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 29,
+    "ai_tech": 30,
     "ai_tech_orgs": 11,
     "market": -25,
     "market_orgs": 2
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 25,
     "ai_tech_orgs": 7,
-    "market": 22,
+    "market": 20,
     "market_orgs": 7
    },
    {
@@ -171,34 +171,34 @@
     },
     {
      "tag": "투자 회수",
-     "n": 31
-    },
-    {
-     "tag": "밸류에이션",
-     "n": 19
+     "n": 30
     },
     {
      "tag": "경쟁·해자",
      "n": 18
     },
     {
-     "tag": "자금 조달·신용",
+     "tag": "밸류에이션",
      "n": 17
     },
     {
-     "tag": "금리·거시",
+     "tag": "자금 조달·신용",
      "n": 16
+    },
+    {
+     "tag": "금리·거시",
+     "n": 15
     },
     {
      "tag": "전력·공급 제약",
      "n": 12
     },
     {
-     "tag": "정책·지정학",
-     "n": 7
+     "tag": "쏠림",
+     "n": 6
     },
     {
-     "tag": "쏠림",
+     "tag": "정책·지정학",
      "n": 6
     }
    ]
@@ -11769,78 +11769,6 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "goldman-when-ai-runs-macro-key-risks-to-market-outlook",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "Dominic Wilson, Josh Schiffrin",
-   "kind": "publication",
-   "title": "AI가 거시를 움직일 때: 시장 전망의 핵심 위험",
-   "title_orig": "When AI Runs Macro: Key Risks to Market Outlook",
-   "url": "https://www.youtube.com/watch?v=HNqFDdAgEdI",
-   "outlet": "Goldman Sachs (유튜브)",
-   "published_kst": "2026-11-25T19:45:33+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "자금 조달·신용",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "골드만삭스 화자들은 AI 테마에 높은 가치가 반영돼 낙관적 시나리오를 흔드는 소식에 취약하며, 투자 증가율 정점·자금 조달·쏠림 위험으로 양방향 변동성이 커졌다고 본다. 기본 시나리오는 완만한 낙관이고 성장은 2%대 초반으로 안정적이지만 하방 위험이 더 커졌다고 경계한다. 연준은 12월 추가 인상을 예상하며 채권(5년물)을 매력적으로 본다.",
-   "points": [
-    "AI 테마에 반영된 가치가 커서 낙관적 이야기를 흔드는 요인에 취약하고, 성장 가속에서 둔화로 넘어가며 양방향 위험이 커진다.",
-    "기본 시나리오는 완만한 낙관이지만, 시장이 민감함을 드러낸 하방 위험을 이전보다 더 우려한다.",
-    "1998년 유추가 더 유용하나 자본 유입이 없고 투자 붐이 지속되며 자본비용 상승과 3~4년 뒤 이익이 우려된다.",
-    "성장은 2%대 초반으로 안정적이나 위험의 기울기가 처음으로 하방이고, 위험은 시장에서 거시로 전달될 가능성이 크다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "burry-big-short-investor-michael-burry-pinpoints-the-n",
-   "group": "투자 거장",
-   "org": "Michael Burry",
-   "person": null,
-   "kind": "report",
-   "title": "'빅 쇼트' 투자자 Michael Burry, 엔비디아 주식에 다시 베팅할 시점을 짚다",
-   "title_orig": "'Big Short' investor Michael Burry pinpoints the next time he'll be betting against Nvidia stock",
-   "url": "https://www.msn.com/en-us/money/top-stocks/big-short-investor-michael-burry-pinpoints-the-next-time-he-ll-be-betting-against-nvidia-stock/ar-AA2idH0Z",
-   "outlet": "Insider on MSN",
-   "published_kst": "2026-11-25T17:37:13+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수"
-   ],
-   "summary": "Burry는 젠슨 황의 CEO 복귀가 엔비디아 전망에는 도움이 될 수 있어도 자신의 장기 약세 논리는 바뀌지 않는다고 밝혔다. 시장이 낙관적일 때 주가가 200달러 부근에 이르면 다시 공매도하겠다는 계획이며, 지금은 그 시점이 아니라고 했다. 최근 매수한 저가 장기 콜옵션은 방향을 정하지 않은 채 보유 중이다.",
-   "points": [
-    "시장이 낙관적인 시기에 주가가 주당 200달러 가까이 오르면 엔비디아를 다시 공매도할 계획이며, 그 시점은 지금이 아니다.",
-    "금요일에 매수한 엔비디아 콜옵션을 여전히 보유하고 있다. 크게 외가격인 옵션이라 몇 달러에 샀고 이미 두 배가 되었으나, 이를 어떻게 처리할지는 아직 정하지 않았다.",
-    "평소의 사업 운영 상태가 곧 돌아올 것이라고 본다. 따라서 애초에 젠슨 황의 퇴출을 염두에 두지 않았던 자신의 엔비디아 공매도 논리 전체는 여전히 유효하며, 완전한 힘을 유지하고 있다."
-   ],
-   "evidence": [
-    {
-     "ko": "평소의 사업 운영 상태가 곧 돌아올 것이라고 본다. 따라서 애초에 젠슨 황의 퇴출을 염두에 두지 않았던 자신의 엔비디아 공매도 논리 전체는 여전히 유효하며, 완전한 힘을 유지하고 있다.",
-     "orig": "I believe business as usual will return soon enough,\" Burry wrote. \"Which is to say that the entirety of my Nvidia short thesis, having never contemplated the removal of Jensen in the first place, is still valid, still has legs at full strength."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
