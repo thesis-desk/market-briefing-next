@@ -1,8 +1,39 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-25T23:17:11+09:00",
+ "updated_kst": "2026-12-26T23:34:45+09:00",
  "items": [
+  {
+   "id": "boldstart-what-s-in-ai-infra-vc-530",
+   "group": "벤처캐피털",
+   "org": "Ed Sim (boldstart ventures)",
+   "person": "Ed Sim",
+   "kind": "publication",
+   "title": "What’s 🔥 in AI/Infra/VC #530",
+   "title_orig": "What’s 🔥 in AI/Infra/VC #530",
+   "url": "https://www.whatshot.vc/p/whats-in-aiinfravc-530",
+   "outlet": "What's Hot in AI/Infra/VC (Ed Sim)",
+   "published_kst": "2026-12-26T22:33:47+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "밸류에이션"
+   ],
+   "summary": "Ed Sim은 올해 에이전트가 실제로 업무를 수행하기 시작했고 아직 매우 초기라고 보며, 2027년에는 진전 속도가 10배 빨라질 것이라고 전망한다. 다만 고객의 도입은 모델 개선 속도보다 느리고, 밸류에이션과 속도가 과열 양상이라는 점도 짚는다.",
+   "points": [
+    "에이전트가 이미 일상 업무를 대신 수행하고 있으며, 비기술 사용자까지 쓰기 시작했다.",
+    "AI 채택은 아직 매우 초기 단계라고 본다.",
+    "2027년에는 올해의 진전 속도가 10배 가속될 것으로 전망한다.",
+    "기업 고객의 실제 도입은 모델 개선 속도를 따라가지 못해 격차가 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "nbim-henry-kravis-what-makes-a-good-private-equity-in",
    "group": "자산운용",

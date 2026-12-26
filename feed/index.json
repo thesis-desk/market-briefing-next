@@ -1,7 +1,44 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-26T20:24:35+09:00",
+ "generated_kst": "2026-12-26T23:34:45+09:00",
  "reports": [
+  {
+   "slug": "semianalysis-yt-2027-outlook-money-is-the-new-bottleneck-who",
+   "type": "interview",
+   "title": "SemiAnalysis 연말 인터뷰 : AI 투자자의 질문이 부품 수급에서 자금 조달로 바뀌었다",
+   "companies": [
+    {
+     "name": "SemiAnalysis",
+     "ticker": null
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Perplexity",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "event": "SemiAnalysis Weekly 2026년 연말 특집",
+   "published_kst": "2026-12-26T23:32:34+09:00",
+   "revised_kst": "2026-12-26T23:32:34+09:00",
+   "revision": 1,
+   "summary": "네오클라우드가 기존 계약으로 수익을 내더라도 다음 GPU 주문은 신규 자금 조달에 달려 있다. 가속기 투자 둔화의 영향을 추정할 때는 기존 장비의 처리량 개선과 에이전트 실행용 CPU 수요를 따로 봐야 한다.",
+   "path": "reports/semianalysis-yt-2027-outlook-money-is-the-new-bottleneck-who.json"
+  },
   {
    "slug": "sixsigma-5-6",
    "type": "article",
@@ -17167,7 +17204,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-25T23:17:11+09:00",
+  "updated_kst": "2026-12-26T23:34:45+09:00",
   "path": "street.json"
  },
  "calendar": {
