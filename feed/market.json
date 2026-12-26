@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-26T08:19:05+09:00",
+ "updated_kst": "2026-12-26T17:18:20+09:00",
  "trend": {
   "updated_kst": "2026-12-25T17:16:23+09:00",
   "rule": {
@@ -30526,7 +30526,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2026-12-26T08:19:05+09:00",
+  "updated_kst": "2026-12-26T17:18:20+09:00",
   "as_of": "2026-12-25",
   "sectors": [
    {
@@ -34069,8 +34069,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 154.38867,
-     "upside": 81.02
+     "mean": 154.18068,
+     "upside": 80.77
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -34189,8 +34189,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 564.7164,
-     "upside": 57.39
+     "mean": 565.10187,
+     "upside": 57.5
     },
     "next_earnings": {
      "date": "2027-03-17",
@@ -34309,8 +34309,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 113.72958,
-     "upside": 79.36
+     "mean": 113.57636,
+     "upside": 79.11
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -34429,8 +34429,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 36.757168,
-     "upside": 34.54
+     "mean": 36.707645,
+     "upside": 34.36
     },
     "next_earnings": {
      "date": "2027-03-04",
@@ -34549,8 +34549,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 114.21637,
-     "upside": 26.72
+     "mean": 114.06249,
+     "upside": 26.55
     },
     "next_earnings": {
      "date": "2027-03-25",
@@ -36160,8 +36160,8 @@
     },
     "revision": {
      "basis": "ntm",
-     "d30": 1.22,
-     "d90": 13.49
+     "d30": 2.06,
+     "d90": 13.27
     },
     "revenue": {
      "growth": 13.38,
@@ -36762,8 +36762,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 90.46711,
-     "upside": 105.42
+     "mean": 90.47057,
+     "upside": 105.43
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -36882,8 +36882,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 126.30284,
-     "upside": 86.84
+     "mean": 126.30767,
+     "upside": 86.85
     },
     "next_earnings": {
      "date": "2027-02-11",
@@ -42358,16 +42358,16 @@
     },
     "revision": {
      "basis": "ntm",
-     "d30": -2.06,
-     "d90": -9.97
+     "d30": 0.23,
+     "d90": -9
     },
     "revenue": {
      "growth": 17.34,
      "psr_ntm": null
     },
     "target": {
-     "mean": 114.24448,
-     "upside": 68.88
+     "mean": 115.11811,
+     "upside": 70.17
     },
     "next_earnings": {
      "date": "2027-02-12",
