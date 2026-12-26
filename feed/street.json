@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 4,
+   "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 126
+   "items": 124
   },
   "market": {
    "value": -1,
    "label": "엇갈림",
-   "orgs": 26,
-   "items": 77
+   "orgs": 25,
+   "items": 74
   },
   "by_group": [
    {
@@ -35,14 +35,14 @@
     "group": "자산운용",
     "ai_tech": 9,
     "ai_tech_orgs": 7,
-    "market": -6,
+    "market": -4,
     "market_orgs": 8
    },
    {
     "group": "투자은행",
-    "ai_tech": 25,
+    "ai_tech": 24,
     "ai_tech_orgs": 7,
-    "market": 20,
+    "market": 21,
     "market_orgs": 7
    },
    {
@@ -54,10 +54,10 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -55,
+    "ai_tech": -57,
     "ai_tech_orgs": 7,
     "market": -5,
-    "market_orgs": 7
+    "market_orgs": 6
    },
    {
     "group": "중앙은행·국제기구",
@@ -129,15 +129,15 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 24
+     "n": 23
     },
     {
      "tag": "투자 회수",
-     "n": 20
+     "n": 19
     },
     {
      "tag": "밸류에이션",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "금리·거시",
@@ -145,7 +145,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 9
+     "n": 8
     },
     {
      "tag": "쏠림",
@@ -167,11 +167,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 45
+     "n": 44
     },
     {
      "tag": "투자 회수",
-     "n": 29
+     "n": 28
     },
     {
      "tag": "경쟁·해자",
@@ -183,7 +183,7 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "전력·공급 제약",
