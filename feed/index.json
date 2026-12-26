@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-26T17:18:20+09:00",
+ "generated_kst": "2026-12-26T20:24:35+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-5-6",
+   "type": "article",
+   "title": "식스시그마 : 일론 머스크는 AI가 스마트폰의 운영체제와 앱을 대신할 것으로 본다",
+   "companies": [
+    {
+     "name": "SpaceX",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-26T20:24:35+09:00",
+   "revised_kst": "2026-12-26T20:24:35+09:00",
+   "revision": 1,
+   "summary": "일론 머스크가 2025년 10월에 내놓은 5~6년 전망은 2030~2031년경을 가리킨다. 앱을 직접 여는 일이 줄어도 기존 서비스에 대한 수요는 남을 수 있어, AI가 사용자를 대신해 어떤 서비스를 선택하는지가 투자 판단을 가른다.",
+   "path": "reports/sixsigma-5-6.json"
+  },
   {
    "slug": "big-technology-2026-in-review-it-really-was-the-year-of",
    "type": "interview",
