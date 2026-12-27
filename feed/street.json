@@ -8,7 +8,7 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 120
+   "items": 119
   },
   "market": {
    "value": 0,
@@ -69,13 +69,6 @@
   ],
   "weekly": [
    {
-    "week": "2026-11-02",
-    "ai_tech": 4,
-    "ai_tech_orgs": 28,
-    "market": -5,
-    "market_orgs": 22
-   },
-   {
     "week": "2026-11-09",
     "ai_tech": 3,
     "ai_tech_orgs": 32,
@@ -123,21 +116,28 @@
     "ai_tech_orgs": 23,
     "market": 21,
     "market_orgs": 17
+   },
+   {
+    "week": "2026-12-28",
+    "ai_tech": null,
+    "ai_tech_orgs": 0,
+    "market": null,
+    "market_orgs": 0
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 23
+     "n": 22
     },
     {
      "tag": "투자 회수",
-     "n": 17
+     "n": 16
     },
     {
      "tag": "금리·거시",
-     "n": 14
+     "n": 13
     },
     {
      "tag": "밸류에이션",
@@ -161,7 +161,7 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 3
+     "n": 2
     }
    ],
    "optimism": [
