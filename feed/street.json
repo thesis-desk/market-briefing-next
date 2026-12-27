@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 122
+   "items": 121
   },
   "market": {
-   "value": -1,
+   "value": 0,
    "label": "엇갈림",
    "orgs": 25,
-   "items": 73
+   "items": 72
   },
   "by_group": [
    {
@@ -33,9 +33,9 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 9,
+    "ai_tech": 11,
     "ai_tech_orgs": 7,
-    "market": -4,
+    "market": -1,
     "market_orgs": 8
    },
    {
@@ -133,15 +133,15 @@
     },
     {
      "tag": "투자 회수",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "금리·거시",
-     "n": 14
+     "n": 13
     },
     {
      "tag": "밸류에이션",
-     "n": 13
+     "n": 12
     },
     {
      "tag": "경쟁·해자",
@@ -157,7 +157,7 @@
     },
     {
      "tag": "수요·채택",
-     "n": 5
+     "n": 4
     },
     {
      "tag": "전력·공급 제약",
