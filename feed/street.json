@@ -5,10 +5,10 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 3,
+   "value": 2,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 123
+   "items": 122
   },
   "market": {
    "value": -1,
@@ -19,7 +19,7 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 29,
+    "ai_tech": 27,
     "ai_tech_orgs": 11,
     "market": -25,
     "market_orgs": 2
@@ -11285,40 +11285,6 @@
     "Hartnett은 경착륙이 현재 시장에서 가장 과소평가된 단일 위험이라고 주장한다. 11월 펀드매니저 설문에서 향후 12개월 급격한 침체를 예상한 응답은 3%뿐이었고, 연착륙 50%, 무착륙 42%였다. 현금 비중은 10월 3.9%에서 3.6%로 줄었고 글로벌 주식형 펀드에는 4주간 3,100억 달러가 유입됐다.",
     "Hartnett은 실제 침체(불황) 시 S&P 500이 6,666 부근까지 떨어져 11월 말 대비 약 7.4~8% 하락할 수 있다고 본다. 침체는 기본 시나리오가 아니며, 연착륙 시나리오에서는 강세장이 확산되어 약 7,777까지, AI 호황이 극단적으로 깜짝 놀라게 하면 8,888까지 간다고 본다.",
     "Hartnett은 AI 구축에 자금을 대는 대차대조표를 지적했다. 2027년 AI 설비투자는 1.3조 달러로 예상되는데 하이퍼스케일러의 잉여현금흐름은 -2,830억 달러로 돌아선다. 11월 설문에서 52%는 6개월 내 AI 하이퍼스케일러의 지출 삭감 발표를 예상했다(한 달 전 30%)."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "blackrock-we-will-be-in-a-recession-blackrock-ceo-larry-fi-2",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": null,
-   "kind": "report",
-   "title": "우리는 경기침체에 빠질 것이다: BlackRock CEO 래리 핑크, 데이터센터 모라토리엄은 경제 붕괴 위험이라고 경고",
-   "title_orig": "We will be in a recession: BlackRock CEO Larry Fink warns a data center moratorium risks an economic crash",
-   "url": "https://www.msn.com/en-us/money/economy/we-will-be-in-a-recession-blackrock-ceo-larry-fink-warns-a-data-center-moratorium-risks-an-economic-crash/ar-AA2imnGC",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-27T13:00:00+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "전력·공급 제약",
-    "금리·거시",
-    "자금 조달·신용"
-   ],
-   "summary": "Larry Fink는 데이터센터 건설 중단이 시행되면 미국 경기침체가 온다고 경고했고, 데이터센터가 일자리를 늘린다며 지지했다. AI 거품론을 부인하고 공급 부족과 폭발적 수요를 근거로 투자 확대가 더 필요하다고 봤다. 한편 국가부채 급증과 국채 발행 확대로 신용 수요가 커지는 점을 짚고, 성장을 위해 민간 자본을 끌어와야 한다고 했다.",
-   "points": [
-    "이 나라에서 어떤 형태로든 모라토리엄이 시행되면 우리는 경기침체에 빠질 것이다.",
-    "데이터센터는 문제가 아니다. 그 어느 때보다 많은 새 일자리를 만들어 내고 있다.",
-    "AI 개발 속도가 충분히 빠르지 않다고 생각한다. AI 거품은 없으며 오히려 그 반대다. 공급 부족이 있고, 수요는 누구도 예상한 적 없는 속도로 훨씬 빠르게 늘고 있으며, 이는 미국에서만 나타나는 현상이다.",
-    "더 빨리 더 많은 설비 용량을 구축할수록 이를 더 많이 민주화해 모든 사람이 이용할 수 있게 만들 수 있다."
    ],
    "judged": {
     "basis": "full_text",
