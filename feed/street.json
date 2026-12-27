@@ -11219,39 +11219,6 @@
     "tier": "standard"
    },
    "note": "웹 페이지 본문 기준. 그림 3개 속 글자는 확인하지 못함"
-  },
-  {
-   "id": "ubs-house-view-daily-why-put-cash-to-work-amid-volat",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | 변동성 속에서 왜 현금을 투자에 투입해야 하는가",
-   "title_orig": "House View Daily | Why put cash to work amid volatility",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261127_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-27T21:50:57+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "금리·거시",
-    "정책·지정학"
-   ],
-   "summary": "UBS CIO는 AI 설비투자의 지속 가능성과 투자 수익, 미국 경제, 연준 경로에 대한 우려로 변동성이 커졌다고 짚으면서도, 변동성 국면에서 잉여 현금을 놀리는 비용이 크다고 본다. 잉여 현금을 우량 채권과 주식에 투입하길 권하며 채권은 매력적, 주식은 유로존 확대를 선호한다. ECB는 12월 25bp 인상을 예상한다.",
-   "points": [
-    "AI 설비투자의 지속 가능성과 투자 수익에 대한 평가가 최근 2주간 변동성 급등의 원인 중 하나다.",
-    "과도한 현금 보유는 장기 수익률을 깎으므로 단기 지출 자금과 장기 자금을 나눠 잉여 유동성을 투입해야 한다.",
-    "S&P 500이 상승장에서 10% 넘게 조정받은 뒤에는 평균적으로 이후 1년 19%, 2년 28%의 수익이 났다.",
-    "채권 비중을 점검해 늘리고, 주식은 유로존 노출 확대를 선호한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
