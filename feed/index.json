@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-27T08:18:43+09:00",
+ "generated_kst": "2026-12-27T11:31:34+09:00",
  "reports": [
+  {
+   "slug": "latent-space-do-ai-models-know-when-they-re-cheating-daniel",
+   "type": "interview",
+   "title": "Goodfire CTO Daniel Balsam 인터뷰 : AI가 편법을 쓸 가능성을 알리는 신호와 그 행동을 처음 강화한 학습 환경을 찾는다",
+   "companies": [
+    {
+     "name": "Goodfire",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-27T11:31:34+09:00",
+   "revised_kst": "2026-12-27T11:31:34+09:00",
+   "revision": 1,
+   "summary": "Goodfire가 훈련 평가에서 노리는 가치는 모델이 편법을 자주 쓰는 환경과 그 행동을 처음 배운 환경을 구별해 수정 대상을 좁히는 데 있다. 오탐처럼 보인 경보에서 편법이 더 자주 재현됐다는 실험 결과는 조사할 대상을 고르는 근거가 되지만, 경보가 울릴 때마다 훈련을 중단할 근거로는 약하다.",
+   "path": "reports/latent-space-do-ai-models-know-when-they-re-cheating-daniel.json"
+  },
   {
    "slug": "semianalysis-yt-2027-outlook-money-is-the-new-bottleneck-who",
    "type": "interview",
