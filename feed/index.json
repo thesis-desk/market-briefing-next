@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-27T20:21:15+09:00",
+ "generated_kst": "2026-12-28T02:22:25+09:00",
  "reports": [
+  {
+   "slug": "deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
+   "type": "article",
+   "title": "Google DeepMind : Gemini에서 암호를 약화하는 요청을 차단하고 양자내성암호 전환은 계속 지원한다",
+   "companies": [
+    {
+     "name": "Google DeepMind",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-28T02:16:24+09:00",
+   "revised_kst": "2026-12-28T02:16:24+09:00",
+   "revision": 1,
+   "summary": "Google DeepMind가 이용 정책 개정에 앞서 Carbon과 Neon에 암호 분석 전용 보호 조치를 적용하기 시작했다. 기존 기업 보안 업무의 허용 범위를 유지한다는 점에서 Gemini 사업에 미칠 단기 영향은 중립으로 보며, 실제 영향을 가를 지표는 정상적인 보안 요청의 거부율이다.",
+   "path": "reports/deepmind-dedicated-cryptanalysis-safeguards-for-gemini.json"
+  },
   {
    "slug": "sixsigma-29-30-66",
    "type": "article",
@@ -17236,11 +17252,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-27T20:21:15+09:00",
+  "updated_kst": "2026-12-28T02:22:25+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-27T02:14:53+09:00",
+  "updated_kst": "2026-12-28T02:16:40+09:00",
   "path": "calendar.json"
  },
  "watch": {

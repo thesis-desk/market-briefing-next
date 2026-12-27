@@ -1,8 +1,32 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-27T20:21:15+09:00",
+ "updated_kst": "2026-12-28T02:22:25+09:00",
  "items": [
+  {
+   "id": "chanos-jim-chanos-questions-why-an-ai-business-wholly-d",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": null,
+   "kind": "report",
+   "title": "Jim Chanos, Nvidia에 전적으로 의존하는 AI 사업이 왜 Nvidia보다 높은 배수로 거래되어야 하는지 의문 제기",
+   "title_orig": "Jim Chanos Questions Why an AI Business Wholly Dependent on Nvidia Should Trade Above Nvidia",
+   "url": "https://finance.biggo.com/news/8a284af2-db94-44f5-9709-14babca0cce6",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-27T10:08:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "쏠림"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "pimco-ai-financing-surpasses-1-trillion-pimco-warns-ai",
    "group": "자산운용",
