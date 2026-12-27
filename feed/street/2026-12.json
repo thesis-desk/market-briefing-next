@@ -1,8 +1,32 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-26T23:34:45+09:00",
+ "updated_kst": "2026-12-27T20:21:15+09:00",
  "items": [
+  {
+   "id": "pimco-ai-financing-surpasses-1-trillion-pimco-warns-ai",
+   "group": "자산운용",
+   "org": "PIMCO",
+   "person": null,
+   "kind": "report",
+   "title": "AI 금융 조달 1조 달러 돌파, PIMCO “AI 리스크가 거시경제 리스크로 격상” 경고",
+   "title_orig": "AI Financing Surpasses $1 Trillion; PIMCO Warns AI Risk Has Escalated to Macroeconomic Risk",
+   "url": "https://finance.biggo.com/news/80c3c1da-fb78-4b96-9119-1841062af4a6",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-27T01:25:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "boldstart-what-s-in-ai-infra-vc-530",
    "group": "벤처캐피털",

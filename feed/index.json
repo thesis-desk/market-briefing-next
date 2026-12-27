@@ -1,7 +1,23 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-27T17:17:20+09:00",
+ "generated_kst": "2026-12-27T20:21:15+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-29-30-66",
+   "type": "article",
+   "title": "식스시그마 : 짐 사이먼스가 모델을 고집한 이유는 매매 결정을 과거 데이터로 검증하기 위해서다",
+   "companies": [
+    {
+     "name": "르네상스 테크놀로지",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-27T20:18:34+09:00",
+   "revised_kst": "2026-12-27T20:18:34+09:00",
+   "revision": 1,
+   "summary": "메달리온의 운용 원칙은 개별 주문을 사람의 직관으로 뒤집지 않으면서도 모델의 유효성과 펀드의 생존 위험은 경영진이 다시 판단하는 구조로 읽힌다. 2007년에는 실제로 경영진이 포지션을 줄였으므로 수수료 차감 전 연평균 66%를 모델을 그대로 따른 효과로만 설명하기에는 근거가 부족하다.",
+   "path": "reports/sixsigma-29-30-66.json"
+  },
   {
    "slug": "latent-space-do-ai-models-know-when-they-re-cheating-daniel",
    "type": "interview",
@@ -17220,7 +17236,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-26T23:34:45+09:00",
+  "updated_kst": "2026-12-27T20:21:15+09:00",
   "path": "street.json"
  },
  "calendar": {
