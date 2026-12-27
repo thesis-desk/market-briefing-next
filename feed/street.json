@@ -8,13 +8,13 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 120
+   "items": 119
   },
   "market": {
    "value": 0,
    "label": "엇갈림",
    "orgs": 25,
-   "items": 72
+   "items": 71
   },
   "by_group": [
    {
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 24,
+    "ai_tech": 25,
     "ai_tech_orgs": 7,
     "market": 21,
     "market_orgs": 7
