@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-29T05:18:20+09:00",
+ "updated_kst": "2026-12-29T08:33:30+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 114
+   "items": 115
   },
   "market": {
    "value": -2,
@@ -112,8 +112,8 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -9,
-    "ai_tech_orgs": 8,
+    "ai_tech": -3,
+    "ai_tech_orgs": 9,
     "market": 33,
     "market_orgs": 3
    }
@@ -160,11 +160,15 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 39
+     "n": 40
     },
     {
      "tag": "투자 회수",
      "n": 27
+    },
+    {
+     "tag": "경쟁·해자",
+     "n": 16
     },
     {
      "tag": "밸류에이션",
@@ -175,16 +179,12 @@
      "n": 15
     },
     {
-     "tag": "경쟁·해자",
-     "n": 15
-    },
-    {
      "tag": "금리·거시",
      "n": 14
     },
     {
      "tag": "전력·공급 제약",
-     "n": 10
+     "n": 11
     },
     {
      "tag": "정책·지정학",
@@ -199,6 +199,39 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "ark-spacex-spcx-ark-s-stock-stories",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": "ARK Invest",
+   "kind": "publication",
+   "title": "SpaceX (SPCX): ARK의 종목 이야기",
+   "title_orig": "SpaceX (SPCX): ARK's Stock Stories",
+   "url": "https://www.youtube.com/watch?v=DqFKZ-RNics",
+   "outlet": "ARK Invest (유튜브)",
+   "published_kst": "2026-12-29T06:41:17+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "경쟁·해자",
+    "전력·공급 제약",
+    "수요·채택"
+   ],
+   "summary": "ARK는 SpaceX가 재사용 로켓 분야에서 10년 앞서 있고, 이를 바탕으로 지상 데이터센터와 궤도 데이터센터를 아우르는 수직 통합형 AI 인프라 기업으로 변신 중이라고 본다. Starship 15차 비행으로 전체 재사용성이 입증돼 불확실성이 크게 줄었다고 평가한다. 다만 향후 12~18개월 동안 완전 재사용에서 신속 재사용으로의 전환과 기가와트급 데이터센터 구축 실행을 핵심 위험으로 지켜보겠다고 한다.",
+   "points": [
+    "SpaceX는 재사용 로켓 분야에서 업계보다 10년 앞서 있다는 것이 ARK의 시각이다.",
+    "Starship 15차 비행에서 상단 로켓을 회수한 것이 AI 궤도 데이터센터 구상의 불확실성을 크게 낮췄다.",
+    "SpaceX는 2027년 말까지 10기가와트를 추가해 총 13기가와트를 짓겠다는 공격적인 지상 컴퓨트 확장 계획을 갖고 있다.",
+    "향후 12~18개월의 핵심 위험은 완전 재사용에서 신속 재사용으로 넘어가는 능력이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-special-encore-from-market-caution-to-conviction",
    "group": "투자은행",
