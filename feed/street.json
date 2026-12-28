@@ -8,13 +8,13 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 116
+   "items": 115
   },
   "market": {
    "value": -2,
    "label": "엇갈림",
    "orgs": 25,
-   "items": 66
+   "items": 65
   },
   "by_group": [
    {
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 7,
+    "ai_tech": 6,
     "ai_tech_orgs": 7,
     "market": -5,
     "market_orgs": 8
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 24,
     "ai_tech_orgs": 7,
-    "market": 21,
+    "market": 22,
     "market_orgs": 7
    },
    {
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 42
+     "n": 41
     },
     {
      "tag": "투자 회수",
@@ -188,7 +188,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 5
+     "n": 4
     },
     {
      "tag": "쏠림",
