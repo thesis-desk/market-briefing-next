@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-28T23:17:22+09:00",
+ "updated_kst": "2026-12-29T02:21:12+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 114
+   "items": 116
   },
   "market": {
    "value": -2,
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 23,
+    "ai_tech": 24,
     "ai_tech_orgs": 7,
     "market": 21,
     "market_orgs": 7
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -47,
+    "ai_tech": -46,
     "ai_tech_orgs": 7,
     "market": -9,
     "market_orgs": 6
@@ -112,8 +112,8 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -25,
-    "ai_tech_orgs": 5,
+    "ai_tech": -18,
+    "ai_tech_orgs": 7,
     "market": 25,
     "market_orgs": 2
    }
@@ -122,7 +122,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 20
+     "n": 21
     },
     {
      "tag": "투자 회수",
@@ -134,15 +134,15 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 12
+     "n": 13
+    },
+    {
+     "tag": "경쟁·해자",
+     "n": 7
     },
     {
      "tag": "쏠림",
      "n": 7
-    },
-    {
-     "tag": "경쟁·해자",
-     "n": 6
     },
     {
      "tag": "정책·지정학",
@@ -164,7 +164,7 @@
     },
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 26
     },
     {
      "tag": "밸류에이션",
@@ -175,12 +175,12 @@
      "n": 16
     },
     {
-     "tag": "자금 조달·신용",
+     "tag": "금리·거시",
      "n": 15
     },
     {
-     "tag": "금리·거시",
-     "n": 14
+     "tag": "자금 조달·신용",
+     "n": 15
     },
     {
      "tag": "전력·공급 제약",
@@ -188,7 +188,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 4
+     "n": 5
     },
     {
      "tag": "쏠림",
@@ -230,6 +230,73 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "burry-right-it-would-be-a-short-and-it-is-getting-clos",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "Michael Burry, Anthropic에 대해 “맞다, 공매도 대상이 될 것이고 그 시점이 가까워지고 있다”… 주가는 한 달 새 89% 급등",
+   "title_orig": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
+   "url": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month",
+   "outlet": "24/7 Wall St.",
+   "published_kst": "2026-12-28T17:49:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "경쟁·해자",
+    "자금 조달·신용"
+   ],
+   "summary": "Burry는 Anthropic 주식을 공매도하게 될 시점이 가까워지고 있다고 말했다. 프런티어 AI 모델은 5년 뒤 시장에서 차지하는 자리가 상당히 작을 것이며 OpenAI는 현금을 쏟아붓다 무너질 넷스케이프라고 주장했다. 다만 Broadcom의 전환사채 금융 지원과 대형 클라우드 업체 두 곳의 후원 덕에 Anthropic의 전망에 대한 우려는 줄었다고 밝혔다.",
+   "points": [
+    "Burry는 Anthropic을 언제 외면(공매도)하게 되느냐는 구독자의 질문에, 그렇다, 공매도 대상이 될 것이며 그 시점이 가까워지고 있다고 답했다.",
+    "Burry는 같은 대화에서, 5년 뒤 프런티어 AI 모델이 차지할 자리는 상당히 작을 것이라고 주장했다.",
+    "Burry는 12월 초 X에 OpenAI가 다음 넷스케이프이며, 파멸을 향해 가고 현금을 쏟아붓고 있다고 썼다.",
+    "Burry는 별도의 Substack 글에서 Broadcom이 최대 420억 달러 규모의 전환사채로 Anthropic에 자금을 대고 있다고 짚었다. 이 지원과 대형 클라우드 업체 두 곳의 후원 덕분에 그는 이 스타트업의 전망에 대한 우려가 줄었다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "goldman-goldman-sachs-sees-ai-spending-hitting-1-4-trill",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "Goldman Sachs, 데이터센터 반발에도 2027년 AI 지출이 1조 4천억 달러에 이를 것으로 전망",
+   "title_orig": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/goldman-sachs-sees-ai-spending-hitting-1-4-trillion-in-2027-data-center-backlash-or-not/ar-AA2kufFK",
+   "outlet": "Yahoo Finance on MSN",
+   "published_kst": "2026-12-28T17:38:03+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "정책·지정학",
+    "금리·거시"
+   ],
+   "summary": "Goldman Sachs는 데이터센터 반발과 정치적 갈등에도 AI 붐이 꺾이지 않으리라 본다. 2027년 말까지 AI 투자가 연율 1.4조 달러에 이를 것으로 전망하고, 경기침체 없이 약 2% 성장을 예상한다. 다만 투자자들이 실제 수익 증거를 요구할 수 있는 2028년에는 위험이 더 커진다고 본다.",
+   "points": [
+    "Goldman Sachs는 월요일 발표한 새 보고서에서 내년에 AI 투자가 5,000억 달러 더 늘어, 2027년 말에는 연율 기준 지출이 1조 4천억 달러에 이를 것으로 예상한다. 이는 2026년의 5,500억 달러 증가에서 소폭 줄어든 수준이다.",
+    "Goldman Sachs는 기업 투자가 6% 넘게 늘어날 것으로 전망하며, 이는 현재 이코노미스트들의 예상을 크게 웃도는 수준이다.",
+    "Goldman Sachs는 계획된 미국 데이터센터 용량의 3분의 1 넘게를 차지하는 주들에서 신규 데이터센터 모라토리엄이 나올 것으로 예상한다. 다만 이런 규제는 단명할 가능성이 크고 이미 허가를 받은 대부분의 프로젝트에는 영향을 주지 않으리라는 논리다.",
+    "Goldman Sachs는 2027년 GDP 성장률을 약 2%로 예상하며 경기침체를 전망하지는 않지만 위험으로는 남아 있다고 본다. 내년 경기침체 확률은 15%에서 20%로 높였다.",
+    "Goldman Sachs는 투자자들이 이 모든 AI 지출이 실제 이익을 내고 있다는 증거를 마침내 요구할 수 있는 2028년에 더 큰 위험이 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "apollo-us-ai-compute-projected-to-more-than-quintuple-b",
