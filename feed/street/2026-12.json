@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-29T02:21:12+09:00",
+ "updated_kst": "2026-12-29T05:18:20+09:00",
  "items": [
   {
    "id": "morgan-stanley-special-encore-from-market-caution-to-conviction",
@@ -34,6 +34,43 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "ackman-bill-ackman-says-stocks-are-stupid-cheap-10-unde",
+   "group": "투자 거장",
+   "org": "Pershing Square",
+   "person": "Bill Ackman",
+   "kind": "report",
+   "title": "Bill Ackman, 주식이 '말도 안 되게 싸다'고 말하다. 월가 기준 상승 여력이 큰 저평가 종목 10선",
+   "title_orig": "Bill Ackman Says Stocks Are “Stupid Cheap.” 10 Undervalued Stocks With Massive Upside According to Wall Street",
+   "url": "https://www.insidermonkey.com/news/bill-ackman-says-stocks-are-stupid-cheap-10-undervalued-stocks-with-massive-upside-according-to-wall-street-1880940",
+   "outlet": "Insider Monkey",
+   "published_kst": "2026-12-28T19:53:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수"
+   ],
+   "summary": "Ackman은 세계에서 가장 인상적인 일부 기업이 현재 저평가돼 있으며 '말도 안 되게 싸다(stupid cheap)'고 말했다. 그가 아끼는 종목 일부가 2020년 3월 시장 약세기 수준의 밸류에이션에 거래되고 있다고 했다. AI 지출에 대한 우려와 사업 환경 변화, 이익 영향 가능성에 대한 걱정 때문에 일부 기업의 주가가 펀더멘털과 괴리됐다고 본다.",
+   "points": [
+    "Bill Ackman은 세계에서 가장 인상적인 기업 중 일부가 현재 저평가돼 있다고 말하며, 이를 '말도 안 되게 싸다(stupid cheap)'고 표현했다.",
+    "Ackman은 Wilfred Frost가 진행하는 The Master Investor Podcast에서, 자신이 가장 좋아하는 종목 일부가 2020년 3월 시장 약세기에 나타났던 수준의 밸류에이션에 거래되고 있다고 말했다.",
+    "Ackman은 AI 지출에 대한 우려, 사업 환경의 변화, 이익에 미칠 수 있는 영향에 대한 걱정이 일부 기업의 주가를 펀더멘털에서 벗어나게 만들었다고 본다."
+   ],
+   "evidence": [
+    {
+     "ko": "Bill Ackman은 세계에서 가장 인상적인 기업 중 일부가 현재 저평가돼 있다고 말하며, 이를 '말도 안 되게 싸다(stupid cheap)'고 표현했다.",
+     "orig": "Billionaire Bill Ackman has said that some of the world’s most impressive firms are currently undervalued, describing them as ‘stupid cheap ’."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "burry-right-it-would-be-a-short-and-it-is-getting-clos",
