@@ -1,8 +1,31 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-28T02:22:25+09:00",
+ "updated_kst": "2026-12-28T17:37:13+09:00",
  "items": [
+  {
+   "id": "morgan-stanley-morgan-stanley-2027-outlook-seven-of-eleven-them",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "모건스탠리 2027 전망: 11개 테마 중 7개가 AI 중심, 최대 56기가와트 전력 격차가 최대 변수",
+   "title_orig": "Morgan Stanley 2027 Outlook: Seven of Eleven Themes Center on AI, Power Gap of Up to 56 Gigawatts Looms as Biggest Wild Card",
+   "url": "https://finance.biggo.com/news/9dc2883c-2310-4c6f-aeef-6ab99179b6cf",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-28T04:25:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "전력·공급 제약"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "chanos-jim-chanos-questions-why-an-ai-business-wholly-d",
    "group": "투자 거장",
