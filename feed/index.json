@@ -1,7 +1,27 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-28T17:37:13+09:00",
+ "generated_kst": "2026-12-28T20:20:44+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-2029",
+   "type": "article",
+   "title": "식스시그마 : 스타십이 성공할수록 외부 위성이 탈 로켓이 줄어 2029년까지 경쟁사 발사비가 오른다",
+   "companies": [
+    {
+     "name": "스페이스X",
+     "ticker": null
+    },
+    {
+     "name": "로켓랩",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-28T20:18:28+09:00",
+   "revised_kst": "2026-12-28T20:18:28+09:00",
+   "revision": 1,
+   "summary": "스타십의 발사 원가가 내려가도 외부 위성이 이용할 수 있는 발사편은 줄어들 수 있다. 2029년까지 높은 발사비가 유지될 가능성에는 무게를 두지만 추가 인상이 이어진다는 전망은 확신이 낮다. 로켓랩의 실적을 가를 변수는 뉴트론의 첫 발사와 후속 발사 속도다.",
+   "path": "reports/sixsigma-2029.json"
+  },
   {
    "slug": "20vc-20vc-2027-predictions-biggest-acquisition-of-2027-will",
    "type": "interview",
@@ -17385,7 +17405,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-28T17:37:13+09:00",
+  "updated_kst": "2026-12-28T20:20:44+09:00",
   "path": "street.json"
  },
  "calendar": {

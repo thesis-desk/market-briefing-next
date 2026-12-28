@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-28T17:37:13+09:00",
+ "updated_kst": "2026-12-28T20:20:44+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 4,
+   "value": 1,
    "label": "엇갈림",
-   "orgs": 38,
-   "items": 114
+   "orgs": 39,
+   "items": 115
   },
   "market": {
    "value": 0,
@@ -19,8 +19,8 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 28,
-    "ai_tech_orgs": 11,
+    "ai_tech": 17,
+    "ai_tech_orgs": 12,
     "market": -25,
     "market_orgs": 2
    },
@@ -112,8 +112,8 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": 0,
-    "ai_tech_orgs": 1,
+    "ai_tech": -50,
+    "ai_tech_orgs": 2,
     "market": null,
     "market_orgs": 0
    }
@@ -122,7 +122,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 21
+     "n": 22
     },
     {
      "tag": "투자 회수",
@@ -199,6 +199,29 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "sequoia-sequoia-s-former-head-michael-moritz-warns-ai-fu",
+   "group": "벤처캐피털",
+   "org": "Sequoia Capital",
+   "person": null,
+   "kind": "report",
+   "title": "세쿼이아 전 대표 마이클 모리츠 경고: AI 투자 자금 2027년 혹한기 직면, 신생 연구소부터 무너질 수도",
+   "title_orig": "Sequoia's Former Head Michael Moritz Warns: AI Funding Faces a Cold Winter in 2027, New Labs May Crumble First",
+   "url": "https://finance.biggo.com/news/0d053b34-b378-4deb-a60c-bf1b60286302",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-28T10:06:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "morgan-stanley-morgan-stanley-2027-outlook-seven-of-eleven-them",
    "group": "투자은행",
