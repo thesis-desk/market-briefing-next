@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 3,
    "label": "엇갈림",
    "orgs": 39,
-   "items": 118
+   "items": 114
   },
   "market": {
-   "value": -1,
+   "value": -2,
    "label": "엇갈림",
    "orgs": 25,
-   "items": 68
+   "items": 66
   },
   "by_group": [
    {
@@ -26,7 +26,7 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 0,
+    "ai_tech": 5,
     "ai_tech_orgs": 5,
     "market": -25,
     "market_orgs": 2
@@ -35,12 +35,12 @@
     "group": "자산운용",
     "ai_tech": 7,
     "ai_tech_orgs": 7,
-    "market": -4,
+    "market": -5,
     "market_orgs": 8
    },
    {
     "group": "투자은행",
-    "ai_tech": 24,
+    "ai_tech": 23,
     "ai_tech_orgs": 7,
     "market": 21,
     "market_orgs": 7
@@ -122,11 +122,11 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 21
+     "n": 20
     },
     {
      "tag": "투자 회수",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "금리·거시",
@@ -160,18 +160,18 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 43
+     "n": 42
     },
     {
      "tag": "투자 회수",
-     "n": 26
-    },
-    {
-     "tag": "경쟁·해자",
-     "n": 17
+     "n": 25
     },
     {
      "tag": "밸류에이션",
+     "n": 16
+    },
+    {
+     "tag": "경쟁·해자",
      "n": 16
     },
     {
