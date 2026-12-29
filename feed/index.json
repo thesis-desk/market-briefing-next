@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-29T16:21:18+09:00",
+ "generated_kst": "2026-12-29T16:52:39+09:00",
  "reports": [
   {
    "slug": "sixsigma-2029",
@@ -25,7 +25,7 @@
   {
    "slug": "20vc-20vc-2027-predictions-biggest-acquisition-of-2027-will",
    "type": "interview",
-   "title": "Rory O'Driscoll·Jason Lemkin 인터뷰 : 2027년에는 에이전트가 소프트웨어 구매처를 바꾼다",
+   "title": "Rory O'Driscoll·Jason Lemkin 인터뷰 : 2027년 AI 인프라 인수 경쟁과 IPO 재개 조건을 짚는다",
    "companies": [
     {
      "name": "OpenAI",
@@ -40,14 +40,6 @@
      "ticker": null
     },
     {
-     "name": "Databricks",
-     "ticker": null
-    },
-    {
-     "name": "Stripe",
-     "ticker": null
-    },
-    {
      "name": "Cognition",
      "ticker": null
     },
@@ -57,6 +49,14 @@
     },
     {
      "name": "SSI",
+     "ticker": null
+    },
+    {
+     "name": "Databricks",
+     "ticker": null
+    },
+    {
+     "name": "Stripe",
      "ticker": null
     },
     {
@@ -76,10 +76,6 @@
      "ticker": null
     },
     {
-     "name": "Sierra",
-     "ticker": null
-    },
-    {
      "name": "Supabase",
      "ticker": null
     },
@@ -88,11 +84,19 @@
      "ticker": null
     },
     {
+     "name": "Sierra",
+     "ticker": null
+    },
+    {
      "name": "Palo Alto Networks",
      "ticker": null
     },
     {
      "name": "CrowdStrike",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
      "ticker": null
     },
     {
@@ -108,15 +112,15 @@
      "ticker": null
     },
     {
-     "name": "Microsoft",
-     "ticker": null
-    },
-    {
      "name": "Apple",
      "ticker": null
     },
     {
      "name": "NVIDIA",
+     "ticker": null
+    },
+    {
+     "name": "Tesla",
      "ticker": null
     },
     {
@@ -134,9 +138,9 @@
    ],
    "event": "20VC 2027 Predictions",
    "published_kst": "2026-12-28T17:34:18+09:00",
-   "revised_kst": "2026-12-28T17:34:18+09:00",
-   "revision": 1,
-   "summary": "에이전트가 자주 선택하는 DB·검색 업체는 인수 가치가 커지지만, 에이전트가 도구를 쉽게 바꿀수록 지금의 점유율에 장기 독점의 값을 매기기는 어려워진다. 기존 SaaS에서는 고객 해지율보다 같은 고객이 갱신 때 구매액을 얼마나 줄이는지가 먼저 실적을 가를 수 있다.",
+   "revised_kst": "2026-12-29T16:50:37+09:00",
+   "revision": 2,
+   "summary": "에이전트가 직접 제품을 선택하면서 데이터베이스·검색·보안 인프라에는 대형 인수 기회가 생기고, 기존 SaaS에는 고객을 유지하고도 매출이 줄어드는 위험이 커진다. Rory는 주식시장이 양호하면 OpenAI 상장 이후 일반 기술기업의 IPO도 늘어날 것으로 보지만, Jason은 실제 공모를 성사시킬 수 있는 기업이 여전히 드물다고 본다.",
    "path": "reports/20vc-20vc-2027-predictions-biggest-acquisition-of-2027-will.json"
   },
   {
@@ -206,12 +210,8 @@
   {
    "slug": "semianalysis-yt-2027-outlook-money-is-the-new-bottleneck-who",
    "type": "interview",
-   "title": "SemiAnalysis 연말 인터뷰 : AI 투자자의 질문이 부품 수급에서 자금 조달로 바뀌었다",
+   "title": "SemiAnalysis 연말 인터뷰 : AI 투자의 병목이 자금 조달로 옮겨가고 추론에서 CUDA의 우위가 흔들린다",
    "companies": [
-    {
-     "name": "SemiAnalysis",
-     "ticker": null
-    },
     {
      "name": "NVIDIA",
      "ticker": null
@@ -221,23 +221,31 @@
      "ticker": null
     },
     {
-     "name": "Anthropic",
-     "ticker": null
-    },
-    {
      "name": "Perplexity",
      "ticker": null
     },
     {
      "name": "Google",
      "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "SemiAnalysis",
+     "ticker": null
     }
    ],
-   "event": "SemiAnalysis Weekly 2026년 연말 특집",
+   "event": "SemiAnalysis Weekly 2026년 결산과 2027년 전망",
    "published_kst": "2026-12-26T23:32:34+09:00",
-   "revised_kst": "2026-12-26T23:32:34+09:00",
-   "revision": 1,
-   "summary": "네오클라우드가 기존 계약으로 수익을 내더라도 다음 GPU 주문은 신규 자금 조달에 달려 있다. 가속기 투자 둔화의 영향을 추정할 때는 기존 장비의 처리량 개선과 에이전트 실행용 CPU 수요를 따로 봐야 한다.",
+   "revised_kst": "2026-12-29T16:50:22+09:00",
+   "revision": 2,
+   "summary": "2026년 하반기부터 AI 인프라 투자의 관건은 고객이 확보한 계약을 실제 설비 투자로 옮길 자금이 있느냐로 바뀌었다. 2027년에는 추론 칩의 선택지가 늘고 기존 장비의 처리량도 개선될 수 있어, AI 사용량과 NVIDIA 가속기 매출이 같은 속도로 늘어난다는 전제를 재검토할 시점이다.",
    "path": "reports/semianalysis-yt-2027-outlook-money-is-the-new-bottleneck-who.json"
   },
   {
@@ -296,7 +304,7 @@
   {
    "slug": "semianalysis-yt-2027-outlook-50-gigawatts-is-now-consensus",
    "type": "interview",
-   "title": "SemiAnalysis 데이터센터 팀 인터뷰 : 2027년 50GW 증설 전망과 2028년 수요 신호가 엇갈린다",
+   "title": "Jeremie Eliahou Ontiveros·Reyk Knuhtsen 인터뷰 : 2027년 증설 전망은 굳어지고 2028년 수요 신호는 약해진다",
    "companies": [
     {
      "name": "CoreWeave",
@@ -329,20 +337,28 @@
     {
      "name": "SB Energy",
      "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "SemiAnalysis",
+     "ticker": null
     }
    ],
    "event": "SemiAnalysis Weekly 연말 특집 The Buildout",
    "event_date": "2026-12-21",
    "published_kst": "2026-12-25T08:36:06+09:00",
-   "revised_kst": "2026-12-25T08:36:06+09:00",
-   "revision": 1,
-   "summary": "2026년 대규모 임차 계약이 2027년 증설을 뒷받침하는 사이, 2028년 가동분을 채울 신규 수요는 약해질 조짐이 보인다. 임대료가 하락하면 CoreWeave가 낮은 가격을 감수하고 확보한 5년 계약의 가치가 커지고, 착공 자금부터 구해야 하는 네오클라우드의 경쟁력은 떨어진다.",
+   "revised_kst": "2026-12-29T16:48:57+09:00",
+   "revision": 2,
+   "summary": "SemiAnalysis 출연자들이 만난 시장 참여자들 사이에서 중국 제외 전 세계의 2027년 신규 데이터센터 50GW(기준 불명) 전망이 받아들여지는 동안, 2028년 가동 규모를 가늠하는 신규 임차 수요는 약해지기 시작했다. 공급이 늘고 자금 조달이 어려워지면 낮은 가격에 장기 계약을 확보한 CoreWeave와 착공 자금부터 구해야 하는 네오클라우드의 실적 차이가 커질 가능성이 높다.",
    "path": "reports/semianalysis-yt-2027-outlook-50-gigawatts-is-now-consensus.json"
   },
   {
    "slug": "latent-space-the-death-of-human-code-review-greptile-ceo",
    "type": "interview",
-   "title": "Greptile CEO Daksh Gupta 인터뷰 : 코드 리뷰 AI가 저위험 변경의 승인까지 맡는다",
+   "title": "Greptile CEO Daksh Gupta 인터뷰 : AI 코드 리뷰가 병합 승인까지 맡기 시작했다",
    "companies": [
     {
      "name": "Greptile",
@@ -351,9 +367,9 @@
    ],
    "event": "Latent Space 인터뷰",
    "published_kst": "2026-12-25T05:23:04+09:00",
-   "revised_kst": "2026-12-25T05:23:04+09:00",
-   "revision": 1,
-   "summary": "Greptile을 통한 코드 자동 승인 비중은 전체 약 15%, 일부 고객은 약 50%에 이른다. 결제·자금 이동처럼 위험이 큰 변경까지 승인 범위를 넓히려면 추론비를 낮추면서도 중대 결함을 놓치지 않는다는 신뢰를 쌓아야 한다.",
+   "revised_kst": "2026-12-29T16:52:39+09:00",
+   "revision": 2,
+   "summary": "Greptile은 GitHub 전체 PR의 약 2%를 검토하고, 고객들은 저위험 변경부터 사람의 승인 없이 병합하기 시작했다. 검증 시장의 경쟁력은 더 많은 버그를 찾아내면서도 정상 코드를 잘못 고치는 일을 줄이고, 그 성능을 대규모로 유지하는 비용을 얼마나 낮출 수 있느냐에 달렸다.",
    "path": "reports/latent-space-the-death-of-human-code-review-greptile-ceo.json"
   },
   {
