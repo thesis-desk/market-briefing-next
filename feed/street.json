@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-29T17:26:14+09:00",
+ "updated_kst": "2026-12-29T20:17:21+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 8,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 110
+   "items": 111
   },
   "market": {
-   "value": -3,
+   "value": -2,
    "label": "엇갈림",
    "orgs": 25,
-   "items": 63
+   "items": 64
   },
   "by_group": [
    {
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 21,
     "ai_tech_orgs": 7,
-    "market": 18,
+    "market": 19,
     "market_orgs": 7
    },
    {
@@ -114,8 +114,8 @@
     "week": "2026-12-28",
     "ai_tech": -2,
     "ai_tech_orgs": 11,
-    "market": -4,
-    "market_orgs": 6
+    "market": 4,
+    "market_orgs": 7
    }
   ],
   "args": {
@@ -160,23 +160,23 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 39
+     "n": 40
     },
     {
      "tag": "투자 회수",
      "n": 26
     },
     {
+     "tag": "밸류에이션",
+     "n": 16
+    },
+    {
      "tag": "경쟁·해자",
      "n": 16
     },
     {
-     "tag": "밸류에이션",
-     "n": 15
-    },
-    {
      "tag": "금리·거시",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "자금 조달·신용",
@@ -192,13 +192,47 @@
     },
     {
      "tag": "쏠림",
-     "n": 2
+     "n": 3
     }
    ]
   },
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "goldman-healthcare-stocks-emerge-as-most-credible-post-u",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "미국 중간선거 이후 헬스케어주가 가장 믿을 만한 안전 피난처로 부상, Goldman Sachs 임원 밝혀",
+   "title_orig": "Healthcare stocks emerge as most credible post-US midterm safe haven, says Goldman Sachs executive",
+   "url": "https://businessday.ng/world/article/healthcare-stocks-emerge-as-most-credible-post-us-midterm-safe-haven-says-goldman-sachs-executive",
+   "outlet": "Business Day",
+   "published_kst": "2026-12-29T10:42:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "수요·채택",
+    "쏠림",
+    "금리·거시"
+   ],
+   "summary": "Lou Miller는 미국 중간선거 이후 헬스케어 도구·진단 분야가 AI 트레이드의 다음 국면이자 방어적 성격을 갖춘 대안이라고 주장했다. AI를 제외한 S&P 500이 핵심 트레이드이며, 비싼 필수소비재는 방어주 역할을 못 한다고 봤다. 데이터센터 밸류에이션은 크게 낮아져 더 이상 부담이 아니며 긍정적 촉매가 남아 있다고 평가했다.",
+   "points": [
+    "헬스케어 도구·진단 분야는 경기 사이클과 무관하게 의료 수요가 지속되는 전통적 방어 안정성과 실용적인 AI 기반 성장을 함께 제공하는 '두 마리 토끼'의 기회다.",
+    "AI 트레이드의 다음 국면은 사실상 헬스케어이며, 이는 역사적으로 AI와 상관관계가 매우 낮은 방어적 섹터이기도 하다. 헬스케어 기업들이 도구·진단 수준에서 AI에 깊이 관여하고 있고, 역풍에서 순풍으로 넘어가고 있으며, 경기적·구조적 요인이 모두 있어 내년에 성장이 가속될 몇 안 되는 섹터 중 하나다.",
+    "비싼 방어주는 방어주가 아니다. 필수소비재의 이익수익률은 하이일드 채권 수익률의 절반이고 배당수익률은 10년물 국채 수익률의 절반이어서 투자자에게 좋은 거래가 아니다.",
+    "특히 하반기에 액티브 투자자들에게 매우 어려운 환경이었고 사람들이 매우 방어적으로 변했다. 자사 프라임 북의 베타 조정 순노출은 역사적으로 매우 낮은 수준이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "ark-spacex-spcx-ark-s-stock-stories",
    "group": "자산운용",
