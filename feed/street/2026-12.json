@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-29T11:24:25+09:00",
+ "updated_kst": "2026-12-29T14:18:07+09:00",
  "items": [
   {
    "id": "ark-spacex-spcx-ark-s-stock-stories",
@@ -75,6 +75,54 @@
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
+   "id": "morgan-stanley-morgan-stanley-warns-fed-may-hike-three-times-be",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "모건스탠리 경고: 봄 전 연준 3차례 인상 가능성, AI 빅테크 현금흐름이 내년 미국 증시의 최대 시험대",
+   "title_orig": "Morgan Stanley Warns: Fed May Hike Three Times Before Spring, AI Giants' Cash Flow Is the Biggest Test for U.S. Stocks Next Year",
+   "url": "https://finance.biggo.com/news/85c2744d-6da2-4a9e-aebd-12b4137cbbca",
+   "outlet": "finance.biggo",
+   "published_kst": "2026-12-29T01:56:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "fidelity-fidelity-s-timmer-sees-bitcoin-upside-if-us-stoc",
+   "group": "자산운용",
+   "org": "Fidelity",
+   "person": null,
+   "kind": "report",
+   "title": "피델리티 팀머: 미국 증시 밸류에이션이 오르면 비트코인 상승 여력 있다",
+   "title_orig": "Fidelity’s Timmer Sees Bitcoin Upside if US Stock Valuations Rise",
+   "url": "https://tokenpost.com/news/investing/83315",
+   "outlet": "TokenPost",
+   "published_kst": "2026-12-29T00:59:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 1
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
    "id": "morgan-stanley-special-encore-from-market-caution-to-conviction",
    "group": "투자은행",
    "org": "Morgan Stanley",
@@ -105,6 +153,38 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "citadel-citadel-ceo-ken-griffin-says-ai-is-almost-certai",
+   "group": "PE·대체투자",
+   "org": "Citadel",
+   "person": null,
+   "kind": "report",
+   "title": "Citadel CEO 켄 그리핀, AI는 '거의 확실히' 거품이지만 지난 거품에서의 후회는 매도: '아마존 주식을 계속 갖고 있었으면 좋았을 텐데'",
+   "title_orig": "Citadel CEO Ken Griffin Says AI Is ‘Almost Certainly’ a Bubble But His Regret From the Last One Is Selling: ‘I Just Wish I Had Kept My Amazon Stock’",
+   "url": "https://finance.yahoo.com/technology/ai/articles/citadel-ceo-ken-griffin-says-214727457.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-28T22:48:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "투자 회수"
+   ],
+   "summary": "Ken Griffin은 현재 시점에 거품이 거의 확실히 존재하며 경제의 급진적 변혁에는 보통 거품이 얽혀 있다고 말했다. 다만 거품이 지나간 뒤에 남는 것은 세상을 바꾸는 경우가 많고, 거품을 넘긴 기업이 수십 년간 시장을 이끈다고 봤다. 닷컴 시기에 아마존 주식을 팔지 않았어야 했다고 아쉬워했다.",
+   "points": [
+    "1999~2000년 당시 인터넷 기업들을 평가하던 지표를 기억하며, 그 인터넷 기업 중 일부는 꽤 터무니없는 사업 모델을 갖고 있었다는 점을 분명히 해야 한다고 말했다.",
+    "그럼에도 그 시점의 아마존 주식을 계속 보유했더라면 좋았을 것이라고 말했다.",
+    "거품이라는 말을 쓰자면, 거품은 철도처럼 거대한 기술 변혁과 함께 나타나는 경우가 많다고 했다. 그런 거품이 지나간 뒤 남는 것은 세상을 바꾸는 경우가 많으며, 거품의 반대편에 서 있는 기업들이 이후 수십 년간 시장 리더가 된다고 말했다.",
+    "큰 그림에서 지금 이 시점에는 거품이 거의 확실히 존재하며, 경제의 모든 급진적 변혁은 대체로 거품과 얽혀 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "ackman-bill-ackman-says-stocks-are-stupid-cheap-10-unde",
