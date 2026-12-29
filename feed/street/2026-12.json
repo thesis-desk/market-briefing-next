@@ -1,8 +1,80 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-30T02:21:21+09:00",
+ "updated_kst": "2026-12-30T08:50:40+09:00",
  "items": [
+  {
+   "id": "blackstone-blackstone-s-david-levine-on-experiential-real-e",
+   "group": "PE·대체투자",
+   "org": "Blackstone",
+   "person": "David Levine",
+   "kind": "publication",
+   "title": "Blackstone의 David Levine, 체험형 부동산을 말하다",
+   "title_orig": "Blackstone's David Levine on experiential real estate",
+   "url": "https://www.youtube.com/watch?v=MsWhUSJ75EE",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-30T03:28:04+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "전력·공급 제약",
+    "자금 조달·신용"
+   ],
+   "summary": "Blackstone 부동산 공동대표 David Levine은 AI가 세대를 규정할 메가트렌드이며 하이퍼스케일러의 설비투자(내년 1조 달러 이상)는 실제 매출이 뒷받침하는 합리적 지출이라고 주장한다. 전력·부지·인력 등 공급 제약이 크고 15~20년 장기 임대와 모기업 보증으로 위험을 낮췄다고 본다. 부동산 시장은 바닥을 지나 완만한 회복 초기이며 변동성이 클 때가 매수 적기라고 본다.",
+   "points": [
+    "하이퍼스케일러의 AI 설비투자는 실제 클라우드 매출 성장이 뒷받침하므로 합리적이며 내년에 오히려 늘어난다고 본다.",
+    "데이터센터 공급은 전력, 부지 인허가, 인력, 장비 때문에 제약이 크다고 본다.",
+    "최대 기술기업과 비해지 장기 임대를 맺고 임대 계약 후에만 자금을 집행해 위험을 낮춘다고 주장한다.",
+    "AI 승자를 고르지 않고 인프라 계층에 투자하는 '곡괭이와 삽' 전략을 취한다고 설명한다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 승자를 고르지 않고 인프라 계층에 투자하는 '곡괭이와 삽' 전략을 취한다고 설명한다.",
+     "orig": "We're investing in the picks and shovels. We're the infrastructure layer."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "vanguard-vanguard-warns-ai-now-accounts-for-half-the-u-s",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": null,
+   "kind": "report",
+   "title": "Vanguard, AI가 미국 주식시장의 절반과 위험의 3분의 2를 차지한다고 경고",
+   "title_orig": "Vanguard Warns AI Now Accounts for Half the U.S. Stock Market and Two-Thirds of Its Risk",
+   "url": "https://www.thewealthadvisor.com/article/vanguard-warns-ai-now-accounts-half-us-stock-market-and-two-thirds-its-risk",
+   "outlet": "thewealthadvisor",
+   "published_kst": "2026-12-30T00:02:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "쏠림",
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Vanguard는 AI 인프라 붐에 참여하는 기업이 미국 주식 시가총액의 약 50%, 투자 위험의 3분의 2 이상을 차지한다고 추정했다. 2027년 기업 이익 증가의 절반 이상도 AI 관련 기업에서 나올 것으로 봤다. 투자와 수익 회수 시점의 불일치를 취약점으로 지목했고, 미국 주식의 향후 3~5년 연평균 수익률은 5~8%로 전망했다.",
+   "points": [
+    "Vanguard의 최신 시장 전망은 AI 인프라 붐에 참여하는 기업이 미국 주식시장 시가총액의 약 50%, 투자 위험의 3분의 2 이상을 차지한다고 추정한다.",
+    "Vanguard는 2027년 미국 국내 기업 이익 증가분의 절반 이상을 AI 관련 기업이 만들어낼 것으로 예상한다.",
+    "Vanguard는 향후 3~5년간 미국 주식의 연환산 수익률을 5~8%로 예상하며, 자본시장의 다른 영역에는 상대적으로 매력적인 기회가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "morgan-stanley-special-encore-the-tension-between-equities-and",
    "group": "투자은행",

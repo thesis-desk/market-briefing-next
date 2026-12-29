@@ -1,7 +1,63 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-30T08:19:35+09:00",
+ "generated_kst": "2026-12-30T08:55:40+09:00",
  "reports": [
+  {
+   "slug": "blackstone-blackstone-s-david-levine-on-experiential-real-e",
+   "type": "article",
+   "title": "Blackstone : 부동산 회복 초입에 장기 계약을 맺은 데이터센터와 경험 소비가 늘어나는 호텔에 투자한다",
+   "companies": [
+    {
+     "name": "Blackstone",
+     "ticker": null
+    },
+    {
+     "name": "QTS",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-30T08:55:40+09:00",
+   "revised_kst": "2026-12-30T08:55:40+09:00",
+   "revision": 1,
+   "summary": "Blackstone의 투자 논리에서 가장 설득력 있는 부분은 데이터센터 개발비 대부분을 투입하기 전에 임차인과 자금, 전력을 확보하는 순서다. 호텔은 수요 회복이 객실료에 빠르게 반영되는 만큼 지역별 반등 시점을 맞혀야 한다.",
+   "path": "reports/blackstone-blackstone-s-david-levine-on-experiential-real-e.json"
+  },
+  {
+   "slug": "google-ai-google-ai-updates-december-2026",
+   "type": "article",
+   "title": "Google AI 블로그 : Gemini Helium은 지능 점수를 유지하며 출력 토큰을 40% 넘게 줄였고 기업용 Gemini는 경쟁사 모델까지 지원한다",
+   "companies": [
+    {
+     "name": "Google",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-30T08:48:15+09:00",
+   "revised_kst": "2026-12-30T08:48:15+09:00",
+   "revision": 1,
+   "summary": "Google의 12월 발표에서 주목할 변화는 추론 효율 개선과 기업용 AI의 모델 선택권 확대다. Gemini Helium의 내부 테스트에서 라이브 코딩 추정 비용이 20~30% 줄어든 점은 긍정적이지만, 실적에 더 중요한 변수는 비용 절감이 사용량 증가로 이어지는지와 경쟁사 모델을 쓰는 기업까지 Gemini를 업무 창구로 채택하는지다.",
+   "path": "reports/google-ai-google-ai-updates-december-2026.json"
+  },
+  {
+   "slug": "latent-space-the-future-of-computing-is-a-conversation",
+   "type": "interview",
+   "title": "Kwindla Hultman Kramer 인터뷰 : Deepgram이 Daily를 인수해 음성 모델과 실시간 대화 인프라를 결합한다",
+   "companies": [
+    {
+     "name": "Deepgram",
+     "ticker": null
+    },
+    {
+     "name": "Daily",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-30T08:45:05+09:00",
+   "revised_kst": "2026-12-30T08:45:05+09:00",
+   "revision": 1,
+   "summary": "기업용 음성 AI의 상용화가 빨라지면서 낮은 지연시간과 긴 대화에서의 도구 호출 정확도를 함께 확보하는 일이 중요해졌다. Deepgram은 Daily 인수로 모델부터 통신·오케스트레이션까지 사업 범위를 넓혔지만, Pipecat의 공급자 중립성을 유지하면서 유료 서비스 매출을 늘려야 한다.",
+   "path": "reports/latent-space-the-future-of-computing-is-a-conversation.json"
+  },
   {
    "slug": "google-ai-google-announcements-recap-2026",
    "type": "article",
@@ -17547,7 +17603,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-30T02:21:21+09:00",
+  "updated_kst": "2026-12-30T08:50:40+09:00",
   "path": "street.json"
  },
  "calendar": {

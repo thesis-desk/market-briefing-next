@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-30T02:21:21+09:00",
+ "updated_kst": "2026-12-30T08:50:40+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 8,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 104
+   "items": 106
   },
   "market": {
-   "value": -2,
+   "value": 0,
    "label": "엇갈림",
    "orgs": 24,
-   "items": 60
+   "items": 62
   },
   "by_group": [
    {
@@ -26,16 +26,16 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 35,
+    "ai_tech": 40,
     "ai_tech_orgs": 5,
-    "market": -33,
+    "market": -17,
     "market_orgs": 3
    },
    {
     "group": "자산운용",
-    "ai_tech": 5,
+    "ai_tech": 3,
     "ai_tech_orgs": 7,
-    "market": -5,
+    "market": -4,
     "market_orgs": 8
    },
    {
@@ -112,9 +112,9 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -2,
+    "ai_tech": 0,
     "ai_tech_orgs": 12,
-    "market": 2,
+    "market": 13,
     "market_orgs": 7
    }
   ],
@@ -122,26 +122,26 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 17
+     "n": 18
+    },
+    {
+     "tag": "투자 회수",
+     "n": 12
     },
     {
      "tag": "금리·거시",
      "n": 12
     },
     {
-     "tag": "투자 회수",
-     "n": 11
-    },
-    {
      "tag": "밸류에이션",
      "n": 11
     },
     {
-     "tag": "경쟁·해자",
-     "n": 6
+     "tag": "쏠림",
+     "n": 7
     },
     {
-     "tag": "쏠림",
+     "tag": "경쟁·해자",
      "n": 6
     },
     {
@@ -160,11 +160,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 37
+     "n": 38
     },
     {
      "tag": "투자 회수",
-     "n": 24
+     "n": 25
     },
     {
      "tag": "밸류에이션",
@@ -175,16 +175,16 @@
      "n": 15
     },
     {
+     "tag": "자금 조달·신용",
+     "n": 14
+    },
+    {
      "tag": "경쟁·해자",
      "n": 14
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 13
-    },
-    {
      "tag": "전력·공급 제약",
-     "n": 10
+     "n": 11
     },
     {
      "tag": "정책·지정학",
@@ -199,6 +199,78 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "blackstone-blackstone-s-david-levine-on-experiential-real-e",
+   "group": "PE·대체투자",
+   "org": "Blackstone",
+   "person": "David Levine",
+   "kind": "publication",
+   "title": "Blackstone의 David Levine, 체험형 부동산을 말하다",
+   "title_orig": "Blackstone's David Levine on experiential real estate",
+   "url": "https://www.youtube.com/watch?v=MsWhUSJ75EE",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2026-12-30T03:28:04+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": 1
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택",
+    "전력·공급 제약",
+    "자금 조달·신용"
+   ],
+   "summary": "Blackstone 부동산 공동대표 David Levine은 AI가 세대를 규정할 메가트렌드이며 하이퍼스케일러의 설비투자(내년 1조 달러 이상)는 실제 매출이 뒷받침하는 합리적 지출이라고 주장한다. 전력·부지·인력 등 공급 제약이 크고 15~20년 장기 임대와 모기업 보증으로 위험을 낮췄다고 본다. 부동산 시장은 바닥을 지나 완만한 회복 초기이며 변동성이 클 때가 매수 적기라고 본다.",
+   "points": [
+    "하이퍼스케일러의 AI 설비투자는 실제 클라우드 매출 성장이 뒷받침하므로 합리적이며 내년에 오히려 늘어난다고 본다.",
+    "데이터센터 공급은 전력, 부지 인허가, 인력, 장비 때문에 제약이 크다고 본다.",
+    "최대 기술기업과 비해지 장기 임대를 맺고 임대 계약 후에만 자금을 집행해 위험을 낮춘다고 주장한다.",
+    "AI 승자를 고르지 않고 인프라 계층에 투자하는 '곡괭이와 삽' 전략을 취한다고 설명한다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI 승자를 고르지 않고 인프라 계층에 투자하는 '곡괭이와 삽' 전략을 취한다고 설명한다.",
+     "orig": "We're investing in the picks and shovels. We're the infrastructure layer."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "vanguard-vanguard-warns-ai-now-accounts-for-half-the-u-s",
+   "group": "자산운용",
+   "org": "Vanguard",
+   "person": null,
+   "kind": "report",
+   "title": "Vanguard, AI가 미국 주식시장의 절반과 위험의 3분의 2를 차지한다고 경고",
+   "title_orig": "Vanguard Warns AI Now Accounts for Half the U.S. Stock Market and Two-Thirds of Its Risk",
+   "url": "https://www.thewealthadvisor.com/article/vanguard-warns-ai-now-accounts-half-us-stock-market-and-two-thirds-its-risk",
+   "outlet": "thewealthadvisor",
+   "published_kst": "2026-12-30T00:02:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": 0
+   },
+   "args": [
+    "쏠림",
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Vanguard는 AI 인프라 붐에 참여하는 기업이 미국 주식 시가총액의 약 50%, 투자 위험의 3분의 2 이상을 차지한다고 추정했다. 2027년 기업 이익 증가의 절반 이상도 AI 관련 기업에서 나올 것으로 봤다. 투자와 수익 회수 시점의 불일치를 취약점으로 지목했고, 미국 주식의 향후 3~5년 연평균 수익률은 5~8%로 전망했다.",
+   "points": [
+    "Vanguard의 최신 시장 전망은 AI 인프라 붐에 참여하는 기업이 미국 주식시장 시가총액의 약 50%, 투자 위험의 3분의 2 이상을 차지한다고 추정한다.",
+    "Vanguard는 2027년 미국 국내 기업 이익 증가분의 절반 이상을 AI 관련 기업이 만들어낼 것으로 예상한다.",
+    "Vanguard는 향후 3~5년간 미국 주식의 연환산 수익률을 5~8%로 예상하며, 자본시장의 다른 영역에는 상대적으로 매력적인 기회가 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "morgan-stanley-special-encore-the-tension-between-equities-and",
    "group": "투자은행",
@@ -11507,85 +11579,6 @@
     "basis": "full_text",
     "tier": "standard"
    }
-  },
-  {
-   "id": "gavin-baker-musk-flags-gavin-baker-s-warning-if-models-compe",
-   "group": "벤처캐피털",
-   "org": "Atreides Management",
-   "person": "Gavin Baker",
-   "kind": "report",
-   "title": "머스크, Gavin Baker의 경고에 주목: 모델들이 경쟁하면 잉여는 '컴퓨트, 고객, 기존 강자'에게 흐른다. Anthropic에는 악재",
-   "title_orig": "Musk Flags Gavin Baker’s Warning: If Models Compete, the Surplus Flows “to Compute, Customers and Incumbents.” Bad News for Anthropic",
-   "url": "https://finance.yahoo.com/technology/ai/articles/musk-flags-gavin-baker-warning-075555130.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-30T08:55:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": null
-   },
-   "args": [
-    "경쟁·해자",
-    "투자 회수",
-    "밸류에이션"
-   ],
-   "summary": "Baker는 프런티어 모델 시장이 경쟁적이라면 지능의 가격이 비용에 가까워지고, 이익은 AI 연구소가 아니라 컴퓨트 보유자·고객·유통망을 가진 기존 강자에게 흐른다고 주장했다. 다만 연구소를 낮게 보는 것은 아니며, 훈련 투자의 수익이 측정 가능한 모든 면에서 가속적으로 커지고 있다고 말했다.",
-   "points": [
-    "Baker는 Situational Awareness 펀드의 투자자 서한이 내세운 핵심 가정이, 재귀적 자기 개선(AI가 더 나은 AI를 만드는 것)이 '실질적인 가격 결정력을 가진 프런티어의 과점'을 만든다는 것이라고 보았다.",
-    "Baker는 X 게시물에서 모델 계층의 경쟁이 더 치열하다면 지능은 비용에 더 가깝게 가격이 매겨지고, 잉여는 연구소가 아니라 컴퓨트, 고객, 실질적인 유통망을 가진 기존 강자에게 흐를 것이라고 썼다.",
-    "Baker는 Nvidia를 '최후의 훈련자(trainer of last resort)'라고 부르며, Nvidia가 자체 오픈소스 훈련을 앞두고 있다고 했다.",
-    "Baker는 Microsoft가 왜 자사 모델을 완전히 오픈소스로 공개하지 않는지 의문을 제기했다.",
-    "Baker가 연구소들의 위험으로 꼽은 것은 컴퓨트 비용이 훨씬 낮은 수직 통합형 연구소가 먼저 프런티어에 도달하는 경우다.",
-    "Baker는 다른 투자자에게 X에서 답하며, 훈련에 대한 수익이 올해 들어 측정 가능한 모든 면에서 가속적으로 높아지고 있다고 말했다."
-   ],
-   "evidence": [
-    {
-     "ko": "Baker는 Nvidia를 '최후의 훈련자(trainer of last resort)'라고 부르며, Nvidia가 자체 오픈소스 훈련을 앞두고 있다고 했다.",
-     "orig": "Baker calls it the \"trainer of last resort,\" with open-source training runs of its own coming"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "dalio-ray-dalio-warns-of-the-ai-bubble-bursting-is-the",
-   "group": "투자 거장",
-   "org": "Bridgewater 창업자",
-   "person": "Ray Dalio",
-   "kind": "report",
-   "title": "Ray Dalio, AI 버블 붕괴를 경고하다: 전후 80년 경제 성장이 역전되려 하는가?",
-   "title_orig": "Ray Dalio Warns of the AI Bubble Bursting: Is the 80-Year Postwar Economic Growth About to Go into Reverse?",
-   "url": "https://note.com/rofp/n/n495c5c3fcd54?hl=en",
-   "outlet": "note",
-   "published_kst": "2026-11-30T08:52:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": 0
-   },
-   "args": [
-    "밸류에이션",
-    "자금 조달·신용",
-    "쏠림",
-    "정책·지정학"
-   ],
-   "summary": "Dalio는 AI를 인류 역사를 바꿀 혁명적 기술로 인정하면서도, 혁명적 기술이 확산되던 과거에도 주식 거품은 붕괴했다는 점에서 AI 주식이 급락할 수 있다고 본다. 자산과 돈은 다르다는 점을 들어 신용 수축의 위험을 설명하고, 주식 공급 증가에도 주목한다. 장기 부채 사이클과 세계 질서 변화, 부의 분배 문제도 함께 짚었다.",
-   "points": [
-    "Dalio는 AI의 미래 가능성을 부정하지 않으며, AI를 인류 역사를 바꿀 혁명적 기술로 인정한다.",
-    "1920년대의 전기·자동차·라디오·가전, 1990년대 후반의 인터넷은 모두 사회를 크게 바꿨지만 주식시장에서는 그럼에도 거품이 붕괴했다. 이는 AI에도 똑같이 적용되며, AI가 미래를 바꾼다는 사실과 현재 AI 주식의 밸류에이션이 정당한가는 전혀 별개의 문제라는 취지다.",
-    "Dalio의 설명에서 특히 흥미로운 점은 자산과 돈을 구분한 것이다. 주가가 오르면 담보가치가 늘어 더 빌릴 수 있지만, 주가가 떨어져도 부채는 줄지 않아 신용 수축이 일어난다는 논리로 이어진다.",
-    "Dalio는 주식시장을 이야기하는 사람들이 매수 수요에만 집중하는 것과 달리 주식의 공급에도 주목한다. 주가가 오르면 IPO와 공모 증자가 늘고 창업자와 기존 주주의 매도 유인도 커진다.",
-    "Dalio는 싱가포르와 북유럽 국가를 예로 들며, 사회 구성원이 일정 수준 이하의 생활 수준으로 떨어지지 않도록 하는 장치의 중요성을 이야기한다.",
-    "Dalio는 장기 부채 사이클과 세계 질서를 설명한다. 번영한 나라는 결국 과도한 부채를 지고, 빈부 격차가 벌어지며, 국내 정치 갈등이 심해진다.",
-    "Dalio는 미국이 전 세계를 지배하는 질서에서 여러 강대국이 각자의 지역에서 영향력을 행사하는 질서로 전환될 가능성을 지적한다.",
-    "Dalio는 장기적으로 현금의 구매력이 인플레이션에 의해 잠식된다고 지적한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
