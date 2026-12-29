@@ -1,8 +1,40 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-29T20:17:21+09:00",
+ "updated_kst": "2026-12-29T23:27:52+09:00",
  "items": [
+  {
+   "id": "morgan-stanley-special-encore-the-tension-between-equities-and",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Andrew Sheets",
+   "kind": "publication",
+   "title": "특별 앙코르: 주식과 채권 사이의 긴장",
+   "title_orig": "Special Encore: The Tension Between Equities and Bonds",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-29T23:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": 0
+   },
+   "args": [
+    "밸류에이션",
+    "금리·거시",
+    "자금 조달·신용"
+   ],
+   "summary": "미국 10년물 금리가 약 100bp 올랐는데도 글로벌 주식이 오른 것은 이익이 빠르게 늘어 PER 하락을 상쇄했기 때문이라고 설명한다. 주식에서 채권으로의 자금 이동 증거는 없다고 본다. 다만 금리가 높아져 이익이 실망을 줄 여지는 줄었다고 경고한다.",
+   "points": [
+    "금리 상승으로 PER은 크게 내렸지만 이익이 더 크게 늘어 주가는 여전히 높고, 주식 위험프리미엄은 연초 대비 안정적이다.",
+    "높은 금리 때문에 투자자가 주식을 팔고 채권으로 옮긴다는 증거는 아직 없고 자금은 주식과 채권 모두로 유입되고 있다.",
+    "AI 구축을 위해 자금을 조달하는 대형 기술기업들은 금리가 높아도 채권 발행이 매력적이라고 본다.",
+    "높은 금리는 이익 실망에 대한 여유를 줄여, 이익이 계속 빠르게 늘어야 한다는 부담을 키운다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
   {
    "id": "goldman-healthcare-stocks-emerge-as-most-credible-post-u",
    "group": "투자은행",
