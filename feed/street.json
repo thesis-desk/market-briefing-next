@@ -7,14 +7,14 @@
   "ai_tech": {
    "value": 4,
    "label": "엇갈림",
-   "orgs": 38,
-   "items": 115
+   "orgs": 37,
+   "items": 114
   },
   "market": {
    "value": -1,
    "label": "엇갈림",
-   "orgs": 25,
-   "items": 66
+   "orgs": 24,
+   "items": 65
   },
   "by_group": [
    {
@@ -54,10 +54,10 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -46,
-    "ai_tech_orgs": 7,
-    "market": -10,
-    "market_orgs": 6
+    "ai_tech": -54,
+    "ai_tech_orgs": 6,
+    "market": -12,
+    "market_orgs": 5
    }
   ],
   "weekly": [
