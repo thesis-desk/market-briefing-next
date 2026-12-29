@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-29T14:18:07+09:00",
+ "updated_kst": "2026-12-29T17:26:14+09:00",
  "items": [
   {
    "id": "ark-spacex-spcx-ark-s-stock-stories",
@@ -121,6 +121,50 @@
     "basis": "headline_only",
     "tier": "light"
    }
+  },
+  {
+   "id": "blackstone-blackstone-says-ai-investment-differs-from-dot-c",
+   "group": "PE·대체투자",
+   "org": "Blackstone",
+   "person": null,
+   "kind": "report",
+   "title": "Blackstone, AI 투자는 닷컴 버블과 다르다고 밝히며 고금리가 더 오래 갈 것으로 전망",
+   "title_orig": "Blackstone Says AI Investment Differs From Dot-Com Bubble, Sees Higher Rates Lasting Longer",
+   "url": "https://en.bloomingbit.io/feed/news/127575",
+   "outlet": "en.bloomingbit",
+   "published_kst": "2026-12-29T00:02:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": -1
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션",
+    "전력·공급 제약",
+    "금리·거시"
+   ],
+   "summary": "Blackstone은 현재 AI 투자 사이클이 1990년대 말 닷컴 버블과 다르다고 본다. 대형 클라우드 기업의 설비투자 확대, 데이터센터 선임대율, 낮은 밸류에이션, 클라우드 매출 성장이 이를 뒷받침한다고 했다. 다만 전력·인력·자본 병목으로 고금리가 장기화될 수 있으며, 이익 성장과 현금 창출력이 투자 성과를 좌우한다고 밝혔다.",
+   "points": [
+    "Blackstone은 현재의 인공지능 투자 물결이 1990년대 말 닷컴 버블과 다르다고 밝혔다. 또한 전력, 인력, 자본의 부족으로 금리가 더 오래 높게 유지될 수 있다고 말했다.",
+    "12월 29일 공개한 '2027 투자 전망' 보고서에 따르면, 대형 클라우드 기업 5곳의 설비투자는 올해 약 8,000억 달러에서 내년 1조 달러 이상으로 늘어날 것으로 추정되며, 이는 AI 투자 수요가 지속됨을 반영한다.",
+    "보고서는 현재 사이클이 닷컴 버블과 다른 이유를 제시했다. 당시 광섬유 가동률은 약 5%에 불과했지만, 지금은 북미에서 건설 중인 데이터센터의 80% 이상이 이미 입주사를 확보했다. 나스닥 100의 선행 PER은 17배로, 닷컴 버블 정점의 68배의 약 4분의 1 수준이다.",
+    "수익성 지표도 이런 시각을 뒷받침한다. 대형 클라우드 기업의 올해 3분기 평균 클라우드 매출은 61% 증가했고, 잔여 수행의무는 2.5조 달러로 ChatGPT 출시 후 수준의 약 6배에 달했다. 아시아태평양의 데이터센터 임대는 3분기에만 3.4GW로, 지난해 전체 합계를 3개월 만에 넘어섰다.",
+    "Blackstone 사장 Jon Gray는 올해 회사 내부 투자 심포지엄에서 \"Where's the beef?\"(알맹이가 어디 있나)라고 말했다. 이는 AI 사용 증가가 실제 이익으로 이어지고 있는지 묻는 취지로 보인다고 기사는 전했다.",
+    "향후 10년간 전 세계 전력 수요가 약 40% 늘어날 것으로 전망되고, 미국의 연간 가스발전 설비 증설은 작년 4GW에서 2035년 19GW로 늘 것으로 예상된다. 반도체 장비 투자는 빅테크의 설비투자를 따라가지 못하고 있고, 첨단 반도체 수출 통제는 또 다른 공급망 변수이며, 데이터센터는 전기 및 냉난방공조 기술자 부족에도 직면해 있다.",
+    "Blackstone은 자본이 가장 큰 병목이라고 밝혔다. AI, 전력, 제조업 투자가 동시에 늘고 각국의 재정적자가 확대되는 가운데 차입비용이 장기간 높게 유지될 가능성이 커지고 있다고 말했다.",
+    "Blackstone은 이런 환경에서는 이익 성장과 현금 창출 능력이 투자 성과를 좌우할 것이라고 밝혔다."
+   ],
+   "evidence": [
+    {
+     "ko": "Blackstone 사장 Jon Gray는 올해 회사 내부 투자 심포지엄에서 \"Where's the beef?\"(알맹이가 어디 있나)라고 말했다. 이는 AI 사용 증가가 실제 이익으로 이어지고 있는지 묻는 취지로 보인다고 기사는 전했다.",
+     "orig": "Blackstone President Jon Gray said at the firm’s internal investment symposium this year, “Where’s the beef?”"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "morgan-stanley-special-encore-from-market-caution-to-conviction",
