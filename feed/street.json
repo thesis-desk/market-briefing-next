@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 9,
+   "value": 8,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 109
+   "items": 106
   },
   "market": {
    "value": -2,
    "label": "엇갈림",
-   "orgs": 25,
-   "items": 64
+   "orgs": 24,
+   "items": 60
   },
   "by_group": [
    {
@@ -33,16 +33,16 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 9,
+    "ai_tech": 5,
     "ai_tech_orgs": 7,
-    "market": -1,
+    "market": -5,
     "market_orgs": 8
    },
    {
     "group": "투자은행",
     "ai_tech": 21,
     "ai_tech_orgs": 7,
-    "market": 18,
+    "market": 17,
     "market_orgs": 7
    },
    {
@@ -56,8 +56,8 @@
     "group": "투자 거장",
     "ai_tech": -52,
     "ai_tech_orgs": 6,
-    "market": -5,
-    "market_orgs": 5
+    "market": 6,
+    "market_orgs": 4
    }
   ],
   "weekly": [
@@ -122,15 +122,15 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "금리·거시",
-     "n": 13
+     "n": 12
     },
     {
      "tag": "투자 회수",
-     "n": 12
+     "n": 11
     },
     {
      "tag": "밸류에이션",
@@ -160,11 +160,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 39
+     "n": 38
     },
     {
      "tag": "투자 회수",
-     "n": 26
+     "n": 25
     },
     {
      "tag": "밸류에이션",
@@ -180,11 +180,11 @@
     },
     {
      "tag": "자금 조달·신용",
-     "n": 14
+     "n": 13
     },
     {
      "tag": "전력·공급 제약",
-     "n": 11
+     "n": 10
     },
     {
      "tag": "정책·지정학",
@@ -11626,40 +11626,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "air-street-state-of-ai-november-2026",
-   "group": "벤처캐피털",
-   "org": "Air Street Capital",
-   "person": null,
-   "kind": "publication",
-   "title": "AI 현황: 2026년 11월",
-   "title_orig": "State of AI: November 2026",
-   "url": "https://press.airstreet.com/p/state-of-ai-november-2026",
-   "outlet": "Air Street Press",
-   "published_kst": "2026-11-30T04:04:56+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "투자 회수",
-    "수요·채택",
-    "전력·공급 제약",
-    "정책·지정학"
-   ],
-   "summary": "화자는 급락한 AI 주식에 대해 비관론이 과도하다고 보며, 모델 역량 향상과 에이전트 활용 확대가 대규모 컴퓨트 투자를 정당화한다고 주장한다. 재귀적 자기개선의 증거와 Anthropic의 실적을 근거로 낙관을 유지하되, 전력·인허가·수출통제 같은 건설 제약도 함께 짚는다.",
-   "points": [
-    "AI 주식 급락 이후 비관론은 과도하며 자신의 낙관적 확신은 변하지 않았다고 본다.",
-    "역량 향상 속도가 대규모 컴퓨트 투자를 정당화한다고 주장한다.",
-    "Anthropic의 매출·고객 지표 급증을 AI 수요가 강하다는 근거로 든다.",
-    "현재 기업 도입은 소수에 집중돼 있지만 이는 도입 초기 단계를 뜻하며 기회가 크다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "웹 페이지 본문 기준. 그림 6개 속 글자는 확인하지 못함"
   }
  ]
 }
