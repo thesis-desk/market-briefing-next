@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-29T23:27:52+09:00",
+ "updated_kst": "2026-12-30T02:21:21+09:00",
  "items": [
   {
    "id": "morgan-stanley-special-encore-the-tension-between-equities-and",
@@ -68,6 +68,38 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "theory-top-10-posts-of-2026",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "2026년 상위 10개 글",
+   "title_orig": "Top 10 Posts of 2026",
+   "url": "https://tomtunguz.com/top-10-posts-2026",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-29T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "2026년 핵심 역설은 컴퓨트 가격이 오르는 가운데 소프트웨어가 마진을 지킬 수 있느냐라고 본다. 침체된 SaaS 시장에서도 카테고리 선두는 큰 프리미엄을 받고, 하네스 설계가 AI 마진을 좌우한다고 주장한다. 한편 컴퓨트 비용 상승이 실적을 흔들고, 민간 AI 하네스 기업은 다시 ARR 100배 근처에서 평가받는다고 짚는다.",
+   "points": [
+    "공개 소프트웨어 멀티플은 역사적 저점이지만 카테고리별 선두 기업은 동종 중앙값보다 크게 높은 프리미엄을 받는다.",
+    "Anthropic S-1/A에서 단기 컴퓨트 비용이 급등해 분기 영업이익이 손실로 돌아섰다.",
+    "AI 가치사슬의 총이익은 애플리케이션·네오클라우드·추론 업체에 집중되며, 컴퓨트 가격 상승이 계층 간 수직 통합을 부추긴다.",
+    "민간 AI 하네스 기업의 ARR 멀티플이 2021년 이후 5년 만에 다시 100배 근처로 올라왔고, 성장률은 약 3배 빠르다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "ark-spacex-spcx-ark-s-stock-stories",
