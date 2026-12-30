@@ -8,7 +8,7 @@
    "value": 14,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 100
+   "items": 99
   },
   "market": {
    "value": 4,
@@ -160,7 +160,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 38
+     "n": 37
     },
     {
      "tag": "투자 회수",
@@ -11308,35 +11308,6 @@
     "basis": "headline_only",
     "tier": "light"
    }
-  },
-  {
-   "id": "chanos-jim-chanos-says-iren-s-higher-ai-contract-prices",
-   "group": "투자 거장",
-   "org": "Jim Chanos",
-   "person": null,
-   "kind": "report",
-   "title": "Jim Chanos, IREN의 더 높은 AI 계약 가격은 재무제표에 \"실제로는 나타나지 않는다\"고 말하다",
-   "title_orig": "Jim Chanos Says IREN’s Higher AI Contract Prices “Never Actually Show Up” in Its Financials",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-chanos-says-iren-higher-160837508.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-30T17:08:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "투자 회수",
-    "수요·채택"
-   ],
-   "summary": "Jim Chanos는 IREN이 내세우는 높은 AI 계약 단가가 재무제표나 단기 가이던스에는 실제로 나타나지 않는다고 지적했다. 그는 이를 투자자에게 팔기 좋은 서사라고 평가했다.",
-   "points": [
-    "이런 금액이 IREN의 재무제표나 단기 가이던스에 실제로는 전혀 나타나지 않는다는 점이 안타깝다. 하지만 투자자에게 팔기에는 훌륭한 서사다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
