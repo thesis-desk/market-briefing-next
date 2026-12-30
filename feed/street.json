@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 10,
+   "value": 14,
    "label": "엇갈림",
-   "orgs": 35,
-   "items": 103
+   "orgs": 34,
+   "items": 101
   },
   "market": {
-   "value": 5,
+   "value": 4,
    "label": "엇갈림",
    "orgs": 23,
-   "items": 61
+   "items": 60
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 19,
+    "ai_tech": 22,
     "ai_tech_orgs": 7,
-    "market": 17,
+    "market": 14,
     "market_orgs": 7
    },
    {
@@ -54,8 +54,8 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -52,
-    "ai_tech_orgs": 6,
+    "ai_tech": -43,
+    "ai_tech_orgs": 5,
     "market": 6,
     "market_orgs": 4
    }
@@ -122,19 +122,19 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 17
+     "n": 15
     },
     {
      "tag": "투자 회수",
      "n": 12
     },
     {
-     "tag": "금리·거시",
-     "n": 11
+     "tag": "밸류에이션",
+     "n": 9
     },
     {
-     "tag": "밸류에이션",
-     "n": 10
+     "tag": "금리·거시",
+     "n": 9
     },
     {
      "tag": "쏠림",
@@ -11403,82 +11403,6 @@
     "이 틀 안에서 우량 경기민감주와 AI 설비투자의 일부 수혜주를 'Fresh Money Buy List'에 추가하고 있다.",
     "6월 반도체 약세 속에서 더 신중한 자세를 취했으나, 이제는 그 조정이 끝났다고 보며 적어도 급반등을 예상한다. 심리가 여전히 바닥권이어서 우량 반도체 및 관련 종목이 내년까지 신고가에 이를 여지가 있다고 본다.",
     "비중확대 등급으로 새로 추가한 종목은 Broadcom, Taiwan Semiconductor, ASML, Seagate Technology, Lam Research, Alphabet, Lowe's, Bloom Energy, Hut 8, GE Vernova이다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "deutsche-bank-deutsche-bank-warns-ai-stocks-are-entering-a-cri",
-   "group": "투자은행",
-   "org": "Deutsche Bank",
-   "person": null,
-   "kind": "report",
-   "title": "Deutsche Bank, AI 주식이 중대한 국면에 진입하고 있다고 경고",
-   "title_orig": "Deutsche Bank warns AI stocks are entering a critical phase",
-   "url": "https://cryptobriefing.com/deutsche-bank-warns-ai-stocks-critical-phase",
-   "outlet": "Crypto Briefing",
-   "published_kst": "2026-11-30T13:35:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션",
-    "쏠림",
-    "자금 조달·신용",
-    "투자 회수",
-    "수요·채택"
-   ],
-   "summary": "Deutsche Bank는 AI 관련 주식이 역사적으로 위험이 커지는 구간에 들어섰고 2026년이 분수령이 될 수 있다고 경고했다. 높은 밸류에이션, 대형 업체 쏠림, 데이터센터 부채 조달 증가, 순환 금융과 과잉투자를 우려로 꼽았다. 다만 강한 이익 성장과 탄탄한 재무구조 때문에 고전적 거품은 아니며 지표상 임박한 급락 신호도 없다고 봤다.",
-   "points": [
-    "Deutsche Bank는 AI 관련 주식이 역사적으로 위험이 커지는 국면에 직면해 있다고 경고하지만, 붕괴를 단정하지는 않으며 자사 지표상 임박한 급락은 예측되지 않는다고 밝혔다.",
-    "Deutsche Bank 애널리스트들은 다가오는 시기를 해당 섹터의 중대한 국면으로 규정하고, 2026년을 성패가 갈리는 해가 될 수 있다고 보았다. 이들은 AI 투자의 초기 '허니문'이 끝나가고 있을 수 있다고 판단했다.",
-    "우려 요인은 높은 밸류에이션, 하이퍼스케일러와 칩 제조사 등 소수 대형 업체에 집중된 위험, 데이터센터를 위한 부채 조달의 우려스러운 증가이며, 순환 금융과 과잉투자 위험도 지적했다.",
-    "AI가 파일럿 단계에서 대규모 상용 단계로 넘어가면서 기대와 성과 사이의 간극이 드러나기 쉽다는 것이 Deutsche Bank 논지의 큰 축이다.",
-    "애널리스트들은 환멸과 수급 불균형을 이유로 2026년을 AI 투자자에게 '가장 어려운 해'라고 표현했고, OpenAI는 현금 소진 때문에 특히 취약하다고 짚었다.",
-    "주가가 20~30% 하락하면 하이퍼스케일러가 설비투자를 줄일 수 있고, 이들이 AI 생태계 최대 구매자이므로 지출 감소가 AI 밸류체인 전반으로 파급될 수 있다고 분석했다.",
-    "Deutsche Bank는 이번 국면을 순수 투기적 광풍의 재현으로 보지 않는다. 현재 밸류에이션이 강한 이익 성장에 뒷받침되어 단순 기대감에 기댄 거품과 구별되며, 기업 재무구조도 고전적 거품 시기보다 탄탄하다고 평가했다.",
-    "애널리스트들은 탄탄한 이익 성장이 시장을 완충할 수 있으며, 조정이 오더라도 가치 중심 투자자에게는 새로운 매수 기회가 될 수 있다고 시사했다. 또한 규제 당국의 감시가 투자 심리에 추가로 부담이 될 수 있다고 봤다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "gundlach-i-just-want-out-billionaire-investor-jeffrey-gun-3",
-   "group": "투자 거장",
-   "org": "DoubleLine Capital",
-   "person": "Jeffrey Gundlach",
-   "kind": "report",
-   "title": "'나는 빠지고 싶다': 2007년 주택 붕괴를 예견한 억만장자 투자자 Jeffrey Gundlach, AI 주식 비중은 거의 없어야 한다고 말하다",
-   "title_orig": "‘I just want out’: Billionaire investor Jeffrey Gundlach, who called the housing bust in 2007, says you should have almost nothing in AI stocks",
-   "url": "https://www.msn.com/en-us/news/other/i-just-want-out-billionaire-investor-jeffrey-gundlach-who-called-the-housing-bust-in-2007-says-you-should-have-almost-nothing-in-ai-stocks/ar-AA2ixqZM",
-   "outlet": "Moneywise on MSN",
-   "published_kst": "2026-11-30T13:30:00+09:00",
-   "stance": {
-    "ai_tech": -2,
-    "market": -1
-   },
-   "args": [
-    "밸류에이션",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "Gundlach는 AI를 둘러싼 시장 서사가 낙관에서 우려로 바뀌고 있는데도 밸류에이션이 매우 높다고 본다. AI 경쟁의 패자가 나오면서 위험자산이 크게 조정받을 것이며 시점은 멀지 않다고 경고한다. 다만 전량 매도나 공매도는 하지 않고, AI 노출이 거의 없는 동일가중 주식·채권·실물자산 중심으로 자산을 배분하라고 권한다.",
-   "points": [
-    "과거에는 다른 형태의 주식 수단을 통해 AI를 일부 보유하는 것이 전혀 문제없다고 생각했다. 그러나 AI의 능력에 대한 우려와 속도 조절 요구가 나오는 지금은 \"빠지고 싶다\"고 말했다.",
-    "무언가가 순조롭게 굴러가고, 그에 대한 믿음이 크고, 많은 돈이 벌리고 있는데, 갑자기 서사가 \"이것이 우리 모두를 죽일 것\"이라는 식으로 상당히 급격하게 바뀌는 것은 다소 이상한 행태라고 말했다.",
-    "분위기가 \"밝은 면을 보자\"에서 \"잠깐, 모든 게 완벽한 건 아니다\"로 바뀌었고 지금이 바로 그 지점인데, 그것도 매우 높은 밸류에이션 상태에서 일어나고 있다고 말했다.",
-    "AI 트레이드가 언제 무너질지는 모르지만, 아마도 늦기보다는 이른 시점일 것이라고 말했다.",
-    "AI라는 성배를 향한 경쟁에서 낙오자와 패자가 나올 것이며 반드시 일어날 일이라고 말했다. 이것이 위험자산의 다음 번 매우 큰 하락(drawdown)으로 이어질 것이라고 했다.",
-    "전부 팔지도 않고 무언가를 공매도하지도 않지만, 가장 큰 타격을 입을 영역에서 점점 더 멀어지고 싶다고 말했다.",
-    "향후 1년 안에 인플레이션 충격이든 공급 충격이든 어떤 충격이 없다면 놀랄 것이라고 말했다. 그가 크게 두려워하는 이유는 \"결산의 날\"과 그에 따라 요구될 대응이 우리에게 큰 영향을 미칠 것이기 때문이라고 했다.",
-    "포트폴리오의 40%를 AI에 두지 않고 AI 비중을 거의 0으로 두며 가능한 한 멀어지는 것이 이 전략의 핵심이라고 했다. 그가 권하는 모든 것은 AI 노출과 완전히 분리되어 있다고 말했다."
    ],
    "judged": {
     "basis": "full_text",
