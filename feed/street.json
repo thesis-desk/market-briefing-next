@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 16,
+   "value": 17,
    "label": "낙관 우위",
    "orgs": 33,
-   "items": 99
+   "items": 98
   },
   "market": {
-   "value": 2,
+   "value": 3,
    "label": "엇갈림",
    "orgs": 22,
-   "items": 59
+   "items": 58
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 23,
+    "ai_tech": 25,
     "ai_tech_orgs": 7,
-    "market": 14,
+    "market": 17,
     "market_orgs": 7
    },
    {
@@ -122,18 +122,18 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "투자 회수",
      "n": 13
     },
     {
-     "tag": "금리·거시",
-     "n": 9
+     "tag": "밸류에이션",
+     "n": 8
     },
     {
-     "tag": "밸류에이션",
+     "tag": "금리·거시",
      "n": 8
     },
     {
@@ -11177,101 +11177,6 @@
    "summary": "Michael Burry는 엔비디아 AI 칩의 임대료가 급락했다는 보도가 사실이라면 가격이 더 조정받아야 한다고 X에 게시했다. 칩 임대 가격 하락에 따른 추가 하락 압력을 시사한 것이다.",
    "points": [
     "엔비디아 AI 칩 임대료가 급락했다는 보도가 사실이라면 가격이 더 조정(하락)되어야 할 여지가 있다고 월요일 X 게시글에서 말했다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "gurley-snowflake-trades-on-sales-which-bill-gurley-call",
-   "group": "벤처캐피털",
-   "org": "Benchmark",
-   "person": "Bill Gurley",
-   "kind": "report",
-   "title": "빌 거얼리, 매출 기준 거래를 '어리석은' 지표라 비판…스노우플레이크 12월 2일 실적은 현금흐름을 입증해야",
-   "title_orig": "Snowflake Trades on Sales, Which Bill Gurley Calls Idiotic. Its December 2 Report Must Show Cash Flow",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-trades-sales-bill-gurley-134004430.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-12-01T01:59:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "밸류에이션"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "morgan-stanley-morgan-stanley-says-correction-is-over-calls-it",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "Morgan Stanley, \"조정은 끝났다\"며 매수 기회로 규정 — Broadcom·Alphabet 추천",
-   "title_orig": "Morgan Stanley Says Correction Is Over, Calls It a Buying Opportunity — Touts Broadcom, Alphabet",
-   "url": "https://finance.biggo.com/news/b93f651e-55df-4e92-a10e-6a0de0bc073d",
-   "outlet": "finance.biggo",
-   "published_kst": "2026-12-01T01:35:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "금리·거시",
-    "밸류에이션",
-    "수요·채택"
-   ],
-   "summary": "Morgan Stanley의 Mike Wilson 팀은 6월에 시작된 조정이 끝났고 강세장의 다음 국면이 시작되고 있다고 주장했다. 2027년까지 견조한 이익 성장과 연준이 시장 예상만큼 금리를 올리지 않을 것이라는 전망을 근거로, 순환주와 Broadcom·Alphabet 등 AI 관련주 매수를 권했다. 지난주에는 매도세가 바닥을 쳤고 기업 이익과 밸류에이션이 주가 반등을 뒷받침한다고 밝혔다.",
-   "points": [
-    "Mike Wilson이 이끄는 Morgan Stanley 전략팀은 최근 보고서에서 \"6월에 시작된 조정은 끝났다\"며 \"강세장의 다음 국면이 시작되고 있다\"고 밝혔다.",
-    "이러한 낙관은 견조한 소비 지출, AI 도입 확대, 산업 성장, 에너지 가격 하락, 금리 변동성 축소를 바탕으로 2027년까지 이익이 탄탄하게 성장할 것이라는 전망에 근거한다.",
-    "연준은 \"시장이 예상하는 만큼 금리를 올리지 않을 것\"이며, \"금융 여건이 이미 2022년 수준으로 긴축된 만큼 연준은 내년에 더 완화적인 정책을 펼 수 있다\"고 보았다.",
-    "투자자들은 연준의 다음 행보를 둘러싼 불확실성이 해소될 때까지 기다리지 말아야 한다고 강조했다.",
-    "보고서는 \"망설임은 흔히 투자자에게 고통과 손실을 안긴다\"며 \"지금은 과정을 믿고 시장에 발을 들일 때\"라고 말했다.",
-    "구체적인 매수 대상으로 순환주와 함께 Broadcom, Alphabet 같은 AI 관련주를 꼽았다.",
-    "Morgan Stanley는 지난주 매도세가 바닥을 쳤으며 기업 이익과 밸류에이션 모두 주가 반등을 뒷받침한다고 밝혔다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ackman-wall-street-is-bracing-for-another-fed-rate-hike",
-   "group": "투자 거장",
-   "org": "Pershing Square",
-   "person": "Bill Ackman",
-   "kind": "report",
-   "title": "월가는 또 한 번의 Fed 금리 인상에 대비하는데, Bill Ackman은 오히려 연말 증시 강세장을 본다",
-   "title_orig": "Wall Street is bracing for another Fed rate hike. Bill Ackman sees a year-end stock market bull run instead.",
-   "url": "https://www.msn.com/en-us/news/other/wall-street-is-bracing-for-another-fed-rate-hike-bill-ackman-sees-a-year-end-stock-market-bull-run-instead/ar-AA2izrnE",
-   "outlet": "International Business Times on MSN",
-   "published_kst": "2026-12-01T00:00:01+09:00",
-   "stance": {
-    "ai_tech": null,
-    "market": 2
-   },
-   "args": [
-    "금리·거시",
-    "밸류에이션"
-   ],
-   "summary": "Ackman은 12월 9일 Fed 결정 이후 헤지펀드가 매수자로 돌아오면서 2026년 말 증시가 강세장을 맞을 것이라고 전망했다. 펀드들이 이미 주식 비중과 레버리지를 크게 줄였고, 기업 실적이 강하며 주가가 꽤 싸다고 봤다. 한편 추가 금리 인상이 금융 여건을 압박해 경기침체로 이어질 수 있다고 앞서 경고했고, 패시브 투자와 고레버리지 퀀트 펀드의 단기 영향력도 지적했다.",
-   "points": [
-    "2026년을 마무리하면서 강세장(불 런)을 맞을 준비가 되어 있다고 생각한다.",
-    "Ackman은 12월 Fed 회의에서 기준금리가 25bp 인상될 것으로 예상하지만, Warsh 의장이 추가 인상을 공격적으로 시사하지는 않을 것으로 본다. 또한 Warsh가 '문제없다'는 신호를 주면 펀드들이 매수자가 될 것이라고 썼다.",
-    "휘발유 가격 하락과 긴축적인 금융 여건이 인플레이션 압력을 낮출 수 있는 요인이며, 그 덕에 Warsh가 또 한 번 금리를 올리더라도 덜 매파적인 어조를 택할 수 있다고 짚었다.",
-    "많은 펀드가 이미 주식 노출을 크게 줄이고 레버리지(투자 포지션을 늘리기 위해 빌린 돈)도 줄였다고 주장했다. 이는 시장 노출을 제한했지만, 심리가 개선되면 포지션을 다시 쌓을 여력이 있다는 뜻이기도 하다.",
-    "강한 기업 실적과, 그가 \"pretty cheap(꽤 싸다)\"고 표현한 주식 밸류에이션을 낙관의 근거로 들었다.",
-    "앞선 게시물에서는 금리를 또 올리면 금융 여건이 더 압박받아 경제가 침체로 향할 수 있다고 경고했다. 높은 금리가 이미 기업의 자금 조달을 크게 비싸게 만들었다고 주장하며 SpaceX가 직면한 차입 비용을 예로 들었다.",
-    "인덱스펀드가 유통 주식의 상당 부분을 흡수해 실제 거래되는 주식 물량이 줄고, 그 결과 단기 매매를 하는 투자자의 영향력이 커진다고 주장했다. 특히 고레버리지 퀀트 헤지펀드와 개인투자자가 단기 가격 움직임을 좌우하는 핵심 주체가 되었다고 평가했다.",
-    "일부 퀀트 펀드는 10~12배 이상의 레버리지를 쓰기 때문에 포지션의 비교적 작은 변화도 시장 가격에 더 큰 영향을 미친다고 말했다. 또한 최근 주식 매수를 줄였던 개인투자자들이 금요일에 다시 매수에 나섰다고 언급했다."
    ],
    "judged": {
     "basis": "full_text",
