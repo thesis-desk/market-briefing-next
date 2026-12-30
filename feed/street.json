@@ -11249,44 +11249,6 @@
     "tier": "standard"
    },
    "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "burry-michael-burry-is-almost-all-long-but-he-wants-yo",
-   "group": "투자 거장",
-   "org": "Michael Burry",
-   "person": null,
-   "kind": "report",
-   "title": "Michael Burry는 거의 전부 매수 포지션이지만, AI 부채 경고를 먼저 읽어보라고 한다",
-   "title_orig": "Michael Burry Is Almost All Long, but He Wants You to Read This AI Debt Warning First",
-   "url": "https://247wallst.com/investing/2026/11/30/michael-burry-is-almost-all-long-but-he-wants-you-to-read-this-ai-debt-warning-first",
-   "outlet": "24/7 Wall St.",
-   "published_kst": "2026-11-30T17:43:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 1
-   },
-   "args": [
-    "자금 조달·신용",
-    "투자 회수"
-   ],
-   "summary": "Burry는 AI 신용 위험을 다룬 비관적 에세이를 11월 29일 다시 올리며 시장 개장 전에 꼭 읽으라고 했지만, 그 내용이 자신의 견해는 아니라고 선을 그었다. 11월 25일 점검에서는 일시적으로 거의 전부 매수 포지션이고 현금이 약 25%이며, 보통주 공매도는 불리한 비대칭이라고 말했다.",
-   "points": [
-    "Burry는 11월 29일 일요일 밤 AI 신용을 다룬 에세이를 다시 올리면서, 이번 주 시장이 본격적으로 열리기 전에 반드시 읽어야 하니 맨 위로 다시 올려 두라고 했다.",
-    "추수감사절 밤 게시물에서 Burry는 반드시 읽어야 할 글이라고 하면서, 그 글은 자신의 생각이 아니지만 그래도 읽혀야 한다고 말했다.",
-    "11월 25일 점검에서 Burry는 자신이 일시적으로 거의 전부 매수 포지션이며 공매도 기회는 계속 살피고 있다고 밝혔고, 현금 비중은 약 25%였다.",
-    "Burry는 보통주를 공매도하는 것이 불리한 쪽으로 비대칭이라고 말했다."
-   ],
-   "evidence": [
-    {
-     "ko": "Burry는 보통주를 공매도하는 것이 불리한 쪽으로 비대칭이라고 말했다.",
-     "orig": "He also called shorting common stock “asymmetric the wrong way.”"
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
