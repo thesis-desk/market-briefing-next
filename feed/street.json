@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-30T23:46:56+09:00",
+ "updated_kst": "2026-12-31T02:48:41+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 17,
    "label": "낙관 우위",
    "orgs": 33,
-   "items": 98
+   "items": 101
   },
   "market": {
    "value": 3,
@@ -19,7 +19,7 @@
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 25,
+    "ai_tech": 26,
     "ai_tech_orgs": 10,
     "market": -25,
     "market_orgs": 2
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 25,
+    "ai_tech": 23,
     "ai_tech_orgs": 7,
     "market": 17,
     "market_orgs": 7
@@ -112,8 +112,8 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": 0,
-    "ai_tech_orgs": 12,
+    "ai_tech": 4,
+    "ai_tech_orgs": 13,
     "market": 13,
     "market_orgs": 7
    }
@@ -160,18 +160,18 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 36
+     "n": 37
     },
     {
      "tag": "투자 회수",
      "n": 26
     },
     {
-     "tag": "자금 조달·신용",
-     "n": 15
+     "tag": "밸류에이션",
+     "n": 16
     },
     {
-     "tag": "밸류에이션",
+     "tag": "자금 조달·신용",
      "n": 15
     },
     {
@@ -180,7 +180,7 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 13
+     "n": 14
     },
     {
      "tag": "전력·공급 제약",
@@ -199,6 +199,39 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "citi-citi-s-fatima-boolani-talks-cybersecurity-demand",
+   "group": "투자은행",
+   "org": "Citi",
+   "person": "Fatima Boolani",
+   "kind": "publication",
+   "title": "Citi의 Fatima Boolani, 사이버보안 수요와 위험을 말하다 | Bloomberg Talks",
+   "title_orig": "Citi's Fatima Boolani Talks Cybersecurity Demand, Risks | Bloomberg Talks",
+   "url": "https://www.youtube.com/watch?v=J4BLOJ1j3Js",
+   "outlet": "Bloomberg Podcasts (유튜브)",
+   "published_kst": "2026-12-31T02:20:51+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "경쟁·해자",
+    "정책·지정학"
+   ],
+   "summary": "Citi의 Fatima Boolani는 AI 도입 확산과 공격 표면 확대로 사이버보안 지출이 늘어나는 압력이 커진다고 본다. 동시에 사이버보안이 AI 도입 속도를 늦추는 제동 장치나 생산성 세금이 될 수 있는지 논의한다. 신뢰를 쌓은 기존 플랫폼 업체가 AI 특화 보안 기회를 가장 잘 포착할 위치에 있다고 말한다.",
+   "points": [
+    "사이버보안이 AI 도입의 제동 장치로 작용할 수 있는지가 핵심 쟁점이라고 본다.",
+    "사이버보안은 방향성 면에서 지출이 계속 늘어나는 인플레이션적 영역이다.",
+    "기존 플랫폼 업체가 AI 특화 보안이라는 증분 기회를 가장 잘 포착할 위치에 있다고 본다.",
+    "지정학적 긴장 속에서 핵심 인프라 보안이 기업들의 최우선 관심 영역이 될 것으로 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-special-encore-midterms-could-delay-the-ai-build",
    "group": "투자은행",
@@ -233,6 +266,34 @@
    }
   },
   {
+   "id": "morgan-stanley-morgan-stanley-says-oracle-would-crack-first-if",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": null,
+   "kind": "report",
+   "title": "Morgan Stanley, AI 지출이 멈추면 Oracle이 가장 먼저 무너질 것이라고 밝혀. 우리 모델은 여전히 44% 상승 여력을 본다",
+   "title_orig": "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-says-oracle-crack-153439786.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-30T16:34:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "투자 회수"
+   ],
+   "summary": "Morgan Stanley는 AI 지출이 둔화될 경우 하이퍼스케일러 중 Oracle이 가장 크게 노출돼 있다고 지적했다. 기사에는 이 경고의 구체적 근거나 AI 지출 둔화 가능성에 대한 판단은 실려 있지 않다.",
+   "points": [
+    "Morgan Stanley는 AI 지출이 둔화될 경우 Oracle을 가장 큰 영향을 받을 하이퍼스케일러로 지목했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
    "id": "burry-exclusive-michael-burry-says-the-ai-bubble-has-b",
    "group": "투자 거장",
    "org": "Michael Burry",
@@ -261,6 +322,44 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "theory-shrink-or-switch",
+   "group": "벤처캐피털",
+   "org": "Tomasz Tunguz (Theory Ventures)",
+   "person": "Tomasz Tunguz",
+   "kind": "publication",
+   "title": "Shrink or Switch",
+   "title_orig": "Shrink or Switch",
+   "url": "https://tomtunguz.com/base-rates-for-ndr-in-2027",
+   "outlet": "Tomasz Tunguz",
+   "published_kst": "2026-12-30T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "수요·채택",
+    "밸류에이션",
+    "경쟁·해자"
+   ],
+   "summary": "소프트웨어 기업은 매년 매출의 약 12%가 이탈해 AI 사업이 없으면 위축이 예상되고, AI 기업은 기존 고객 지출이 두 배 넘게 늘어난다고 주장한다. 기업 예산이 기존 소프트웨어·IT 서비스에서 AI로 이동하고 있어 AI로의 전환이 필수이며, 2027년에는 소프트웨어 기업으로 남는 것이 가장 쉬운 위축 경로라고 본다.",
+   "points": [
+    "AI 사업이 없는 소프트웨어 기업은 위축이 기본 전망이며 멀티플 압축을 겪는다고 본다.",
+    "AI 전환에 성공하면 기업 가치를 크게 높일 수 있어 AI 전환이 필수라고 주장한다.",
+    "승인된 조달 요청에서 AI 비중이 2.8%에서 12.7%로 커졌고 AI 지출은 4배 늘었지만 전통 소프트웨어는 3% 성장에 그쳤다.",
+    "2027년에는 소프트웨어 기업으로 남는 것이 가장 쉬운 위축 방법이라고 결론짓는다."
+   ],
+   "evidence": [
+    {
+     "ko": "2027년에는 소프트웨어 기업으로 남는 것이 가장 쉬운 위축 방법이라고 결론짓는다.",
+     "orig": "In 2027, the easiest way to shrink is to stay a software company."
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
   },
   {
    "id": "blackstone-blackstone-s-david-levine-on-experiential-real-e",

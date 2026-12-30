@@ -1,21 +1,7 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-30T02:15:12+09:00",
+ "updated_kst": "2026-12-31T02:42:05+09:00",
  "events": [
-  {
-   "company": "Dell Technologies",
-   "ticker": "DELL",
-   "type": "earnings",
-   "period": "2Q27",
-   "date": "2026-09-01",
-   "confirmed": true,
-   "official": false,
-   "source_url": "https://stockanalysis.com/stocks/dell/transcripts/589603-q2-2027/",
-   "consensus_snapshot": false,
-   "report_slug": "dell-2q27-earnings",
-   "status": "published",
-   "note": "원문이 올라온 것을 보고 넣은 일정"
-  },
   {
    "company": "Broadcom",
    "ticker": "AVGO",

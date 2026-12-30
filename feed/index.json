@@ -1,7 +1,28 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-30T23:46:56+09:00",
+ "generated_kst": "2026-12-31T02:48:41+09:00",
  "reports": [
+  {
+   "slug": "semafor-neuralink-s-co-founder-on-curing-blindness-and",
+   "type": "interview",
+   "title": "Max Hodak 인터뷰 : PRIMA의 시력 회복과 뇌의 수명을 늘리기 위한 Science Corporation의 전략",
+   "companies": [
+    {
+     "name": "Science Corporation",
+     "ticker": null
+    },
+    {
+     "name": "Neuralink",
+     "ticker": null
+    }
+   ],
+   "event": "Future Proof",
+   "published_kst": "2026-12-31T02:41:46+09:00",
+   "revised_kst": "2026-12-31T02:41:46+09:00",
+   "revision": 1,
+   "summary": "Science Corporation은 PRIMA로 실명 환자가 다시 글자를 읽을 수 있음을 보여줬지만, 보급 속도는 재활 비용과 보험 지급 조건에 달렸다. Max Hodak이 제시한 더 큰 투자 논점은 AI와 생명공학의 발전 속도를 사람에게서 효과를 검증하는 속도가 따라가지 못한다는 것이다.",
+   "path": "reports/semafor-neuralink-s-co-founder-on-curing-blindness-and.json"
+  },
   {
    "slug": "big-technology-the-truth-about-how-ai-is-changing-work-with",
    "type": "interview",
@@ -17631,11 +17652,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-30T23:46:56+09:00",
+  "updated_kst": "2026-12-31T02:48:41+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2026-12-30T02:15:12+09:00",
+  "updated_kst": "2026-12-31T02:42:05+09:00",
   "path": "calendar.json"
  },
  "watch": {
