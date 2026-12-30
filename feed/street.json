@@ -8,7 +8,7 @@
    "value": 14,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 101
+   "items": 100
   },
   "market": {
    "value": 4,
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 12,
+    "ai_tech": 15,
     "ai_tech_orgs": 6,
     "market": 10,
     "market_orgs": 7
@@ -11331,78 +11331,6 @@
    "summary": "Jim Chanos는 IREN이 내세우는 높은 AI 계약 단가가 재무제표나 단기 가이던스에는 실제로 나타나지 않는다고 지적했다. 그는 이를 투자자에게 팔기 좋은 서사라고 평가했다.",
    "points": [
     "이런 금액이 IREN의 재무제표나 단기 가이던스에 실제로는 전혀 나타나지 않는다는 점이 안타깝다. 하지만 투자자에게 팔기에는 훌륭한 서사다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "el-erian-famed-economist-mohamed-el-erian-details-the-4-b",
-   "group": "투자 거장",
-   "org": "Mohamed El-Erian",
-   "person": null,
-   "kind": "report",
-   "title": "저명 경제학자 Mohamed El-Erian, 2027년 투자자가 직면할 4대 최대 위험을 상세히 설명",
-   "title_orig": "Famed economist Mohamed El-Erian details the 4 biggest risks he sees for investors in 2027",
-   "url": "https://finance.yahoo.com/economy/policy/articles/famed-economist-mohamed-el-erian-145319494.html",
-   "outlet": "Yahoo Finance",
-   "published_kst": "2026-11-30T15:53:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시",
-    "투자 회수",
-    "정책·지정학"
-   ],
-   "summary": "El-Erian은 2027년이 좋든 나쁘든 시장이 '돌파'하는 해가 될 것이라며 무질서한 변동성을 경고했다. 시장의 '빌려온 회복력'이 소진될 위험, 높은 금리의 둔탁한 부담, AI 생산성 붐에 대한 시장의 인내 상실, AI 충격이 촉발할 경기침체 가능성을 4대 위험으로 꼽았다. 정책당국과 기업 지도자가 시장에 떠밀려 무질서한 재조정을 겪기 전에 행동해야 한다고 했다.",
-   "points": [
-    "최근 몇 주간의 격렬한 시장 변동은 2027년 글로벌 경제와 시장이 씨름해야 할 과제를 부각시켰다. 올해가 반복되는 압박 속에서도 '버텨내는' 인상적인 능력으로 규정되는 해였다면, 내년은 좋든 나쁘든 '돌파의 해'가 될 전망이다.",
-    "일부 시장의 회복력은 '빌려온' 것이다. 이란 전쟁 속에서 각국이 원유 비축량에 크게 의존했고, 부채 조달이 AI 트레이드 전반을 떠받쳐 왔다는 취지다.",
-    "빌려온 회복력은 유한하다. 에너지 공급에 새로운 차질이 생기면 특히 큰 타격이 될 것이다.",
-    "이자 지급액이 늘고 국방비 지출도 증가하는 세상에서, 프랑스·일본·영국 등 G-7 3개국이 직면한 부채 문제는 쉽게 억제될 수 없다.",
-    "체계적으로 중요한 국가들의 거시정책 조합이 불균형해 보인다. 많은 나라가 재정 건전성이 '불충분'하고 생산성을 높일 조치도 '불충분'하며, 인플레이션을 잡으려는 금리 인상이라는 통화정책 수단은 '너무 무딜' 수 있다.",
-    "AI 투자 논리는 생산성 급증에 기대 왔지만, 투자자들이 AI의 완전한 효과를 보는 데 필요한 인내심을 잃을 위험이 있다. 미국 내 데이터센터 건설 반발은 '충분한 사회적·정치적 동의를 확보하지 못한' 데서 오는, 시장 인내가 시험받고 있다는 신호의 하나다.",
-    "Google의 최근 연구에 따르면 기업과 정부가 AI를 폭넓게 업무에 도입하고 있지만 사용이 여전히 '얕아서' '상승 여력'을 제한한다.",
-    "마지막으로, 시스템은 금융 사고든 기술 사고든 AI 충격에 점점 취약해지고 있으며, 이는 시장과 기업 투자에 큰 타격을 주고 경기침체 가능성을 높인다. 2027년에는 정책당국과 기업 지도자가 시장에 떠밀리고 누적된 부담이 무질서한 재조정을 강요하기 전에 행동해야 한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-morgan-stanley-sees-the-next-leg-of-the-bull-mar",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": null,
-   "kind": "report",
-   "title": "Morgan Stanley, 강세장의 다음 국면은 고베타 종목이 이끈다고 전망",
-   "title_orig": "Morgan Stanley sees the next leg of the bull market led by higher-beta names",
-   "url": "https://www.msn.com/en-us/news/other/morgan-stanley-sees-the-next-leg-of-the-bull-market-led-by-higher-beta-names/ar-AA2iyizt",
-   "outlet": "Seeking Alpha on MSN",
-   "published_kst": "2026-11-30T15:36:34+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "수요·채택",
-    "밸류에이션",
-    "투자 회수"
-   ],
-   "summary": "Morgan Stanley는 수요일 장을 직전 주에 짚은 저점의 성공적인 재시험으로 보고 강세 시장 기조를 재확인했다. 경기민감주와 고베타주로 주도권이 옮겨갈 것으로 보며, AI 설비투자 수혜주 일부를 'Fresh Money Buy List'에 추가했다. 심리가 여전히 바닥권이라 우량 반도체 관련주가 내년까지 신고가에 도달할 여지가 있다고 본다.",
-   "points": [
-    "Morgan Stanley는 수요일 장을 직전 주에 짚어둔 저점의 성공적인 재시험으로 보고 주식에 대해 더 건설적인 입장을 취하게 되었다.",
-    "이 확인이 새로운 상승의 토대를 마련한다고 보며 강세 시장 입장을 재확인했다. 애널리스트들은 강세장의 다음 국면에서 주도권이 더 경기민감적이고 베타가 높은 종목으로 옮겨갈 것으로 예상한다.",
-    "이 틀 안에서 우량 경기민감주와 AI 설비투자의 일부 수혜주를 'Fresh Money Buy List'에 추가하고 있다.",
-    "6월 반도체 약세 속에서 더 신중한 자세를 취했으나, 이제는 그 조정이 끝났다고 보며 적어도 급반등을 예상한다. 심리가 여전히 바닥권이어서 우량 반도체 및 관련 종목이 내년까지 신고가에 이를 여지가 있다고 본다.",
-    "비중확대 등급으로 새로 추가한 종목은 Broadcom, Taiwan Semiconductor, ASML, Seagate Technology, Lam Research, Alphabet, Lowe's, Bloom Energy, Hut 8, GE Vernova이다."
    ],
    "judged": {
     "basis": "full_text",
