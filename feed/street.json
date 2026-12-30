@@ -11215,40 +11215,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ubs-house-view-daily-fundamentals-remain-constructiv",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | 시장이 시험대에 오르지만 펀더멘털은 여전히 우호적",
-   "title_orig": "House View Daily | Fundamentals remain constructive as markets face tests",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261130_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-11-30T19:58:48+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "밸류에이션",
-    "쏠림",
-    "금리·거시"
-   ],
-   "summary": "UBS는 AI 투자가 충분한 수익을 낼지 불확실하고 높은 기대와 쏠린 지수, 이익 증가 둔화 가능성 때문에 글로벌 주식은 중립으로 본다. 다만 견조한 경제 여건 속에 S&P 500은 향후 1년간 오를 것으로 예상하며, 채권·유로존 주식·원자재·중국 내수주에 대해서는 긍정적이다.",
-   "points": [
-    "AI 투자가 충분한 수익을 낼지 불분명해 글로벌 주식은 중립이며, 높은 기대와 쏠린 지수 탓에 상승폭이 완만할 수 있다.",
-    "높은 기대, 집중된 지수, 이익 증가 둔화 가능성이 앞으로의 추가 상승을 제한할 수 있다고 본다.",
-    "경제가 견조해 S&P 500이 향후 1년간 상승할 것으로 예상한다.",
-    "유로존은 AI 외에도 이익 동력이 다양해 매력적이며, 채권 또한 매력적으로 평가한다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
