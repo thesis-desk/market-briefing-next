@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-31T02:48:41+09:00",
+ "updated_kst": "2026-12-31T05:41:51+09:00",
  "items": [
   {
    "id": "citi-citi-s-fatima-boolani-talks-cybersecurity-demand",
@@ -67,6 +67,53 @@
    "judged": {
     "basis": "full_text",
     "tier": "standard"
+   }
+  },
+  {
+   "id": "boe-ai-boom-could-trigger-market-shocks-bank-of-engl",
+   "group": "중앙은행·국제기구",
+   "org": "영란은행",
+   "person": null,
+   "kind": "report",
+   "title": "AI 붐이 시장 충격을 촉발할 수 있다고 영란은행 총재가 경고",
+   "title_orig": "AI boom could trigger market shocks, Bank of England boss warns",
+   "url": "https://www.europesays.com/3478595",
+   "outlet": "europesays",
+   "published_kst": "2026-12-30T16:54:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -1
+   },
+   "args": [
+    "밸류에이션"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
+  {
+   "id": "imf-international-monetary-fund-warns-of-ai-driven-m",
+   "group": "중앙은행·국제기구",
+   "org": "IMF",
+   "person": null,
+   "kind": "report",
+   "title": "IMF, AI 기대 수익 재평가가 글로벌 증시의 큰 조정을 촉발할 수 있다고 경고",
+   "title_orig": "International Monetary Fund warns of AI-driven market correction in global economy – The Irish Times",
+   "url": "https://www.europesays.com/3478593",
+   "outlet": "europesays",
+   "published_kst": "2026-12-30T16:53:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": -2
+   },
+   "args": [
+    "투자 회수",
+    "밸류에이션"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
    }
   },
   {
