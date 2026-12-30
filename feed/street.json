@@ -5,16 +5,16 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 8,
+   "value": 10,
    "label": "엇갈림",
-   "orgs": 36,
-   "items": 106
+   "orgs": 35,
+   "items": 104
   },
   "market": {
-   "value": 0,
+   "value": 5,
    "label": "엇갈림",
-   "orgs": 24,
-   "items": 62
+   "orgs": 23,
+   "items": 61
   },
   "by_group": [
    {
@@ -33,10 +33,10 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 3,
-    "ai_tech_orgs": 7,
-    "market": -4,
-    "market_orgs": 8
+    "ai_tech": 12,
+    "ai_tech_orgs": 6,
+    "market": 10,
+    "market_orgs": 7
    },
    {
     "group": "투자은행",
@@ -122,7 +122,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 18
+     "n": 17
     },
     {
      "tag": "투자 회수",
@@ -130,11 +130,11 @@
     },
     {
      "tag": "금리·거시",
-     "n": 12
+     "n": 11
     },
     {
      "tag": "밸류에이션",
-     "n": 11
+     "n": 10
     },
     {
      "tag": "쏠림",
@@ -145,12 +145,12 @@
      "n": 6
     },
     {
-     "tag": "정책·지정학",
-     "n": 5
+     "tag": "수요·채택",
+     "n": 3
     },
     {
-     "tag": "수요·채택",
-     "n": 4
+     "tag": "정책·지정학",
+     "n": 3
     },
     {
      "tag": "전력·공급 제약",
@@ -11522,63 +11522,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "bis-leverage-is-gathering-around-government-debt-and",
-   "group": "중앙은행·국제기구",
-   "org": "BIS",
-   "person": null,
-   "kind": "report",
-   "title": "BIS 이코노미스트: 정부 부채와 AI 투자 주변으로 레버리지 집중 경고",
-   "title_orig": "Leverage is gathering around government debt and AI spending, BIS economist warns",
-   "url": "https://www.etfstream.com/articles/leverage-is-gathering-around-government-debt-and-ai-spending-bis-economist-warns",
-   "outlet": "ETF Stream",
-   "published_kst": "2026-11-30T09:00:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": -1
-   },
-   "args": [
-    "자금 조달·신용",
-    "금리·거시"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
-  },
-  {
-   "id": "theory-scoring-2026-s-predictions",
-   "group": "벤처캐피털",
-   "org": "Tomasz Tunguz (Theory Ventures)",
-   "person": "Tomasz Tunguz",
-   "kind": "publication",
-   "title": "2026년 예측 채점",
-   "title_orig": "Scoring 2026's Predictions",
-   "url": "https://tomtunguz.com/scoring-2026-predictions",
-   "outlet": "Tomasz Tunguz",
-   "published_kst": "2026-11-30T09:00:00+09:00",
-   "stance": {
-    "ai_tech": 2,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "투자 회수",
-    "경쟁·해자",
-    "전력·공급 제약"
-   ],
-   "summary": "화자는 2026년 예측 12개를 채점해 9.3/12점을 받았다고 밝히며, AI 에이전트 지출·자율 작업 시간·구글의 AI 경쟁력·데이터센터 투자 등이 대체로 예측대로 확대되었다고 본다. 기업 AI 예산 점검과 일부 범주의 상품화 같은 마찰은 있었지만, 2027년에는 AI가 모두에게 더 야심찬 예측을 요구한다고 결론짓는다.",
-   "points": [
-    "기업의 AI 에이전트 지출이 급증해 컴퓨팅 비용이 인건비를 넘어서는 사례가 나타났다.",
-    "AI 모델의 자율 작업 수행 시간이 하루 업무시간을 크게 넘어섰다.",
-    "데이터센터 등 AI 관련 투자는 GDP 대비 2.5%로 평균의 약 두 배지만 예측한 3.5%에는 못 미쳤다.",
-    "구글은 클라우드 성장률과 추론 효율에서 경쟁사와 격차를 벌렸다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
