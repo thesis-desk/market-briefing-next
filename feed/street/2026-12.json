@@ -1,8 +1,71 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-30T08:50:40+09:00",
+ "updated_kst": "2026-12-30T23:46:56+09:00",
  "items": [
+  {
+   "id": "morgan-stanley-special-encore-midterms-could-delay-the-ai-build",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Ariana Salvatore",
+   "kind": "publication",
+   "title": "특별 앙코르: 중간선거는 AI 인프라 구축을 늦출 수는 있어도 무너뜨리지는 못한다",
+   "title_orig": "Special Encore: Midterms Could Delay the AI Buildout, Not Derail It",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-30T23:00:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "전력·공급 제약",
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "중간선거로 데이터센터에 대한 정치적 반대가 커졌지만, 이는 건설 여부보다 입지·시점·비용을 바꿀 가능성이 크다고 본다. 미국 데이터센터 약 5GW가 2028년에서 2029년으로 이연되며, 기본 시나리오는 투자 축소가 아닌 지연이다. 전력 부족이 핵심 병목이며 대형 하이퍼스케일러가 유리하고, AI 가치사슬 전반에서 선별적 기회가 있다고 본다.",
+   "points": [
+    "중간선거는 데이터센터를 지을지 여부보다 입지, 가동 시점, 비용을 바꿀 가능성이 크다.",
+    "하이퍼스케일러 설비투자의 기본 시나리오는 근본적 축소가 아니라 지연이다.",
+    "2028년까지 미국 데이터센터 전력이 크게 부족해 병목이 컴퓨팅 장비에서 전력으로 옮겨가고 있다.",
+    "정치적 제약은 AI 투자 사이클을 탈선시키기보다 재편하고 연장할 가능성이 크다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "burry-exclusive-michael-burry-says-the-ai-bubble-has-b",
+   "group": "투자 거장",
+   "org": "Michael Burry",
+   "person": null,
+   "kind": "report",
+   "title": "독점: Michael Burry는 AI 버블이 터졌다고 말하지만, 이 클라우드 CEO는 수요가 '끝이 없다'고 말한다",
+   "title_orig": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is ‘Insatiable’",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-michael-burry-says-ai-130737636.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-30T14:07:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "자금 조달·신용"
+   ],
+   "summary": "Burry는 AI 버블이 이미 터졌다고 본다. Nvidia의 문제가 신규 데이터센터 자금 조달을 위협하고 있으며, AI 설비투자가 1년 안에 정점을 찍은 뒤 수년간 감소할 수 있다고 주장했다.",
+   "points": [
+    "Michael Burry는 AI 버블이 이미 터졌다고 생각한다.",
+    "Burry는 New Yorker가 월요일 게재한 인터뷰에서 Nvidia의 문제가 신규 데이터센터의 자금 조달을 위협해 왔고, AI 설비투자가 1년 안에 정점에 이를 수 있으며 그 뒤 수년간 감소가 이어질 수 있다고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "blackstone-blackstone-s-david-levine-on-experiential-real-e",
    "group": "PE·대체투자",
