@@ -8,7 +8,7 @@
    "value": 10,
    "label": "엇갈림",
    "orgs": 35,
-   "items": 104
+   "items": 103
   },
   "market": {
    "value": 5,
@@ -40,7 +40,7 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 21,
+    "ai_tech": 19,
     "ai_tech_orgs": 7,
     "market": 17,
     "market_orgs": 7
@@ -168,7 +168,7 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "금리·거시",
