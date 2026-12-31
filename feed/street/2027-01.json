@@ -1,8 +1,41 @@
 {
  "schema": 1,
  "month": "2027-01",
- "updated_kst": "2027-01-01T02:19:07+09:00",
+ "updated_kst": "2027-01-01T05:16:31+09:00",
  "items": [
+  {
+   "id": "apollo-apollo-global-management-s-torsten-slok-reveals",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": "Torsten Slok",
+   "kind": "publication",
+   "title": "Apollo Global Management의 Torsten Slok, 2026년 핵심 AI 테마를 밝히다",
+   "title_orig": "Apollo Global Management's Torsten Slok reveals key AI theme of 2026",
+   "url": "https://www.youtube.com/watch?v=5lceErmxosE",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2027-01-01T02:16:42+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "Apollo의 Torsten Slok은 금리 상승, 하이퍼스케일러 스프레드 확대, 엔비디아 관련 변수가 데이터센터 구축에 역풍이 되어 2027년 AI 설비투자 증가세가 둔화될 수 있다고 본다. 급격한 침체나 급감을 주장하는 것은 아니며, 컨센서스 기대가 매우 높은 만큼 현실적인 시나리오는 증가율의 완만한 둔화라고 말한다.",
+   "points": [
+    "데이터센터·AI 지출만 늘고 나머지 건설은 금리 영향으로 줄어드는 뚜렷한 괴리가 나타났다.",
+    "하이퍼스케일러 스프레드 확대와 엔비디아 관련 상황이 데이터센터 구축의 역풍이라고 본다.",
+    "급격한 둔화나 침체가 아니라 AI·데이터센터 부문에서 어느 정도 완만해지는 시나리오를 제시한다.",
+    "하이퍼스케일러 컨센서스상 성장률 둔화 조짐이 이미 있어 AI 구축 증가율의 정점이 지났을 수 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "ark-cathie-wood-s-2027-outlook-for-growth-and-inflat",
    "group": "자산운용",

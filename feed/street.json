@@ -1,32 +1,32 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T02:19:07+09:00",
+ "updated_kst": "2027-01-01T05:16:48+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 6,
+   "value": 2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 97
+   "items": 98
   },
   "market": {
-   "value": -1,
+   "value": -3,
    "label": "엇갈림",
-   "orgs": 23,
-   "items": 55
+   "orgs": 24,
+   "items": 56
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 34,
+    "ai_tech": 18,
     "ai_tech_orgs": 9,
-    "market": 0,
-    "market_orgs": 1
+    "market": -25,
+    "market_orgs": 2
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 40,
+    "ai_tech": 38,
     "ai_tech_orgs": 5,
     "market": -17,
     "market_orgs": 3
@@ -119,21 +119,21 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -18,
-    "ai_tech_orgs": 18,
-    "market": 2,
-    "market_orgs": 11
+    "ai_tech": -21,
+    "ai_tech_orgs": 19,
+    "market": -2,
+    "market_orgs": 12
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 15
+     "n": 17
     },
     {
      "tag": "투자 회수",
-     "n": 13
+     "n": 15
     },
     {
      "tag": "밸류에이션",
@@ -141,7 +141,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 7
+     "n": 8
     },
     {
      "tag": "쏠림",
@@ -152,22 +152,22 @@
      "n": 5
     },
     {
-     "tag": "수요·채택",
-     "n": 2
-    },
-    {
      "tag": "정책·지정학",
-     "n": 2
+     "n": 3
     },
     {
      "tag": "전력·공급 제약",
-     "n": 1
+     "n": 2
+    },
+    {
+     "tag": "수요·채택",
+     "n": 2
     }
    ],
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 35
+     "n": 34
     },
     {
      "tag": "투자 회수",
@@ -183,11 +183,11 @@
     },
     {
      "tag": "밸류에이션",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "경쟁·해자",
-     "n": 13
+     "n": 12
     },
     {
      "tag": "전력·공급 제약",
@@ -206,6 +206,39 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "apollo-apollo-global-management-s-torsten-slok-reveals",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": "Torsten Slok",
+   "kind": "publication",
+   "title": "Apollo Global Management의 Torsten Slok, 2026년 핵심 AI 테마를 밝히다",
+   "title_orig": "Apollo Global Management's Torsten Slok reveals key AI theme of 2026",
+   "url": "https://www.youtube.com/watch?v=5lceErmxosE",
+   "outlet": "CNBC Television (유튜브)",
+   "published_kst": "2027-01-01T02:16:42+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "금리·거시",
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "summary": "Apollo의 Torsten Slok은 금리 상승, 하이퍼스케일러 스프레드 확대, 엔비디아 관련 변수가 데이터센터 구축에 역풍이 되어 2027년 AI 설비투자 증가세가 둔화될 수 있다고 본다. 급격한 침체나 급감을 주장하는 것은 아니며, 컨센서스 기대가 매우 높은 만큼 현실적인 시나리오는 증가율의 완만한 둔화라고 말한다.",
+   "points": [
+    "데이터센터·AI 지출만 늘고 나머지 건설은 금리 영향으로 줄어드는 뚜렷한 괴리가 나타났다.",
+    "하이퍼스케일러 스프레드 확대와 엔비디아 관련 상황이 데이터센터 구축의 역풍이라고 본다.",
+    "급격한 둔화나 침체가 아니라 AI·데이터센터 부문에서 어느 정도 완만해지는 시나리오를 제시한다.",
+    "하이퍼스케일러 컨센서스상 성장률 둔화 조짐이 이미 있어 AI 구축 증가율의 정점이 지났을 수 있다고 본다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자막(제작자 제공)(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "ark-cathie-wood-s-2027-outlook-for-growth-and-inflat",
    "group": "자산운용",
@@ -304,6 +337,44 @@
     "Dalio는 버블 붕괴 시점이 가깝다고 생각한다고 덧붙였다.",
     "Dalio는 AI에 막대한 규모의 부채가 투입되고 있다고 주장했으며, 금리가 계속 오르면 버블이 터지기 시작할 수 있다고 보았다.",
     "Dalio는 11월 25일 Kitco News가 보도한 인터뷰에서 금은 분산투자 수단으로서 포트폴리오의 일부가 되어야 하며, 적정 비중은 10~15%라고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
+  {
+   "id": "chamath-chamath-palihapitiya-sees-potential-massive-impa",
+   "group": "벤처캐피털",
+   "org": "Social Capital",
+   "person": "Chamath Palihapitiya",
+   "kind": "report",
+   "title": "Chamath Palihapitiya, AI 규제가 시장에 '막대한 영향'을 미칠 수 있다고 전망… Anthropic·OpenAI·Meta가 후원하는 '경쟁 네트워크' 지적",
+   "title_orig": "Chamath Palihapitiya sees potential massive impact on markets from AI rules, flags rival networks backed by Anthropic, OpenAI and Meta",
+   "url": "https://www.msn.com/en-us/money/general/chamath-palihapitiya-sees-potential-massive-impact-on-markets-from-ai-rules-flags-rival-networks-backed-by-anthropic-openai-and-meta/ar-AA2kGsRK",
+   "outlet": "Benzinga on MSN",
+   "published_kst": "2026-12-31T13:21:56+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "정책·지정학",
+    "투자 회수",
+    "자금 조달·신용",
+    "전력·공급 제약"
+   ],
+   "summary": "Palihapitiya는 향후 6개월간의 미국 AI 정책 결정이 AI 기업, 오픈소스 모델, 시장에 '막대한 영향'을 미칠 수 있다고 봤다. Anthropic 측과 OpenAI·Meta 측의 두 경쟁 네트워크가 규제 방향을 둘러싸고 영향력을 행사 중이라고 짚었다. 하이퍼스케일러 설비투자가 GDP의 2.4%에 달하며, AI 구축이 의존하는 여섯 조건 중 셋이 이미 '압박을 받고 있다'고 했다.",
+   "points": [
+    "향후 6개월간 AI에 관한 미국의 정책 결정이 AI 기업, 오픈소스 모델, 시장에 '막대한 영향'을 미칠 수 있다.",
+    "Anthropic은 AI 규제 형성을 추구하는 한 네트워크를 후원하고, OpenAI와 Meta는 다른 네트워크를 후원한다.",
+    "\"그리고 이 모든 것의 배후에서는 두 경쟁 네트워크가 누가 승리할지를 결정하려고 영향력을 행사하고 있다.\"",
+    "Anthropic과 (구 Open Philanthropy인) Coefficient Giving은 효과적 이타주의 운동에서 성장한 네트워크에 자금을 댄다.",
+    "슈퍼팩(super PAC) 네트워크인 Public First는 AI 기업에 대한 안전 규칙을 지지하는 후보를 지원하며, Anthropic은 Public First의 비영리 부문에 4,000만 달러를 기부했다.",
+    "두 번째 네트워크의 후원자로 OpenAI, Meta와 함께 Andreessen Horowitz를 꼽았다. 이 네트워크의 슈퍼팩 Leading the Future는 AI 투자자와 경영진이 낸 1억 달러로 출범했고, AI에 대한 단일한 국가 표준을 옹호한다.",
+    "2025년에 3,500명이 넘는 연방 로비스트가 AI 분야에서 일했으며 이는 2022년 대비 약 170% 늘어난 수치다. 또 2026년 하원·상원 68개 선거구에서 AI 관련 슈퍼팩 지출은 약 7,900만 달러에 이른다고 봤다.",
+    "하이퍼스케일러 설비투자는 GDP의 2.4%이며, AI 구축은 현지 부지 승인과 데이터센터 자금 조달 등 여섯 가지 조건에 달려 있고 그중 세 가지는 이미 '압박을 받고 있다'."
    ],
    "judged": {
     "basis": "full_text",
