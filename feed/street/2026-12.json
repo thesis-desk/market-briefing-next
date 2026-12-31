@@ -1,8 +1,38 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-31T11:22:40+09:00",
+ "updated_kst": "2026-12-31T17:26:20+09:00",
  "items": [
+  {
+   "id": "sacks-david-sacks-says-openai-ipo-postponed-to-2027-am",
+   "group": "벤처캐피털",
+   "org": "Craft Ventures",
+   "person": "David Sacks",
+   "kind": "report",
+   "title": "David Sacks, 자금 조달 난항 속에 OpenAI IPO가 2027년으로 연기됐다고 언급",
+   "title_orig": "David Sacks says OpenAI IPO postponed to 2027 amid fundraising challenges",
+   "url": "https://cryptobriefing.com/david-sacks-says-openai-ipo-postponed-to-2027-amid-fundraising-challenges",
+   "outlet": "Crypto Briefing",
+   "published_kst": "2026-12-31T09:00:00+09:00",
+   "stance": {
+    "ai_tech": 0,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "Sacks는 OpenAI의 2026년이 힘든 한 해였다고 평가했다. IPO가 지연되고 자금 조달이 예상보다 어려웠다고 짚으면서, 같은 해 IPO에 성공한 Anthropic과 대비시켰다. AI 투자 사이클 전반에 대한 방향성 언급은 기사에 없다.",
+   "points": [
+    "Sacks는 OpenAI의 2026년 실적에 대해 논평하며, 이 AI 대기업에 2026년이 힘든 한 해였다고 강조했다.",
+    "Sacks는 OpenAI가 IPO 지연과 예상보다 어려운 자금 조달 라운드로 고전하고 있다고 지적했고, 같은 해 IPO에 성공한 Anthropic과 이를 대비시켰다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "citi-citi-s-fatima-boolani-talks-cybersecurity-demand",
    "group": "투자은행",
