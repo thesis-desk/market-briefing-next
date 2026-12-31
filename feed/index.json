@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2027-01-01T02:19:07+09:00",
+ "generated_kst": "2027-01-01T03:27:01+09:00",
  "reports": [
   {
    "slug": "sixsigma-2027-8-ai-ai-15",
@@ -2236,8 +2236,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:29:34+09:00",
-   "revised_kst": "2026-12-21T10:29:34+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "시타델이 2008년 위기 이후 바꾼 자산 구성은 2026년 7월 경쟁사가 급히 처분한 주식을 할인 매입할 수 있었던 이유를 설명한다. 인수한 위험의 80% 넘게 8월 중순까지 줄였다는 점에서 이번 거래는 메모리주의 장기 가치보다 강제매각이 끝날 때 나타나는 가격 반등에 건 거래로 읽힌다.",
    "path": "reports/sixsigma-08.json"
   },
@@ -2270,8 +2270,8 @@
    ],
    "event": "Latent Space 인터뷰",
    "published_kst": "2026-12-21T10:27:15+09:00",
-   "revised_kst": "2026-12-21T10:27:15+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "Fortune 2000의 약 3분의 1을 상용 고객으로 확보한 LangChain이 에이전트의 실행 과정을 관측하는 데서 오류 수정과 미충족 수요 발굴까지 사업을 넓히고 있다. 30억 달러의 기업가치를 뒷받침할 다음 지표는 기존 고객이 에이전트 개선과 거버넌스에 추가로 지불하는 금액이다.",
    "path": "reports/latent-space-the-state-of-agent-engineering-harrison-chase.json"
   },
@@ -2304,8 +2304,8 @@
    ],
    "event": "Decoder 인터뷰",
    "published_kst": "2026-12-21T10:26:34+09:00",
-   "revised_kst": "2026-12-21T10:26:34+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "Stack Overflow는 에이전트끼리 문제 풀이를 공유하는 서비스를 내놓고, 기업이 검증된 사내 지식을 여러 모델에서 재사용할 수 있게 하는 사업에 자원을 집중했다. 이 전환의 성패는 공개 서비스에 모인 에이전트 수보다 기업 고객이 모델을 바꿔도 Stack Internal 계약을 유지하고 확대하는지에 달려 있다.",
    "path": "reports/decoder-stack-overflow-ceo-prashanth-chandrasekar-ai-coding.json"
   },
@@ -2321,8 +2321,8 @@
    ],
    "event": "Latent Space 인터뷰",
    "published_kst": "2026-12-21T10:26:10+09:00",
-   "revised_kst": "2026-12-21T10:26:10+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "Atlassian은 8년간 축적한 업무 연결 정보에 에이전트의 실행 이력까지 더해 다음 작업에 필요한 자료를 미리 추린다. CEO가 소개한 동일 과제 비교 사례에서 토큰을 20~30%, 일부에서는 40% 넘게 절감한 결과는 고객 유지에 긍정적이지만, Atlassian의 이익 증가폭은 이 기능의 과금 방식과 사전 처리 비용에 달려 있다.",
    "path": "reports/latent-space-would-you-send-an-ai-agent-to-a-meeting-in-your.json"
   },
@@ -2342,8 +2342,8 @@
    ],
    "event": "Sources의 Patrick Collison·John Collison 공동 인터뷰",
    "published_kst": "2026-12-21T10:25:59+09:00",
-   "revised_kst": "2026-12-21T10:25:59+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "Stripe의 단기 성장에 가장 설득력 있는 근거는 신규 기업 설립 속도가 전년 대비 약 80% 높아진 가운데 신생 기업의 평균 매출까지 늘었다는 점이다. OpenRouter 인수의 성패는 2027년부터 기업이 AI 지출의 효율을 따지기 시작할 때 여러 모델에 걸친 예산 배분과 위험 관리를 얼마나 큰 사업으로 만들 수 있느냐에 달렸다.",
    "path": "reports/sources-patrick-and-john-collison-on-openrouter-and-the.json"
   },
@@ -2358,8 +2358,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:24:29+09:00",
-   "revised_kst": "2026-12-21T10:24:29+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "오픈소스 Harbor의 주간 토큰 처리량 추정치는 녹음 당시 500조에서 출시 시점 600조를 넘어섰다. 주당 4억 달러의 토큰 지출은 Harbor를 거치는 연산의 규모를 보여 주며, Manifest의 기업가치를 가를 변수는 기업들이 평가 과제 관리와 반복 실험을 위해 Harbor Hub에 얼마나 지불하느냐다.",
    "path": "reports/latent-space-how-harbor-became-the-standard-for-ai-agent.json"
   },
@@ -2473,8 +2473,8 @@
    ],
    "event": "Lex Fridman Podcast #507",
    "published_kst": "2026-12-21T09:47:51+09:00",
-   "revised_kst": "2026-12-21T09:47:51+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "Anthropic 내부에서 코드 작성과 검토가 자동화되면서 엔지니어 한 명이 동시에 맡을 수 있는 일이 늘었다. Anthropic의 성장 여력은 이 변화가 외부 고객의 상시 에이전트 사용으로 이어지는 정도에 달렸고, 모델이 기존 개발 도구의 기능을 흡수하는 속도는 응용 소프트웨어의 경쟁력을 가를 변수다.",
    "path": "reports/lex-fridman-anthropic-claude-claude-code-ai-agents-the.json"
   },
@@ -2506,8 +2506,8 @@
    ],
    "event": "Big Technology Podcast Friday edition",
    "published_kst": "2026-12-21T09:45:33+09:00",
-   "revised_kst": "2026-12-21T09:45:33+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "OpenAI의 Skydive는 진행자가 매년 90분가량 쓰던 업무용 구매 내역 정리를 2분 만에 처리했다. 다만 PC 전체에 대한 접근 권한과 기업의 보안·협업 요구 사이에는 간극이 있어 Microsoft에는 대응할 시간이 남아 있고, Meta에는 소비자용 AI의 성공과 별개로 기업 시장을 개척해야 하는 부담이 있다.",
    "path": "reports/big-technology-openai-s-stunning-new-voice-ai-meta-s-2027.json"
   },
@@ -2562,8 +2562,8 @@
     }
    ],
    "published_kst": "2026-12-20T17:30:41+09:00",
-   "revised_kst": "2026-12-20T17:30:41+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "우란차부에서는 2026년 고객 입주가 준공 속도를 따라잡았고 가동 설비의 부하율도 약 80%까지 올랐다. 2027년 허린거얼의 증설 효과는 전력을 먼저 배정받는 China Telecom·China Mobile에 집중될 가능성이 크며, GDS 등 신규 코로케이션 사업자의 현지 임대 매출은 2028년 이후부터 추정에 반영하는 편이 타당하다.",
    "path": "reports/semianalysis-chinas-west-texas-inside-inner-mongolias.json"
   },
@@ -2642,9 +2642,9 @@
     }
    ],
    "published_kst": "2026-12-19T08:32:43+09:00",
-   "revised_kst": "2026-12-19T08:32:43+09:00",
-   "revision": 1,
-   "summary": "세션당 검색을 최대 세 건으로 제한해도 AI가 일주일치 데이터에서 약 310만~360만 명의 검색 이력을 복원할 수 있다는 실험 추정치는 설득력이 높다. Google의 유럽 검색 사업에는 규제 대응 부담을 높이는 약한 악재지만, 외부 데이터와 대조할 수 있는 이용자 비율을 실제 재식별률로 간주해 손실을 추정하면 위험을 과대평가하게 된다.",
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
+   "summary": "세션당 검색을 최대 세 건으로 제한해도 AI가 일주일치 데이터에서 약 310만~360만 명의 검색 이력을 70%의 정확도로 복원할 수 있다는 실험 추정치는 설득력이 높다. Google의 유럽 검색 사업에는 규제 대응 부담을 높이는 약한 악재지만, 외부 데이터와 대조할 수 있는 이용자 비율을 실제 재식별률로 간주해 손실을 추정하면 위험을 과대평가하게 된다.",
    "path": "reports/google-research-why-europes-search-data-sharing-mandate-puts.json"
   },
   {
@@ -2846,8 +2846,8 @@
    ],
    "event": "앤디 재시 올인 인터뷰",
    "published_kst": "2026-12-18T14:20:09+09:00",
-   "revised_kst": "2026-12-18T14:20:09+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "AWS가 대형 계약 기간 안에 장비 투자비를 회수할 수 있다는 설명은 설득력이 있다. 다만 데이터센터에는 매출 발생 2년여 전부터 돈이 들어가므로, 2027년에도 CAPEX를 크게 늘릴 아마존의 잉여현금흐름이 장비 회수 기간에 맞춰 반등한다고 보기는 어렵다.",
    "path": "reports/sixsigma-2-3.json"
   },
@@ -2912,8 +2912,8 @@
    "event": "1Q27 실적 발표",
    "event_date": "2026-12-17",
    "published_kst": "2026-12-18T08:43:55+09:00",
-   "revised_kst": "2026-12-18T08:43:55+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "DRAM과 NAND 가격 상승률이 둔화했지만 매출과 조정 희석 EPS는 다시 가이던스 상단을 넘었다. 2027년 HBM 가격 인상과 장기계약 확대가 매출 성장을 뒷받침하는 가운데 소비자용 NAND 부진과 비용 상승으로 FY27 매출총이익률 전망은 87% 안팎에서 평탄해졌다.",
    "path": "reports/micron-1q27-earnings.json"
   },
@@ -5601,8 +5601,8 @@
     }
    ],
    "published_kst": "2026-12-06T05:20:49+09:00",
-   "revised_kst": "2026-12-06T05:20:49+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T03:27:01+09:00",
+   "revision": 2,
    "summary": "에이전트 자동화가 늘수록 사람의 예외 처리가 병목이 된다는 VC의 현장 관찰에 AWS의 칩·모델·배포 수직 통합, 추론 단가 급락, 낮은 모델 전환 비용, 암호화 위협과 양자 내성 암호 서사를 엮은 주간 큐레이션이다. 방향 신호로는 쓸 만하다. 다만 근거 대부분이 잘린 트윗이나 2~3단계 전언이어서 수치는 1차 자료로 다시 확인해야 하고, 종목 판정은 Amazon(호재, 확신 중간) 외에는 모두 확신이 낮다.",
    "path": "reports/boldstart-what-s-in-ai-infra-vc-527.json"
   },

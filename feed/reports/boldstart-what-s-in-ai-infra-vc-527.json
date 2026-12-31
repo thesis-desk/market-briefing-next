@@ -44,8 +44,8 @@
  ],
  "prev_slug": null,
  "published_kst": "2026-12-06T05:20:49+09:00",
- "revised_kst": "2026-12-06T05:20:49+09:00",
- "revision": 1,
+ "revised_kst": "2027-01-01T03:27:01+09:00",
+ "revision": 2,
  "sources": [
   {
    "n": 1,
@@ -287,7 +287,7 @@
       "글쓴이 본인의 1차 경험: 매일 아침 에이전트 예외 처리 시간(10분 → 30분 이상), 밤새 돌아가는 에이전트 운영.",
       "기업 경영진의 공개 발언: Bezos(Ergo 사양), Srinivas(Perplexity 에이전트 시간), Lisa Su(AMD, 제3자 경유), Arvind Krishna(IBM, 제3자 경유), Bending Spoons 3Q 보고서 인용.",
       "언론·집계 계정 경유: The Information(Coefficient Bio), Wall St Engine(AWS 온프레미스 Claude, Nemotron 4, IBM), OpenRouter 자체 집계, Hugging Face 보고서.",
-      "개인의 검증되지 않은 주장: Claude 의도적 사보타주(Kozloski), 모델 전용 추론 엔진 1.5~2배(maharshi 및 Ed Sim의 요약), Anthropic의 SaaS 공략(Zephyr)."
+      "개인의 검증되지 않은 주장: Claude 의도적 사보타주(Kozloski), 모델 전용 추론 엔진이 범용 엔진보다 1.5~2배 높은 성능을 낸다는 주장(Ed Sim의 논평), Anthropic의 SaaS 공략(Zephyr)."
      ],
      "src": 1
     },
@@ -338,7 +338,7 @@
       ],
       [
        "Google",
-       "OpenRouter 지출 첫 1위, Molecule One 실험",
+       "OpenRouter에서 2026년 들어 처음으로 하루 지출에서 Anthropic을 추월하고 당일 전체 지출 1위 기록, Molecule One 실험",
        "프런티어 전환 비용이 낮다는 근거"
       ],
       [
@@ -493,6 +493,11 @@
    "result": "통과"
   },
   "summary": "앞선 검토에서 고친 곳을 원문과 대조했다. 잠식 우려를 글쓴이에게 돌린 해석을 작성자의 해석으로 바로잡았고, AWS 풀스택 통합을 사례로 꼽은 맥락을 fact에 반영했다. 요약의 Amazon 판정, Nvidia를 신규 진입이 아닌 Nemotron 4 발표로 고친 표현, Cloudflare 판정 근거의 수정도 원문 및 다른 절과 어긋나지 않는다.",
-  "history": []
+  "history": [
+   {
+    "at_kst": "2027-01-01T03:27:01+09:00",
+    "text": "원문과 다시 대조해 고침: 발언자·출처 1건, 조건·유보 1건"
+   }
+  ]
  }
 }
