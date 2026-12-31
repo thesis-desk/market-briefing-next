@@ -1,7 +1,35 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-31T18:27:01+09:00",
+ "generated_kst": "2026-12-31T21:32:26+09:00",
  "reports": [
+  {
+   "slug": "sixsigma-2027-8-ai-ai-15",
+   "type": "article",
+   "title": "식스시그마 : 술레이만은 2027년 8월이면 AI가 컴퓨터로 하는 업무 대부분을 맡는다고 본다",
+   "companies": [
+    {
+     "name": "마이크로소프트",
+     "ticker": null
+    },
+    {
+     "name": "오픈AI",
+     "ticker": null
+    },
+    {
+     "name": "앤트로픽",
+     "ticker": null
+    },
+    {
+     "name": "문샷",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-31T21:32:26+09:00",
+   "revised_kst": "2026-12-31T21:32:26+09:00",
+   "revision": 1,
+   "summary": "업무 자동화가 고용 조정보다 앞선다는 전망은 설득력이 높지만, 2027년 8월이라는 시점에 대한 확신은 낮다. 코파일럿의 이익 기여도는 고객이 검수 후 절약한 시간에 얼마를 지불하는지와 마이크로소프트가 업무 한 건에 쓰는 연산비에 달렸다.",
+   "path": "reports/sixsigma-2027-8-ai-ai-15.json"
+  },
   {
    "slug": "all-in-all-in-s-2026-bestie-awards-and-reactions-to-the-us",
    "type": "interview",
@@ -602,8 +630,8 @@
    ],
    "event": "Big Technology Podcast — 2026 In Review: It Really Was The Year Of Agents!",
    "published_kst": "2026-12-26T02:21:25+09:00",
-   "revised_kst": "2026-12-26T02:21:25+09:00",
-   "revision": 1,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 2,
    "summary": "2026년 AI의 전환점은 자연어로 업무를 맡기면 에이전트가 여러 단계를 거쳐 실제 작업까지 끝내게 된 데 있다. 기업의 어려운 문제를 풀며 모델을 개선하고 Claude Code 같은 업무별 앱으로 가격을 높일 여지를 만든 Anthropic이 가장 뚜렷한 수혜를 입었다고 본다.",
    "path": "reports/big-technology-2026-in-review-it-really-was-the-year-of.json"
   },
@@ -656,8 +684,8 @@
    "event": "SemiAnalysis Weekly 연말 특집 The Buildout",
    "event_date": "2026-12-21",
    "published_kst": "2026-12-25T08:36:06+09:00",
-   "revised_kst": "2026-12-31T15:17:49+09:00",
-   "revision": 3,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 4,
    "summary": "SemiAnalysis 출연자들이 만난 시장 참여자들 사이에서 중국 제외 전 세계의 2027년 신규 데이터센터 50GW(기준 불명) 전망이 받아들여지는 동안, 2028년 가동 규모를 가늠하는 신규 임차 수요는 약해지기 시작했다. 공급이 늘고 자금 조달이 어려워지면 낮은 가격에 장기 계약을 확보한 CoreWeave와 착공 자금부터 구해야 하는 네오클라우드의 실적 차이가 커질 가능성이 높다.",
    "path": "reports/semianalysis-yt-2027-outlook-50-gigawatts-is-now-consensus.json"
   },
@@ -673,8 +701,8 @@
    ],
    "event": "Latent Space 인터뷰",
    "published_kst": "2026-12-25T05:23:04+09:00",
-   "revised_kst": "2026-12-31T15:17:49+09:00",
-   "revision": 3,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 4,
    "summary": "Greptile은 GitHub 전체 PR의 약 2%를 검토하고, 고객들은 저위험 변경부터 사람의 승인 없이 병합하기 시작했다. 검증 시장의 경쟁력은 더 많은 버그를 찾아내면서도 정상 코드를 잘못 고치는 일을 줄이고, 그 성능을 대규모로 유지하는 비용을 얼마나 낮출 수 있느냐에 달렸다.",
    "path": "reports/latent-space-the-death-of-human-code-review-greptile-ceo.json"
   },
@@ -866,8 +894,8 @@
    "event": "미국 의회의 Export Controls Modernization Act of 2026(S. 6088) 양원 통과",
    "event_date": "2026-12-21",
    "published_kst": "2026-12-23T23:33:07+09:00",
-   "revised_kst": "2026-12-23T23:33:07+09:00",
-   "revision": 1,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 2,
    "summary": "2027년 상반기에는 동남아 중고 GPU 매물이 신규 서버 가격을 압박하고, 하반기부터는 중국의 장비 선구매가 끝나면서 ASML과 Tokyo Electron의 매출에 공백이 생길 가능성이 크다. 더 먼저 볼 변수는 1월 중국의 소재 수출통제 유예 연장 여부다. 서버 부품 공급이 막히면 미국 AI 반도체 기업도 중국 경쟁사 견제의 이익을 누리기 어렵다.",
    "path": "reports/semianalysis-congress-is-sleepwalking-into-war.json"
   },
@@ -943,8 +971,8 @@
     }
    ],
    "published_kst": "2026-12-23T22:39:05+09:00",
-   "revised_kst": "2026-12-23T22:39:27+09:00",
-   "revision": 2,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 3,
    "summary": "후속 모델의 성능을 직접 높이는 연구에 쓴 연산 비중은 Model 7의 첫 사용 14일 약 12%에서 Model 8의 대기 기간 14일 0.3%로 낮아졌다는 추정이다. 다른 모델로 연구를 이어갈 수 있었으므로 차세대 Claude의 개발 일정을 가늠할 때는 별도로 최소 6주 미룬 대규모 사전학습을 2027년 1월에 시작할지가 더 중요하다.",
    "path": "reports/anthropic-piloting-a-speed-limit.json"
   },
@@ -964,8 +992,8 @@
    ],
    "event": "Invest Like the Best — Neil Movva 인터뷰",
    "published_kst": "2026-12-23T22:26:17+09:00",
-   "revised_kst": "2026-12-23T22:26:17+09:00",
-   "revision": 1,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 2,
    "summary": "Sail Research는 사람이 기다리지 않는 추론에서 P99 응답 시간을 보장하지 않는 대신, GPU당 처리량을 높이고 가용성이 95%인 데이터센터까지 조달 대상에 넣는다. 검색 벤치마크에서 제시한 경쟁사 대비 10분의 1의 추론 비용이 지속적인 원가 우위로 이어질지는 장애 복구와 유휴 장비 비용을 포함한 작업 성공 건당 원가에 달렸다.",
    "path": "reports/invest-like-the-best-neil-movva-making-ai-10x-cheaper.json"
   },
@@ -992,8 +1020,8 @@
     }
    ],
    "published_kst": "2026-12-23T22:25:38+09:00",
-   "revised_kst": "2026-12-23T22:27:24+09:00",
-   "revision": 2,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 3,
    "summary": "General Matter는 차세대 원자로용 농축 계약을 확보했고 기존 원전용 시장에도 진입할 수 있어 신규 원전 보급이 늦어질 위험을 일부 흡수할 여지가 있다. Valar Atomics는 시험로 가동에 성공했지만 데이터센터에 싼 전력을 공급할 수 있을지는 후속 원자로의 건설비와 실제 전력 판매량에 달렸다.",
    "path": "reports/invest-like-the-best-nuclear-fuel-enrichment-general-matter-valar.json"
   },
@@ -1093,8 +1121,8 @@
    ],
    "event": "Dwarkesh Podcast – Reiner Pope: The math behind how LLMs are trained and served",
    "published_kst": "2026-12-23T22:19:51+09:00",
-   "revised_kst": "2026-12-23T22:19:51+09:00",
-   "revision": 1,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 2,
    "summary": "대형 MoE의 추론 속도는 같은 층의 가중치를 동시에 읽을 수 있는 GPU 수에 크게 좌우된다. 배치를 키우거나 모델을 여러 랙에 나누면 가중치 부담은 줄어도 요청별 KV cache 부담은 남기 때문에, 긴 문맥을 쓰는 서비스에서는 HBM 대역폭과 용량이 계속 원가를 제약한다.",
    "path": "reports/dwarkesh-reiner-pope.json"
   },
@@ -1121,8 +1149,8 @@
     }
    ],
    "published_kst": "2026-12-23T22:19:47+09:00",
-   "revised_kst": "2026-12-23T22:19:47+09:00",
-   "revision": 1,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 2,
    "summary": "Mike Volpi는 인터넷 구축기보다 AI의 수익화가 빠르고 반도체 공급 확대는 느려 이번 투자 사이클을 더 낙관한다. 다만 H100 임대료가 4년 전보다 올랐다는 Volpi의 회고를 근거로 GPU의 장기 현금흐름까지 높여 잡으면 공급 부족이 풀릴 때의 교체 위험과 그 전에 발생할 사업자의 재무 위험을 과소평가할 수 있다.",
    "path": "reports/a16z-mike-volpi-internet-boom-ai-buildout.json"
   },
@@ -5445,8 +5473,8 @@
    "event": "TSMC 애리조나 5공장 착공식",
    "event_date": "2026-12-04",
    "published_kst": "2026-12-07T14:15:50+09:00",
-   "revised_kst": "2026-12-07T14:15:50+09:00",
-   "revision": 1,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 2,
    "summary": "착공식 무대에서 AMD·브로드컴은 웨이퍼 추가 배정을 공개 요청했고 TSMC는 병목을 장비 공급으로 돌렸다. 공급 부족의 원인이 TSMC의 증설 의지가 아니라 장비 인도 속도라는 것인데, 이는 TSMC 쪽 설명이라 장비 업체 입장은 확인되지 않았다. 다만 수요 둔화 우려와는 반대 신호이고, 공급 제약이 장비 업체의 인도 능력으로 옮겨 갔다는 점이 새롭다.",
    "path": "reports/sixsigma-tsmc-5.json"
   },
@@ -12446,8 +12474,8 @@
    "event": "3Q26 실적 발표",
    "event_date": "2026-11-05",
    "published_kst": "2026-11-05T21:00:00+09:00",
-   "revised_kst": "2026-12-30T07:35:42+09:00",
-   "revision": 2,
+   "revised_kst": "2026-12-31T21:27:01+09:00",
+   "revision": 3,
    "summary": "Vector가 전분기 대비 40% 늘어 가이던스(+19~21%)의 두 배를 냈습니다. 조정 EBITDA 마진은 29%에서 41%로 뛰었고, 상장 후 처음 GAAP 순이익(1.22억달러)을 냈습니다. 4Q 가이던스도 매출과 마진 모두 한 번 더 가속을 제시해 숫자의 방향은 분명합니다. 남은 질문은 네 가지입니다. Grow 매출의 과반이 중재로 다투고 있는 경쟁사 AppLovin의 경매장 MAX를 거치는 점, 매출이 Vector 한 축에 쏠리는 점, 런타임 데이터의 효과가 아직 수치로 나오지 않은 점, Spark가 언제 수익화되는지입니다.",
    "path": "reports/unity-3q26-earnings.json"
   },
