@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T00:27:01+09:00",
+ "updated_kst": "2027-01-01T02:19:07+09:00",
  "collectors": [
   {
    "name": "reports",
@@ -9,13 +9,13 @@
   },
   {
    "name": "street",
-   "items": 731,
-   "last_kst": "2026-12-31T23:17:49+09:00"
+   "items": 732,
+   "last_kst": "2027-01-01T02:19:07+09:00"
   },
   {
    "name": "calendar",
-   "items": 146,
-   "last_kst": "2026-12-31T02:42:05+09:00"
+   "items": 144,
+   "last_kst": "2027-01-01T02:15:19+09:00"
   }
  ],
  "missed": []

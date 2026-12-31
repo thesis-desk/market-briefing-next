@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-31T23:17:49+09:00",
+ "updated_kst": "2027-01-01T02:19:07+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 6,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 97
+   "items": 98
   },
   "market": {
-   "value": -3,
+   "value": -1,
    "label": "엇갈림",
    "orgs": 23,
-   "items": 55
+   "items": 56
   },
   "by_group": [
    {
@@ -35,7 +35,7 @@
     "group": "자산운용",
     "ai_tech": 18,
     "ai_tech_orgs": 6,
-    "market": 2,
+    "market": 6,
     "market_orgs": 7
    },
    {
@@ -119,10 +119,10 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -19,
+    "ai_tech": -18,
     "ai_tech_orgs": 18,
-    "market": -7,
-    "market_orgs": 10
+    "market": 2,
+    "market_orgs": 11
    }
   ],
   "args": {
@@ -167,23 +167,23 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 34
+     "n": 35
     },
     {
      "tag": "투자 회수",
      "n": 25
     },
     {
-     "tag": "밸류에이션",
+     "tag": "금리·거시",
      "n": 16
     },
     {
      "tag": "자금 조달·신용",
-     "n": 15
+     "n": 16
     },
     {
-     "tag": "금리·거시",
-     "n": 15
+     "tag": "밸류에이션",
+     "n": 16
     },
     {
      "tag": "경쟁·해자",
@@ -195,7 +195,7 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 4
+     "n": 5
     },
     {
      "tag": "쏠림",
@@ -206,6 +206,46 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "ark-cathie-wood-s-2027-outlook-for-growth-and-inflat",
+   "group": "자산운용",
+   "org": "ARK Invest",
+   "person": "Cathie Wood",
+   "kind": "publication",
+   "title": "캐시 우드의 2027년 성장과 인플레이션 전망",
+   "title_orig": "Cathie Wood’s 2027 Outlook For Growth And Inflation",
+   "url": "https://www.youtube.com/watch?v=puO3vyB9EWw",
+   "outlet": "ARK Invest (유튜브)",
+   "published_kst": "2027-01-01T00:00:21+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": 2
+   },
+   "args": [
+    "금리·거시",
+    "정책·지정학",
+    "수요·채택",
+    "자금 조달·신용"
+   ],
+   "summary": "ARK Invest의 캐시 우드는 채권시장과 규제 위협, 데이터센터 반발이 AI 투자에 제동을 걸 수 있으나 AI 혁명을 막지는 못한다고 주장한다. 현재의 '걱정의 벽'은 투기 과열을 막아 지속적인 강세장을 만든다고 보며, AI는 아직 초기 단계라고 말한다. 2027년에는 예상보다 강한 성장과 낮은 인플레이션, 큰 생산성 향상이 나타날 것이라며 투자를 유지하라고 권한다.",
+   "points": [
+    "채권시장이 AI 지출에 제동을 걸 수 있지만 기술 혁명을 멈추지는 못한다고 본다.",
+    "AI는 매우 초기 단계이며 이를 보여주는 통계도 많다고 주장한다.",
+    "현재의 걱정의 벽은 투기 과열을 막아 지속 가능한 강세장을 만든다고 본다.",
+    "2027년에는 강한 성장, 예상보다 낮은 인플레이션, 큰 생산성 향상으로 더 나은 환경이 될 것이라고 전망한다."
+   ],
+   "evidence": [
+    {
+     "ko": "AI는 매우 초기 단계이며 이를 보여주는 통계도 많다고 주장한다.",
+     "orig": "we believe in baseball terms that we are in the parking lot, not even in the stadium"
+    }
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
   {
    "id": "morgan-stanley-special-encore-the-fed-s-path-to-more-hikes",
    "group": "투자은행",
