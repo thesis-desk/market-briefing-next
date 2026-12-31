@@ -10948,39 +10948,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ubs-house-view-daily-a-stronger-case-for-fixed-incom",
-   "group": "투자은행",
-   "org": "UBS",
-   "person": "Aaron Kreischer",
-   "kind": "publication",
-   "title": "House View Daily | 채권에 대한 더 강력한 근거",
-   "title_orig": "House View Daily | A stronger case for fixed income",
-   "url": "https://www.ubs.com/content/dam/podcasts/wma/on-air/in-the-now/20261201_HV_Daily.mp3",
-   "outlet": "UBS House View Daily",
-   "published_kst": "2026-12-01T22:22:50+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": 0
-   },
-   "args": [
-    "투자 회수",
-    "금리·거시",
-    "수요·채택"
-   ],
-   "summary": "UBS CIO는 금리 정점 통과와 2027년 성장·인플레이션 둔화 가능성을 근거로 채권에 대해 긍정적 시각을 유지한다. AI 투자 수익은 여전히 불확실하며, 투자 둔화가 주식에 부담이 될 경우 우량 채권이 포트폴리오 안정 장치가 될 것이라고 본다. 주식 비중이 목표를 넘는 투자자에게는 채권 비중 확대를 검토하라고 권고한다.",
-   "points": [
-    "금리가 대부분 주요 시장에서 정점을 지났다고 보며, 2027년에 채권이 더 견조한 출발을 할 것으로 전망한다.",
-    "재정정책과 AI 설비투자의 성장 자극이 2027년에 둔화해 거시 위험이 금리 하락 쪽으로 기운다고 본다.",
-    "향후 12개월간 대부분의 채권 부문에서 중·고 한 자릿수 총수익을 기대한다.",
-    "AI 투자 수익이 불확실하므로 AI 투자 둔화가 주식에 부담이 될 때 우량 채권이 안정 장치 역할을 할 수 있다고 본다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "팟캐스트 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
