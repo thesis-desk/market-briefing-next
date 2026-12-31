@@ -1,8 +1,73 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-31T17:26:20+09:00",
+ "updated_kst": "2026-12-31T23:17:49+09:00",
  "items": [
+  {
+   "id": "morgan-stanley-special-encore-the-fed-s-path-to-more-hikes",
+   "group": "투자은행",
+   "org": "Morgan Stanley",
+   "person": "Matthew Hornbach",
+   "kind": "publication",
+   "title": "특별 앵콜: 추가 인상으로 향하는 연준의 경로",
+   "title_orig": "Special Encore: The Fed's Path to More Hikes",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
+   "outlet": "Morgan Stanley Thoughts on the Market",
+   "published_kst": "2026-12-31T23:00:00+09:00",
+   "stance": {
+    "ai_tech": null,
+    "market": -1
+   },
+   "args": [
+    "금리·거시",
+    "투자 회수"
+   ],
+   "summary": "Morgan Stanley의 Hornbach와 Gapen은 연준이 금리를 인상하고 2027년 추가 인상을 예고했다고 본다. 11월 CPI는 기대에 부합했지만 서비스 물가에는 여전히 우려가 남아 있다고 말한다. 연준의 긴축 기조와 AI 설비투자 전망에 대한 우려로 위험자산에 경계 신호가 보이며, 연말까지 시장이 등락이 클 것으로 예상한다.",
+   "points": [
+    "연준은 최소 두 차례의 추가 금리 인상을 전망하며 강한 긴축 신호를 보냈다.",
+    "Morgan Stanley는 연준이 1월, 3월, 4월 연속 회의에서 25bp씩 인상할 것으로 본다.",
+    "11월 CPI는 이전보다 나아졌지만 내부에는 여전히 우려 요인이 남아 있다.",
+    "연준의 긴축 지속 가능성과 AI 설비투자 전망 우려로 위험자산 시장에 경계 신호가 나타나고 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   }
+  },
+  {
+   "id": "dalio-ray-dalio-warned-rising-rates-could-pop-the-ai-b-2",
+   "group": "투자 거장",
+   "org": "Bridgewater 창업자",
+   "person": "Ray Dalio",
+   "kind": "report",
+   "title": "Ray Dalio, 금리 상승이 AI 버블을 터뜨릴 수 있다고 경고 — 연준은 추가 인상을 예고 중. 당신의 노후 자금은 노출돼 있나?",
+   "title_orig": "Ray Dalio warned rising rates could pop the AI bubble — and the Fed is signaling more hikes to come. Is your nest egg exposed?",
+   "url": "https://www.msn.com/en-us/money/economy/ray-dalio-warned-rising-rates-could-pop-the-ai-bubble-and-the-fed-is-signaling-more-hikes-to-come-is-your-nest-egg-exposed/ar-AA2kGxBk",
+   "outlet": "Moneywise on MSN",
+   "published_kst": "2026-12-31T13:30:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": 0
+   },
+   "args": [
+    "자금 조달·신용",
+    "금리·거시",
+    "밸류에이션"
+   ],
+   "summary": "Dalio는 10월 7일 Forbes Global CEO Conference에서 AI를 '전형적인 버블'이라 부르며, 금리 상승과 막대한 부채가 이를 한계점으로 몰 수 있다고 경고했다. 버블이 터지기 직전 단계에 가까워졌다고 보았고, 11월 25일 인터뷰에서는 금을 분산투자 자산으로 포트폴리오의 10~15% 담아야 한다고 말했다.",
+   "points": [
+    "Dalio는 10월 7일 Forbes Global CEO Conference에서 인공지능을 '전형적인 버블'이라고 부르며, 금리 상승과 과도한 부채가 AI 버블을 붕괴 직전까지 몰고 갈 수 있다고 경고했다.",
+    "Dalio는 우리가 버블이 터지기 직전 단계는 아니지만 그에 다가가고 있는 사이클 구간에 있다고 말했다.",
+    "Dalio는 버블 붕괴 시점이 가깝다고 생각한다고 덧붙였다.",
+    "Dalio는 AI에 막대한 규모의 부채가 투입되고 있다고 주장했으며, 금리가 계속 오르면 버블이 터지기 시작할 수 있다고 보았다.",
+    "Dalio는 11월 25일 Kitco News가 보도한 인터뷰에서 금은 분산투자 수단으로서 포트폴리오의 일부가 되어야 하며, 적정 비중은 10~15%라고 말했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "sacks-david-sacks-says-openai-ipo-postponed-to-2027-am",
    "group": "벤처캐피털",
