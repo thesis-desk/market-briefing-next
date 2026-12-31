@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "updated_kst": "2026-12-31T08:57:45+09:00",
+ "updated_kst": "2026-12-31T11:22:40+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 10,
+   "value": 7,
    "label": "엇갈림",
-   "orgs": 35,
-   "items": 98
+   "orgs": 36,
+   "items": 99
   },
   "market": {
-   "value": -6,
+   "value": -5,
    "label": "엇갈림",
-   "orgs": 24,
-   "items": 57
+   "orgs": 23,
+   "items": 56
   },
   "by_group": [
    {
@@ -54,10 +54,10 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -42,
-    "ai_tech_orgs": 4,
-    "market": -11,
-    "market_orgs": 3
+    "ai_tech": -53,
+    "ai_tech_orgs": 5,
+    "market": 8,
+    "market_orgs": 2
    },
    {
     "group": "중앙은행·국제기구",
@@ -119,8 +119,8 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -10,
-    "ai_tech_orgs": 15,
+    "ai_tech": -16,
+    "ai_tech_orgs": 16,
     "market": -6,
     "market_orgs": 9
    }
@@ -129,11 +129,11 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 15
+     "n": 16
     },
     {
      "tag": "투자 회수",
-     "n": 14
+     "n": 15
     },
     {
      "tag": "밸류에이션",
@@ -238,6 +238,30 @@
     "tier": "standard"
    },
    "note": "유튜브 자동 생성 자막(en) 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
+  },
+  {
+   "id": "dimon-jpmorgan-ceo-jamie-dimon-warns-someone-s-gonna-g",
+   "group": "투자 거장",
+   "org": "JPMorgan CEO",
+   "person": "Jamie Dimon",
+   "kind": "report",
+   "title": "JPMorgan CEO 제이미 다이먼 “누군가는 다칠 것”… 은퇴자 노후를 위협할 한 부채의 위험 경고",
+   "title_orig": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+   "url": "https://www.thestreet.com/economy/jamie-dimon-warns-someones-gonna-get-hurt-as-ai-debt-hits-your-retirement-fund",
+   "outlet": "TheStreet",
+   "published_kst": "2026-12-31T01:00:00+09:00",
+   "stance": {
+    "ai_tech": -2,
+    "market": null
+   },
+   "args": [
+    "자금 조달·신용",
+    "투자 회수"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
   },
   {
    "id": "morgan-stanley-special-encore-midterms-could-delay-the-ai-build",
