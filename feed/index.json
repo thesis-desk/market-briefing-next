@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-31T23:17:49+09:00",
+ "generated_kst": "2027-01-01T00:27:01+09:00",
  "reports": [
   {
    "slug": "sixsigma-2027-8-ai-ai-15",
@@ -1354,8 +1354,8 @@
    "event": "토론토 사무소 개설 발표",
    "event_date": "2026-12-22",
    "published_kst": "2026-12-23T02:16:50+09:00",
-   "revised_kst": "2026-12-23T02:16:50+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "토론토 사무소 개설과 채용은 OpenAI의 캐나다 사업 확장에 약한 호재다. 캐나다가 이미 API 개발자 기준 세계 10대 시장이라는 점과 기존 기업 고객의 도입 사례를 감안하면, 이번 발표의 의미는 현지 인력 확보에 두고 추가 매출은 실적 추정에 반영하지 않는 편이 타당하다.",
    "path": "reports/openai-opening-an-openai-office-in-canada.json"
   },
@@ -1411,8 +1411,8 @@
    ],
    "event": "a16z 팟캐스트 인터뷰",
    "published_kst": "2026-12-22T20:40:09+09:00",
-   "revised_kst": "2026-12-22T20:40:09+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Google DeepMind는 수개월이 걸리던 고객 피드백 반영을 이르면 다음 주 모델에 담을 수 있게 됐지만, 수십억 사용자의 습관을 바꾸는 데는 훨씬 긴 시간이 걸린다. Alphabet의 강점은 모델의 선두 경쟁이 계속 뒤집혀도 TPU·토큰·응용 제품에서 각각 수익을 얻을 수 있고, 이미 사용자가 맡긴 데이터를 바탕으로 에이전트에 더 많은 일을 위임받을 기회가 있다는 점이다.",
    "path": "reports/a16z-gemini-is-at-the-frontier-now-comes-the-product-race.json"
   },
@@ -1488,8 +1488,8 @@
    ],
    "event": "The 2026 Startup Awards",
    "published_kst": "2026-12-22T17:41:23+09:00",
-   "revised_kst": "2026-12-22T17:41:23+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "클라우드 주식이 저점 대비 70% 반등하고 연초 대비 20% 상승한 사이 Palantir와 Snowflake는 성장률을 끌어올렸고 Adobe의 Creative 사업은 내년 성장률이 0%에 가까울 것이라는 전망까지 나왔다. 기업용 에이전트에서는 직접 만든 영업 에이전트에 들어간 1,600시간 가운데 공급사가 다음 고객에게서 얼마나 줄일 수 있느냐가 제품의 가격과 수익성을 가를 것으로 본다.",
    "path": "reports/20vc-20vc-the-2026-startup-awards-best-founder-best-investor.json"
   },
@@ -1510,8 +1510,8 @@
    "event": "Goldman Sachs Exchanges",
    "event_date": "2026-12-11",
    "published_kst": "2026-12-22T14:26:14+09:00",
-   "revised_kst": "2026-12-22T14:26:14+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "미국 은행주는 이익 추정치가 유지되는 가운데 밸류에이션 배수가 낮아져 금리 경로가 선명해지면 반등할 여지가 있다. 사모펀드는 과거의 높은 인수가격 때문에 투자금 회수가 더디게 개선될 전망이며, 2027년 Apollo와 Blackstone에는 AI 칩 금융 주선 수수료가 상대적으로 가시성이 높은 성장 기회다.",
    "path": "reports/goldman-what-rising-rates-and-ai-mean-for-us-banks-and-a.json"
   },
@@ -1526,8 +1526,8 @@
     }
    ],
    "published_kst": "2026-12-22T11:26:57+09:00",
-   "revised_kst": "2026-12-22T11:26:57+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "2026년 1월부터 10월까지 Anthropic의 연구자당 에이전트 사용액 중앙값은 API 정가 기준 약 100배로 늘었고, 실제로 쓰인 1인당 완료 업무량은 업무 흐름별 증가 배수의 중앙값 기준 약 9배로 늘었다. 연구 생산성 개선은 뚜렷하지만, 실험을 선별하는 사람의 판단과 안전 연구에 필요한 시간을 감안하면 차기 모델의 출시 주기를 그만큼 앞당겨 잡기는 이르다.",
    "path": "reports/anthropic-ai-changing-ai-research.json"
   },
@@ -1589,8 +1589,8 @@
    ],
    "event": "Decoder (The Verge) 2026년 연말 청취자 문답",
    "published_kst": "2026-12-22T08:38:02+09:00",
-   "revised_kst": "2026-12-22T08:38:02+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "저가 모델이 반복 업무를 안정적으로 처리하게 되면 OpenAI와 Anthropic이 범용 모델에 높은 가격을 받기 어려워진다. Amazon은 고객이 모델을 바꿔도 AWS에서 실행하는 한 연산 수요를 지킬 수 있지만, 대형 로펌처럼 서버와 GPU까지 직접 사들이는 고객이 늘면 그 이점도 약해진다.",
    "path": "reports/decoder-decoder-mailbag-ai-backlash-bill-gates-cloudflare.json"
   },
@@ -1640,8 +1640,8 @@
    "event": "OpenAI Voyager 발표",
    "event_date": "2026-12-21",
    "published_kst": "2026-12-21T23:21:28+09:00",
-   "revised_kst": "2026-12-21T23:21:28+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Codex에서 비슷한 지연 시간으로 GPT-6.3 Astra 처리량을 30% 넘게 높인 결과는 OpenAI의 추론 원가 개선 가능성을 뒷받침한다. Kimi K3.1-Pro 추론에서 GPT-Ada가 최적화한 NVIDIA GB300 NVL72가 사용자당 초당 300토큰을 넘는 구간에서 Vera Rubin NVL72의 최고 공개 구현을 달러당 성능에서 앞섰지만, OpenAI가 신형 GPU용 커널을 작성하도록 차세대 모델을 훈련하고 있어 세대별 수요 전망을 바꾸기에는 이르다.",
    "path": "reports/openai-voyager.json"
   },
@@ -1656,8 +1656,8 @@
     }
    ],
    "published_kst": "2026-12-21T23:16:54+09:00",
-   "revised_kst": "2026-12-21T23:16:54+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "GPT‑Ada가 게임 개발 초기에 바꾼 것은 기획안을 고르는 순서다. 여러 시안을 직접 플레이한 뒤 하나를 고르고, 절약한 제작 시간을 더 정교한 상호작용에 투입한 사례는 설득력이 있지만 상용 게임 한 편의 원가 절감까지 입증한 것은 아니다.",
    "path": "reports/openai-next-generation-game-development.json"
   },
@@ -1692,8 +1692,8 @@
     }
    ],
    "published_kst": "2026-12-21T20:23:46+09:00",
-   "revised_kst": "2026-12-21T20:23:46+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "게임에서는 친구와 무언가를 만드는 시간 자체가 상품이 될 수 있지만, AI 비서에서는 열 번의 대화도 업무 완료를 보장하지 않으며 오류가 잦은 기능은 반복 이용이 끊길 수 있다. Roblox의 기회는 공동 창작을 재방문으로 연결하는 데 있고, Google과 Apple이 보유한 개인 데이터의 가치는 예외 상황까지 처리해 이용자가 다음 일도 맡길 때 커진다.",
    "path": "reports/a16z-from-xbox-to-roblox-the-new-rules-of-consumer-ai.json"
   },
@@ -1753,8 +1753,8 @@
    ],
    "event": "Dialectic",
    "published_kst": "2026-12-21T10:56:31+09:00",
-   "revised_kst": "2026-12-21T10:56:31+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "AI는 소수의 엔지니어가 거액의 자본을 기술 진보에 투입할 수 있게 바꿨지만, 추가 투자로 얻는 성능과 투자금 회수는 여전히 별개의 문제다. 프런티어 모델에 지출이 집중된 지금도 고객의 업무를 끝까지 처리하는 제품과 아직 수집하지 못한 데이터를 확보하는 기업에 독립적인 사업 기회가 남아 있다.",
    "path": "reports/a16z-martin-casado-go-find-the-frontier-dialectic.json"
   },
@@ -1781,8 +1781,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:53:41+09:00",
-   "revised_kst": "2026-12-21T10:53:41+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Creandum은 초기 기업에 요구하는 성장 속도를 높이면서도 장기 기업가치가 충분히 클 때는 진입 가격과 지분율에 예외를 둔다. AI 기업의 투자 가치를 가르는 변수는 조달한 돈으로 확보한 고객이 마케팅 경쟁이 잦아든 뒤에도 남는지, 그때의 기업가치가 다음 투자자의 수익률까지 뒷받침하는지다.",
    "path": "reports/20vc-tripling-revenue-is-no-longer-enough-tranched-rounds.json"
   },
@@ -1837,8 +1837,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:46:04+09:00",
-   "revised_kst": "2026-12-21T10:46:04+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Pareto의 전략은 첫 투자로 창업자를 가까이에서 관찰할 기회를 넓히고, 확신이 커진 소수에게 다음 라운드가 오기 전에 자금을 더 넣는 것이다. 운용의 자유를 얻는 대신 투자 재원을 마련하려고 가장 크게 오른 기업의 지분 일부를 일찍 팔아 이후 상승분을 놓칠 수 있다는 점이 이 방식의 가장 큰 약점이다.",
    "path": "reports/20vc-why-pre-seed-funds-don-t-make-sense-and-are-bs-missing.json"
   },
@@ -1869,8 +1869,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:42:56+09:00",
-   "revised_kst": "2026-12-21T10:42:56+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Reid Hoffman은 향후 6~12개월에도 코딩이 AI 발전의 중심에 있고, 다른 산업에는 견적·분석처럼 처리 시간을 줄여 경쟁력을 높일 수 있는 업무부터 AI가 퍼질 것으로 본다. 투자자에게 중요한 변화는 에이전트가 기업의 소프트웨어 구매와 소비자의 서비스 선택에 관여하면서 기존 플랫폼의 전환 비용까지 바꿀 수 있다는 점이다.",
    "path": "reports/a16z-reid-hoffman-on-how-ai-will-reach-the-rest-of-the.json"
   },
@@ -1885,8 +1885,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:42:48+09:00",
-   "revised_kst": "2026-12-21T10:42:48+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Navan CTO Ilan Twig는 직전 실적 발표에서 자체 모델의 LLM 호출 처리 비중이 50%를 넘었다고 밝힌 것으로 기억하며, 이후 그 비중이 더 높아졌다고 말했다. 자체 모델의 경쟁력은 출장 상담에 특화한 학습과 답변 전 개입에서 드러나며, 이익 추정치를 높이려면 재문의까지 포함한 건당 해결 비용이 하락하는지 확인해야 한다.",
    "path": "reports/big-technology-we-built-our-own-ai-model-and-it-let-us-see.json"
   },
@@ -1936,8 +1936,8 @@
    ],
    "event": "All-In Podcast 301회",
    "published_kst": "2026-12-21T10:41:29+09:00",
-   "revised_kst": "2026-12-21T10:41:29+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "엔비디아가 상원 청문회 당일 12% 가까이 반등했지만, 장기 수익성을 좌우할 변수는 경쟁 칩으로 같은 작업을 수행하는 비용이다. Anthropic의 업무 재현 시간이 3.8시간으로 줄었다는 사례는 소프트웨어 생산성 개선을 보여주지만, 하드웨어의 가격 결정력이 약해졌다는 근거로는 부족하다.",
    "path": "reports/all-in-lutnick-testifies-market-rallies-rsi-potential.json"
   },
@@ -2050,8 +2050,8 @@
     }
    ],
    "published_kst": "2026-12-21T10:34:58+09:00",
-   "revised_kst": "2026-12-21T10:34:58+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "데이터센터 준공 후 건설대출을 회수해 다음 사업에 자금을 공급하던 구조가 흔들리면서 전력 공급 지연이 다음 착공과 이미 인도된 칩의 가동을 동시에 늦출 수 있다. 2027~2029년에는 전력을 확보한 대형 데이터센터 사업자와 신규 대출에 의존하는 중견 개발사 사이에 성장률 격차가 벌어질 가능성이 크다.",
    "path": "reports/a16z-alan-waxman-on-power-chips-and-the-capital-behind-the.json"
   },
@@ -2141,8 +2141,8 @@
    "event": "No Priors 2026년 연말 대담 공개",
    "event_date": "2026-12-17",
    "published_kst": "2026-12-21T10:33:31+09:00",
-   "revised_kst": "2026-12-21T10:33:31+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "AI가 연구와 설계를 앞당길수록 산업별 실적을 가르는 변수는 후보물질의 임상 검증, 하드웨어 양산, 소프트웨어 패치에 걸리는 시간으로 옮겨간다. 2027년에는 AI를 업무 전반에 적용한 소수 기업의 생산성 개선과 기업 보안 절차의 재편이 먼저 나타날 가능성이 크다.",
    "path": "reports/no-priors-what-s-next-in-ai-for-2027-rsi-biology-robotics.json"
   },
@@ -2159,8 +2159,8 @@
    "event": "No Priors 인터뷰 공개",
    "event_date": "2026-12-10",
    "published_kst": "2026-12-21T10:31:56+09:00",
-   "revised_kst": "2026-12-21T10:31:56+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 2,
    "summary": "Cognition이 첫 매출을 올린 지 2년 안에 넘긴 규모는 연환산 매출 10억 달러이고, 그로부터 약 두 달 뒤에는 13억 달러를 조금 웃돌았다. Devin의 쓰임새가 일회성 마이그레이션에서 일상적인 개발로 넓어진 만큼, 앞으로는 고객이 반복해서 맡기는 작업의 규모와 작업을 검증하는 데 드는 비용이 성장의 질을 가른다.",
    "path": "reports/no-priors-how-devin-hit-1-3b-in-2-years-cognition-ceo-scott.json"
   },
@@ -2894,8 +2894,8 @@
     }
    ],
    "published_kst": "2026-12-18T08:49:58+09:00",
-   "revised_kst": "2026-12-19T18:16:18+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-01T00:27:01+09:00",
+   "revision": 3,
    "summary": "2027년 AI 시장에서 가장 먼저 나타날 변화는 소수 선도 기업이 업무 한 건에 투입하는 에이전트 수를 크게 늘리는 것일 가능성이 높다. OpenAI와 Anthropic에는 추가 매출 기회가 열리지만, Elad Gil이 말한 ‘10배’를 매출 전망에 적용하기에는 근거가 약하다.",
    "path": "reports/elad-gil-ai-10x-in-2027.json"
   },
