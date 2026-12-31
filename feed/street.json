@@ -11024,30 +11024,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "pimco-pimco-s-karoui-sees-ai-driving-ig-credit-divide",
-   "group": "자산운용",
-   "org": "PIMCO",
-   "person": null,
-   "kind": "report",
-   "title": "핌코의 카루이, AI가 투자등급(IG) 신용시장의 격차를 키운다고 봐",
-   "title_orig": "Pimco's Karoui Sees AI Driving IG Credit Divide",
-   "url": "https://www.marketscreener.com/news/pimco-s-karoui-sees-ai-driving-ig-credit-divide-ce7851dfde88f12c",
-   "outlet": "MarketScreener",
-   "published_kst": "2026-12-01T16:03:00+09:00",
-   "stance": {
-    "ai_tech": -1,
-    "market": null
-   },
-   "args": [
-    "자금 조달·신용",
-    "투자 회수"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
