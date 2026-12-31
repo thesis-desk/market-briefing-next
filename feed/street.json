@@ -8,13 +8,13 @@
    "value": 2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 98
+   "items": 96
   },
   "market": {
    "value": -3,
    "label": "엇갈림",
    "orgs": 24,
-   "items": 56
+   "items": 55
   },
   "by_group": [
    {
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 23,
     "ai_tech_orgs": 7,
-    "market": 16,
+    "market": 15,
     "market_orgs": 7
    },
    {
@@ -129,11 +129,11 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 17
+     "n": 16
     },
     {
      "tag": "투자 회수",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "밸류에이션",
@@ -153,21 +153,21 @@
     },
     {
      "tag": "정책·지정학",
-     "n": 3
-    },
-    {
-     "tag": "전력·공급 제약",
      "n": 2
     },
     {
      "tag": "수요·채택",
      "n": 2
+    },
+    {
+     "tag": "전력·공급 제약",
+     "n": 1
     }
    ],
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 34
+     "n": 33
     },
     {
      "tag": "투자 회수",
@@ -175,15 +175,15 @@
     },
     {
      "tag": "금리·거시",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "자금 조달·신용",
-     "n": 16
+     "n": 15
     },
     {
      "tag": "밸류에이션",
-     "n": 15
+     "n": 14
     },
     {
      "tag": "경쟁·해자",
@@ -11010,44 +11010,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "morgan-stanley-can-robots-make-america-build-again",
-   "group": "투자은행",
-   "org": "Morgan Stanley",
-   "person": "Adam Jonas",
-   "kind": "publication",
-   "title": "로봇이 미국의 제조업 재건을 이끌 수 있을까?",
-   "title_orig": "Can Robots Make America Build Again?",
-   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market",
-   "outlet": "Morgan Stanley Thoughts on the Market",
-   "published_kst": "2026-12-02T08:00:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택",
-    "경쟁·해자",
-    "정책·지정학"
-   ],
-   "summary": "화자는 AI 투자가 디지털에서 물리적 세계로 확장되는 국면이라며, 피지컬 AI와 로보틱스가 세계 GDP를 키우고 미국 제조업 재건에 중요하다고 본다. 2027년에 자율주행 등의 배치가 크게 늘고 수백만 개의 미국 일자리가 생겨 AI에 대한 부정적 인식도 개선될 수 있다고 한다. 다만 휴머노이드는 대규모로 쓰이기까지 갈 길이 멀고, AI 2.0에서는 중국이 앞설 수 있다고 본다.",
-   "points": [
-    "피지컬 AI와 로보틱스는 경제적으로 승수 효과가 크고 군사적·사회적으로도 파급력이 크다고 본다.",
-    "2027년 한 해에만 미국과 중국의 자율주행 등 배치 규모가 5~10배 늘 수 있다고 전망한다.",
-    "피지컬 AI가 만드는 일자리가 중저소득 가구의 AI 지분을 늘려 미국 내 AI 이미지 문제를 개선할 수 있다고 본다.",
-    "공급망·제조·데이터 수집과의 근접성 때문에 AI 2.0에서는 중국이 앞설 수 있다고 본다."
-   ],
-   "evidence": [
-    {
-     "ko": "피지컬 AI와 로보틱스는 경제적으로 승수 효과가 크고 군사적·사회적으로도 파급력이 크다고 본다.",
-     "orig": "At Morgan Stanley, we believe that the story of physical AI and robotics is economically multiplicative, militarily deterministic, and socially disruptive."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   }
   }
  ]
 }
