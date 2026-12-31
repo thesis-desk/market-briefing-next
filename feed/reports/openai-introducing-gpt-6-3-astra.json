@@ -14,8 +14,8 @@
  "event_date": "2026-12-11",
  "prev_slug": null,
  "published_kst": "2026-12-12T05:29:17+09:00",
- "revised_kst": "2026-12-12T05:29:17+09:00",
- "revision": 1,
+ "revised_kst": "2027-01-01T08:40:27+09:00",
+ "revision": 2,
  "sources": [
   {
    "n": 1,
@@ -473,7 +473,7 @@
      "kind": "view",
      "items": [
       "OpenAI(비상장): 호재, 중간. 경쟁 지표 대부분에서 1위를 하면서 가격을 동결하고 사용량을 늘렸다. 외부 리더보드에서 재현되지 않거나 정렬 후퇴가 기업 도입 장애로 드러나면 판정을 낮춘다.",
-      "Anthropic(비상장, Claude Opus 5.5·Fable 5.2): 약한 악재. 점수가 비슷한 AA Index·Terminal-Bench 4.1·FrontierCode-AA·Julius에서 Fable의 작업당 비용이 Astra의 4~11배로 나왔다(Vals Index·Code Migration에서는 1.1~1.5배). 다만 Fable은 AA Index와 FrontierCode에서 여전히 점수 1위다. 가격 인하나 효율 개선이 나오면 판정을 되돌린다.",
+      "Anthropic(상장, Claude Opus 5.5·Fable 5.2): 약한 악재. 점수가 비슷한 AA Index·Terminal-Bench 4.1·FrontierCode-AA·Julius에서 Fable의 작업당 비용이 Astra의 4~11배로 나왔다(Vals Index·Code Migration에서는 1.1~1.5배). 다만 Fable은 AA Index와 FrontierCode에서 여전히 점수 1위다. 가격 인하나 효율 개선이 나오면 판정을 되돌린다.",
       "Alphabet(Gemini 4 Neon): 중립. 점수는 모든 공개 지표에서 Astra보다 낮다. 하지만 4개 지표에서 작업당 비용이 가장 싸 가격 민감 수요에서는 자리를 지킨다. 다음 Gemini 모델의 점수 격차 축소 여부가 판단을 바꾼다.",
       "AMD·Datadog·Adobe·Apple·Mazda: 원문에는 인용 그림이나 사례로만 등장하고 인용 내용을 확인하지 못했다. 판정할 근거가 없다.",
       "가속기·추론 인프라 공급사: persistent mode가 요청당 연산을 늘리는 방향이지만 규모·가격 정보가 없고, 영상 압축은 반대 방향이다. 판정 근거가 부족해 보류한다.",
@@ -494,6 +494,11 @@
    "result": "통과"
   },
   "summary": "앞선 검토에서 여섯 가지를 고쳤다: 제목의 비용 표현, Fable 대비 비용 배수(1/4~1/11이 성립하는 지표와 Vals Index·Code Migration 예외), 원문에 없던 medium effort 근거 그림 단정, '가장 빠른' 모델의 범위, 원문에 없는 구독료 동결 서술, 투자자 관점의 되풀이. 이번 확인에서 고친 배수(4.3~11.4배, 1.1·1.5배)와 Gemini 대비 비용 배수(1.7~2.6배)를 원문 표와 대조해 맞음을 확인했고, 남은 must_fix는 없다.",
-  "history": []
+  "history": [
+   {
+    "at_kst": "2027-01-01T08:40:27+09:00",
+    "text": "상장 여부 표기를 바로잡음(판정은 그대로)"
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_kst": "2027-01-01T08:18:52+09:00",
+ "generated_kst": "2027-01-01T08:40:27+09:00",
  "reports": [
   {
    "slug": "sixsigma-2027-8-ai-ai-15",
@@ -4117,8 +4117,8 @@
     }
    ],
    "published_kst": "2026-12-12T14:26:42+09:00",
-   "revised_kst": "2026-12-12T14:26:42+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "23명짜리 연구소 공동창업자가 GPU 활용의 낭비와 인간 대비 데이터 효율 격차를 수치로 제시하며 '효율이 수요를 키운다'는 베팅을 설명했다. 컴퓨트 수요에는 장기 낙관이지만 2027년 말~2028년 초 공급 과잉 가능성을 스스로 인정했다. 성능·효율 주장 대부분은 공개 검증 수치가 없는 자체 추정이어서 상장 종목 판단의 근거로는 약하다.",
    "path": "reports/invest-like-the-best-why-every-gpu-is-wasting-more-than-you.json"
   },
@@ -4241,8 +4241,8 @@
    "event": "GPT‑6.3 Astra 출시",
    "event_date": "2026-12-11",
    "published_kst": "2026-12-12T05:29:17+09:00",
-   "revised_kst": "2026-12-12T05:29:17+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "OpenAI는 GPT‑6.3 Astra를 내놓으며 API 가격을 동결하고, API 속도를 25% 높이고, 구독 사용량을 3배로 늘렸다. 공개된 표에서 Anthropic 대비 작업당 비용 우위는 뚜렷하다. 반면 Gemini보다 비싼 지표가 아홉 개 중 넷이고 최고점이 아닌 지표도 둘이어서 '최고 점수·최저 비용'은 일부 지표에서만 성립한다. 정렬 평가에서는 사용자가 요청한 범위를 넘는 행동이 늘었다는 후퇴도 스스로 밝혔다.",
    "path": "reports/openai-introducing-gpt-6-3-astra.json"
   },
@@ -4466,8 +4466,8 @@
     }
    ],
    "published_kst": "2026-12-11T23:35:24+09:00",
-   "revised_kst": "2026-12-11T23:35:24+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "Anthropic은 내부 최상위 모델(Model 7)의 능력이 자사 위험 평가의 확신을 앞질렀다고 보고, 두 위험 평가를 모두 올렸다. 다음 프런티어 모델 사전학습은 1월까지 미뤘으며 조건이 충족되지 않으면 더 미룬다. 투자 측면에서 확인되는 것은 Anthropic 로드맵이 늦어질 가능성뿐이다. 상장 종목을 판정할 근거는 원문에 없다.",
    "path": "reports/anthropic-risk-report-updates.json"
   },
@@ -5313,8 +5313,8 @@
     }
    ],
    "published_kst": "2026-12-08T05:16:39+09:00",
-   "revised_kst": "2026-12-08T05:16:39+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "Claude Code 2개월 무료 제공은 AI 사용, 유료 전환(31% 대 14%), 착수 프로젝트 수(+14%)를 끌어올렸다. 그러나 6개월 동안 제출·공개 논문 수와 LLM 채점 품질에는 대조군과 차이가 없었다. 소프트웨어 밖 지식노동에서 코딩 에이전트는 도입과 과금으로는 이어지지만, 생산성 개선은 접근권이 아니라 업무 흐름의 재설계에 달려 있다는 것이 이 글의 핵심 신호다.",
    "path": "reports/anthropic-social-science-rct.json"
   },
@@ -5359,8 +5359,8 @@
    "event": "20VC 인터뷰(진행 Harry Stebbings)",
    "event_date": "2026-12-07",
    "published_kst": "2026-12-08T02:24:21+09:00",
-   "revised_kst": "2026-12-08T02:24:21+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "이 대담에서 투자 판단에 바로 쓸 만한 것은 머스크 계열에 대한 낙관이 아니다. Nvidia의 칩 할당이 신생 칩 채택을 막는다는 실사 일화와 행렬곱 전용칩이 상품화됐다는 주장이 더 쓸모 있다. 우주 데이터센터 시간표와 AI 연구소 순위는 화자의 이해관계와 일화에 기대고 있어 할인해 읽어야 한다.",
    "path": "reports/20vc-why-no-good-engineer-wants-to-work-at-meta-the-elon.json"
   },
@@ -5507,8 +5507,8 @@
     }
    ],
    "published_kst": "2026-12-07T02:22:48+09:00",
-   "revised_kst": "2026-12-07T02:22:48+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "스스로 가속주의자라고 말해 온 Altman이 사람 대비 AI 지능 격차와 재귀적 자기개선(RSI)에 업계 공동 상한을 두자고 공개적으로 주장했다. 다만 상한의 구체안과 일정은 아직 없다. 한편 에이전트 스웜을 새 스케일링 축으로 꼽아 컴퓨트 수요 논리는 오히려 강화했으므로, 투자 판단에 쓸 핵심 변수는 상한이 실제로 합의되느냐다.",
    "path": "reports/a16z-sam-altman-on-what-ai-could-make-possible-next.json"
   },
@@ -5553,8 +5553,8 @@
    "event": "액시오스 AI+ 서밋 샌프란시스코 대담",
    "event_date": "2026-12-03",
    "published_kst": "2026-12-06T14:17:15+09:00",
-   "revised_kst": "2026-12-06T14:17:15+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "방향성 경고는 설득력이 있지만 핵심 근거(복사된 중국 모델, 국가 해킹 역량의 역전)는 게이츠의 진술뿐이고 사례·모델명·수치가 없다. 정책 신호나 상장 종목에 대한 수치가 없어 종목 판정은 낮은 확신의 방향 가설에 그친다.",
    "path": "reports/sixsigma-ai-ai-ai.json"
   },
@@ -5601,8 +5601,8 @@
     }
    ],
    "published_kst": "2026-12-06T05:20:49+09:00",
-   "revised_kst": "2027-01-01T03:27:01+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 3,
    "summary": "에이전트 자동화가 늘수록 사람의 예외 처리가 병목이 된다는 VC의 현장 관찰에 AWS의 칩·모델·배포 수직 통합, 추론 단가 급락, 낮은 모델 전환 비용, 암호화 위협과 양자 내성 암호 서사를 엮은 주간 큐레이션이다. 방향 신호로는 쓸 만하다. 다만 근거 대부분이 잘린 트윗이나 2~3단계 전언이어서 수치는 1차 자료로 다시 확인해야 하고, 종목 판정은 Amazon(호재, 확신 중간) 외에는 모두 확신이 낮다.",
    "path": "reports/boldstart-what-s-in-ai-infra-vc-527.json"
   },
@@ -5643,8 +5643,8 @@
    "event": "AWS re:Invent 2026 (5일차)",
    "event_date": "2026-12-04",
    "published_kst": "2026-12-05T17:25:03+09:00",
-   "revised_kst": "2026-12-05T17:25:03+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "5일차 자료로 4일차의 '가동 속도'에 크기가 붙었다. 데이터센터 방 단위로 환산하면 주 100MW 안팎(기준 불명)이다. AWS 인프라 책임자는 이 속도가 앞으로 2년쯤은 '아마도' 이어질 것이라고 유보를 달아 말했다. 같은 날 보도된 smart routing 절감률 40~50%와 Ergo의 비교 수치(중국 오픈웨이트보다 10% 싸고, Opus 5.5의 10분의 1)를 함께 놓으면, AWS가 누르는 단가는 오픈웨이트가 아니라 폐쇄 프런티어 모델 쪽이다.",
    "path": "reports/reinvent-2026-day5.json"
   },
@@ -6162,8 +6162,8 @@
    "event": "AWS re:Invent 2026 (3일차)",
    "event_date": "2026-12-02",
    "published_kst": "2026-12-04T12:02:00+09:00",
-   "revised_kst": "2026-12-04T12:02:00+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "3일차에 AWS는 분석 엔진·메타데이터·정책 언어를 열고, 독점으로 남긴 컨텍스트 그래프는 무료로 깔았다. 묶어 두는 지점을 데이터에서 ‘의미’로 옮긴 것이다. 같은 날 AWS CEO는 에이전트 도입 실적이 파트너 배치 역량에 달렸다고 인정했다. 따라서 2일차에 나온 신규 에이전트 서비스의 매출 기여는 2027년 이후로 보는 것이 맞다.",
    "path": "reports/reinvent-2026-day3.json"
   },
@@ -6180,8 +6180,8 @@
    "event": "AWS re:Invent 2026 (2일차)",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-04T11:47:19+09:00",
-   "revised_kst": "2026-12-04T11:47:19+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "2일차에 AWS는 오픈웨이트 모델 Ergo, smart routing, Trainium3SR을 내놓았다. Ergo와 Trainium3SR은 토큰 단가를 깎으면서 그 추론을 자체 칩 위에 두는 장치다. smart routing은 같은 랩 안에서 싼 모델로 요청을 돌려 단가를 누른다. 1일차에 과제당 토큰을 깎던 판단이 토큰 단가까지 넓어졌다. 같은 날 크게 보도된 NVIDIA GPU 200만 장 추가는 NVIDIA 자료로 보면 연초에 밝힌 계획을 다시 말한 것이다.",
    "path": "reports/reinvent-2026-day2.json"
   },
@@ -6198,8 +6198,8 @@
    "event": "AWS re:Invent 2026 (1일차)",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-04T11:39:09+09:00",
-   "revised_kst": "2026-12-04T11:39:09+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "1일차의 핵심은 AWS가 에이전트로 돈을 버는 자리가 문서·데스크톱이라는 마이크로소프트의 자리까지 넓어졌다는 점이다. 문서 앱은 기존 Quick 요금에 묶고 데스크톱 에이전트의 모델 사용은 Bedrock, 파트너 구매는 AWS 약정으로 거둔다. 동시에 과제당 토큰을 줄이는 하네스를 스스로 권한다. 방향은 아마존에 약한 호재지만 가격·좌석·사용량 수치가 하나도 없어 크기는 가늠할 수 없다.",
    "path": "reports/reinvent-2026-day1.json"
   },
@@ -6485,8 +6485,8 @@
    "event": "AWS re:Invent 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-03T09:08:57+09:00",
-   "revised_kst": "2026-12-11T23:57:33+09:00",
-   "revision": 3,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 4,
    "summary": "닷새 동안 AWS는 과제당 토큰, 토큰 단가, 분석 질의 비용, 스토리지 과금을 차례로 스스로 내렸다. 그 원가는 Trainium 계열과 분기 GW급 증설로 쥐는 구도가 굳었다. 다만 단가 인하를 메울 매출·사용량 지표와 신제품 가격은 끝까지 나오지 않았다. 그래서 아마존 판정은 일자별 편의 '중간 호재'에서 더 올리지 않는다.",
    "path": "reports/reinvent-2026.json"
   },
@@ -6557,8 +6557,8 @@
     }
    ],
    "published_kst": "2026-12-03T08:20:48+09:00",
-   "revised_kst": "2026-12-03T08:20:48+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "xAI 공동창업자 출신인 Babuschkin은 좁은 영역에서는 파인튜닝한 오픈웨이트 모델이 프런티어 API를 품질에서 따라잡고 비용에서 압도한다는 쪽에 베팅했다. 회사는 조달 10억 달러 이상, ARR 1억 달러 이상이며 지금은 GPU가 성장을 묶고 있다고 말한다. 다만 근거는 대표 본인의 주장과 단일 시연이고, 실제 업무 성능의 마지막 몇 %는 여전히 어렵다는 유보가 남는다.",
    "path": "reports/yc-he-helped-build-grok-now-he-s-betting-against-the-labs.json"
   },
@@ -6645,8 +6645,8 @@
     }
    ],
    "published_kst": "2026-12-03T05:17:53+09:00",
-   "revised_kst": "2026-12-03T05:17:53+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "Dwarkesh Patel은 Dario Amodei가 제안한 RSI 대기 기간에 조건 하나를 더하자고 주장한다. 대기 기간 동안 그 모델을 대중에게 공개 배포해야 한다는 조건이다. 투자 관점에서 쓸 만한 것은 그 근거로 든 두 가지다. 하나는 랩 내부 사용 비중이 급증했다는 2차 인용 수치이고, 다른 하나는 'AI 랩이 유틸리티가 되느냐, 모든 업종을 먹는 단일 회사가 되느냐'라는 갈림길이다. 둘 다 응용 계층의 가치 전제를 가르는 변수다.",
    "path": "reports/dwarkesh-no-internal-external-gap.json"
   },
@@ -7309,8 +7309,8 @@
    "event": "AWS re:Invent 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-02T11:31:14+09:00",
-   "revised_kst": "2026-12-02T11:31:14+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "AWS는 에이전트를 인프라의 '새 수퍼유저'로 규정하고 칩·데이터·추론·신뢰·보안 계층의 신제품을 한꺼번에 내놨다. 자체 실리콘(Trainium·Graviton) 수직화와 저가 오픈웨이트 모델 Ergo가 가장 큰 신호다. 다만 매출·CAPEX·용량 숫자는 하나도 나오지 않아 수익성 효과는 아직 추정의 영역이다.",
    "path": "reports/reinvent-2026-amzn.json"
   },
@@ -7366,8 +7366,8 @@
    "event": "NVIDIA GTC Washington, D.C. 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-02T09:12:02+09:00",
-   "revised_kst": "2026-12-04T02:36:31+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 3,
    "summary": "이번 행사에서 엔비디아가 보여 준 것은 출하 속도와 그다음 제약이다. Vera Rubin은 월 1,000랙 넘게 출하되며 늘고 있다. Buck은 폭스콘 휴스턴 공장이 월 100MW(기준 불명) 규모의 DSX POD를 공장에서 완성할 수 있다고 했고, 첫 POD는 2027년 초에 나온다. 엔비디아가 이번에 공들인 것은 칩보다 설치 시간과 전력이다. 다만 칩 공급 부족이 풀렸다는 직접 근거는 없다. 엔비디아는 에이전트 수요를 근거로 CPU·저지연 추론·보안 추론까지 판매 범위를 넓히고, Cerebras 같은 남의 칩도 자기 소프트웨어 아래로 끌어들이고 있다. 매출로 확인할 수치는 없고, 대부분 회사 발언이다.",
    "path": "reports/gtc-dc-2026.json"
   },
@@ -7503,8 +7503,8 @@
     }
    ],
    "published_kst": "2026-12-01T23:21:23+09:00",
-   "revised_kst": "2026-12-01T23:21:23+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "AI 랩이 공격 능력과 방어 수요를 함께 만들고 있다는 대담이다. 공격 단가는 떨어지고, 네오클라우드·추론 중개로 이어지는 신뢰 사슬은 허술하다. 그래서 방어 지출이 랩 쪽으로 몰린다는 것이 결론이다. 다만 2027년 ARR 500억 달러 전망과 RSA·격자 기반 암호 해독 소문은 추정이거나 미확인이어서 이를 투자 판단으로 옮길 때의 확신은 낮다.",
    "path": "reports/semianalysis-yt-ep-045-stolen-api-keys-are-worth-more-than.json"
   },
@@ -7639,8 +7639,8 @@
     }
    ],
    "published_kst": "2026-12-01T02:20:30+09:00",
-   "revised_kst": "2026-12-01T02:20:30+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "카사도와 프랏킨은 실무에서 쓸 만한 방어력 틀을 마켓플레이스·통신 네트워크·플랫폼 세 가지로 좁힌다. 데이터 피드백은 한계 수확이 작아 해자가 되기 어렵다고 보고, 플라이휠은 경제학 개념이 아니라고 정리한다. 제목과 달리 OpenAI·Anthropic의 지속 우위에 대한 답은 나오지 않는다. '성장 시장에서 방어력을 따지는 것은 이르다'는 VC 쪽 주장과 '파운데이션 모델 업계가 더 통합될 수 있다'는 경제학자 쪽 유보가 맞선 채 끝난다. 그래서 종목 판단에 줄 수 있는 근거는 약하다.",
    "path": "reports/a16z-openai-anthropic-and-the-race-to-build-a-lasting.json"
   },
@@ -7839,8 +7839,8 @@
    "event": "20VC 인터뷰",
    "event_date": "2026-11-21",
    "published_kst": "2026-11-28T23:54:24+09:00",
-   "revised_kst": "2026-11-28T23:54:24+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "Ornn CEO Kush Bavaria는 GPU 공급 부족과 임대 가격 상승을 근거로 네오클라우드를 '집주인' 사업으로 보고 CoreWeave 롱을 말했다. 다만 근거는 일화 수준이고, 핵심 위험은 그 자신도 지적한 테넌트(네오랩) 신용이다. 컴퓨트를 원유처럼 지수·선물로 거래하자는 구상은 논리가 서지만, 지수 수치와 거래량은 공개되지 않았다.",
    "path": "reports/20vc-why-neo-clouds-are-great-businesses-the-state-of.json"
   },
@@ -8109,8 +8109,8 @@
    "event": "Bloomberg Podcasts 'Trillions' 출연",
    "event_date": "2026-11-25",
    "published_kst": "2026-11-27T02:42:38+09:00",
-   "revised_kst": "2026-11-27T02:42:38+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "토니 김은 기술주 전반의 할인을 'AI는 2027년 정점, 2028년 보합~감소'라는 시장의 예상 탓으로 보고, 이를 하방 과잉 반응이라고 판단한다. 하이퍼스케일러는 CAPEX로 FCF가 줄어든 것도 할인 이유로 들었다. 그러나 모델 능력이 실제 채택보다 빨리 커지고 수익은 내년 이후에 나타날 수 있다고 그 스스로 인정했다. 따라서 이 낙관은 수익이 증명되기 전까지 2028년 CAPEX가 유지되느냐에 달려 있다.",
    "path": "reports/blackrock-blackrock-s-tony-kim-on-the-next-phase-of-the-ai.json"
   },
@@ -8340,8 +8340,8 @@
    ],
    "event": "Latent Space 인터뷰(AI Engineer CODE 현장 녹화)",
    "published_kst": "2026-11-26T08:24:10+09:00",
-   "revised_kst": "2026-11-26T08:24:10+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "앤트로픽을 떠나 OpenAI에 합류한 시히파르는 이제 병목이 토큰이나 지능이 아니라 사람이 모델과 일하는 방식이라고 본다. 이 진단이 OpenAI의 Codex 개편 방향을 보여 주는 단서일 수 있다. 다만 근거는 개인 실험이고 수치가 거의 없어 투자 판단에 주는 무게는 작다.",
    "path": "reports/latent-space-the-revolution-vs-the-renaissance-thariq.json"
   },
@@ -9018,8 +9018,8 @@
    "event": "TomorrowX Summit 2026",
    "event_date": "2026-11-17",
    "published_kst": "2026-11-23T05:34:45+09:00",
-   "revised_kst": "2026-11-23T05:34:45+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "Perplexity는 답변 엔진에서 모델 중립 에이전트 오케스트레이터로 옮겨 ARR 10억 달러 돌파와 매출총이익률 약 56%를 제시했다. 다만 성장 동력인 에이전트 작업의 60~70%를 Anthropic Opus에 기대고 있어, 토큰 마크업 모델이 이어질 수 있는지가 핵심 쟁점이다. 상장 종목에 주는 직접 신호는 약하다.",
    "path": "reports/tomorrowx-2026-aravind-srinivas-ai-and-the-american-dream.json"
   },
@@ -9404,8 +9404,8 @@
    "event": "Microsoft Ignite 2026",
    "event_date": "2026-11-17",
    "published_kst": "2026-11-21T05:53:46+09:00",
-   "revised_kst": "2026-11-27T05:27:10+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 3,
    "summary": "이번 Ignite의 무게중심은 새 모델이나 GPU가 아니다. 마이크로소프트는 자사 라우터와 소형·특화 모델이 작업마다 어느 모델을 얼마나 쓸지 정하게 하고, 경쟁사 에이전트까지 자사 관리 층 아래에 두는 구도를 내놓았다. 마이크로소프트의 마진에는 호재이고, Copilot 경로로 팔리는 프론티어 모델의 값에는 악재다. 다만 판단을 확정할 수치(라우팅 비율, 과금 단가, 좌석 수)는 공개되지 않았다.",
    "path": "reports/ignite-2026.json"
   },
@@ -9538,8 +9538,8 @@
     }
    ],
    "published_kst": "2026-11-20T23:09:01+09:00",
-   "revised_kst": "2026-11-20T23:09:01+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "Menlo는 기업 AI 배포 지출이 1년 만에 $33B에서 $177B(연환산)로 커졌다고 본다. 이 증가를 에이전트가 이끌었고 돈의 대부분은 Anthropic·OpenAI로 갔으며, AI는 SaaS를 대체하기보다 새 예산으로 소프트웨어 시장을 키운다고 주장한다. 숫자 대부분은 Menlo 자체 모델의 추정이고, 핵심 수혜자가 Menlo 포트폴리오와 겹친다. 성장의 방향은 받아들이되 시장 크기와 랩 점유율은 할인해 읽을 자료다.",
    "path": "reports/menlo-2026-the-state-of-enterprise-ai.json"
   },
@@ -9694,8 +9694,8 @@
    "event": "TomorrowX Summit 2026",
    "event_date": "2026-11-17",
    "published_kst": "2026-11-20T21:25:26+09:00",
-   "revised_kst": "2026-11-20T21:25:26+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "로언의 요지는 AI 투자의 수익이 실패해도 돈을 쓰는 쪽이 다른 사업으로 버티는 대형 투자등급 기업이므로 신용 쪽은 안전하다는 것이다. 이 논리는 신용 투자자이자 원천 공급자인 아폴로에게 유리하지만, 주식 투자자에게 필요한 투자수익 문제에는 답하지 않는다.",
    "path": "reports/tomorrowx-2026-apollo-ceo-marc-rowan-the-ai-build-out-is.json"
   },
@@ -9969,8 +9969,8 @@
    "event": "No Priors 팟캐스트 출연",
    "event_date": "2026-11-19",
    "published_kst": "2026-11-20T05:19:57+09:00",
-   "revised_kst": "2026-11-20T05:19:57+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "맥그루의 논지는 연구가 자동화된 뒤에도 병목은 GPU·습식 실험실·공장 같은 물리층에 남는다는 것이고, Arda는 그 가운데 제조 엔지니어링을 소프트웨어로 풀려는 회사다. 거시 논지는 OpenAI 내부 경험이 받치고 있어 무게가 있다. 반면 Arda의 성과는 Anduril 한 곳의 초기 사례뿐이고, 상장 종목에 직접 닿는 근거는 약하다.",
    "path": "reports/no-priors-superintelligence-needs-the-physical-world-with.json"
   },
@@ -10411,8 +10411,8 @@
    "event": "TomorrowX Summit 2026",
    "event_date": "2026-11-17",
    "published_kst": "2026-11-19T14:16:17+09:00",
-   "revised_kst": "2026-11-19T14:16:17+09:00",
-   "revision": 1,
+   "revised_kst": "2027-01-01T08:40:27+09:00",
+   "revision": 2,
    "summary": "솔로몬은 AI 주가 급락을 투자 정점이 아니라 단기 성장 곡선의 재조정으로 본다. 다만 이 판단을 뒷받침하는 외부 수치는 내놓지 않았다. 골드만 쪽에서 새로 나온 것은 AI로 얻은 효율을 마진이 아니라 인력과 성장에 재투자하겠다는 방침이다. 그래서 단기 이익률 개선을 기대하는 투자자에게는 조건이 붙는 메시지다.",
    "path": "reports/tomorrowx-2026-goldman-sachs-ceo-david-solomon-have-we-seen.json"
   },
