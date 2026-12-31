@@ -1,7 +1,124 @@
 {
  "schema": 1,
- "generated_kst": "2026-12-31T08:18:55+09:00",
+ "generated_kst": "2026-12-31T08:57:45+09:00",
  "reports": [
+  {
+   "slug": "all-in-all-in-s-2026-bestie-awards-and-reactions-to-the-us",
+   "type": "interview",
+   "title": "All-In 4인 인터뷰 : Anthropic은 기업의 개발 예산을 잡았고 메모리 3사는 AI 시장 전체에서 수혜를 봤다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "SK Hynix",
+     "ticker": null
+    },
+    {
+     "name": "Samsung",
+     "ticker": null
+    },
+    {
+     "name": "Micron",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Tesla",
+     "ticker": null
+    },
+    {
+     "name": "Merck",
+     "ticker": null
+    },
+    {
+     "name": "Moderna",
+     "ticker": null
+    },
+    {
+     "name": "SpaceX",
+     "ticker": null
+    },
+    {
+     "name": "CrowdStrike",
+     "ticker": null
+    },
+    {
+     "name": "Palo Alto Networks",
+     "ticker": null
+    }
+   ],
+   "event": "All-In's 2026 Bestie Awards",
+   "published_kst": "2026-12-31T08:55:34+09:00",
+   "revised_kst": "2026-12-31T08:55:34+09:00",
+   "revision": 1,
+   "summary": "2026년 AI 경쟁에서 Anthropic이 기업의 개발 생산성을 높이는 제품으로 예산을 확보해 소비자 유통망에서 앞서던 OpenAI를 추월했다는 평가다. 개별 모델의 성능 우위는 빠르게 사라지는 반면 메모리 공급사에는 수요가 집중되고, 기존 소프트웨어 업체와 그 반복 매출의 지속성을 전제로 돈을 빌려준 대주에게는 같은 기술 변화가 위험으로 돌아온다.",
+   "path": "reports/all-in-all-in-s-2026-bestie-awards-and-reactions-to-the-us.json"
+  },
+  {
+   "slug": "semianalysis-yt-2027-outlook-anthropic-hit-2-trillion-can-it",
+   "type": "interview",
+   "title": "SemiAnalysis 연말 대담 — Anthropic의 4조 7,500억 달러 전망과 AI 에이전트가 바꾸는 CPU·메모리 수요",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "Google",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "AMD",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Intel",
+     "ticker": null
+    },
+    {
+     "name": "Micron",
+     "ticker": null
+    },
+    {
+     "name": "SanDisk",
+     "ticker": null
+    },
+    {
+     "name": "SK하이닉스",
+     "ticker": null
+    },
+    {
+     "name": "삼성전자",
+     "ticker": null
+    },
+    {
+     "name": "Apple",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2026-12-31T08:39:06+09:00",
+   "revised_kst": "2026-12-31T08:39:06+09:00",
+   "revision": 1,
+   "summary": "Anthropic의 다음 성장 동력은 소수의 코딩 고객에 집중됐던 지출이 기업 보안과 사무 업무로 확산되는 속도다. 하드웨어에서는 가속기 투자 증가율이 둔화해도 에이전트 실행에 필요한 CPU 수요와 범용 DRAM의 높은 수익성이 이어질 수 있다는 전망이 나왔다.",
+   "path": "reports/semianalysis-yt-2027-outlook-anthropic-hit-2-trillion-can-it.json"
+  },
   {
    "slug": "latent-space-how-ai-agents-are-transforming-healthcare-dhruv",
    "type": "interview",
@@ -17700,7 +17817,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2026-12-31T05:41:51+09:00",
+  "updated_kst": "2026-12-31T08:57:45+09:00",
   "path": "street.json"
  },
  "calendar": {

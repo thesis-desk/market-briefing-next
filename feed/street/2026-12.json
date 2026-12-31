@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "month": "2026-12",
- "updated_kst": "2026-12-31T05:41:51+09:00",
+ "updated_kst": "2026-12-31T08:57:45+09:00",
  "items": [
   {
    "id": "citi-citi-s-fatima-boolani-talks-cybersecurity-demand",
@@ -68,6 +68,37 @@
     "basis": "full_text",
     "tier": "standard"
    }
+  },
+  {
+   "id": "goldman-goldman-sees-amazon-s-ai-business-at-about-137-b",
+   "group": "투자은행",
+   "org": "Goldman Sachs",
+   "person": null,
+   "kind": "report",
+   "title": "Goldman, 2028년 Amazon AI 사업 매출을 약 1,370억 달러로 전망…2025년 AWS 전체 매출보다 많아",
+   "title_orig": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
+   "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sees-amazon-ai-business-211959467.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2026-12-30T22:19:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "수요·채택"
+   ],
+   "summary": "Goldman Sachs는 AWS의 AI 서비스 매출이 2026년 281억 달러에서 2028년 1,369억 달러로 늘어 AWS 매출의 약 41%를 차지할 것으로 내다봤다. AI 영업이익률을 30%로 가정해 연간 영업이익은 약 410억 달러로 추산했으며, 이는 AWS 전체가 2025년에 번 456억 달러에 근접한 규모다.",
+   "points": [
+    "Goldman Sachs는 Amazon이 2028년까지 연간 약 1,370억 달러의 AI 매출을 올릴 것으로 전망했다. 이는 AWS가 2025년 한 해 전체 사업에서 벌어들인 매출보다 많은 규모다.",
+    "Goldman은 AWS의 AI 서비스 매출이 2026년 281억 달러에서 2028년 1,369억 달러로 늘어나 그해 AWS 매출의 약 41%를 차지할 것으로 예상한다.",
+    "Goldman이 전망한 AI 영업이익률 30%를 적용하면 연간 영업이익은 약 410억 달러가 되며, 이는 AWS 전체가 2025년에 벌어들인 456억 달러에 견줄 만한 수준이다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   },
   {
    "id": "boe-ai-boom-could-trigger-market-shocks-bank-of-engl",
