@@ -4123,19 +4123,23 @@
     }
    },
    "openai": {
-    "question": "6.3 자체의 흥행과 OpenAI 전체의 사업 반전을 구분해서 볼 수 있는가?",
+    "question": "프론티어 모델에서 Astra가 Opus를 상대로 선택받는가? 6.3 단독 흥행과 OpenAI 전체 사업 반전은 따로 본다.",
     "launch": "2026-12-11",
     "end": "2026-12-30",
     "stale": false,
     "post_days": 19,
     "peak": 1037995.6498556,
     "base": {
-     "usd": 908791.7542608,
+     "usd": 1238597.3674938,
+     "first_usd": 329805.61323300004,
      "current_usd": 0,
      "previous_usd": 908791.7542608,
-     "requests": 9884552,
+     "opus_usd": 7342973.237864899,
+     "requests": 12851441,
+     "previous_requests": 9884552,
+     "opus_requests": 93184108,
      "current_requests": 0,
-     "per_request": 0.09194061139653066,
+     "per_request": 0.09637809234729397,
      "codex": 251432,
      "claude": 954110
     },
@@ -4144,63 +4148,253 @@
      "end": "2026-12-30",
      "days": 3,
      "now": {
-      "usd": 919932.9684883999,
+      "usd": 1012640.3810363999,
+      "first_usd": 92707.41254800001,
       "current_usd": 839989.9418003999,
       "previous_usd": 79943.02668800001,
-      "requests": 9502380,
+      "opus_usd": 2060001.4511995,
+      "requests": 10171671,
+      "previous_requests": 996884,
+      "opus_requests": 28788982,
       "current_requests": 8505496,
-      "per_request": 0.09681079566260241,
+      "per_request": 0.09955496801227644,
       "codex": 154223,
       "claude": 709339
      },
      "before": {
-      "usd": 876200.9504732001,
+      "usd": 968276.0703832,
+      "first_usd": 92075.11991,
       "current_usd": 735866.0794236,
       "previous_usd": 140334.8710496,
-      "requests": 11318474,
+      "opus_usd": 2628412.1622593002,
+      "requests": 12186942,
+      "previous_requests": 1971566,
+      "opus_requests": 33308205,
       "current_requests": 9346908,
-      "per_request": 0.07741334657597836,
+      "per_request": 0.07945193063060446,
       "codex": 139755,
       "claude": 803167
      },
      "current_pct": 14.1498385763833,
-     "usd_pct": 4.9910945647322125,
-     "requests_pct": -16.045396225674946,
+     "usd_pct": 4.58178323415992,
+     "requests_pct": -16.536314031854747,
      "codex_pct": 10.352402418518114,
      "claude_pct": -11.68225288140573,
-     "per_request_pct": 25.056982993993373
+     "per_request_pct": 25.30213831446959
     },
     "week": {
      "from": "2026-12-24",
      "end": "2026-12-30",
      "days": 7,
      "now": {
-      "usd": 1911085.7610291997,
+      "usd": 2063086.5368541996,
+      "first_usd": 152000.77582500002,
       "current_usd": 1728596.7611855997,
       "previous_usd": 182488.9998436,
-      "requests": 19091826,
+      "opus_usd": 4362858.8748946,
+      "requests": 20341969,
+      "previous_requests": 2257479,
+      "opus_requests": 58401128,
       "current_requests": 16834347,
-      "per_request": 0.10009968459953489,
+      "per_request": 0.10142019864715159,
       "codex": 311681,
       "claude": 1781913
      },
      "before": {
-      "usd": 1903115.8090644,
+      "usd": 2097919.4514274,
+      "first_usd": 194803.642363,
       "current_usd": 1516025.8343904,
       "previous_usd": 387089.97467399994,
-      "requests": 24668289,
+      "opus_usd": 5508106.963829202,
+      "requests": 26542878,
+      "previous_requests": 4756740,
+      "opus_requests": 73167159,
       "current_requests": 19911549,
-      "per_request": 0.07714826954817985,
+      "per_request": 0.0790388838553001,
       "codex": 326723,
       "claude": 1400023
      },
      "current_pct": 14.021590000191209,
-     "usd_pct": 0.4187843917243139,
-     "requests_pct": -22.60579564314331,
+     "usd_pct": -1.6603551937849903,
+     "requests_pct": -23.361856238799728,
      "codex_pct": -4.60389993970427,
      "claude_pct": 27.27740901399478,
-     "per_request_pct": 29.749747059487387
+     "per_request_pct": 28.316840648744403
     },
+    "earlier": [
+     {
+      "from": "2026-11-18",
+      "to": "2026-11-22",
+      "observed": {
+       "from": "2026-11-18",
+       "end": "2026-11-22",
+       "days": 5,
+       "now": {
+        "usd": 915779.9746048,
+        "first_usd": 688310.903252,
+        "current_usd": 0,
+        "previous_usd": 227469.0713528,
+        "opus_usd": 3398599.2385123996,
+        "requests": 9598923,
+        "previous_requests": 3049580,
+        "opus_requests": 43452835,
+        "current_requests": 0,
+        "per_request": 0.09540445054146178,
+        "codex": 198166,
+        "claude": 530970
+       },
+       "before": {
+        "usd": null,
+        "first_usd": null,
+        "current_usd": 0,
+        "previous_usd": 0,
+        "opus_usd": null,
+        "requests": 37357520,
+        "previous_requests": 0,
+        "opus_requests": 46060449,
+        "current_requests": 0,
+        "per_request": null,
+        "codex": 196567,
+        "claude": 575641
+       },
+       "current_pct": null,
+       "usd_pct": null,
+       "requests_pct": -74.3052456372907,
+       "codex_pct": 0.8134630940086485,
+       "claude_pct": -7.760218608472991,
+       "per_request_pct": null
+      }
+     },
+     {
+      "from": "2026-11-23",
+      "to": "2026-11-29",
+      "observed": {
+       "from": "2026-11-23",
+       "end": "2026-11-29",
+       "days": 7,
+       "now": {
+        "usd": 1147137.2748377998,
+        "first_usd": 380754.055779,
+        "current_usd": 0,
+        "previous_usd": 766383.2190587999,
+        "opus_usd": 5171373.7023722,
+        "requests": 13595217,
+        "previous_requests": 9164735,
+        "opus_requests": 60552511,
+        "current_requests": 0,
+        "per_request": 0.08437800403169732,
+        "codex": 280088,
+        "claude": 802417
+       },
+       "before": {
+        "usd": null,
+        "first_usd": null,
+        "current_usd": 0,
+        "previous_usd": null,
+        "opus_usd": null,
+        "requests": 12150553,
+        "previous_requests": 3260307,
+        "opus_requests": 66082156,
+        "current_requests": 0,
+        "per_request": null,
+        "codex": 277453,
+        "claude": 766473
+       },
+       "current_pct": null,
+       "usd_pct": null,
+       "requests_pct": 11.889697530639133,
+       "codex_pct": 0.9497104014013269,
+       "claude_pct": 4.689532442760536,
+       "per_request_pct": null
+      }
+     },
+     {
+      "from": "2026-11-30",
+      "to": "2026-12-06",
+      "observed": {
+       "from": "2026-11-30",
+       "end": "2026-12-06",
+       "days": 7,
+       "now": {
+        "usd": 1372070.1199666,
+        "first_usd": 360734.49150500004,
+        "current_usd": 0,
+        "previous_usd": 1011335.6284616,
+        "opus_usd": 6388086.074389599,
+        "requests": 14200438,
+        "previous_requests": 10974212,
+        "opus_requests": 76052340,
+        "current_requests": 0,
+        "per_request": 0.09662167603327447,
+        "codex": 299077,
+        "claude": 853682
+       },
+       "before": {
+        "usd": 1147137.2748377998,
+        "first_usd": 380754.055779,
+        "current_usd": 0,
+        "previous_usd": 766383.2190587999,
+        "opus_usd": 5171373.7023722,
+        "requests": 13595217,
+        "previous_requests": 9164735,
+        "opus_requests": 60552511,
+        "current_requests": 0,
+        "per_request": 0.08437800403169732,
+        "codex": 280088,
+        "claude": 802417
+       },
+       "current_pct": null,
+       "usd_pct": 19.60818901648931,
+       "requests_pct": 4.451720042423735,
+       "codex_pct": 6.779654965582238,
+       "claude_pct": 6.388822769208535,
+       "per_request_pct": 14.510502046217777
+      }
+     },
+     {
+      "from": "2026-12-07",
+      "to": "2026-12-13",
+      "observed": {
+       "from": "2026-12-07",
+       "end": "2026-12-13",
+       "days": 7,
+       "now": {
+        "usd": 1243858.1896138,
+        "first_usd": 318113.25669300003,
+        "current_usd": 243992.60209440003,
+        "previous_usd": 681752.3308264,
+        "opus_usd": 7163638.5611234,
+        "requests": 13398382,
+        "previous_requests": 7268490,
+        "opus_requests": 98604459,
+        "current_requests": 3433548,
+        "per_request": 0.09283644768553397,
+        "codex": 278323,
+        "claude": 1027976
+       },
+       "before": {
+        "usd": 1372070.1199666,
+        "first_usd": 360734.49150500004,
+        "current_usd": 0,
+        "previous_usd": 1011335.6284616,
+        "opus_usd": 6388086.074389599,
+        "requests": 14200438,
+        "previous_requests": 10974212,
+        "opus_requests": 76052340,
+        "current_requests": 0,
+        "per_request": 0.09662167603327447,
+        "codex": 299077,
+        "claude": 853682
+       },
+       "current_pct": null,
+       "usd_pct": -9.344415309905674,
+       "requests_pct": -5.648107473868058,
+       "codex_pct": -6.939350067039596,
+       "claude_pct": 20.416735974285505,
+       "per_request_pct": -3.917576783119503
+      }
+     }
+    ],
     "focus": [
      {
       "from": "2026-12-14",
@@ -4210,31 +4404,39 @@
        "end": "2026-12-20",
        "days": 7,
        "now": {
-        "usd": 1825454.2257772,
+        "usd": 2083257.4310021999,
+        "first_usd": 257803.205225,
         "current_usd": 1404182.7347356,
         "previous_usd": 421271.49104159995,
-        "requests": 23327987,
+        "opus_usd": 5602504.4146976,
+        "requests": 25724115,
+        "previous_requests": 4646334,
+        "opus_requests": 79015055,
         "current_requests": 18681653,
-        "per_request": 0.0782516822294697,
+        "per_request": 0.0809846103938736,
         "codex": 342026,
         "claude": 1078624
        },
        "before": {
-        "usd": 925744.9329208,
+        "usd": 1243858.1896138,
+        "first_usd": 318113.25669300003,
         "current_usd": 243992.60209440003,
         "previous_usd": 681752.3308264,
-        "requests": 10702038,
+        "opus_usd": 7163638.5611234,
+        "requests": 13398382,
+        "previous_requests": 7268490,
+        "opus_requests": 98604459,
         "current_requests": 3433548,
-        "per_request": 0.08650174227757368,
+        "per_request": 0.09283644768553397,
         "codex": 278323,
         "claude": 1027976
        },
        "current_pct": null,
-       "usd_pct": 97.18760112655917,
-       "requests_pct": 117.97705259502908,
+       "usd_pct": 67.48351607903318,
+       "requests_pct": 91.99419004473823,
        "codex_pct": 22.888155129112576,
        "claude_pct": 4.9269632754072035,
-       "per_request_pct": -9.537449571397683
+       "per_request_pct": -12.766362336273618
       }
      },
      {
@@ -4245,141 +4447,623 @@
        "end": "2026-12-27",
        "days": 7,
        "now": {
-        "usd": 1867353.7430140001,
+        "usd": 2018722.2262010002,
+        "first_usd": 151368.483187,
         "current_usd": 1624472.8988088001,
         "previous_usd": 242880.8442052,
-        "requests": 20907920,
+        "opus_usd": 4931269.5859544,
+        "requests": 22357240,
+        "previous_requests": 3232161,
+        "opus_requests": 62920351,
         "current_requests": 17675759,
-        "per_request": 0.08931322403251973,
+        "per_request": 0.0902938925467097,
         "codex": 297213,
         "claude": 1875741
        },
        "before": {
-        "usd": 1825454.2257772,
+        "usd": 2083257.4310021999,
+        "first_usd": 257803.205225,
         "current_usd": 1404182.7347356,
         "previous_usd": 421271.49104159995,
-        "requests": 23327987,
+        "opus_usd": 5602504.4146976,
+        "requests": 25724115,
+        "previous_requests": 4646334,
+        "opus_requests": 79015055,
         "current_requests": 18681653,
-        "per_request": 0.0782516822294697,
+        "per_request": 0.0809846103938736,
         "codex": 342026,
         "claude": 1078624
        },
        "current_pct": 15.688140768564551,
-       "usd_pct": 2.2952926808647467,
-       "requests_pct": -10.374092715329441,
+       "usd_pct": -3.097802693071572,
+       "requests_pct": -13.088399736978317,
        "codex_pct": -13.102220299041589,
        "claude_pct": 73.90128534132376,
-       "per_request_pct": 14.13585176432699
+       "per_request_pct": 11.495124947270652
+      }
+     },
+     {
+      "from": "2026-12-28",
+      "to": "2027-01-03",
+      "observed": {
+       "from": "2026-12-28",
+       "end": "2026-12-30",
+       "days": 3,
+       "now": {
+        "usd": 1012640.3810363999,
+        "first_usd": 92707.41254800001,
+        "current_usd": 839989.9418003999,
+        "previous_usd": 79943.02668800001,
+        "opus_usd": 2060001.4511995,
+        "requests": 10171671,
+        "previous_requests": 996884,
+        "opus_requests": 28788982,
+        "current_requests": 8505496,
+        "per_request": 0.09955496801227644,
+        "codex": 154223,
+        "claude": 709339
+       },
+       "before": {
+        "usd": 968276.0703832,
+        "first_usd": 92075.11991,
+        "current_usd": 735866.0794236,
+        "previous_usd": 140334.8710496,
+        "opus_usd": 2628412.1622593002,
+        "requests": 12186942,
+        "previous_requests": 1971566,
+        "opus_requests": 33308205,
+        "current_requests": 9346908,
+        "per_request": 0.07945193063060446,
+        "codex": 139755,
+        "claude": 803167
+       },
+       "current_pct": 14.1498385763833,
+       "usd_pct": 4.58178323415992,
+       "requests_pct": -16.536314031854747,
+       "codex_pct": 10.352402418518114,
+       "claude_pct": -11.68225288140573,
+       "per_request_pct": 25.30213831446959
       }
      }
     ],
     "trend": [
      {
+      "date": "2026-11-24",
+      "usd": 1209851.0040234001,
+      "opus_usd": 5043139.9816483,
+      "current_usd": null
+     },
+     {
+      "date": "2026-11-25",
+      "usd": 1178344.9159626,
+      "opus_usd": 5064718.2344173,
+      "current_usd": null
+     },
+     {
+      "date": "2026-11-26",
+      "usd": 1138868.2355222,
+      "opus_usd": 5118695.4544905005,
+      "current_usd": null
+     },
+     {
+      "date": "2026-11-27",
+      "usd": 1164960.1456590001,
+      "opus_usd": 5084128.912256099,
+      "current_usd": null
+     },
+     {
+      "date": "2026-11-28",
+      "usd": 1220089.5988156,
+      "opus_usd": 5189383.6605990995,
+      "current_usd": null
+     },
+     {
+      "date": "2026-11-29",
+      "usd": 1147137.2748377998,
+      "opus_usd": 5171373.7023722,
+      "current_usd": null
+     },
+     {
+      "date": "2026-11-30",
+      "usd": 1208820.8323296,
+      "opus_usd": 5277471.6587509,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-01",
+      "usd": 1286285.2921746,
+      "opus_usd": 5403457.704785401,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-02",
+      "usd": 1301519.6422188,
+      "opus_usd": 5528661.199391101,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-03",
+      "usd": 1334771.4847563999,
+      "opus_usd": 5710855.241766799,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-04",
+      "usd": 1319461.4203502,
+      "opus_usd": 5943829.6078862,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-05",
+      "usd": 1404010.8691816,
+      "opus_usd": 6148898.550190601,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-06",
+      "usd": 1372070.1199666,
+      "opus_usd": 6388086.074389599,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-07",
+      "usd": 1366750.4703570001,
+      "opus_usd": 6643377.7112161,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-08",
+      "usd": 1323836.590542,
+      "opus_usd": 6913531.1411616,
+      "current_usd": null
+     },
+     {
+      "date": "2026-12-09",
+      "usd": 1267745.0517306,
+      "opus_usd": 7218422.940015601,
+      "current_usd": null
+     },
+     {
       "date": "2026-12-10",
-      "usd": 908791.7542608,
+      "usd": 1238597.3674938,
+      "opus_usd": 7342973.237864899,
       "current_usd": null
      },
      {
       "date": "2026-12-11",
-      "usd": 880562.8530667999,
+      "usd": 1235873.7777687998,
+      "opus_usd": 7426153.8634089995,
       "current_usd": 20782.5868288
      },
      {
       "date": "2026-12-12",
-      "usd": 890137.4209964,
+      "usd": 1182187.7965863997,
+      "opus_usd": 7370597.370914199,
       "current_usd": 126519.4995912
      },
      {
       "date": "2026-12-13",
-      "usd": 925744.9329208,
+      "usd": 1243858.1896138,
+      "opus_usd": 7163638.5611234,
       "current_usd": 243992.60209440003
      },
      {
       "date": "2026-12-14",
-      "usd": 1009670.7251924002,
+      "usd": 1346378.6160464,
+      "opus_usd": 6907014.464456101,
       "current_usd": 435741.0966804
      },
      {
       "date": "2026-12-15",
-      "usd": 1110675.064732,
+      "usd": 1481314.141507,
+      "opus_usd": 6578882.4756548,
       "current_usd": 646867.1236224
      },
      {
       "date": "2026-12-16",
-      "usd": 1291237.9299404,
+      "usd": 1665714.2353494,
+      "opus_usd": 6187802.741683301,
       "current_usd": 868015.5818632
      },
      {
       "date": "2026-12-17",
-      "usd": 1528101.9947376,
+      "usd": 1864051.5845986,
+      "opus_usd": 5907702.427611199,
       "current_usd": 1107513.9775071999
      },
      {
       "date": "2026-12-18",
-      "usd": 1716648.5806159999,
+      "usd": 2026992.9315669998,
+      "opus_usd": 5721634.3589811,
       "current_usd": 1313757.6602079999
      },
      {
       "date": "2026-12-19",
-      "usd": 1801455.5816911997,
+      "usd": 2097163.9358391995,
+      "opus_usd": 5663121.2577772,
       "current_usd": 1376202.5671239998
      },
      {
       "date": "2026-12-20",
-      "usd": 1825454.2257772,
+      "usd": 2083257.4310021999,
+      "opus_usd": 5602504.4146976,
       "current_usd": 1404182.7347356
      },
      {
       "date": "2026-12-21",
-      "usd": 1840951.6387140001,
+      "usd": 2074963.692231,
+      "opus_usd": 5556648.5936352005,
       "current_usd": 1424173.1443244
      },
      {
       "date": "2026-12-22",
-      "usd": 1840510.2113216,
+      "usd": 2051959.6424916,
+      "opus_usd": 5553660.812589101,
       "current_usd": 1435839.5445584
      },
      {
       "date": "2026-12-23",
-      "usd": 1903115.8090644,
+      "usd": 2097919.4514274,
+      "opus_usd": 5508106.963829202,
       "current_usd": 1516025.8343904
      },
      {
       "date": "2026-12-24",
-      "usd": 1867101.6725936,
+      "usd": 2044779.9480885998,
+      "opus_usd": 5302948.6481955005,
       "current_usd": 1532501.3981527998
      },
      {
       "date": "2026-12-25",
-      "usd": 1795804.1323712002,
+      "usd": 1952482.6733152,
+      "opus_usd": 4987954.9126995,
       "current_usd": 1496957.2312108001
      },
      {
       "date": "2026-12-26",
-      "usd": 1792002.1552508,
+      "usd": 1936975.2654158,
+      "opus_usd": 4890418.5372977,
       "current_usd": 1535953.150474
      },
      {
       "date": "2026-12-27",
-      "usd": 1867353.7430140001,
+      "usd": 2018722.2262010002,
+      "opus_usd": 4931269.5859544,
       "current_usd": 1624472.8988088001
      },
      {
       "date": "2026-12-28",
-      "usd": 1854057.6996952002,
+      "usd": 2008504.3368652002,
+      "opus_usd": 4752115.7505233,
       "current_usd": 1641454.4467576002
      },
      {
       "date": "2026-12-29",
-      "usd": 1928684.9290995998,
+      "usd": 2072730.5041326,
+      "opus_usd": 4521775.2912547,
       "current_usd": 1722046.1887764
      },
      {
       "date": "2026-12-30",
-      "usd": 1911085.7610291997,
+      "usd": 2063086.5368541996,
+      "opus_usd": 4362858.8748946,
       "current_usd": 1728596.7611855997
      }
     ],
+    "frontier": {
+     "launch": "2026-09-03",
+     "spend": [
+      {
+       "date": "2026-09-04",
+       "astra": 1.3797167,
+       "opus": 31.6665246,
+       "share": 0.0417510931871093,
+       "first": 1.3797167,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-09-11",
+       "astra": 18.5338906,
+       "opus": 27.2569247,
+       "share": 0.4047512689733655,
+       "first": 18.5338906,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-09-18",
+       "astra": 25.8654639,
+       "opus": 28.7431529,
+       "share": 0.47365169483655556,
+       "first": 25.8654639,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-09-25",
+       "astra": 25.9782772,
+       "opus": 30.9442139,
+       "share": 0.4563798368269234,
+       "first": 25.9782772,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-02",
+       "astra": 20.582778,
+       "opus": 37.3183966,
+       "share": 0.3554811822418539,
+       "first": 20.582778,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-09",
+       "astra": 17.7290558,
+       "opus": 43.364656700000005,
+       "share": 0.2901944418584809,
+       "first": 17.7290558,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-16",
+       "astra": 15.1931307,
+       "opus": 46.600375199999995,
+       "share": 0.24586937540956066,
+       "first": 15.1931307,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-23",
+       "astra": 15.8710778,
+       "opus": 48.9193481,
+       "share": 0.24496023261980132,
+       "first": 15.8710778,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-30",
+       "astra": 17.0565542,
+       "opus": 54.1439434,
+       "share": 0.23955667130056685,
+       "first": 17.0565542,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-11-06",
+       "astra": 17.701019,
+       "opus": 55.152336600000005,
+       "share": 0.24296779268736934,
+       "first": 17.701019,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-11-13",
+       "astra": 11.7483798,
+       "opus": 56.4292385,
+       "share": 0.17232018502470922,
+       "first": 11.7483798,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-11-20",
+       "astra": 16.166595,
+       "opus": 55.685520700000005,
+       "share": 0.22499817635850072,
+       "first": 15.1527053,
+       "previous": 1.0138897,
+       "current": null
+      },
+      {
+       "date": "2026-11-27",
+       "astra": 10.2937454,
+       "opus": 47.2405727,
+       "share": 0.17891487619803736,
+       "first": 6.0159624,
+       "previous": 4.277783,
+       "current": null
+      },
+      {
+       "date": "2026-12-04",
+       "astra": 10.222697,
+       "opus": 57.589788199999994,
+       "share": 0.150749481748827,
+       "first": 7.2291942,
+       "previous": 2.9935028,
+       "current": null
+      },
+      {
+       "date": "2026-12-11",
+       "astra": 13.4811113,
+       "opus": 61.127930299999996,
+       "share": 0.18069004789360543,
+       "first": 6.8296673,
+       "previous": 6.5021534,
+       "current": 0.1492906
+      },
+      {
+       "date": "2026-12-18",
+       "astra": 18.287860600000002,
+       "opus": 56.5888966,
+       "share": 0.24423948477298643,
+       "first": 3.8880054,
+       "previous": 3.8988497,
+       "current": 10.5010055
+      },
+      {
+       "date": "2026-12-25",
+       "astra": 19.630662,
+       "opus": 39.6079357,
+       "share": 0.3313829624971018,
+       "first": 8.8082133,
+       "previous": 1.3865145,
+       "current": 9.4359342
+      }
+     ],
+     "tokens": [
+      {
+       "date": "2026-09-04",
+       "astra": 0.2896,
+       "opus": 17.536094,
+       "share": 0.016246211788444258,
+       "first": 0.2896,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-09-11",
+       "astra": 3.9785087,
+       "opus": 16.1638111,
+       "share": 0.19751988547019297,
+       "first": 3.9785087,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-09-18",
+       "astra": 5.3776533,
+       "opus": 17.7586232,
+       "share": 0.23243382745706725,
+       "first": 5.3776533,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-09-25",
+       "astra": 5.3275295,
+       "opus": 22.1900623,
+       "share": 0.19360449630625015,
+       "first": 5.3275295,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-02",
+       "astra": 4.2222359,
+       "opus": 32.5905556,
+       "share": 0.1146948038428436,
+       "first": 4.2222359,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-09",
+       "astra": 3.6808938,
+       "opus": 37.9544099,
+       "share": 0.08840799688942824,
+       "first": 3.6808938,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-16",
+       "astra": 3.1832903,
+       "opus": 41.0459398,
+       "share": 0.07197254604709928,
+       "first": 3.1832903,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-23",
+       "astra": 3.5985521,
+       "opus": 45.2298481,
+       "share": 0.07369793163938228,
+       "first": 3.5985521,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-10-30",
+       "astra": 4.101452,
+       "opus": 49.8130218,
+       "share": 0.07607330111789017,
+       "first": 4.101452,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-11-06",
+       "astra": 4.5601075,
+       "opus": 52.5190899,
+       "share": 0.07989088332906377,
+       "first": 4.5601075,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-11-13",
+       "astra": 3.0114521,
+       "opus": 54.1635752,
+       "share": 0.052670759284447255,
+       "first": 3.0114521,
+       "previous": null,
+       "current": null
+      },
+      {
+       "date": "2026-11-20",
+       "astra": 4.3980119,
+       "opus": 54.621396100000005,
+       "share": 0.07451806192295253,
+       "first": 3.9520537,
+       "previous": 0.4459582,
+       "current": null
+      },
+      {
+       "date": "2026-11-27",
+       "astra": 3.3190025,
+       "opus": 47.181084999999996,
+       "share": 0.06572270790619918,
+       "first": 2.0810551,
+       "previous": 1.2379474,
+       "current": null
+      },
+      {
+       "date": "2026-12-04",
+       "astra": 4.0931799,
+       "opus": 57.507301,
+       "share": 0.06644720690808763,
+       "first": 2.7282074,
+       "previous": 1.3649725,
+       "current": null
+      },
+      {
+       "date": "2026-12-11",
+       "astra": 5.673379199999999,
+       "opus": 60.7926854,
+       "share": 0.0853575314582413,
+       "first": 2.1713251,
+       "previous": 3.4213994,
+       "current": 0.0806547
+      },
+      {
+       "date": "2026-12-18",
+       "astra": 11.0403127,
+       "opus": 55.6256722,
+       "share": 0.16560638407368672,
+       "first": 1.0947166,
+       "previous": 2.0951557,
+       "current": 7.8504404
+      },
+      {
+       "date": "2026-12-25",
+       "astra": 10.235608599999999,
+       "opus": 37.0923181,
+       "share": 0.21626995547218847,
+       "first": 2.7290998,
+       "previous": 0.7621896,
+       "current": 6.7443192
+      }
+     ]
+    },
+    "observed": "2026-11-18",
     "launch_three_usd": 414958.5098516,
     "vs_launch_pct": 102.42745283156194,
     "product": {
