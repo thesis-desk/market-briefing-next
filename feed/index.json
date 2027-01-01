@@ -1,7 +1,39 @@
 {
  "schema": 1,
- "generated_kst": "2027-01-02T00:27:00+09:00",
+ "generated_kst": "2027-01-02T02:27:36+09:00",
  "reports": [
+  {
+   "slug": "big-technology-alex-and-ranjan-s-2027-predictions",
+   "type": "interview",
+   "title": "Alex Kantrowitz·Ranjan Roy 인터뷰 : 2027년 AI가 업무를 맡으면 SaaS 유료 좌석이 줄어든다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    }
+   ],
+   "published_kst": "2027-01-02T02:23:18+09:00",
+   "revised_kst": "2027-01-02T02:23:18+09:00",
+   "revision": 1,
+   "summary": "두 사람이 공통으로 예상한 2027년의 변화는 소수 인원이 AI로 업무 전 과정을 처리하고 기존 소프트웨어의 유료 좌석을 줄이는 것이다. OpenAI의 연내 IPO를 두고는 기업가치를 뒷받침할 매출 동력이 부족하다는 Ranjan Roy와 자금 수요가 커서라도 상장할 것이라는 Alex Kantrowitz의 전망이 갈렸다.",
+   "path": "reports/big-technology-alex-and-ranjan-s-2027-predictions.json"
+  },
   {
    "slug": "lex-fridman-ai-breaking-cryptography-encryption-security",
    "type": "interview",
@@ -17878,11 +17910,11 @@
   }
  ],
  "street": {
-  "updated_kst": "2027-01-01T23:17:12+09:00",
+  "updated_kst": "2027-01-02T02:27:36+09:00",
   "path": "street.json"
  },
  "calendar": {
-  "updated_kst": "2027-01-01T10:25:25+09:00",
+  "updated_kst": "2027-01-02T02:23:40+09:00",
   "path": "calendar.json"
  },
  "watch": {

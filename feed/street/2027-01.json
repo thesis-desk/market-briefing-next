@@ -1,8 +1,32 @@
 {
  "schema": 1,
  "month": "2027-01",
- "updated_kst": "2027-01-01T23:17:12+09:00",
+ "updated_kst": "2027-01-02T02:27:36+09:00",
  "items": [
+  {
+   "id": "altimeter-big-short-steve-eisman-warned-coreweave-could-go",
+   "group": "벤처캐피털",
+   "org": "Altimeter Capital",
+   "person": null,
+   "kind": "report",
+   "title": "‘빅 쇼트’ 스티브 에이즈먼, CoreWeave 파산 가능성 경고…브래드 거스트너는 “무시하기엔 너무 싸다”",
+   "title_orig": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-steve-eisman-warned-152825950.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2027-01-01T16:28:00+09:00",
+   "stance": {
+    "ai_tech": 1,
+    "market": null
+   },
+   "args": [
+    "밸류에이션",
+    "자금 조달·신용"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "chanos-spacex-is-building-itself-into-the-next-biggest",
    "group": "투자 거장",
