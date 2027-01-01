@@ -18,8 +18,8 @@
  "event_date": "2026-11-17",
  "prev_slug": null,
  "published_kst": "2026-11-21T05:53:46+09:00",
- "revised_kst": "2027-01-01T08:40:27+09:00",
- "revision": 3,
+ "revised_kst": "2027-01-02T00:27:00+09:00",
+ "revision": 4,
  "sources": [
   {
    "n": 1,
@@ -313,7 +313,7 @@
       "Dynamic Agent Risk(프리뷰)는 Check Point, Cyera, Darktrace, Zenity의 에이전트 보안 신호를 Microsoft Sentinel로 받아 증거로 쓰고, 통합 위험도(낮음·중간·높음)는 마이크로소프트가 계산한다. 협력사는 데이터 출처로 표시된다.",
       "Defender의 로컬 에이전트 런타임 보호는 Windows에서 Claude Code, Claude Desktop, GitHub Copilot CLI 등(에이전트 내장 방식)과 OpenClaw, Ollama Desktop, ChatGPT Desktop 등(네트워크 방식)에 GA이며 Defender for Endpoint P2 고객용이다.",
       "Edge for Business는 마이크로소프트·타사 에이전트가 브라우저 작업을 할 때 Edge 사용을 IT가 강제하게 하는 기능을 프리뷰로 냈다. Entra는 Claude Code·GitHub Copilot CLI 같은 로컬 에이전트에 Agent ID를 자동 부여한다(프리뷰).",
-      "Agent 365 사용·활동 지표는 라이선스와 관계없이 기본 제공으로 바뀌었지만, 위험·보안 인사이트와 타사 에이전트 전체 인사이트는 Agent 365 또는 ME7 라이선스가 있어야 한다."
+      "Microsoft가 사전 제작한 에이전트와 Microsoft 플랫폼에서 만든 에이전트의 사용·활동 지표는 Microsoft Admin Center에서 Agent 365 라이선스 보유 여부와 관계없이 기본 제공으로 바뀌었지만, 위험·보안 인사이트와 타사 에이전트 전체 인사이트는 Agent 365 또는 ME7 라이선스가 있어야 한다."
      ],
      "src": 1,
      "loc": "Dynamic Agent Risk within Agent 365; Microsoft Defender extends runtime protection for local AI agents; Edge for Business; Management insights now default"
@@ -341,7 +341,7 @@
     },
     {
      "kind": "view",
-     "text": "마이크로소프트는 자사 에이전트만이 아니라 Claude Code·ChatGPT·OpenClaw 같은 경쟁 에이전트까지 신원(Entra), 단말(Intune·Defender), 브라우저(Edge), 데이터(Purview), 위험 점수(Agent 365)로 묶었다. 협력 보안사는 Sentinel로 신호를 넣는 공급자가 되고 최종 판정은 마이크로소프트가 내린다. 기본 지표는 무료로 풀고 위험·보안 기능은 Agent 365·ME7·Defender P2 라이선스에 둔 것은 상위 라이선스로 끌어올리는 깔때기 설계로 읽힌다.\n\n백업은 범위가 좁지만 겹침이 실제로 생겼다. Entra 백업·복구는 Cohesity가 같은 날 강조한 기능과 정면으로 겹치고, Cosmos DB·PostgreSQL 백업도 네이티브로 들어왔다. 크기는 가격과 채택 수치가 없어 가늠할 수 없다. 대부분 프리뷰라 시점은 2027년이다."
+     "text": "마이크로소프트는 자사 에이전트만이 아니라 Claude Code·ChatGPT·OpenClaw 같은 경쟁 에이전트까지 신원(Entra), 단말(Intune·Defender), 브라우저(Edge), 데이터(Purview), 위험 점수(Agent 365)로 묶었다. 협력 보안사는 Sentinel로 신호를 넣는 공급자가 되고 최종 판정은 마이크로소프트가 내린다. Microsoft가 사전 제작한 에이전트와 Microsoft 플랫폼에서 만든 에이전트의 기본 사용·활동 지표는 Microsoft Admin Center에서 Agent 365 라이선스 없이 볼 수 있게 하고 위험·보안 기능은 Agent 365·ME7·Defender P2 라이선스에 둔 것은 상위 라이선스로 끌어올리는 깔때기 설계로 읽힌다.\n\n백업은 범위가 좁지만 겹침이 실제로 생겼다. Entra 백업·복구는 Cohesity가 같은 날 강조한 기능과 정면으로 겹치고, Cosmos DB·PostgreSQL 백업도 네이티브로 들어왔다. 크기는 가격과 채택 수치가 없어 가늠할 수 없다. 대부분 프리뷰라 시점은 2027년이다."
     },
     {
      "kind": "view",
@@ -403,7 +403,7 @@
     },
     {
      "kind": "view",
-     "text": "클라우드·온프렘 서버·PC·엣지에서 같은 Foundry 경로로 같은 모델을 돌리는 소프트웨어 틀이 이번에 갖춰졌다. 하드웨어 이름을 이어 보면 엔비디아는 Azure(Vera Rubin), 온프렘 서버(RTX PRO 6000, GB300 데스크톱), PC(RTX Spark)에 모두 있다. 델은 RTX Spark 데스크톱과 AI Factory(Foundry Local) 양쪽에 있다. AMD는 Windows Server 2028 가속기 목록(MI350P)과 GitHub Copilot Fusion 로컬 모델 대상 하드웨어(Ryzen AI Max, 보도)에 이름을 올렸다.\n\n에이전트 실행의 CPU 몫은 자체 Arm 칩 Cobalt로 가져가는 그림이다. Azure 안에서 에이전트용 범용 연산이 x86 대신 Cobalt로 갈 여지가 커졌다. 크기는 가늠할 수 없다. 어느 하드웨어에도 물량·가격이 없고, Vera Rubin VM도 가격·리전·GA 일자가 원문에 없다. 시점은 Windows Server 2028이 프리뷰·조기 접근 단계라 2027년 이후다."
+     "text": "클라우드의 Microsoft Foundry와 온프렘 서버의 Azure Local용 Foundry Local에서 Nemotron 3.5 지원이 확대됐다. RTX Spark PC에서는 로컬 AI 실행 시연이 예정됐고, 엣지에서는 Azure Local의 Jetson Thor·Orin 지원이 확대되는 단계다. 하드웨어 이름을 이어 보면 엔비디아는 Azure(Vera Rubin), 온프렘 서버(RTX PRO 6000, GB300 데스크톱), PC(RTX Spark)에 모두 있다. 델은 RTX Spark 데스크톱과 AI Factory(Foundry Local) 양쪽에 있다. AMD는 Windows Server 2028 가속기 목록(MI350P)과 GitHub Copilot Fusion 로컬 모델 대상 하드웨어(Ryzen AI Max, 보도)에 이름을 올렸다.\n\n에이전트 실행의 CPU 몫은 자체 Arm 칩 Cobalt로 가져가는 그림이다. Azure 안에서 에이전트용 범용 연산이 x86 대신 Cobalt로 갈 여지가 커졌다. 크기는 가늠할 수 없다. 어느 하드웨어에도 물량·가격이 없고, Vera Rubin VM도 가격·리전·GA 일자가 원문에 없다. 시점은 Windows Server 2028이 프리뷰·조기 접근 단계라 2027년 이후다."
     },
     {
      "kind": "view",
@@ -691,7 +691,7 @@
       [
        "엔비디아·마이크로소프트",
        "MLPerf v6.1 결과",
-       "Training GB200 GPU 10,240개, Inference GB300 클라우드 1위(10%+)",
+       "Training DeepSeek-V3에서 Azure GB200 NVL72 GPU 10,240개, Inference DeepSeek-R1 대화형 처리량에서 Azure GB300 NVL72가 클라우드 제출 결과 중 1위(10% 초과 우위, Signal65 기준)",
        ""
       ],
       [
@@ -742,6 +742,10 @@
    {
     "at_kst": "2027-01-01T08:40:27+09:00",
     "text": "상장 여부 표기를 바로잡음(판정은 그대로)"
+   },
+   {
+    "at_kst": "2027-01-02T00:27:00+09:00",
+    "text": "원문과 다시 대조해 고침: 조건·유보 4건"
    }
   ]
  }
