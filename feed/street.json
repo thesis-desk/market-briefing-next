@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T20:16:40+09:00",
+ "updated_kst": "2027-01-01T23:17:12+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,7 +8,7 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 88
+   "items": 89
   },
   "market": {
    "value": -2,
@@ -54,7 +54,7 @@
    },
    {
     "group": "투자 거장",
-    "ai_tech": -60,
+    "ai_tech": -58,
     "ai_tech_orgs": 6,
     "market": 8,
     "market_orgs": 3
@@ -119,8 +119,8 @@
    },
    {
     "week": "2026-12-28",
-    "ai_tech": -21,
-    "ai_tech_orgs": 19,
+    "ai_tech": -23,
+    "ai_tech_orgs": 20,
     "market": -2,
     "market_orgs": 12
    }
@@ -129,7 +129,7 @@
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 16
+     "n": 17
     },
     {
      "tag": "투자 회수",
@@ -145,14 +145,14 @@
     },
     {
      "tag": "경쟁·해자",
-     "n": 5
-    },
-    {
-     "tag": "정책·지정학",
-     "n": 3
+     "n": 6
     },
     {
      "tag": "쏠림",
+     "n": 4
+    },
+    {
+     "tag": "정책·지정학",
      "n": 3
     },
     {
@@ -206,6 +206,36 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "chanos-spacex-is-building-itself-into-the-next-biggest",
+   "group": "투자 거장",
+   "org": "Jim Chanos",
+   "person": null,
+   "kind": "report",
+   "title": "Dan Ives는 SpaceX가 '차세대 최대 하이퍼스케일러'로 성장하고 있다고 말하지만, Jim Chanos는 네오클라우드로 본다. 누가 맞을까?",
+   "title_orig": "SpaceX Is Building Itself “Into the Next Biggest Hyperscaler,” per Dan Ives. Jim Chanos Sees a Neocloud. Who’s Right?",
+   "url": "https://finance.yahoo.com/technology/articles/spacex-building-itself-next-biggest-092353015.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2027-01-01T10:23:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "쏠림",
+    "자금 조달·신용",
+    "경쟁·해자"
+   ],
+   "summary": "Jim Chanos는 X 게시물에 대한 답글에서 SpaceX를 버크셔 해서웨이에 비유하는 시각에 반박하며, SpaceX가 사실상 세계 최대의 네오클라우드라고 규정했다. 이를 하이퍼스케일러가 아니라는 약세 논거로 제시했다.",
+   "points": [
+    "SpaceX를 버크셔 해서웨이에 비유한 X 게시물에 답하며, 아니라고 잘라 말했다. SpaceX는 세계 최대의 네오클라우드이며, 그것이 약세 논거라고 주장했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "apollo-3-headwinds-could-slow-the-ai-spending-boom-in-2",
    "group": "PE·대체투자",
