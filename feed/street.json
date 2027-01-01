@@ -8,7 +8,7 @@
    "value": 2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 93
+   "items": 91
   },
   "market": {
    "value": -3,
@@ -33,7 +33,7 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 18,
+    "ai_tech": 20,
     "ai_tech_orgs": 6,
     "market": 6,
     "market_orgs": 7
@@ -167,7 +167,7 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 32
+     "n": 31
     },
     {
      "tag": "투자 회수",
@@ -186,16 +186,16 @@
      "n": 14
     },
     {
-     "tag": "전력·공급 제약",
-     "n": 11
-    },
-    {
      "tag": "경쟁·해자",
      "n": 11
     },
     {
+     "tag": "전력·공급 제약",
+     "n": 10
+    },
+    {
      "tag": "정책·지정학",
-     "n": 5
+     "n": 4
     },
     {
      "tag": "쏠림",
@@ -10907,40 +10907,6 @@
     "tier": "standard"
    },
    "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
-  },
-  {
-   "id": "blackrock-blackrock-stock-investment-institute-upgrades-u",
-   "group": "자산운용",
-   "org": "BlackRock",
-   "person": null,
-   "kind": "report",
-   "title": "BlackRock 주식: Investment Institute, 미국 주식 전망 상향",
-   "title_orig": "BlackRock stock: Investment Institute upgrades U.S. equities outlook",
-   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/blackrock-stock-investment-institute-upgrades-u-s-equities-outlook/70579267",
-   "outlet": "Ad Hoc News",
-   "published_kst": "2026-12-02T14:04:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": 1
-   },
-   "args": [
-    "투자 회수",
-    "수요·채택",
-    "정책·지정학"
-   ],
-   "summary": "BlackRock Investment Institute는 2027 전망에서 미국 주식 투자의견을 비중확대로 상향했다. AI 인프라 지출보다 AI를 활용해 매출·생산성·이익을 높일 기업에 무게를 두며, 미국 기업의 유연성과 규제 환경을 강점으로 봤다. 반면 정치·재정 압박을 이유로 유로존 국채는 비중축소로 낮췄다.",
-   "points": [
-    "BlackRock Investment Institute는 2027 전망에서 미국 주식에 대한 시각을 비중확대(overweight)로 상향했다. 이는 몇 주 전 중립으로 낮춘 결정을 되돌린 것으로, 기술주 매도세가 연구소가 보기에 더 매력적인 기회를 만들었기 때문이다.",
-    "연구소는 AI 인프라 지출에 주로 초점을 맞추기보다, 인공지능을 활용해 매출·생산성·이익을 끌어올릴 수 있는 기업에 더 큰 비중을 두고 있다.",
-    "BlackRock 글로벌 최고투자전략가 Wei Li는 최근의 디레버리징과 시장 재평가가 다시 비중확대 입장을 취할 기회를 열어주었다고 말했다.",
-    "BlackRock은 AI 도입에서 미국이 우위를 가질 수 있다고 본다. Li는 유연하고 위험을 감수하는 미국 기업들과, 여전히 어느 정도 우호적인 규제 환경을 근거로 들었다.",
-    "BlackRock Investment Institute는 유로존 정부채를 중립에서 비중축소(underweight)로 하향했으며, 그 이유로 유럽의 정치적·재정적 압박을 들었다."
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
   }
  ]
 }
