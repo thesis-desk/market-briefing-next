@@ -8,13 +8,13 @@
    "value": 2,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 91
+   "items": 90
   },
   "market": {
-   "value": -3,
+   "value": -2,
    "label": "엇갈림",
    "orgs": 24,
-   "items": 53
+   "items": 52
   },
   "by_group": [
    {
@@ -40,9 +40,9 @@
    },
    {
     "group": "투자은행",
-    "ai_tech": 23,
+    "ai_tech": 24,
     "ai_tech_orgs": 7,
-    "market": 16,
+    "market": 18,
     "market_orgs": 7
    },
    {
@@ -144,12 +144,12 @@
      "n": 8
     },
     {
-     "tag": "쏠림",
+     "tag": "경쟁·해자",
      "n": 5
     },
     {
-     "tag": "경쟁·해자",
-     "n": 5
+     "tag": "쏠림",
+     "n": 4
     },
     {
      "tag": "정책·지정학",
