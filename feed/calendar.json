@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T02:15:19+09:00",
+ "updated_kst": "2027-01-01T10:25:25+09:00",
  "events": [
   {
    "company": "Oracle",
@@ -940,14 +940,15 @@
    "company": "TSMC",
    "ticker": "TSM",
    "type": "earnings",
-   "period": null,
+   "period": "4Q26",
    "date": "2027-01-14",
    "confirmed": true,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/TSM/",
+   "official": true,
+   "source_url": "https://investor.tsmc.com/english/financial-calendar",
    "consensus_snapshot": false,
    "report_slug": null,
-   "status": "scheduled"
+   "status": "scheduled",
+   "note": "회사 IR 달력: 대만 현지 2027-01-14 4분기 실적 설명회와 콜"
   },
   {
    "company": "Samsung Electro-Mechanics",
@@ -992,14 +993,15 @@
    "company": "GE Vernova",
    "ticker": "GEV",
    "type": "earnings",
-   "period": null,
+   "period": "4Q26",
    "date": "2027-01-27",
    "confirmed": true,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/GEV/",
+   "official": true,
+   "source_url": "https://www.gevernova.com/investors/events",
    "consensus_snapshot": false,
    "report_slug": null,
-   "status": "scheduled"
+   "status": "scheduled",
+   "note": "회사 기준 2027-01-27 07:30 EST(장 시작 전) 웹캐스트"
   },
   {
    "company": "삼성전자",
@@ -1158,6 +1160,20 @@
    "status": "scheduled"
   },
   {
+   "company": "Sandisk",
+   "ticker": "SNDK",
+   "type": "earnings",
+   "period": "2Q27",
+   "date": "2027-01-29",
+   "confirmed": true,
+   "official": true,
+   "source_url": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-report-second-quarter-fiscal-year-2027-results-january",
+   "consensus_snapshot": false,
+   "report_slug": null,
+   "status": "scheduled",
+   "note": "회사 기준 2027-01-28 13:30 PT(장 마감 뒤) 콜"
+  },
+  {
    "company": "Eaton",
    "ticker": "ETN",
    "type": "earnings",
@@ -1252,15 +1268,15 @@
    "company": "NTT DATA",
    "ticker": null,
    "type": "earnings",
-   "period": null,
+   "period": "3Q27",
    "date": "2027-02-04",
    "confirmed": true,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/9432.T/",
+   "official": true,
+   "source_url": "https://group.ntt/en/ir/",
    "consensus_snapshot": false,
    "report_slug": null,
    "status": "scheduled",
-   "note": "모회사(9432.T) 결산일 기준"
+   "note": "모회사 NTT 기준 2027-02-04(예정) 2026년 4~12월 결산 발표. 시각은 안내에 없음"
   },
   {
    "company": "SK Telecom",
@@ -1344,14 +1360,15 @@
    "company": "Tokyo Electron",
    "ticker": "8035.T",
    "type": "earnings",
-   "period": null,
+   "period": "3Q27",
    "date": "2027-02-05",
    "confirmed": true,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/8035.T/",
+   "official": true,
+   "source_url": "https://www.tel.com/ir/calendar/",
    "consensus_snapshot": false,
    "report_slug": null,
-   "status": "scheduled"
+   "status": "scheduled",
+   "note": "회사 IR 달력: 일본 현지 2027-02-05(예정) 회계 3분기 실적 발표. 시각은 안내에 없음"
   },
   {
    "company": "Spotify",
@@ -1497,19 +1514,6 @@
    "status": "scheduled"
   },
   {
-   "company": "Sandisk",
-   "ticker": "SNDK",
-   "type": "earnings",
-   "period": null,
-   "date": "2027-02-11",
-   "confirmed": false,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/SNDK/",
-   "consensus_snapshot": false,
-   "report_slug": null,
-   "status": "scheduled"
-  },
-  {
    "company": "SMIC",
    "ticker": "0981.HK",
    "type": "earnings",
@@ -1578,14 +1582,15 @@
    "company": "Capgemini",
    "ticker": "CAP.PA",
    "type": "earnings",
-   "period": null,
+   "period": "4Q26",
    "date": "2027-02-16",
    "confirmed": true,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/CAP.PA/",
+   "official": true,
+   "source_url": "https://investors.capgemini.com/en/calendar/",
    "consensus_snapshot": false,
    "report_slug": null,
-   "status": "scheduled"
+   "status": "scheduled",
+   "note": "회사 기준 2027-02-16 07:00 CET 2026년 연간 실적"
   },
   {
    "company": "Alibaba",
@@ -1640,19 +1645,6 @@
    "status": "scheduled"
   },
   {
-   "company": "ASM International",
-   "ticker": "ASM.AS",
-   "type": "earnings",
-   "period": null,
-   "date": "2027-02-23",
-   "confirmed": true,
-   "official": false,
-   "source_url": "https://finance.yahoo.com/quote/ASM.AS/",
-   "consensus_snapshot": false,
-   "report_slug": null,
-   "status": "scheduled"
-  },
-  {
    "company": "DigitalOcean",
    "ticker": "DOCN",
    "type": "earnings",
@@ -1664,6 +1656,20 @@
    "consensus_snapshot": false,
    "report_slug": null,
    "status": "scheduled"
+  },
+  {
+   "company": "ASM International",
+   "ticker": "ASM.AS",
+   "type": "earnings",
+   "period": "4Q26",
+   "date": "2027-02-24",
+   "confirmed": true,
+   "official": true,
+   "source_url": "https://www.asm.com/calendar",
+   "consensus_snapshot": false,
+   "report_slug": null,
+   "status": "scheduled",
+   "note": "회사 기준 2027-02-23 18:00 CET 4분기 실적 발표"
   },
   {
    "company": "Constellation Energy",

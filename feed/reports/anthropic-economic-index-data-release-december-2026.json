@@ -12,8 +12,8 @@
  ],
  "prev_slug": null,
  "published_kst": "2026-12-15T20:27:41+09:00",
- "revised_kst": "2026-12-15T20:27:41+09:00",
- "revision": 1,
+ "revised_kst": "2027-01-01T09:27:00+09:00",
+ "revision": 2,
  "sources": [
   {
    "n": 1,
@@ -221,7 +221,7 @@
       ],
       [
        "직업·업무 분류",
-       "최신 버전의 O*NET과 Standard Occupational Classification(SOC)을 적용하고 O*NET의 계층에 따라 개별 업무와 상위 활동 범주를 함께 공개한다."
+       "기존보다 새로운 버전의 O*NET과 Standard Occupational Classification(SOC)을 적용하고 O*NET의 계층에 따라 개별 업무와 상위 활동 범주를 함께 공개한다."
       ],
       [
        "트래픽 필터",
@@ -298,6 +298,11 @@
    "result": "통과"
   },
   "summary": "주요 수치와 비교 기간, 직종별 업무의 월간·누적 관찰 기준이 원문과 일치한다. 표본 변경에 따른 비교 한계와 유료 수요에 대한 투자 해석도 구분돼 있으며, 일부 표현의 정밀도를 높일 여지가 있다.",
-  "history": []
+  "history": [
+   {
+    "at_kst": "2027-01-01T09:27:00+09:00",
+    "text": "원문과 다시 대조해 고침: 사실 1건"
+   }
+  ]
  }
 }

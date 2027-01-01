@@ -5,21 +5,21 @@
  "items_days": 30,
  "index": {
   "ai_tech": {
-   "value": 2,
+   "value": 1,
    "label": "엇갈림",
    "orgs": 36,
-   "items": 95
+   "items": 94
   },
   "market": {
    "value": -3,
    "label": "엇갈림",
    "orgs": 24,
-   "items": 54
+   "items": 53
   },
   "by_group": [
    {
     "group": "벤처캐피털",
-    "ai_tech": 18,
+    "ai_tech": 17,
     "ai_tech_orgs": 9,
     "market": -25,
     "market_orgs": 2
@@ -42,7 +42,7 @@
     "group": "투자은행",
     "ai_tech": 23,
     "ai_tech_orgs": 7,
-    "market": 15,
+    "market": 16,
     "market_orgs": 7
    },
    {
@@ -167,11 +167,11 @@
    "optimism": [
     {
      "tag": "수요·채택",
-     "n": 33
+     "n": 32
     },
     {
      "tag": "투자 회수",
-     "n": 25
+     "n": 24
     },
     {
      "tag": "금리·거시",
@@ -186,11 +186,11 @@
      "n": 14
     },
     {
-     "tag": "경쟁·해자",
-     "n": 12
+     "tag": "전력·공급 제약",
+     "n": 11
     },
     {
-     "tag": "전력·공급 제약",
+     "tag": "경쟁·해자",
      "n": 11
     },
     {
