@@ -1,8 +1,32 @@
 {
  "schema": 1,
  "month": "2027-01",
- "updated_kst": "2027-01-01T05:16:31+09:00",
+ "updated_kst": "2027-01-01T20:16:40+09:00",
  "items": [
+  {
+   "id": "apollo-3-headwinds-could-slow-the-ai-spending-boom-in-2",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "Apollo 이코노미스트 경고: 2027년 AI 투자 붐을 둔화시킬 수 있는 3가지 역풍",
+   "title_orig": "3 Headwinds Could Slow the AI Spending Boom in 2027, Apollo Economist Warns",
+   "url": "https://beincrypto.com/ai-spending-2027-headwinds-apollo-slok",
+   "outlet": "BeInCrypto",
+   "published_kst": "2027-01-01T10:22:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": null
+   },
+   "args": [
+    "정책·지정학",
+    "자금 조달·신용"
+   ],
+   "judged": {
+    "basis": "headline_only",
+    "tier": "light"
+   }
+  },
   {
    "id": "apollo-apollo-global-management-s-torsten-slok-reveals",
    "group": "PE·대체투자",
