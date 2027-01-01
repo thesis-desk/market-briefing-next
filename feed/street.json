@@ -10894,43 +10894,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "goldman-how-ai-is-reshaping-the-workplace-at-goldman-sac",
-   "group": "투자은행",
-   "org": "Goldman Sachs",
-   "person": "George Lee",
-   "kind": "publication",
-   "title": "AI는 Goldman Sachs의 일터를 어떻게 바꾸고 있는가",
-   "title_orig": "How AI Is Reshaping the Workplace at Goldman Sachs",
-   "url": "https://www.youtube.com/watch?v=LiqhJ7C5m3Y",
-   "outlet": "Goldman Sachs (유튜브)",
-   "published_kst": "2026-12-02T22:00:39+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "수요·채택"
-   ],
-   "summary": "Goldman Sachs의 George Lee, CIO Marco Argenti, 인적자본 책임자 Jack Arthur는 AI 도입이 아직 매우 초기 단계이며 변화 속도 자체가 도입의 걸림돌이 될 수 있다고 본다. 한편 AI가 시간을 압축해 반복 주기를 빠르게 하고 단순 업무를 덜어 주므로, 향후 5년간 인력 시장에는 혼란보다 기회가 크다고 말한다.",
-   "points": [
-    "AI 도입은 역사적 기술 플랫폼 전환에 견주어 아직 매우 초기 단계다.",
-    "기술 변화 속도가 너무 빨라 오히려 기업의 도입을 어렵게 하는 장애물이 될 수 있다.",
-    "AI의 핵심 효용은 업무 시간을 압축해 반복과 혁신 주기를 빠르게 만드는 것이다.",
-    "향후 5년간 AI는 인력 시장에 혼란보다 기회를 더 크게 가져올 것이라고 본다."
-   ],
-   "evidence": [
-    {
-     "ko": "AI의 핵심 효용은 업무 시간을 압축해 반복과 혁신 주기를 빠르게 만드는 것이다.",
-     "orig": "AI is the ultimate compression algorithm of time. It's finally we have a GZIP for time."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "유튜브 영상의 음성을 음성 인식(Whisper)으로 받아 적은 전사 기준. 화자 표시가 없어 누구의 말인지는 문맥으로 판단했고, 고유명사·수치가 잘못 받아 적혔을 수 있음. 위치는 [분:초]"
   }
  ]
 }
