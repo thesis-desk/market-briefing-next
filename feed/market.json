@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T17:17:45+09:00",
+ "updated_kst": "2027-01-02T08:19:01+09:00",
  "trend": {
   "updated_kst": "2027-01-01T08:16:05+09:00",
   "rule": {
@@ -12492,7 +12492,7 @@
   "missing": {}
  },
  "macro": {
-  "updated_kst": "2027-01-01T17:14:47+09:00",
+  "updated_kst": "2027-01-02T08:14:28+09:00",
   "groups": [
    {
     "key": "rates",
@@ -14778,7 +14778,7 @@
      "ytm": 5.25,
      "years": 8.1,
      "venue": "Baader Trading",
-     "since": "2026-01-02"
+     "since": "2026-01-05"
     }
    },
    {
@@ -14868,7 +14868,7 @@
      "ytm": 15.26,
      "years": 4.1,
      "venue": "Frankfurt",
-     "since": "2026-01-02"
+     "since": "2026-01-05"
     }
    },
    {
@@ -30537,7 +30537,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2027-01-01T17:17:45+09:00",
+  "updated_kst": "2027-01-02T08:19:01+09:00",
   "as_of": "2026-12-31",
   "sectors": [
    {
@@ -30641,7 +30641,7 @@
     "ticker": "MSFT",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 457.309998,
      "date": "2026-12-31",
@@ -30954,6 +30954,10 @@
      [
       "2027-01-01",
       20.6
+     ],
+     [
+      "2027-01-02",
+      20.6
      ]
     ],
     "missing": {}
@@ -30964,7 +30968,7 @@
     "ticker": "AMZN",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 270.019989,
      "date": "2026-12-31",
@@ -31277,6 +31281,10 @@
      [
       "2027-01-01",
       25.2
+     ],
+     [
+      "2027-01-02",
+      25.2
      ]
     ],
     "missing": {}
@@ -31287,7 +31295,7 @@
     "ticker": "GOOGL",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 281.25,
      "date": "2026-12-31",
@@ -31600,6 +31608,10 @@
      [
       "2027-01-01",
       18.9
+     ],
+     [
+      "2027-01-02",
+      18.9
      ]
     ],
     "missing": {}
@@ -31610,7 +31622,7 @@
     "ticker": "META",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 703.130005,
      "date": "2026-12-31",
@@ -31923,6 +31935,10 @@
      [
       "2027-01-01",
       20.9
+     ],
+     [
+      "2027-01-02",
+      20.9
      ]
     ],
     "missing": {}
@@ -31933,7 +31949,7 @@
     "ticker": "AAPL",
     "sector": "staples",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 337.329987,
      "date": "2026-12-31",
@@ -32246,6 +32262,10 @@
      [
       "2027-01-01",
       34.6
+     ],
+     [
+      "2027-01-02",
+      34.6
      ]
     ],
     "missing": {}
@@ -32256,7 +32276,7 @@
     "ticker": "ORCL",
     "sector": "hyperscaler",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 111.040001,
      "date": "2026-12-31",
@@ -32573,6 +32593,10 @@
      [
       "2027-01-01",
       11.4
+     ],
+     [
+      "2027-01-02",
+      11.4
      ]
     ],
     "missing": {}
@@ -32583,7 +32607,7 @@
     "ticker": "CRWV",
     "sector": "neocloud",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 51.57,
      "date": "2026-12-31",
@@ -32704,7 +32728,7 @@
     "ticker": "SPCX",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 152.339996,
      "date": "2026-12-31",
@@ -32995,6 +33019,10 @@
      [
       "2027-01-01",
       38.6
+     ],
+     [
+      "2027-01-02",
+      38.6
      ]
     ],
     "missing": {}
@@ -33005,7 +33033,7 @@
     "ticker": "ANT",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 144.699997,
      "date": "2026-12-31",
@@ -33137,7 +33165,7 @@
     "ticker": "NBIS",
     "sector": "neocloud",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 85.940002,
      "date": "2026-12-31",
@@ -33258,7 +33286,7 @@
     "ticker": "IREN",
     "sector": "neocloud",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 12.63,
      "date": "2026-12-31",
@@ -33300,12 +33328,12 @@
      "d90": null
     },
     "revenue": {
-     "growth": 211.29,
+     "growth": 212.45,
      "psr_ntm": 1.1
     },
     "target": {
-     "mean": 47.66952,
-     "upside": 277.43
+     "mean": 46.32091,
+     "upside": 266.75
     },
     "next_earnings": {
      "date": "2027-02-05",
@@ -33379,7 +33407,7 @@
     "ticker": "DOCN",
     "sector": "neocloud",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 77.68,
      "date": "2026-12-31",
@@ -33640,6 +33668,10 @@
      [
       "2027-01-01",
       39.4
+     ],
+     [
+      "2027-01-02",
+      39.4
      ]
     ],
     "missing": {}
@@ -33650,7 +33682,7 @@
     "ticker": "9984.T",
     "sector": "ai_lab",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 4387,
      "date": "2026-12-30",
@@ -33943,6 +33975,10 @@
      [
       "2027-01-01",
       405.8
+     ],
+     [
+      "2027-01-02",
+      405.8
      ]
     ],
     "missing": {}
@@ -33953,7 +33989,7 @@
     "ticker": "035420.KS",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 155100,
      "date": "2026-12-30",
@@ -34266,6 +34302,10 @@
      [
       "2027-01-01",
       11.8
+     ],
+     [
+      "2027-01-02",
+      11.8
      ]
     ],
     "missing": {}
@@ -34276,7 +34316,7 @@
     "ticker": "BABA",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 82.190002,
      "date": "2026-12-31",
@@ -34322,8 +34362,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 154.44518,
-     "upside": 87.91
+     "mean": 154.69351,
+     "upside": 88.21
     },
     "next_earnings": {
      "date": "2027-02-17",
@@ -34396,7 +34436,7 @@
     "ticker": "0700.HK",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 349,
      "date": "2026-12-31",
@@ -34442,8 +34482,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 566.6209,
-     "upside": 62.36
+     "mean": 566.42816,
+     "upside": 62.3
     },
     "next_earnings": {
      "date": "2027-03-17",
@@ -34516,7 +34556,7 @@
     "ticker": "BIDU",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 58.009998,
      "date": "2026-12-31",
@@ -34562,8 +34602,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 113.83709,
-     "upside": 96.24
+     "mean": 114.020134,
+     "upside": 96.55
     },
     "next_earnings": {
      "date": "2027-02-25",
@@ -34636,7 +34676,7 @@
     "ticker": "JD",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 26.67,
      "date": "2026-12-31",
@@ -34682,8 +34722,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 36.784973,
-     "upside": 37.93
+     "mean": 36.84412,
+     "upside": 38.15
     },
     "next_earnings": {
      "date": "2027-03-04",
@@ -34756,7 +34796,7 @@
     "ticker": "PDD",
     "sector": "asia_platform",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 86.480003,
      "date": "2026-12-31",
@@ -34802,8 +34842,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 114.32433,
-     "upside": 32.2
+     "mean": 114.50816,
+     "upside": 32.41
     },
     "next_earnings": {
      "date": "2027-03-25",
@@ -34876,7 +34916,7 @@
     "ticker": "NVDA",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 134.850006,
      "date": "2026-12-31",
@@ -35181,6 +35221,10 @@
      [
       "2027-01-01",
       8.3
+     ],
+     [
+      "2027-01-02",
+      8.3
      ]
     ],
     "missing": {}
@@ -35191,7 +35235,7 @@
     "ticker": "AMD",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 466.369995,
      "date": "2026-12-31",
@@ -35508,6 +35552,10 @@
      [
       "2027-01-01",
       26.4
+     ],
+     [
+      "2027-01-02",
+      26.4
      ]
     ],
     "missing": {}
@@ -35518,7 +35566,7 @@
     "ticker": "AVGO",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 386.850006,
      "date": "2026-12-31",
@@ -35831,6 +35879,10 @@
      [
       "2027-01-01",
       17.9
+     ],
+     [
+      "2027-01-02",
+      17.9
      ]
     ],
     "missing": {}
@@ -35841,7 +35893,7 @@
     "ticker": "005930.KS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 176100,
      "date": "2026-12-30",
@@ -36158,6 +36210,10 @@
      [
       "2027-01-01",
       2.3
+     ],
+     [
+      "2027-01-02",
+      2.3
      ]
     ],
     "missing": {}
@@ -36168,7 +36224,7 @@
     "ticker": "000660.KS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 1124000,
      "date": "2026-12-30",
@@ -36485,6 +36541,10 @@
      [
       "2027-01-01",
       2.1
+     ],
+     [
+      "2027-01-02",
+      2.1
      ]
     ],
     "missing": {}
@@ -36495,7 +36555,7 @@
     "ticker": "MU",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 680.030029,
      "date": "2026-12-31",
@@ -36804,6 +36864,10 @@
      [
       "2027-01-01",
       3.6
+     ],
+     [
+      "2027-01-02",
+      3.6
      ]
     ],
     "missing": {}
@@ -36814,7 +36878,7 @@
     "ticker": "TSM",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 339.089996,
      "date": "2026-12-31",
@@ -36844,24 +36908,24 @@
      "fy1_end": "2027-12-31"
     },
     "eps": {
-     "fy0": 17.5043,
-     "fy1": 23.4245,
-     "ntm": 23.4245,
-     "growth": 33.82,
+     "fy0": 17.4987,
+     "fy1": 23.3966,
+     "ntm": 23.3966,
+     "growth": 33.7,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.17,
-     "d90": 6.87
+     "d30": -0.08,
+     "d90": 6.74
     },
     "revenue": {
      "growth": 38.12,
      "psr_ntm": null
     },
     "target": {
-     "mean": 592.09296,
-     "upside": 74.61
+     "mean": 596.93994,
+     "upside": 76.04
     },
     "next_earnings": {
      "date": "2027-01-14",
@@ -37127,6 +37191,10 @@
      [
       "2027-01-01",
       14.5
+     ],
+     [
+      "2027-01-02",
+      14.5
      ]
     ],
     "missing": {}
@@ -37137,7 +37205,7 @@
     "ticker": "0981.HK",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 42.599998,
      "date": "2026-12-31",
@@ -37257,7 +37325,7 @@
     "ticker": "1347.HK",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 64.949997,
      "date": "2026-12-31",
@@ -37377,7 +37445,7 @@
     "ticker": "688825.SS",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 36.400002,
      "date": "2026-12-31",
@@ -37625,6 +37693,10 @@
      [
       "2027-01-01",
       7.8
+     ],
+     [
+      "2027-01-02",
+      7.8
      ]
     ],
     "missing": {}
@@ -37635,7 +37707,7 @@
     "ticker": "BE",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 205.539993,
      "date": "2026-12-31",
@@ -37948,6 +38020,10 @@
      [
       "2027-01-01",
       38.2
+     ],
+     [
+      "2027-01-02",
+      38.2
      ]
     ],
     "missing": {}
@@ -37958,7 +38034,7 @@
     "ticker": "VRT",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 176.130005,
      "date": "2026-12-31",
@@ -37997,7 +38073,7 @@
     "revision": {
      "basis": "ntm",
      "d30": 0.23,
-     "d90": 8.84
+     "d90": 8.22
     },
     "revenue": {
      "growth": 33.2,
@@ -38271,6 +38347,10 @@
      [
       "2027-01-01",
       17.7
+     ],
+     [
+      "2027-01-02",
+      17.7
      ]
     ],
     "missing": {}
@@ -38281,7 +38361,7 @@
     "ticker": "298040.KS",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 2231000,
      "date": "2026-12-30",
@@ -38590,6 +38670,10 @@
      [
       "2027-01-01",
       18.8
+     ],
+     [
+      "2027-01-02",
+      18.8
      ]
     ],
     "missing": {}
@@ -38600,7 +38684,7 @@
     "ticker": "MRVL",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 155.539993,
      "date": "2026-12-31",
@@ -38909,6 +38993,10 @@
      [
       "2027-01-01",
       18.7
+     ],
+     [
+      "2027-01-02",
+      18.7
      ]
     ],
     "missing": {}
@@ -38919,7 +39007,7 @@
     "ticker": "INTC",
     "sector": "chips",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 55.52,
      "date": "2026-12-31",
@@ -38949,24 +39037,24 @@
      "fy1_end": "2027-12"
     },
     "eps": {
-     "fy0": 1.4857,
-     "fy1": 1.794,
-     "ntm": 1.794,
-     "growth": 20.75,
+     "fy0": 1.4856,
+     "fy1": 1.7941,
+     "ntm": 1.7941,
+     "growth": 20.77,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0.2,
+     "d30": 0.32,
      "d90": -13
     },
     "revenue": {
-     "growth": 12.02,
+     "growth": 11.98,
      "psr_ntm": 4.3
     },
     "target": {
-     "mean": 86.80952,
-     "upside": 56.36
+     "mean": 87.21951,
+     "upside": 57.1
     },
     "next_earnings": {
      "date": "2027-01-29",
@@ -39228,6 +39316,10 @@
      [
       "2027-01-01",
       30.9
+     ],
+     [
+      "2027-01-02",
+      30.9
      ]
     ],
     "missing": {}
@@ -39238,7 +39330,7 @@
     "ticker": "ASML",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 1354.290039,
      "date": "2026-12-31",
@@ -39284,8 +39376,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 1939.3341,
-     "upside": 43.2
+     "mean": 1937.9025,
+     "upside": 43.09
     },
     "next_earnings": {
      "date": "2027-01-27",
@@ -39358,30 +39450,30 @@
     "ticker": "ASM.AS",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
-     "close": 623.200012,
-     "date": "2026-12-30",
+     "close": 625,
+     "date": "2026-12-31",
      "currency": "EUR"
     },
     "market_cap": 30486525000,
     "market_cap_usd": 32307025910,
     "returns": {
-     "d1": -0.16,
-     "w1": 0.97,
-     "m1": -1.61,
-     "m3": -29.82,
-     "ytd": 20.4
+     "d1": 0.29,
+     "w1": 0.29,
+     "m1": -1.33,
+     "m3": -29.62,
+     "ytd": 20.75
     },
-    "from_high_pct": -42.24,
+    "from_high_pct": -42.08,
     "range_52w": {
-     "low": 517.599976,
+     "low": 553.799988,
      "high": 1079
     },
     "per": {
      "ntm": 17.9,
-     "fy0": 25.6,
-     "fy1": 17.8
+     "fy0": 25.7,
+     "fy1": 17.9
     },
     "fy": {
      "fy0_end": "2026-12-31",
@@ -39390,14 +39482,14 @@
     "eps": {
      "fy0": 24.3063,
      "fy1": 34.9201,
-     "ntm": 34.8911,
+     "ntm": 34.9201,
      "growth": 43.67,
      "currency": "EUR"
     },
     "revision": {
      "basis": "ntm",
      "d30": 1.18,
-     "d90": 13.79
+     "d90": 13.81
     },
     "revenue": {
      "growth": 37.05,
@@ -39405,7 +39497,7 @@
     },
     "target": {
      "mean": 1080.4,
-     "upside": 73.36
+     "upside": 72.86
     },
     "next_earnings": {
      "date": "2027-02-24",
@@ -39465,7 +39557,7 @@
      616.4,
      651.2,
      623.2,
-     623.2
+     625
     ],
     "per_history": [
      [
@@ -39667,6 +39759,10 @@
      [
       "2027-01-01",
       17.9
+     ],
+     [
+      "2027-01-02",
+      17.9
      ]
     ],
     "missing": {}
@@ -39677,7 +39773,7 @@
     "ticker": "KLAC",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 134.240005,
      "date": "2026-12-31",
@@ -39986,6 +40082,10 @@
      [
       "2027-01-01",
       20.9
+     ],
+     [
+      "2027-01-02",
+      20.9
      ]
     ],
     "missing": {}
@@ -39996,7 +40096,7 @@
     "ticker": "AMAT",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 286.23999,
      "date": "2026-12-31",
@@ -40305,6 +40405,10 @@
      [
       "2027-01-01",
       14
+     ],
+     [
+      "2027-01-02",
+      14
      ]
     ],
     "missing": {}
@@ -40315,7 +40419,7 @@
     "ticker": "8035.T",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 8136,
      "date": "2026-12-30",
@@ -40624,6 +40728,10 @@
      [
       "2027-01-01",
       16.1
+     ],
+     [
+      "2027-01-02",
+      16.1
      ]
     ],
     "missing": {}
@@ -40634,7 +40742,7 @@
     "ticker": "LRCX",
     "sector": "equipment",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 172.289993,
      "date": "2026-12-31",
@@ -40943,6 +41051,10 @@
      [
       "2027-01-01",
       15.8
+     ],
+     [
+      "2027-01-02",
+      15.8
      ]
     ],
     "missing": {}
@@ -40953,7 +41065,7 @@
     "ticker": "285A.T",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 9081,
      "date": "2026-12-30",
@@ -41262,6 +41374,10 @@
      [
       "2027-01-01",
       2
+     ],
+     [
+      "2027-01-02",
+      2
      ]
     ],
     "missing": {}
@@ -41272,7 +41388,7 @@
     "ticker": "SNDK",
     "sector": "memory",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 83.769997,
      "date": "2026-12-31",
@@ -41302,24 +41418,24 @@
      "fy1_end": "2028-07"
     },
     "eps": {
-     "fy0": 28.2693,
-     "fy1": 35.3175,
-     "ntm": 31.7644,
-     "growth": 24.93,
+     "fy0": 28.2771,
+     "fy1": 35.349,
+     "ntm": 31.784,
+     "growth": 25.01,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -1.51,
-     "d90": 6.23
+     "d30": -0.99,
+     "d90": 6.62
     },
     "revenue": {
-     "growth": 22.61,
+     "growth": 22.68,
      "psr_ntm": 1.7
     },
     "target": {
-     "mean": 220.44792,
-     "upside": 163.16
+     "mean": 215.83,
+     "upside": 157.65
     },
     "next_earnings": {
      "date": "2027-01-29",
@@ -41581,6 +41697,10 @@
      [
       "2027-01-01",
       2.6
+     ],
+     [
+      "2027-01-02",
+      2.6
      ]
     ],
     "missing": {}
@@ -41591,7 +41711,7 @@
     "ticker": "LITE",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 605.440002,
      "date": "2026-12-31",
@@ -41896,6 +42016,10 @@
      [
       "2027-01-01",
       18.5
+     ],
+     [
+      "2027-01-02",
+      18.5
      ]
     ],
     "missing": {}
@@ -41906,7 +42030,7 @@
     "ticker": "009150.KS",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 888000,
      "date": "2026-12-30",
@@ -42215,6 +42339,10 @@
      [
       "2027-01-01",
       17.4
+     ],
+     [
+      "2027-01-02",
+      17.4
      ]
     ],
     "missing": {}
@@ -42225,7 +42353,7 @@
     "ticker": "007660.KS",
     "sector": "components",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 73400,
      "date": "2026-12-30",
@@ -42526,6 +42654,10 @@
      [
       "2027-01-01",
       11.9
+     ],
+     [
+      "2027-01-02",
+      11.9
      ]
     ],
     "missing": {}
@@ -42536,7 +42668,7 @@
     "ticker": "GEV",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 796.679993,
      "date": "2026-12-31",
@@ -42845,6 +42977,10 @@
      [
       "2027-01-01",
       30.4
+     ],
+     [
+      "2027-01-02",
+      30.4
      ]
     ],
     "missing": {}
@@ -42855,7 +42991,7 @@
     "ticker": "PWR",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 659.299988,
      "date": "2026-12-31",
@@ -43164,6 +43300,10 @@
      [
       "2027-01-01",
       30.2
+     ],
+     [
+      "2027-01-02",
+      30.2
      ]
     ],
     "missing": {}
@@ -43174,7 +43314,7 @@
     "ticker": "CCJ",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 65.910004,
      "date": "2026-12-31",
@@ -43294,7 +43434,7 @@
     "ticker": "CEG",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 267.200012,
      "date": "2026-12-31",
@@ -43325,15 +43465,15 @@
     },
     "eps": {
      "fy0": 12.6449,
-     "fy1": 13.3823,
-     "ntm": 13.3823,
-     "growth": 5.83,
+     "fy1": 13.3733,
+     "ntm": 13.3733,
+     "growth": 5.76,
      "currency": "USD"
     },
     "revision": {
      "basis": "ntm",
-     "d30": 0,
-     "d90": 0.72
+     "d30": -0.07,
+     "d90": 0.65
     },
     "revenue": {
      "growth": -0.28,
@@ -43603,6 +43743,10 @@
      [
       "2027-01-01",
       20
+     ],
+     [
+      "2027-01-02",
+      20
      ]
     ],
     "missing": {}
@@ -43613,7 +43757,7 @@
     "ticker": "VST",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 138.679993,
      "date": "2026-12-31",
@@ -43922,6 +44066,10 @@
      [
       "2027-01-01",
       13.6
+     ],
+     [
+      "2027-01-02",
+      13.6
      ]
     ],
     "missing": {}
@@ -43932,7 +44080,7 @@
     "ticker": "TLN",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 432.75,
      "date": "2026-12-31",
@@ -44241,6 +44389,10 @@
      [
       "2027-01-01",
       13.4
+     ],
+     [
+      "2027-01-02",
+      13.4
      ]
     ],
     "missing": {}
@@ -44251,7 +44403,7 @@
     "ticker": "ETN",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 324.48999,
      "date": "2026-12-31",
@@ -44560,6 +44712,10 @@
      [
       "2027-01-01",
       19.8
+     ],
+     [
+      "2027-01-02",
+      19.8
      ]
     ],
     "missing": {}
@@ -44570,7 +44726,7 @@
     "ticker": "OKLO",
     "sector": "power",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 19.24,
      "date": "2026-12-31",
@@ -44691,7 +44847,7 @@
     "ticker": "DELL",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 357.600006,
      "date": "2026-12-31",
@@ -45000,6 +45156,10 @@
      [
       "2027-01-01",
       11.7
+     ],
+     [
+      "2027-01-02",
+      11.7
      ]
     ],
     "missing": {}
@@ -45010,7 +45170,7 @@
     "ticker": "HPE",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 48.689999,
      "date": "2026-12-31",
@@ -45319,6 +45479,10 @@
      [
       "2027-01-01",
       9
+     ],
+     [
+      "2027-01-02",
+      9
      ]
     ],
     "missing": {}
@@ -45329,7 +45493,7 @@
     "ticker": "SMCI",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 25.65,
      "date": "2026-12-31",
@@ -45638,6 +45802,10 @@
      [
       "2027-01-01",
       3.8
+     ],
+     [
+      "2027-01-02",
+      3.8
      ]
     ],
     "missing": {}
@@ -45648,7 +45816,7 @@
     "ticker": "2382.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 283.5,
      "date": "2026-12-31",
@@ -45957,6 +46125,10 @@
      [
       "2027-01-01",
       8.8
+     ],
+     [
+      "2027-01-02",
+      8.8
      ]
     ],
     "missing": {}
@@ -45967,7 +46139,7 @@
     "ticker": "2317.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 224.5,
      "date": "2026-12-31",
@@ -46276,6 +46448,10 @@
      [
       "2027-01-01",
       9
+     ],
+     [
+      "2027-01-02",
+      9
      ]
     ],
     "missing": {}
@@ -46286,7 +46462,7 @@
     "ticker": "6669.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 1580,
      "date": "2026-12-31",
@@ -46595,6 +46771,10 @@
      [
       "2027-01-01",
       7.8
+     ],
+     [
+      "2027-01-02",
+      7.8
      ]
     ],
     "missing": {}
@@ -46605,7 +46785,7 @@
     "ticker": "3231.TW",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 150.5,
      "date": "2026-12-31",
@@ -46910,6 +47090,10 @@
      [
       "2027-01-01",
       5.3
+     ],
+     [
+      "2027-01-02",
+      5.3
      ]
     ],
     "missing": {}
@@ -46920,7 +47104,7 @@
     "ticker": "CLS",
     "sector": "server",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 224.5,
      "date": "2026-12-31",
@@ -47229,6 +47413,10 @@
      [
       "2027-01-01",
       10.3
+     ],
+     [
+      "2027-01-02",
+      10.3
      ]
     ],
     "missing": {}
@@ -47239,7 +47427,7 @@
     "ticker": "CSCO",
     "sector": "server",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 134.309998,
      "date": "2026-12-31",
@@ -47544,6 +47732,10 @@
      [
       "2027-01-01",
       23.5
+     ],
+     [
+      "2027-01-02",
+      23.5
      ]
     ],
     "missing": {}
@@ -47554,7 +47746,7 @@
     "ticker": "ANET",
     "sector": "server",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 228.020004,
      "date": "2026-12-31",
@@ -47859,6 +48051,10 @@
      [
       "2027-01-01",
       37.6
+     ],
+     [
+      "2027-01-02",
+      37.6
      ]
     ],
     "missing": {}
@@ -47869,7 +48065,7 @@
     "ticker": "ACN",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 234.039993,
      "date": "2026-12-31",
@@ -48178,6 +48374,10 @@
      [
       "2027-01-01",
       15.8
+     ],
+     [
+      "2027-01-02",
+      15.8
      ]
     ],
     "missing": {}
@@ -48188,7 +48388,7 @@
     "ticker": "IBM",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 279.220001,
      "date": "2026-12-31",
@@ -48497,6 +48697,10 @@
      [
       "2027-01-01",
       21.1
+     ],
+     [
+      "2027-01-02",
+      21.1
      ]
     ],
     "missing": {}
@@ -48507,7 +48711,7 @@
     "ticker": "CTSH",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 61.560001,
      "date": "2026-12-31",
@@ -48816,6 +49020,10 @@
      [
       "2027-01-01",
       9.8
+     ],
+     [
+      "2027-01-02",
+      9.8
      ]
     ],
     "missing": {}
@@ -48826,22 +49034,22 @@
     "ticker": "CAP.PA",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
-     "close": 131.800003,
-     "date": "2026-12-30",
+     "close": 131.25,
+     "date": "2026-12-31",
      "currency": "EUR"
     },
     "market_cap": 21433413750,
     "market_cap_usd": 22713308695,
     "returns": {
-     "d1": 0.76,
-     "w1": 2.21,
-     "m1": 10.29,
-     "m3": 26.25,
-     "ytd": -7.35
+     "d1": -0.42,
+     "w1": 1.16,
+     "m1": 9.83,
+     "m3": 25.72,
+     "ytd": -7.73
     },
-    "from_high_pct": -12.63,
+    "from_high_pct": -12.99,
     "range_52w": {
      "low": 86.059998,
      "high": 150.850006
@@ -48858,7 +49066,7 @@
     "eps": {
      "fy0": 12.8909,
      "fy1": 10.6833,
-     "ntm": 10.6893,
+     "ntm": 10.6833,
      "growth": -17.13,
      "currency": "EUR"
     },
@@ -48873,7 +49081,7 @@
     },
     "target": {
      "mean": 149.64412,
-     "upside": 13.54
+     "upside": 14.01
     },
     "next_earnings": {
      "date": "2027-02-16",
@@ -48933,7 +49141,7 @@
      124.95,
      127.9,
      129.75,
-     131.8
+     131.25
     ],
     "per_history": [
      [
@@ -49135,6 +49343,10 @@
      [
       "2027-01-01",
       12.3
+     ],
+     [
+      "2027-01-02",
+      12.3
      ]
     ],
     "missing": {}
@@ -49145,7 +49357,7 @@
     "ticker": "INFY",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 11.92,
      "date": "2026-12-31",
@@ -49187,7 +49399,7 @@
      "d90": -0.37
     },
     "revenue": {
-     "growth": 3.19,
+     "growth": 3.2,
      "psr_ntm": null
     },
     "target": {
@@ -49454,6 +49666,10 @@
      [
       "2027-01-01",
       14.3
+     ],
+     [
+      "2027-01-02",
+      14.3
      ]
     ],
     "missing": {}
@@ -49464,14 +49680,14 @@
     "ticker": "TCS.NS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 2518.899902,
      "date": "2026-12-31",
      "currency": "INR"
     },
-    "market_cap": 9041600707482,
-    "market_cap_usd": 96514469772,
+    "market_cap": 9066927320108,
+    "market_cap_usd": 96784818427,
     "returns": {
      "d1": 3.56,
      "w1": 1.78,
@@ -49494,19 +49710,19 @@
      "fy1_end": "2028-03-31"
     },
     "eps": {
-     "fy0": 153.3554,
-     "fy1": 159.8301,
-     "ntm": 158.2336,
-     "growth": 4.22,
+     "fy0": 153.244,
+     "fy1": 159.795,
+     "ntm": 158.1797,
+     "growth": 4.27,
      "currency": "INR"
     },
     "revision": {
      "basis": "ntm",
-     "d30": -0.49,
-     "d90": -1.27
+     "d30": -0.52,
+     "d90": -1.31
     },
     "revenue": {
-     "growth": 4.51,
+     "growth": 4.53,
      "psr_ntm": 3
     },
     "target": {
@@ -49773,6 +49989,10 @@
      [
       "2027-01-01",
       15.9
+     ],
+     [
+      "2027-01-02",
+      15.9
      ]
     ],
     "missing": {}
@@ -49783,7 +50003,7 @@
     "ticker": "018260.KS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 298000,
      "date": "2026-12-30",
@@ -50096,6 +50316,10 @@
      [
       "2027-01-01",
       26.2
+     ],
+     [
+      "2027-01-02",
+      26.2
      ]
     ],
     "missing": {}
@@ -50106,7 +50330,7 @@
     "ticker": "181710.KS",
     "sector": "it_services",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 84500,
      "date": "2026-12-30",
@@ -50415,6 +50639,10 @@
      [
       "2027-01-01",
       17.7
+     ],
+     [
+      "2027-01-02",
+      17.7
      ]
     ],
     "missing": {}
@@ -50425,7 +50653,7 @@
     "ticker": "PLTR",
     "sector": "it_services",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 210.539993,
      "date": "2026-12-31",
@@ -50730,6 +50958,10 @@
      [
       "2027-01-01",
       82
+     ],
+     [
+      "2027-01-02",
+      82
      ]
     ],
     "missing": {}
@@ -50740,7 +50972,7 @@
     "ticker": "APP",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 493.23999,
      "date": "2026-12-31",
@@ -50997,6 +51229,10 @@
      [
       "2027-01-01",
       23.7
+     ],
+     [
+      "2027-01-02",
+      23.7
      ]
     ],
     "missing": {}
@@ -51007,7 +51243,7 @@
     "ticker": "SHOP",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 172.110001,
      "date": "2026-12-31",
@@ -51264,6 +51500,10 @@
      [
       "2027-01-01",
       69.8
+     ],
+     [
+      "2027-01-02",
+      69.8
      ]
     ],
     "missing": {}
@@ -51274,7 +51514,7 @@
     "ticker": "U",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 52.75,
      "date": "2026-12-31",
@@ -51531,6 +51771,10 @@
      [
       "2027-01-01",
       20.1
+     ],
+     [
+      "2027-01-02",
+      20.1
      ]
     ],
     "missing": {}
@@ -51541,7 +51785,7 @@
     "ticker": "PINS",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 19.58,
      "date": "2026-12-31",
@@ -51798,6 +52042,10 @@
      [
       "2027-01-01",
       8.8
+     ],
+     [
+      "2027-01-02",
+      8.8
      ]
     ],
     "missing": {}
@@ -51808,7 +52056,7 @@
     "ticker": "DUOL",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 173.779999,
      "date": "2026-12-31",
@@ -52065,6 +52313,10 @@
      [
       "2027-01-01",
       22.6
+     ],
+     [
+      "2027-01-02",
+      22.6
      ]
     ],
     "missing": {}
@@ -52075,7 +52327,7 @@
     "ticker": "KLAR",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 14.4,
      "date": "2026-12-31",
@@ -52332,6 +52584,10 @@
      [
       "2027-01-01",
       29.6
+     ],
+     [
+      "2027-01-02",
+      29.6
      ]
     ],
     "missing": {}
@@ -52342,7 +52598,7 @@
     "ticker": "UPST",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 16.959999,
      "date": "2026-12-31",
@@ -52599,6 +52855,10 @@
      [
       "2027-01-01",
       5.8
+     ],
+     [
+      "2027-01-02",
+      5.8
      ]
     ],
     "missing": {}
@@ -52609,7 +52869,7 @@
     "ticker": "SPOT",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 624.02002,
      "date": "2026-12-31",
@@ -52655,8 +52915,8 @@
      "psr_ntm": null
     },
     "target": {
-     "mean": 633.03613,
-     "upside": 1.44
+     "mean": 632.56885,
+     "upside": 1.37
     },
     "next_earnings": {
      "date": "2027-02-09",
@@ -52729,7 +52989,7 @@
     "ticker": "CHRW",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 150.229996,
      "date": "2026-12-31",
@@ -52986,6 +53246,10 @@
      [
       "2027-01-01",
       20
+     ],
+     [
+      "2027-01-02",
+      20
      ]
     ],
     "missing": {}
@@ -52996,7 +53260,7 @@
     "ticker": "JPM",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 305.290009,
      "date": "2026-12-31",
@@ -53253,6 +53517,10 @@
      [
       "2027-01-01",
       11.9
+     ],
+     [
+      "2027-01-02",
+      11.9
      ]
     ],
     "missing": {}
@@ -53263,7 +53531,7 @@
     "ticker": "RBLX",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 78.699997,
      "date": "2026-12-31",
@@ -53384,7 +53652,7 @@
     "ticker": "259960.KS",
     "sector": "ai_adopter",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 209500,
      "date": "2026-12-30",
@@ -53617,6 +53885,10 @@
      [
       "2027-01-01",
       9.5
+     ],
+     [
+      "2027-01-02",
+      9.5
      ]
     ],
     "missing": {}
@@ -53627,7 +53899,7 @@
     "ticker": "017670.KS",
     "sector": "telecom",
     "watch": false,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 74500,
      "date": "2026-12-30",
@@ -53940,6 +54212,10 @@
      [
       "2027-01-01",
       11.2
+     ],
+     [
+      "2027-01-02",
+      11.2
      ]
     ],
     "missing": {}
@@ -53950,7 +54226,7 @@
     "ticker": "2454.TW",
     "sector": "extra",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 3740,
      "date": "2026-12-31",
@@ -54255,6 +54531,10 @@
      [
       "2027-01-01",
       24.1
+     ],
+     [
+      "2027-01-02",
+      24.1
      ]
     ],
     "missing": {}
@@ -54265,7 +54545,7 @@
     "ticker": "NET",
     "sector": "extra",
     "watch": true,
-    "snapshot_date": "2027-01-01",
+    "snapshot_date": "2027-01-02",
     "price": {
      "close": 410.410004,
      "date": "2026-12-31",
@@ -54477,6 +54757,10 @@
      ],
      [
       "2027-01-01",
+      211.4
+     ],
+     [
+      "2027-01-02",
       211.4
      ]
     ],
