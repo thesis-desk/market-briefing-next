@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T08:18:52+09:00",
+ "updated_kst": "2027-01-01T11:17:57+09:00",
  "unit": "십억 달러",
  "quarters": [
   {
@@ -2400,7 +2400,7 @@
    ],
    "ramp": {
     "url": "https://ramp.com/data/ai-index",
-    "fetched": "2026-12-31",
+    "fetched": "2027-01-01",
     "growth": {
      "months": [
       "2026-06",
@@ -2589,9 +2589,9 @@
       },
       "prior_avg": 5.2,
       "last": {
-       "created": "2026-12-20T01:03:17+00:00",
-       "name": "Elevated errors and latency across several APIs",
-       "impact": "major"
+       "created": "2027-01-01T00:27:46+00:00",
+       "name": "Elevated errors with ChatGPT Work and Projects",
+       "impact": "minor"
       }
      },
      {
@@ -2648,30 +2648,30 @@
      "from": "2026-11-30",
      "to": "2026-12-21",
      "tokens": 1.0918952759100595,
-     "price_hi": 0.9651731587986234,
-     "price_lo": 0.9651731587986234,
-     "usd_hi": 1.0538680125274067,
-     "usd_lo": 1.0538680125274067
+     "price_hi": 0.96517380874439,
+     "price_lo": 0.96517380874439,
+     "usd_hi": 1.0538687222001188,
+     "usd_lo": 1.0538687222001188
     },
     "long": {
      "weeks": 13,
      "from": "2026-09-28",
      "to": "2026-12-21",
      "tokens": 2.592444055325296,
-     "price_hi": 0.5652084066098129,
-     "price_lo": 0.5652084066098129,
-     "usd_hi": 1.465271173735492,
-     "usd_lo": 1.465271173735492
+     "price_hi": 0.5652085289599232,
+     "price_lo": 0.5652085289599232,
+     "usd_hi": 1.4652714909213085,
+     "usd_lo": 1.4652714909213085
     },
     "week": {
      "weeks": 1,
      "from": "2026-12-21",
      "to": "2026-12-21",
      "tokens": 0.9145348510082116,
-     "price_hi": 0.929287330002938,
-     "price_lo": 0.929287330002938,
-     "usd_hi": 0.8498656498880557,
-     "usd_lo": 0.8498656498880557
+     "price_hi": 0.9292893221187354,
+     "price_lo": 0.9292893221187354,
+     "usd_hi": 0.8498674717473798,
+     "usd_lo": 0.8498674717473798
     },
     "basis": "calibrated",
     "est_weeks": 4,
@@ -2746,11 +2746,11 @@
       "measure": "volume",
       "vendor": null,
       "group": "OpenRouter 전체",
-      "now": 0.11738370334470419,
-      "short_pct": -3.482684120137658,
-      "long_pct": -43.479159339018715,
-      "last": 0.09501133542806212,
-      "week_pct": -7.071266999706205,
+      "now": 0.1173837823906664,
+      "short_pct": -3.482619125561004,
+      "long_pct": -43.47914710400767,
+      "last": 0.09501158367710555,
+      "week_pct": -7.071067788126461,
       "yoy": null,
       "trend": [
        0.3673664844396449,
@@ -2777,8 +2777,8 @@
        0.12605052570432826,
        0.14105666880761694,
        0.13928453797946955,
-       0.10224107481134144,
-       0.09501133542806212
+       0.1022411227759334,
+       0.09501158367710555
       ],
       "trend_end": "2026-12-21",
       "rough": false
@@ -2793,11 +2793,11 @@
       "measure": "volume",
       "vendor": null,
       "group": "OpenRouter 전체",
-      "now": 31927622.25,
-      "short_pct": 5.3868012527406695,
-      "long_pct": 46.527117373549196,
-      "last": 27173538,
-      "week_pct": -15.013435011194431,
+      "now": 31927643.75,
+      "short_pct": 5.386872220011885,
+      "long_pct": 46.52714909213085,
+      "last": 27173609,
+      "week_pct": -15.013252825262025,
       "yoy": null,
       "trend": [
        17163266,
@@ -2824,8 +2824,8 @@
        32870632,
        33379065,
        35183964,
-       31973922,
-       27173538
+       31973937,
+       27173609
       ],
       "trend_end": "2026-12-21",
       "rough": false
@@ -4125,101 +4125,101 @@
    "openai": {
     "question": "프론티어 모델에서 Astra가 Opus를 상대로 선택받는가? 6.3 단독 흥행과 OpenAI 전체 사업 반전은 따로 본다.",
     "launch": "2026-12-11",
-    "end": "2026-12-30",
+    "end": "2026-12-31",
     "stale": false,
-    "post_days": 19,
+    "post_days": 20,
     "peak": 1037995.6498556,
     "base": {
-     "usd": 1238597.3674938,
-     "first_usd": 329805.61323300004,
+     "usd": 1242361.3138788,
+     "first_usd": 333569.559618,
      "current_usd": 0,
      "previous_usd": 908791.7542608,
      "opus_usd": 7342973.237864899,
-     "requests": 12851441,
+     "requests": 12886886,
      "previous_requests": 9884552,
      "opus_requests": 93184108,
      "current_requests": 0,
-     "per_request": 0.09637809234729397,
+     "per_request": 0.0964050829563325,
      "codex": 251432,
      "claude": 954110
     },
     "short": {
-     "from": "2026-12-28",
-     "end": "2026-12-30",
+     "from": "2026-12-29",
+     "end": "2026-12-31",
      "days": 3,
      "now": {
-      "usd": 1012640.3810363999,
-      "first_usd": 92707.41254800001,
-      "current_usd": 839989.9418003999,
-      "previous_usd": 79943.02668800001,
-      "opus_usd": 2060001.4511995,
-      "requests": 10171671,
-      "previous_requests": 996884,
-      "opus_requests": 28788982,
-      "current_requests": 8505496,
-      "per_request": 0.09955496801227644,
-      "codex": 154109,
-      "claude": 708779
+      "usd": 1267759.9439825998,
+      "first_usd": 225576.935675,
+      "current_usd": 941512.0224939999,
+      "previous_usd": 100670.98581360001,
+      "opus_usd": 2068593.007031,
+      "requests": 12353068,
+      "previous_requests": 1223927,
+      "opus_requests": 28598525,
+      "current_requests": 9309670,
+      "per_request": 0.10262713230289024,
+      "codex": 143752,
+      "claude": 681206
      },
      "before": {
-      "usd": 968276.0703832,
-      "first_usd": 92075.11991,
-      "current_usd": 735866.0794236,
-      "previous_usd": 140334.8710496,
-      "opus_usd": 2628412.1622593002,
-      "requests": 12186942,
-      "previous_requests": 1971566,
-      "opus_requests": 33308205,
-      "current_requests": 9346908,
-      "per_request": 0.07945193063060446,
-      "codex": 139755,
-      "claude": 803167
+      "usd": 981236.4641505999,
+      "first_usd": 84763.286889,
+      "current_usd": 780101.1346552,
+      "previous_usd": 116372.0426064,
+      "opus_usd": 2484614.1507877,
+      "requests": 11234795,
+      "previous_requests": 1585894,
+      "opus_requests": 31539005,
+      "current_requests": 8897346,
+      "per_request": 0.08733906263092472,
+      "codex": 120286,
+      "claude": 939622
      },
-     "current_pct": 14.1498385763833,
-     "usd_pct": 4.58178323415992,
-     "requests_pct": -16.536314031854747,
-     "codex_pct": 10.270831097277377,
-     "claude_pct": -11.751976861599145,
-     "per_request_pct": 25.30213831446959
+     "current_pct": 20.691020775164315,
+     "usd_pct": 29.200247881128917,
+     "requests_pct": 9.953657365354696,
+     "codex_pct": 19.508504730392563,
+     "claude_pct": -27.50212319422065,
+     "per_request_pct": 17.50427496178826
     },
     "week": {
-     "from": "2026-12-24",
-     "end": "2026-12-30",
+     "from": "2026-12-25",
+     "end": "2026-12-31",
      "days": 7,
      "now": {
-      "usd": 2063086.5368541996,
-      "first_usd": 152000.77582500002,
-      "current_usd": 1728596.7611855997,
-      "previous_usd": 182488.9998436,
-      "opus_usd": 4362858.8748946,
-      "requests": 20341969,
-      "previous_requests": 2257479,
-      "opus_requests": 58401128,
-      "current_requests": 16834347,
-      "per_request": 0.10142019864715159,
-      "codex": 311567,
-      "claude": 1781353
+      "usd": 2295027.8166972003,
+      "first_usd": 295260.285956,
+      "current_usd": 1802865.3345964001,
+      "previous_usd": 196902.1961448,
+      "opus_usd": 4336094.6067666,
+      "requests": 22703805,
+      "previous_requests": 2448189,
+      "opus_requests": 58843216,
+      "current_requests": 17824262,
+      "per_request": 0.10108560290652603,
+      "codex": 314104,
+      "claude": 1685692
      },
      "before": {
-      "usd": 2097919.4514274,
-      "first_usd": 194803.642363,
-      "current_usd": 1516025.8343904,
-      "previous_usd": 387089.97467399994,
-      "opus_usd": 5508106.963829202,
-      "requests": 26542878,
-      "previous_requests": 4756740,
-      "opus_requests": 73167159,
-      "current_requests": 19911549,
-      "per_request": 0.0790388838553001,
-      "codex": 326723,
-      "claude": 1400023
+      "usd": 2044779.9480885998,
+      "first_usd": 177678.27549499998,
+      "current_usd": 1532501.3981527998,
+      "previous_usd": 334600.2744408,
+      "opus_usd": 5302948.6481955005,
+      "requests": 24871222,
+      "previous_requests": 4153311,
+      "opus_requests": 69704586,
+      "current_requests": 19063596,
+      "per_request": 0.08221469568679013,
+      "codex": 315271,
+      "claude": 1552457
      },
-     "current_pct": 14.021590000191209,
-     "usd_pct": -1.6603551937849903,
-     "requests_pct": -23.361856238799728,
-     "codex_pct": -4.638791881808135,
-     "claude_pct": 27.237409671126823,
-     "per_request_pct": 28.316840648744403
+     "current_pct": 17.642002595853,
+     "usd_pct": 12.238376498288961,
+     "requests_pct": -8.714557732627693,
+     "codex_pct": -0.37015773731170487,
+     "claude_pct": 8.58220227677804,
+     "per_request_pct": 22.953204487464873
     },
     "earlier": [
      {
@@ -4359,16 +4359,16 @@
        "end": "2026-12-13",
        "days": 7,
        "now": {
-        "usd": 1243858.1896138,
-        "first_usd": 318113.25669300003,
+        "usd": 1247622.1359988,
+        "first_usd": 321877.20307799993,
         "current_usd": 243992.60209440003,
         "previous_usd": 681752.3308264,
         "opus_usd": 7163638.5611234,
-        "requests": 13398382,
+        "requests": 13433827,
         "previous_requests": 7268490,
         "opus_requests": 98604459,
         "current_requests": 3433548,
-        "per_request": 0.09283644768553397,
+        "per_request": 0.09287168399584124,
         "codex": 278323,
         "claude": 1027976
        },
@@ -4387,11 +4387,11 @@
         "claude": 853682
        },
        "current_pct": null,
-       "usd_pct": -9.344415309905674,
-       "requests_pct": -5.648107473868058,
+       "usd_pct": -9.070089214597111,
+       "requests_pct": -5.398502496894819,
        "codex_pct": -6.939350067039596,
        "claude_pct": 20.416735974285505,
-       "per_request_pct": -3.917576783119503
+       "per_request_pct": -3.881108454527127
       }
      }
     ],
@@ -4418,25 +4418,25 @@
         "claude": 1078624
        },
        "before": {
-        "usd": 1243858.1896138,
-        "first_usd": 318113.25669300003,
+        "usd": 1247622.1359988,
+        "first_usd": 321877.20307799993,
         "current_usd": 243992.60209440003,
         "previous_usd": 681752.3308264,
         "opus_usd": 7163638.5611234,
-        "requests": 13398382,
+        "requests": 13433827,
         "previous_requests": 7268490,
         "opus_requests": 98604459,
         "current_requests": 3433548,
-        "per_request": 0.09283644768553397,
+        "per_request": 0.09287168399584124,
         "codex": 278323,
         "claude": 1027976
        },
        "current_pct": null,
-       "usd_pct": 67.48351607903318,
-       "requests_pct": 91.99419004473823,
+       "usd_pct": 66.97823570871653,
+       "requests_pct": 91.48761555437628,
        "codex_pct": 22.888155129112576,
        "claude_pct": 4.9269632754072035,
-       "per_request_pct": -12.766362336273618
+       "per_request_pct": -12.79945952363687
       }
      },
      {
@@ -4487,42 +4487,42 @@
       "to": "2027-01-03",
       "observed": {
        "from": "2026-12-28",
-       "end": "2026-12-30",
-       "days": 3,
+       "end": "2026-12-31",
+       "days": 4,
        "now": {
-        "usd": 1012640.3810363999,
-        "first_usd": 92707.41254800001,
-        "current_usd": 839989.9418003999,
-        "previous_usd": 79943.02668800001,
-        "opus_usd": 2060001.4511995,
-        "requests": 10171671,
-        "previous_requests": 996884,
-        "opus_requests": 28788982,
-        "current_requests": 8505496,
-        "per_request": 0.09955496801227644,
-        "codex": 154109,
-        "claude": 708779
+        "usd": 1545681.7683486,
+        "first_usd": 252796.30585499998,
+        "current_usd": 1170232.4746176,
+        "previous_usd": 122652.98787600001,
+        "opus_usd": 2718236.7499145,
+        "requests": 15450360,
+        "previous_requests": 1497983,
+        "opus_requests": 37817265,
+        "current_requests": 11951801,
+        "per_request": 0.10004179633022144,
+        "codex": 192962,
+        "claude": 924353
        },
        "before": {
-        "usd": 968276.0703832,
-        "first_usd": 92075.11991,
-        "current_usd": 735866.0794236,
-        "previous_usd": 140334.8710496,
-        "opus_usd": 2628412.1622593002,
-        "requests": 12186942,
-        "previous_requests": 1971566,
-        "opus_requests": 33308205,
-        "current_requests": 9346908,
-        "per_request": 0.07945193063060446,
-        "codex": 139755,
-        "claude": 803167
+        "usd": 1269376.1778524,
+        "first_usd": 108904.503086,
+        "current_usd": 991840.03883,
+        "previous_usd": 168631.6359364,
+        "opus_usd": 3313411.7291023005,
+        "requests": 15103795,
+        "previous_requests": 2281955,
+        "opus_requests": 41894400,
+        "current_requests": 11803298,
+        "per_request": 0.08404352534263078,
+        "codex": 176071,
+        "claude": 1114402
        },
-       "current_pct": 14.1498385763833,
-       "usd_pct": 4.58178323415992,
-       "requests_pct": -16.536314031854747,
-       "codex_pct": 10.270831097277377,
-       "claude_pct": -11.751976861599145,
-       "per_request_pct": 25.30213831446959
+       "current_pct": 17.986008711448708,
+       "usd_pct": 21.76703764550465,
+       "requests_pct": 2.294555772241358,
+       "codex_pct": 9.593289070886168,
+       "claude_pct": -17.05389975969175,
+       "per_request_pct": 19.03569718472482
       }
      }
     ],
@@ -4619,43 +4619,43 @@
      },
      {
       "date": "2026-12-09",
-      "usd": 1267745.0517306,
+      "usd": 1271508.9981155999,
       "opus_usd": 7218422.940015601,
       "current_usd": null
      },
      {
       "date": "2026-12-10",
-      "usd": 1238597.3674938,
+      "usd": 1242361.3138788,
       "opus_usd": 7342973.237864899,
       "current_usd": null
      },
      {
       "date": "2026-12-11",
-      "usd": 1235873.7777687998,
+      "usd": 1239637.7241537997,
       "opus_usd": 7426153.8634089995,
       "current_usd": 20782.5868288
      },
      {
       "date": "2026-12-12",
-      "usd": 1182187.7965863997,
+      "usd": 1185951.7429713998,
       "opus_usd": 7370597.370914199,
       "current_usd": 126519.4995912
      },
      {
       "date": "2026-12-13",
-      "usd": 1243858.1896138,
+      "usd": 1247622.1359988,
       "opus_usd": 7163638.5611234,
       "current_usd": 243992.60209440003
      },
      {
       "date": "2026-12-14",
-      "usd": 1346378.6160464,
+      "usd": 1350142.5624314002,
       "opus_usd": 6907014.464456101,
       "current_usd": 435741.0966804
      },
      {
       "date": "2026-12-15",
-      "usd": 1481314.141507,
+      "usd": 1485078.087892,
       "opus_usd": 6578882.4756548,
       "current_usd": 646867.1236224
      },
@@ -4748,6 +4748,12 @@
       "usd": 2063086.5368541996,
       "opus_usd": 4362858.8748946,
       "current_usd": 1728596.7611855997
+     },
+     {
+      "date": "2026-12-31",
+      "usd": 2295027.8166972003,
+      "opus_usd": 4336094.6067666,
+      "current_usd": 1802865.3345964001
      }
     ],
     "frontier": {
@@ -5065,7 +5071,7 @@
     },
     "observed": "2026-11-18",
     "launch_three_usd": 414958.5098516,
-    "vs_launch_pct": 102.42745283156194,
+    "vs_launch_pct": 126.89305078493493,
     "product": {
      "verdict": "product",
      "label": "6.2 상회"
@@ -5378,7 +5384,7 @@
     {
      "name": "DDR4 16Gb 고정거래가",
      "state": "ok",
-     "text": "한 달 +3.9%"
+     "text": "한 달 +1.9%"
     }
    ],
    "theses": [
@@ -6074,20 +6080,21 @@
     {
      "group": "메모리",
      "label": "DDR4 16Gb 고정거래가",
-     "value": 54,
+     "value": 55,
      "unit": "$",
-     "asof": "2026-10-30",
-     "m1_pct": 3.85,
+     "asof": "2026-11-30",
+     "m1_pct": 1.85,
      "m3_pct": null,
      "trend": [
       52,
-      54
+      54,
+      55
      ],
      "trend_step": "week",
      "drop_pct": 0,
      "signal": {
       "state": "ok",
-      "text": "한 달 +3.9%"
+      "text": "한 달 +1.9%"
      }
     }
    ],

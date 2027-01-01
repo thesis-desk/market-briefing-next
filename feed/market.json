@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-01T08:18:52+09:00",
+ "updated_kst": "2027-01-01T11:17:57+09:00",
  "trend": {
   "updated_kst": "2027-01-01T08:16:05+09:00",
   "rule": {
@@ -30537,7 +30537,7 @@
   "missing": {}
  },
  "board": {
-  "updated_kst": "2027-01-01T08:18:52+09:00",
+  "updated_kst": "2027-01-01T11:17:57+09:00",
   "as_of": "2026-12-31",
   "sectors": [
    {
@@ -36866,7 +36866,7 @@
     "next_earnings": {
      "date": "2027-01-14",
      "confirmed": true,
-     "period": null
+     "period": "4Q26"
     },
     "report": "tsmc-3q26-earnings",
     "weekly": [
@@ -39408,9 +39408,9 @@
      "upside": 73.36
     },
     "next_earnings": {
-     "date": "2027-02-23",
+     "date": "2027-02-24",
      "confirmed": true,
-     "period": null
+     "period": "4Q26"
     },
     "report": "asm-international-3q26-earnings",
     "weekly": [
@@ -40367,7 +40367,7 @@
     "next_earnings": {
      "date": "2027-02-05",
      "confirmed": true,
-     "period": null
+     "period": "3Q27"
     },
     "report": "tokyo-electron-2q27-earnings",
     "weekly": [
@@ -41322,9 +41322,9 @@
      "upside": 163.16
     },
     "next_earnings": {
-     "date": "2027-02-11",
-     "confirmed": false,
-     "period": null
+     "date": "2027-01-29",
+     "confirmed": true,
+     "period": "2Q27"
     },
     "report": "sandisk-1q27-earnings",
     "weekly": [
@@ -42588,7 +42588,7 @@
     "next_earnings": {
      "date": "2027-01-27",
      "confirmed": true,
-     "period": null
+     "period": "4Q26"
     },
     "report": "ge-vernova-3q26-earnings",
     "weekly": [
@@ -48878,7 +48878,7 @@
     "next_earnings": {
      "date": "2027-02-16",
      "confirmed": true,
-     "period": null
+     "period": "4Q26"
     },
     "report": "capgemini-3q26-earnings",
     "weekly": [
