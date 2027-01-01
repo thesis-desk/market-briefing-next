@@ -1,7 +1,40 @@
 {
  "schema": 1,
- "generated_kst": "2027-01-02T02:27:36+09:00",
+ "generated_kst": "2027-01-02T03:34:56+09:00",
  "reports": [
+  {
+   "slug": "big-technology-big-technology-s-2027-predictions",
+   "type": "interview",
+   "title": "Alex Kantrowitz·Ranjan Roy 인터뷰 : 2027년에는 AI가 부서 업무를 맡고 SaaS 좌석을 줄일 수 있다",
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": null
+    },
+    {
+     "name": "OpenAI",
+     "ticker": null
+    },
+    {
+     "name": "Microsoft",
+     "ticker": null
+    },
+    {
+     "name": "Amazon",
+     "ticker": null
+    },
+    {
+     "name": "Nvidia",
+     "ticker": null
+    }
+   ],
+   "event": "Big Technology Podcast 2027년 신년 전망 대담",
+   "published_kst": "2027-01-02T03:34:56+09:00",
+   "revised_kst": "2027-01-02T03:34:56+09:00",
+   "revision": 1,
+   "summary": "두 사람이 2026년과 달라질 것으로 보는 지점은 AI에 업무의 시작부터 실행까지 맡기는 기업이 늘어난다는 것이다. 이 전환은 Anthropic의 기업용 AI 사업에 유리하지만, 모델 공급사가 고객의 사업에 직접 진출하면서 생기는 반발과 기존 SaaS의 계약 갱신 속도가 수혜의 크기를 가른다.",
+   "path": "reports/big-technology-big-technology-s-2027-predictions.json"
+  },
   {
    "slug": "big-technology-alex-and-ranjan-s-2027-predictions",
    "type": "interview",
@@ -5992,8 +6025,8 @@
    "event": "UBS Global Technology and AI Conference 2026",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-04T20:28:52+09:00",
-   "revised_kst": "2027-01-01T18:27:01+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
    "summary": "샌디스크의 이익 예측 가능성은 이제 스팟가격이 아니라 하이퍼스케일러와 맺은 장기계약(NBM)에 달려 있다. NBM은 이번 회계연도 물량의 50%, 다음 회계연도 물량의 3분의 2를 포괄한다. 경영진에 따르면 전체 NBM을 연도별로 합산할 경우 계약상 하한 가격을 적용한 매출총이익률은 약 80%다. SLC와 HBF는 비트 수요를 키울 수 있는 선택지이지만, 아직 채택 규모나 시점을 입증하는 숫자는 없다.",
    "path": "reports/ubs-tech-2026-sndk.json"
   },
@@ -6010,9 +6043,9 @@
    "event": "UBS Global Technology and AI Conference 2026",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-04T20:23:31+09:00",
-   "revised_kst": "2027-01-01T18:27:01+09:00",
-   "revision": 2,
-   "summary": "이번 분기 매출 증가분의 대부분은 제품 매출에서 나왔지만, 가격 상승과 기저 수요 확대의 기여도는 구분해 공개하지 않았다. CFO는 가격이 꺾여도 수요는 사라지지 않고 미뤄질 뿐이라고 주장했지만 근거는 정성적이다. 같은 부품 구성의 제품 마진이 회복됐는지, 이번 회계연도 이후의 공급·가격 경로가 어떤지는 답하지 않았다.",
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
+   "summary": "이번 분기 매출 증가분의 대부분은 제품 매출에서 나왔지만, 가격 상승과 기저 수요 확대의 기여도는 구분해 공개하지 않았다. CFO는 현재의 높은 가격 때문에 일부 올플래시 증설·교체 수요가 사라지지 않고 미뤄질 뿐이라고 주장했지만 근거는 정성적이다. 같은 부품 구성의 제품 마진이 회복됐는지, 이번 회계연도 이후의 공급·가격 경로가 어떤지는 답하지 않았다.",
    "path": "reports/ubs-tech-2026-ntap.json"
   },
   {
@@ -6028,8 +6061,8 @@
    "event": "UBS Global Technology and AI Conference 2026",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-04T17:53:37+09:00",
-   "revised_kst": "2027-01-01T18:27:01+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
    "summary": "네비우스는 2027년 CAPEX 400억~450억 달러의 조달 경로를 고객 선결제 170억~200억 달러(기본 예상 범위이며 상한이 아님)와 마이크로소프트·메타 계약에 연계한 투자등급 ABS 100억~150억 달러로 구체화했다. 반면 시장이 주가로 할인하는 수요 쪽 질문, 즉 MW당 매출이 얼마나 지속될지와 수급이 맞춰진 뒤에는 어떻게 되는지에는 수치 없이 정성적으로만 답했다. 조달 쪽 불확실성은 줄었지만 수요 쪽은 다음 실적까지 열린 질문이다.",
    "path": "reports/ubs-tech-2026-nbis.json"
   },
@@ -6263,8 +6296,8 @@
    "event": "AWS re:Invent 2026 (1일차)",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-04T11:39:09+09:00",
-   "revised_kst": "2027-01-01T08:40:27+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
    "summary": "1일차의 핵심은 AWS가 에이전트로 돈을 버는 자리가 문서·데스크톱이라는 마이크로소프트의 자리까지 넓어졌다는 점이다. 문서 앱은 기존 Quick 요금에 묶고 데스크톱 에이전트의 모델 사용은 Bedrock, 파트너 구매는 AWS 약정으로 거둔다. 동시에 과제당 토큰을 줄이는 하네스를 스스로 권한다. 방향은 아마존에 약한 호재지만 가격·좌석·사용량 수치가 하나도 없어 크기는 가늠할 수 없다.",
    "path": "reports/reinvent-2026-day1.json"
   },
@@ -6459,8 +6492,8 @@
    "event": "Mistral Crash Dynamics(Crashtral) 발표",
    "event_date": "2026-12-03",
    "published_kst": "2026-12-03T23:25:49+09:00",
-   "revised_kst": "2027-01-01T18:27:01+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
    "summary": "Mistral은 정면충돌 한 가지 하중 조건에서 여러 차종을 함께 학습한 모델이 규모가 커질수록 정확도가 높아지며, 작은 규모에서는 차종별 전문 모델에 뒤지지만 충분히 큰 규모에서는 모든 지표에서 전문 모델과 대등하거나 우수하다는 근거를 내놓았다. 다만 근거는 모두 자사가 만든 시뮬레이션 데이터와 자체 벤치마크이고, 고객 쪽은 아직 평가·탐색 단계라 매출로 이어지는 시점과 규모는 2027년 이후에야 판단할 수 있다.",
    "path": "reports/mistral-mistral-crash-dynamics.json"
   },
@@ -7199,8 +7232,8 @@
    "event": "UBS Global Technology and AI Conference 2026 (소프트웨어·IT서비스)",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-02T15:40:15+09:00",
-   "revised_kst": "2027-01-01T21:27:01+09:00",
-   "revision": 4,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 5,
    "summary": "데이터·관측 플랫폼의 코어 성장 가속 요인으로 스노우플레이크는 AI를 통한 레거시 이전 기간 단축을, 데이터독은 AI에 대한 기대에 따른 인프라 현대화와 클라우드 이전 가속을 꼽았다. 에이전트 접속은 소비형 과금에 해가 없다는 데 경영진의 말이 모였다. 2027년 예산의 변수는 토큰 비용이고, 소프트웨어 회사들은 자체·특화 모델을 내세워 토큰을 아껴 주는 쪽에 섰다. 몽고DB는 에이전트가 신규 고객의 관문이 되면서 그 비용을 가장 먼저 치르고 있다.",
    "path": "reports/ubs-tech-2026-software.json"
   },
@@ -7279,8 +7312,8 @@
    "event": "UBS Global Technology and AI Conference 2026 (반도체·부품 1/2)",
    "event_date": "2026-12-01",
    "published_kst": "2026-12-02T15:23:00+09:00",
-   "revised_kst": "2027-01-01T21:27:01+09:00",
-   "revision": 4,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 5,
    "summary": "반도체·부품 8개사는 모두 'AI 수요에 변화 없음'이라고 답했다. 그러나 부품 물량은 2031년까지 계약으로 묶이는데 그 물량이 들어갈 전력·부지에 대해 엔비디아는 2027년분은 대체로 계획대로이고 2028년 초반분도 상당 부분 확보됐으나 추가 작업이 필요하다고 설명했다. 판단을 가르는 것은 2028년 배치 확정 범위와 메모리 원가를 누가 떠안는가이며, 이번 행사로 마이크론·HDD 2사의 위치는 강해졌고 장비사는 2027년 상향 여지가 줄었다.",
    "path": "reports/ubs-tech-2026-semis.json"
   },
@@ -7374,8 +7407,8 @@
    "event": "AWS re:Invent 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-02T11:31:14+09:00",
-   "revised_kst": "2027-01-01T08:40:27+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
    "summary": "AWS는 에이전트를 인프라의 '새 수퍼유저'로 규정하고 칩·데이터·추론·신뢰·보안 계층의 신제품을 한꺼번에 내놨다. 자체 실리콘(Trainium·Graviton) 수직화와 저가 오픈웨이트 모델 Ergo가 가장 큰 신호다. 다만 매출·CAPEX·용량 숫자는 하나도 나오지 않아 수익성 효과는 아직 추정의 영역이다.",
    "path": "reports/reinvent-2026-amzn.json"
   },
@@ -7431,8 +7464,8 @@
    "event": "NVIDIA GTC Washington, D.C. 2026",
    "event_date": "2026-11-30",
    "published_kst": "2026-12-02T09:12:02+09:00",
-   "revised_kst": "2027-01-02T00:27:00+09:00",
-   "revision": 4,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 5,
    "summary": "이번 행사에서 엔비디아가 보여 준 것은 출하 속도와 그다음 제약이다. Vera Rubin은 월 1,000랙 넘게 출하되며 늘고 있다. Buck은 폭스콘 휴스턴 공장이 월 100MW(기준 불명) 규모의 DSX POD를 공장에서 완성할 수 있다고 했고, 첫 POD는 2027년 초에 나온다. 엔비디아가 이번에 공들인 것은 칩보다 설치 시간과 전력이다. 다만 칩 공급 부족이 풀렸다는 직접 근거는 없다. 엔비디아는 에이전트 수요를 근거로 CPU·저지연 추론·보안 추론까지 판매 범위를 넓히고, Cerebras 같은 남의 칩도 자기 소프트웨어 아래로 끌어들이고 있다. 매출로 확인할 수치는 없고, 대부분 회사 발언이다.",
    "path": "reports/gtc-dc-2026.json"
   },
@@ -7704,8 +7737,8 @@
     }
    ],
    "published_kst": "2026-12-01T02:20:30+09:00",
-   "revised_kst": "2027-01-02T00:27:00+09:00",
-   "revision": 3,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 4,
    "summary": "카사도와 프랏킨은 실무에서 쓸 만한 방어력 틀을 마켓플레이스·통신 네트워크·플랫폼 세 가지로 좁힌다. 데이터 피드백은 한계 수확이 작아 해자가 되기 어렵다고 보고, 플라이휠은 경제학 개념이 아니라고 정리한다. 제목과 달리 OpenAI·Anthropic의 지속 우위에 대한 답은 나오지 않는다. 카사도는 성장 시장에서 방어력을 너무 일찍 평가하는 위험을 지적했고, 프랏킨도 새로운 범용 기술의 최종 사업 모델이 정해지기 전에는 방어력 평가에 한계가 있다는 점에 동의했다. 프랏킨은 별도로 파운데이션 모델 업계가 장기적으로 더 통합될 가능성을 제시했다. 그래서 종목 판단에 줄 수 있는 근거는 약하다.",
    "path": "reports/a16z-openai-anthropic-and-the-race-to-build-a-lasting.json"
   },
@@ -7904,8 +7937,8 @@
    "event": "20VC 인터뷰",
    "event_date": "2026-11-21",
    "published_kst": "2026-11-28T23:54:24+09:00",
-   "revised_kst": "2027-01-01T08:40:27+09:00",
-   "revision": 2,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 3,
    "summary": "Ornn CEO Kush Bavaria는 GPU 공급 부족과 임대 가격 상승을 근거로 네오클라우드를 '집주인' 사업으로 보고 CoreWeave 롱을 말했다. 다만 근거는 일화 수준이고, 핵심 위험은 그 자신도 지적한 테넌트(네오랩) 신용이다. 컴퓨트를 원유처럼 지수·선물로 거래하자는 구상은 논리가 서지만, 지수 수치와 거래량은 공개되지 않았다.",
    "path": "reports/20vc-why-neo-clouds-are-great-businesses-the-state-of.json"
   },
@@ -8174,8 +8207,8 @@
    "event": "Bloomberg Podcasts 'Trillions' 출연",
    "event_date": "2026-11-25",
    "published_kst": "2026-11-27T02:42:38+09:00",
-   "revised_kst": "2027-01-02T00:27:00+09:00",
-   "revision": 3,
+   "revised_kst": "2027-01-02T03:27:01+09:00",
+   "revision": 4,
    "summary": "토니 김은 기술주 전반의 할인을 'AI는 2027년 정점, 2028년 보합~감소'라는 시장의 예상 탓으로 보고, 이를 하방 과잉 반응이라고 판단한다. 하이퍼스케일러는 CAPEX로 FCF가 줄어든 것도 할인 이유로 들었다. 그러나 모델 능력이 실제 채택보다 빨리 커지고 수익은 내년 이후에 나타날 수 있다고 그 스스로 인정했다. 따라서 이 낙관은 수익이 증명되기 전까지 2028년 CAPEX가 유지되느냐에 달려 있다.",
    "path": "reports/blackrock-blackrock-s-tony-kim-on-the-next-phase-of-the-ai.json"
   },
