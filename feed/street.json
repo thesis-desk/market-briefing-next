@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_kst": "2027-01-02T17:36:09+09:00",
+ "updated_kst": "2027-01-02T20:17:03+09:00",
  "window_days": 14,
  "items_days": 30,
  "index": {
@@ -8,13 +8,13 @@
    "value": 3,
    "label": "엇갈림",
    "orgs": 34,
-   "items": 84
+   "items": 85
   },
   "market": {
    "value": 2,
    "label": "엇갈림",
    "orgs": 23,
-   "items": 45
+   "items": 46
   },
   "by_group": [
    {
@@ -26,7 +26,7 @@
    },
    {
     "group": "PE·대체투자",
-    "ai_tech": 38,
+    "ai_tech": 37,
     "ai_tech_orgs": 5,
     "market": -17,
     "market_orgs": 3
@@ -121,19 +121,19 @@
     "week": "2026-12-28",
     "ai_tech": -14,
     "ai_tech_orgs": 22,
-    "market": -2,
-    "market_orgs": 12
+    "market": -6,
+    "market_orgs": 13
    }
   ],
   "args": {
    "caution": [
     {
      "tag": "자금 조달·신용",
-     "n": 17
+     "n": 18
     },
     {
      "tag": "투자 회수",
-     "n": 12
+     "n": 13
     },
     {
      "tag": "밸류에이션",
@@ -141,7 +141,7 @@
     },
     {
      "tag": "금리·거시",
-     "n": 7
+     "n": 8
     },
     {
      "tag": "경쟁·해자",
@@ -157,7 +157,7 @@
     },
     {
      "tag": "전력·공급 제약",
-     "n": 1
+     "n": 2
     },
     {
      "tag": "수요·채택",
@@ -206,6 +206,40 @@
   "method": "기관·인물마다 기간 안 입장 값의 평균을 내고 그 평균들을 다시 평균해 ×50"
  },
  "items": [
+  {
+   "id": "apollo-apollo-s-torsten-slok-warns-ai-boom-could-lose-s",
+   "group": "PE·대체투자",
+   "org": "Apollo",
+   "person": null,
+   "kind": "report",
+   "title": "Apollo의 Torsten Slok, AI 붐이 2027년에 동력을 잃을 수 있다고 경고… '역풍'이 미국 경제 성장에 부담 줄 수 있다고 밝혀",
+   "title_orig": "Apollo's Torsten Slok Warns AI Boom Could Lose Steam In 2027, Says 'Headwinds' Could Drag On US Economic Growth",
+   "url": "https://finance.yahoo.com/technology/ai/articles/apollos-torsten-slok-warns-ai-091331026.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2027-01-02T10:13:00+09:00",
+   "stance": {
+    "ai_tech": -1,
+    "market": -1
+   },
+   "args": [
+    "자금 조달·신용",
+    "전력·공급 제약",
+    "투자 회수",
+    "금리·거시"
+   ],
+   "summary": "Apollo의 Torsten Slok은 2027년에 AI 인프라 투자에 대한 역풍이 커져 성장을 둔화시킬 수 있다고 경고했다. 하이퍼스케일러의 차입 비용·신용 스프레드 확대, 반도체 수급과 가격, 노동 제약, Nvidia 관련 우려를 꼽았다. 다만 급격한 둔화나 경기침체를 주장하는 것은 아니며, 2026년이 AI 건설의 정점이었을 신호가 이미 있다고 봤다.",
+   "points": [
+    "연준이 여전히 금리 인상을 이야기하고 있고 지금도 금리가 오르고 있음에도, AI 구축에 대한 역풍이 더 의미 있는 수준이 되어 2027년에 성장을 둔화시키기 시작할 수 있다는 점을 더 우려하고 있다.",
+    "2027년에 대한 기대가 매우 높기 때문에, AI 지출 증가세가 다소 완만해지기만 해도 투자자에게는 우려 요인이 될 수 있다고 경고했다.",
+    "급격한 둔화나 경기침체를 주장하는 것은 결코 아니며, 이제는 AI와 데이터센터 분야에서 적어도 어느 정도의 완만화가 나타나고 역풍이 쌓이기 시작하는 더 현실적인 시나리오가 있다는 뜻이라고 말했다.",
+    "이미 2026년에 사실상 AI 건설의 정점을 본 것으로 보이는 신호들이 있다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "gavin-baker-elon-musk-s-grok-5-could-trigger-ai-compute-boom",
    "group": "벤처캐피털",
