@@ -1,8 +1,46 @@
 {
  "schema": 1,
  "month": "2027-01",
- "updated_kst": "2027-01-02T02:27:36+09:00",
+ "updated_kst": "2027-01-02T17:36:09+09:00",
  "items": [
+  {
+   "id": "gavin-baker-elon-musk-s-grok-5-could-trigger-ai-compute-boom",
+   "group": "벤처캐피털",
+   "org": "Atreides Management",
+   "person": "Gavin Baker",
+   "kind": "report",
+   "title": "일론 머스크의 Grok 5가 AI 컴퓨트 붐을 촉발할 수 있다고 Gavin Baker 주장 — '스케일링 법칙'의 귀환",
+   "title_orig": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says — 'Scaling Laws' Are Back",
+   "url": "https://finance.yahoo.com/technology/ai/articles/elon-musks-grok-5-could-070932370.html",
+   "outlet": "Yahoo Finance",
+   "published_kst": "2027-01-02T08:08:00+09:00",
+   "stance": {
+    "ai_tech": 2,
+    "market": null
+   },
+   "args": [
+    "투자 회수",
+    "경쟁·해자",
+    "전력·공급 제약",
+    "수요·채택"
+   ],
+   "summary": "Baker는 Grok 5가 외부 평가에서 강력하다며 역대 가장 경쟁적인 프런티어 환경이 열렸다고 봤다. 경쟁 압력으로 업계가 효율 논의를 접고 스케일링 법칙을 재발견하면서 훈련 지출이 예상보다 늘고, 대규모 연결 클러스터의 컴퓨트 가격에 상승 압력이 생길 것으로 내다봤다. 사이버보안과 코딩은 전환 비용이 가장 낮은 두 수직 시장이며, 경쟁 심화는 애플리케이션 개발사에 유리하다고 주장했다.",
+   "points": [
+    "Grok 5는 Databricks, SemiAnalysis, Mercor, Harvey, FrontierRSI의 외부 평가에서 '정말 강력해' 보인다고 평가했다.",
+    "우리는 이제 역대 가장 경쟁적인 프런티어를 갖게 되었다고 말했다. 또한 Grok 5는 Astra 6.3, Opus 5.6, Neon 같은 경쟁 모델에 들어간 강화학습(RL) 훈련의 일부만 받았을 가능성이 높아 빠르게 개선될 수 있다고 지적했다.",
+    "3.6조 파라미터 규모의 훈련이 성공할 가능성을 짚으며, 이것이 후속 AI 시스템의 교사 역할을 할 더 큰 모델로 가는 길을 열 수 있다고 주장했다.",
+    "6개월간 컴퓨트 배수(multiplier)와 효율을 논하던 끝에, 특히 Rubin 클러스터가 가동되면 모두가 스케일링 법칙을 다시 발견하게 될 것이라고 말했다.",
+    "프런티어 AI 개발사들이 기존 예상보다 훈련에 더 많이 지출하고, SpaceX는 외부 고객에 배정하는 컴퓨팅 용량을 줄일 수 있어 대규모 연결 클러스터의 컴퓨트 가격에 상승 압력이 생길 것으로 예상했다.",
+    "외부 고객에 할당하는 기가와트가 줄어도 가격 상승이 공급 감소를 상쇄해 SpaceX가 비슷하거나 더 큰 컴퓨트 매출을 낼 수 있다고 시사했고, 수직 통합 기업이 경쟁사보다 우위를 가질 수 있다고 경고했다.",
+    "Grok 5가 사이버보안에 가장 좋은 모델로 보인다는 사실은 중요한 상업적 함의가 있으며, 사이버보안과 코딩은 이제 전환 비용이 가장 낮은 두 개의 가장 큰 수직 시장일 가능성이 높다고 말했다.",
+    "프런티어 AI 모델 간 경쟁 심화는 기업들이 더 경쟁력 있는 가격을 제시해야 하므로 애플리케이션 개발사에 유리할 수 있다고 덧붙였고, AI 랩들이 Astra 6.3과 Neon의 경쟁 격화로 4분기 말 무렵 이미 제품 할인을 시작했다고 언급했다."
+   ],
+   "judged": {
+    "basis": "full_text",
+    "tier": "standard"
+   },
+   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
+  },
   {
    "id": "altimeter-big-short-steve-eisman-warned-coreweave-could-go",
    "group": "벤처캐피털",

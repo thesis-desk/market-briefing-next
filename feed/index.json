@@ -1,7 +1,24 @@
 {
  "schema": 1,
- "generated_kst": "2027-01-02T17:17:30+09:00",
+ "generated_kst": "2027-01-02T17:36:09+09:00",
  "reports": [
+  {
+   "slug": "20vc-20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do",
+   "type": "interview",
+   "title": "Ron Gabrisko 인터뷰 : Databricks는 계약 전부터 FDE를 투입하고 사용량 증가에 보상한다",
+   "companies": [
+    {
+     "name": "Databricks",
+     "ticker": null
+    }
+   ],
+   "event": "20VC Ron Gabrisko 인터뷰",
+   "published_kst": "2027-01-02T17:33:49+09:00",
+   "revised_kst": "2027-01-02T17:33:49+09:00",
+   "revision": 1,
+   "summary": "Databricks의 연 환산 매출은 지난 출연 당시 37억 달러에서 70억 달러로 늘었다. 다음 성장의 관건은 이미 확보한 대기업에서 AI가 실제로 처리하는 업무를 늘리고, 고객별로 개발한 솔루션을 다른 기업에도 얼마나 적은 추가 비용으로 공급하느냐다.",
+   "path": "reports/20vc-20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do.json"
+  },
   {
    "slug": "big-technology-big-technology-s-2027-predictions",
    "type": "interview",
@@ -17943,7 +17960,7 @@
   }
  ],
  "street": {
-  "updated_kst": "2027-01-02T02:27:36+09:00",
+  "updated_kst": "2027-01-02T17:36:09+09:00",
   "path": "street.json"
  },
  "calendar": {
