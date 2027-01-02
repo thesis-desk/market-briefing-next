@@ -14,8 +14,8 @@
  "event_date": "2026-11-30",
  "prev_slug": null,
  "published_kst": "2026-12-04T11:39:09+09:00",
- "revised_kst": "2027-01-02T03:27:01+09:00",
- "revision": 3,
+ "revised_kst": "2027-01-02T15:27:01+09:00",
+ "revision": 4,
  "sources": [
   {
    "n": 1,
@@ -232,7 +232,7 @@
      "kind": "fact",
      "items": [
       "개막 전날 AWS는 WorkSpaces에 에이전트 기능을 프리뷰로 넣었다. 사용자마다 그 사람의 역할에 맞춘 에이전트가 붙는다. 모델 사용은 고객 자신의 AWS 계정에 있는 Bedrock으로 이뤄진다.",
-      "이 프리뷰는 US East(Ohio) 리전, Power 번들 이상, Windows Server 2025, DCV 프로토콜 조건에서만 쓸 수 있다. 에이전트는 Claude Code이고 연결 도구는 GitHub·Asana다.",
+      "이 프리뷰는 US East(Ohio) 리전에서 Power 번들 이상, Windows Server 2025, DCV 프로토콜 조건을 충족하는 새로 생성한 WorkSpaces에서만 쓸 수 있다. 에이전트는 Claude Code이고 연결 도구는 GitHub·Asana다.",
       "사용 로그에는 WorkSpace·사용자·모델·토큰 수가 남지만 프롬프트·응답·커넥터 호출은 남지 않는다.",
       "Microsoft는 Windows 365 for Agents를 올해 정식 출시했고 11월 중순 Ignite에서 넓혔다. Citrix·Omnissa도 비슷한 제품을 낸다.",
       "기고문은 2030년까지 DaaS 워크스페이스의 20%가 사람이 아닌 에이전트용이 된다는 Gartner 전망을 인용했다."
@@ -609,6 +609,10 @@
    {
     "at_kst": "2027-01-02T03:27:01+09:00",
     "text": "원문과 다시 대조해 고침: 사실 2건"
+   },
+   {
+    "at_kst": "2027-01-02T15:27:01+09:00",
+    "text": "원문과 다시 대조해 고침: 조건·유보 1건"
    }
   ]
  }

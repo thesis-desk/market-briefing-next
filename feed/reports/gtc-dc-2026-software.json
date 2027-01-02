@@ -14,8 +14,8 @@
  "event_date": "2026-11-30",
  "prev_slug": null,
  "published_kst": "2026-12-10T02:49:36+09:00",
- "revised_kst": "2027-01-02T09:27:01+09:00",
- "revision": 3,
+ "revised_kst": "2027-01-02T15:27:01+09:00",
+ "revision": 4,
  "sources": [
   {
    "n": 1,
@@ -479,7 +479,7 @@
     {
      "kind": "fact",
      "items": [
-      "Vera Rubin NVL72 기반 EC2 P7 UltraServer와 인스턴스가 정식 출시(GA)됐다. P7-VeraRubin UltraServer는 이전 세대 P6e-GB300 대비 GPU 연산 2.3배, P7-Rubin 인스턴스는 P6-B300 대비 2.6배다.",
+      "Vera Rubin NVL72 시스템을 포함한 Vera Rubin 플랫폼 기반 EC2 P7 UltraServer와 인스턴스가 정식 출시(GA)됐다. P7-VeraRubin UltraServer는 이전 세대 P6e-GB300 대비 GPU 연산 2.3배, P7-Rubin 인스턴스는 P6-B300 대비 2.6배다.",
       "올해 앞서 발표한 확대 협력에는 2027~2028년 AWS 인프라에 엔비디아 GPU 200만 개를 추가 배치하는 계획이 담겼다.",
       "AWS가 re:Invent에서 낸 오픈웨이트 모델 Amazon Ergo는 엔비디아의 초기 측정에서 높은 상호작용 조건일 때 Vera Rubin이 GB300보다 10배 성능을 냈다.",
       "OpenSearch는 cuVS로 벡터 인덱스를 GPU 없이 만들 때보다 최대 10배 빠르게, 4분의 1 비용으로 만든다. Amazon Catalog는 인덱스 구축 6배, 근사 이웃 검색 비용 75% 절감이다.",
@@ -757,7 +757,7 @@
       [
        "엔비디아",
        "Vera RTX PRO Server",
-       "Vera CPU + RTX PRO 6000 최대 8개, 2U·4U 공기냉각, x86 대비 최대 200배(자사). Cisco·Dell·HPE·Lenovo 공급(s3)",
+       "Vera CPU + RTX PRO 6000 최대 8개, 2U·4U 공기냉각, CUDA-X 가속 애플리케이션에서 x86 CPU 전용 서버 대비 최대 200배(자사). Cisco·Dell·HPE·Lenovo 공급(s3)",
        "2027년 상반기"
       ],
       [
@@ -859,7 +859,7 @@
       [
        "Perplexity",
        "Portable Computer의 OpenShell 적용",
-       "Windows 앱 베타, 내부 시범 세션 200만 건(s5·s13)",
+       "Windows 앱 베타 예정(s5). 별도 엔비디아 내부 Perplexity Computer 시범 운영은 세션 200만 건 초과(s13)",
        "행사 주간"
       ],
       [
@@ -916,6 +916,10 @@
    {
     "at_kst": "2027-01-02T09:27:01+09:00",
     "text": "원문과 다시 대조해 고침: 발언자·출처 1건, 조건·유보 2건"
+   },
+   {
+    "at_kst": "2027-01-02T15:27:01+09:00",
+    "text": "원문과 다시 대조해 고침: 사실 1건, 발언자·출처 1건, 조건·유보 1건"
    }
   ]
  }

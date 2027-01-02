@@ -18,8 +18,8 @@
  "event_date": "2026-11-17",
  "prev_slug": null,
  "published_kst": "2026-11-21T05:53:46+09:00",
- "revised_kst": "2027-01-02T00:27:00+09:00",
- "revision": 4,
+ "revised_kst": "2027-01-02T15:27:01+09:00",
+ "revision": 5,
  "sources": [
   {
    "n": 1,
@@ -685,7 +685,7 @@
       [
        "엔비디아·마이크로소프트",
        "Nemotron 3.5(Foundry·Foundry Local), Azure Local GPU",
-       "RTX PRO 6000·Jetson 지원, EY 정확도 55%↑·비용 1/15",
+       "RTX PRO 6000·Jetson 지원, EY의 Nemotron 사후 학습 사례는 기업 구매 기록 분류 자체 평가에서 정확도 55%↑·독점 프론티어 모델 대비 비용 1/15",
        ""
       ],
       [
@@ -703,7 +703,7 @@
       [
        "델",
        "AI Factory with NVIDIA + Foundry Local",
-       "XE9780(HGX), 고객 6,500곳",
+       "XE9780(HGX), Dell AI Factory with NVIDIA 전체 고객 6,500곳",
        ""
       ],
       [
@@ -746,6 +746,10 @@
    {
     "at_kst": "2027-01-02T00:27:00+09:00",
     "text": "원문과 다시 대조해 고침: 조건·유보 4건"
+   },
+   {
+    "at_kst": "2027-01-02T15:27:01+09:00",
+    "text": "원문과 다시 대조해 고침: 조건·유보 2건"
    }
   ]
  }
