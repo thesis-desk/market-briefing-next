@@ -33,8 +33,8 @@
  "event": "AWS re:Invent 2026",
  "prev_slug": null,
  "published_kst": "2026-12-04T14:21:43+09:00",
- "revised_kst": "2026-12-04T14:21:43+09:00",
- "revision": 1,
+ "revised_kst": "2027-01-02T18:27:00+09:00",
+ "revision": 2,
  "sources": [
   {
    "n": 1,
@@ -462,7 +462,7 @@
       "AMD·Intel: 클라우드 네이티브 고코어 구간에서 Graviton과 경쟁한다. 단, AMD는 Venice로 EDA 우위를 되찾을 가능성이 높다고 본다.",
       "Arm 기반 경쟁 CPU(Nvidia Vera, Arm Phoenix, Qualcomm): 가격이나 시기 면에서 약하다.",
       "공급사: Astera Labs는 Trn3SR의 Scorpio PCIe 스위치와 Leo CXL 컨트롤러, Trn4의 Aries 7 리타이머·스위치·기어박스를 공급한다. Trn4 플라이오버 커넥터로는 Molex Si-Fly(Samtec 라이선스) 사용을 예상한다. 광커넥터 수혜 기업은 이름을 밝히지 않았다.",
-      "Trn3SR은 CoWoS와 HBM이 필요 없지만 DDR5 서버 DRAM에는 의존한다. Trn4 시기에는 HBM4와 HBM4E 8-hi를 쓴다. Samsung HBM4의 핀 속도(약 11Gbps)가 대역폭 목표의 제약으로 언급된다."
+      "Trn3SR은 CoWoS와 HBM이 필요 없지만 DDR5 서버 DRAM에는 의존한다. Trn4의 초기 구성은 HBM4 12-hi 8스택이며, Amazon이 Trn4 일정에 맞춰 HBM4E 8-hi도 주문하고 있어 별도 버전이 나올 가능성이 있다. Samsung HBM4의 핀 속도(약 11Gbps)가 대역폭 목표의 제약으로 언급된다."
      ],
      "src": 1,
      "loc": "전문"
@@ -528,6 +528,11 @@
    "result": "통과"
   },
   "summary": "앞선 검토에서 일곱 가지를 고쳤다. 제목과 주장 한 줄의 가격 표현, Groq LPX의 AFD 표현, Trainium4 시스템 정보의 출처 단정, Si-Fly 채택의 확정 표현(두 곳), 이어 붙인 Venice 인용, InferenceX의 주체 단정(두 절)이다. 이번 확인에서 고친 곳을 원문과 다시 대조했고, 고친 내용이 원문과 맞으며 다른 절과도 어긋나지 않음을 확인했다. 구독 출처 인용은 3개, 각 200자 이하로 한도를 지킨다.",
-  "history": []
+  "history": [
+   {
+    "at_kst": "2027-01-02T18:27:00+09:00",
+    "text": "원문과 다시 대조해 고침: 조건·유보 1건"
+   }
+  ]
  }
 }
