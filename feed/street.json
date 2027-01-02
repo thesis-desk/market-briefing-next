@@ -7,14 +7,14 @@
   "ai_tech": {
    "value": 1,
    "label": "엇갈림",
-   "orgs": 35,
-   "items": 85
+   "orgs": 34,
+   "items": 84
   },
   "market": {
-   "value": 0,
+   "value": 2,
    "label": "엇갈림",
-   "orgs": 24,
-   "items": 46
+   "orgs": 23,
+   "items": 45
   },
   "by_group": [
    {
@@ -33,10 +33,10 @@
    },
    {
     "group": "자산운용",
-    "ai_tech": 18,
-    "ai_tech_orgs": 6,
-    "market": 10,
-    "market_orgs": 7
+    "ai_tech": 21,
+    "ai_tech_orgs": 5,
+    "market": 19,
+    "market_orgs": 6
    },
    {
     "group": "투자은행",
@@ -10778,75 +10778,6 @@
     "tier": "standard"
    },
    "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "citi-citigroup-reveals-s-p-500-2027-target-as-it-expe",
-   "group": "투자은행",
-   "org": "Citi",
-   "person": null,
-   "kind": "report",
-   "title": "Citigroup, S&P 500 2027년 목표 공개… AI 트레이드가 '진화'할 것으로 예상",
-   "title_orig": "Citigroup reveals S&P 500 2027 target as it expects AI trade to 'evolve'",
-   "url": "https://invezz.com/news/2026/12/03/citigroup-reveals-sp-500-2027-target-as-it-expects-ai-trade-to-evolve",
-   "outlet": "Invezz",
-   "published_kst": "2026-12-03T10:11:00+09:00",
-   "stance": {
-    "ai_tech": 0,
-    "market": 1
-   },
-   "args": [
-    "밸류에이션",
-    "투자 회수",
-    "수요·채택",
-    "전력·공급 제약",
-    "금리·거시"
-   ],
-   "summary": "Citi의 Scott Chronert는 2027년 말 S&P 500 목표를 8,300으로 제시하며 약 12% 상승 여력을 봤다. AI 인프라 투자는 계속 핵심 동력이지만 수혜주가 이미 가격에 반영됐고 장기 성장 궤적은 완만해진다고 본다. 반도체 이익 둔화는 이미 과도하게 반영됐다고 평가했다.",
-   "points": [
-    "Citigroup은 수요일 S&P 500의 2027년 말 목표치를 8,300포인트로 제시했다.",
-    "AI는 여전히 중요한 주제이지만, 인프라 구축의 더 의미 있는 펀더멘털 수혜자들은 이미 잘 식별돼 있고 그에 맞게 가격에 반영돼 있다.",
-    "Citi는 AI 인프라 투자의 장기 궤적이 완만해질 것으로 보지만, 전면적인 붕괴까지는 예상하지 않는다.",
-    "전망에는 AI 구축의 장기 펀더멘털 궤적이 아래쪽·바깥쪽으로 이동하되 기울기는 여전히 플러스라는 가정이 내포돼 있다.",
-    "Citi는 2027년 S&P 500 기업의 주당순이익이 415달러에 이를 것으로 예상하며, 이는 현재 애널리스트 컨센서스인 약 430달러보다 낮다.",
-    "Citi의 견해에는 반도체 이익 성장 궤적이 점진적으로 악화한다는 가정이 내포돼 있지만, 이는 이미 과도하게 반영(할인)돼 있다.",
-    "AI 컴퓨트 수요와 데이터센터 구축 문제의 해소가 핵심이다.",
-    "Citi의 전망은 2027년 1분기에 연준의 추가 긴축이 있고 하반기에 금리가 낮아지는 것을 반영한다."
-   ],
-   "evidence": [
-    {
-     "ko": "전망에는 AI 구축의 장기 펀더멘털 궤적이 아래쪽·바깥쪽으로 이동하되 기울기는 여전히 플러스라는 가정이 내포돼 있다.",
-     "orig": "\"Implicit in the outlook is that the longer-term fundamental trajectory for the AI buildout will move lower and out, albeit with a still positive slope,\" Citi added."
-    }
-   ],
-   "judged": {
-    "basis": "full_text",
-    "tier": "standard"
-   },
-   "note": "기사 본문 기준. 발언은 기사가 전한 내용을 옮긴 것이며 페이지의 메뉴·다른 기사 문구가 섞였을 수 있음"
-  },
-  {
-   "id": "ark-cathie-wood-sees-less-ai-boom-fallout-than-dot-c",
-   "group": "자산운용",
-   "org": "ARK Invest",
-   "person": null,
-   "kind": "report",
-   "title": "캐시 우드: AI 붐의 여파는 닷컴 버블보다 작고, 엔비디아 GPU 점유율은 하락할 것",
-   "title_orig": "Cathie Wood sees less AI boom fallout than dot-com bust, expects Nvidia's GPU share to fall",
-   "url": "https://seekingalpha.com/news/4678982-arks-cathie-wood-sees-more-sustainable-ai-boom-than-dot-com-era",
-   "outlet": "Seeking Alpha",
-   "published_kst": "2026-12-03T09:42:00+09:00",
-   "stance": {
-    "ai_tech": 1,
-    "market": null
-   },
-   "args": [
-    "경쟁·해자",
-    "전력·공급 제약"
-   ],
-   "judged": {
-    "basis": "headline_only",
-    "tier": "light"
-   }
   }
  ]
 }
